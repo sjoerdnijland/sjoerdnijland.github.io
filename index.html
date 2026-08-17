@@ -44,15 +44,9 @@
 </style>
 
 <!-- React 18 production builds — synchronous so JSX components can reference
-     React/ReactDOM immediately when Babel processes them after defer fires. -->
+     React/ReactDOM immediately when the deferred component scripts run. -->
 <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
-
-<!-- Babel standalone: deferred so it doesn't block first paint.
-     React is already on window by the time defer scripts execute. -->
-<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js"
-        defer
-        crossorigin="anonymous"></script>
 
 <!-- Supabase: only needed for fold-gate / auth after interaction -->
 <script src="https://unpkg.com/@supabase/supabase-js@2/dist/umd/supabase.js"
@@ -62,88 +56,20 @@
 <body class="grain" id="top">
   <div id="root"></div>
 
-  <script type="text/babel" src="src/Nav.jsx" defer></script>
-  <script type="text/babel" src="src/Hero.jsx" defer></script>
-  <script type="text/babel" src="src/Synopsis.jsx" defer></script>
-  <script type="text/babel" src="src/Excerpt.jsx" defer></script>
-  <script type="text/babel" src="src/Reviews.jsx" defer></script>
-  <script type="text/babel" src="src/JoinFold.jsx" defer></script>
-  <script type="text/babel" src="src/Buy.jsx" defer></script>
-  <script type="text/babel" src="src/CodexInvite.jsx" defer></script>
-  <script type="text/babel" src="src/Portal.jsx" defer></script>
-  <script type="text/babel" src="src/Author.jsx" defer></script>
-
-  <script type="text/babel" data-presets="env,react" defer>
-    const { useState, useEffect } = React;
-
-    const ACCENTS = {
-      rose:    { main: '#e94a7c', deep: '#c72f63', soft: '#f39bb4' },
-      teal:    { main: '#3b7682', deep: '#255761', soft: '#88c3cd' },
-      saffron: { main: '#f4ce74', deep: '#d8a738', soft: '#fbe4b2' },
-      violet:  { main: '#c4a6ff', deep: '#9b7ae0', soft: '#e3d1ff' },
-    };
-    const FONTS = {
-      cormorant: "'Cormorant Garamond', Georgia, serif",
-      playfair:  "'Playfair Display', Georgia, serif",
-      spectral:  "'Spectral', Georgia, serif",
-    };
-
-    function App() {
-      const [tweaksOn, setTweaksOn] = useState(false);
-      const [values, setValues] = useState(window.TWEAK_DEFAULTS);
-
-      useEffect(() => {
-        function onMsg(e) {
-          const d = e.data;
-          if (!d || !d.type) return;
-          if (d.type === '__activate_edit_mode') setTweaksOn(true);
-          if (d.type === '__deactivate_edit_mode') setTweaksOn(false);
-        }
-        window.addEventListener('message', onMsg);
-        window.parent.postMessage({ type: '__edit_mode_available' }, '*');
-        return () => window.removeEventListener('message', onMsg);
-      }, []);
-
-      useEffect(() => {
-        const a = ACCENTS[values.accent] || ACCENTS.rose;
-        const r = document.documentElement;
-        r.style.setProperty('--rose', a.main);
-        r.style.setProperty('--rose-deep', a.deep);
-        r.style.setProperty('--rose-soft', a.soft);
-        r.style.setProperty('--serif', FONTS[values.serifFont] || FONTS.cormorant);
-        const grainOpacity = (values.grainIntensity || 8) / 100;
-        let s = document.getElementById('grain-intensity-style');
-        if (!s) { s = document.createElement('style'); s.id = 'grain-intensity-style'; document.head.appendChild(s); }
-        s.textContent = `.grain::before { opacity: ${grainOpacity} !important; }`;
-      }, [values]);
-
-      function update(edits) {
-        setValues(v => {
-          const nv = { ...v, ...edits };
-          window.parent.postMessage({ type: '__edit_mode_set_keys', edits: nv }, '*');
-          return nv;
-        });
-      }
-
-      const onBuy = () => { document.getElementById('buy')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
-
-      return (
-        <>
-          <Nav />
-          <Hero onBuy={onBuy} />
-          <Buy />
-          <Synopsis />
-          <Excerpt />
-          <JoinFold />
-          <Buy id="buy-bottom" />
-          <CodexInvite />
-          <Author />
-          <SiteFooter />
-        </>
-      );
-    }
-    ReactDOM.createRoot(document.getElementById('root')).render(<App />);
-  </script>
+  <!-- Precompiled from src/*.jsx via `npm run build` — replaces runtime
+       @babel/standalone transpilation, which was the dominant Lighthouse
+       Performance bottleneck (multi-MB transpiler parsed + executed on
+       every page load). Rebuild dist/ after editing any src/*.jsx file. -->
+  <script src="dist/Nav.js" defer></script>
+  <script src="dist/Hero.js" defer></script>
+  <script src="dist/Synopsis.js" defer></script>
+  <script src="dist/Excerpt.js" defer></script>
+  <script src="dist/Reviews.js" defer></script>
+  <script src="dist/JoinFold.js" defer></script>
+  <script src="dist/Buy.js" defer></script>
+  <script src="dist/CodexInvite.js" defer></script>
+  <script src="dist/Author.js" defer></script>
+  <script src="dist/App.js" defer></script>
 
 <!-- Analytics and fold-gate: non-critical, always deferred -->
 <script src="js/analytics.js" defer></script>

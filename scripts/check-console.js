@@ -44,21 +44,42 @@ const IGNORE = [
     /ERR_FILE_NOT_FOUND/,
 ];
 
-const BREAKING_TYPES = ['TypeError', 'ReferenceError', 'SyntaxError', 'RangeError'];
-
 // ── Helpers ───────────────────────────────────────────────────────────────────
 
 function isIgnored(msg) {
     return IGNORE.some(re => re.test(msg));
 }
 
-function isBreaking(msg) {
-    return BREAKING_TYPES.some(t => msg.includes(t));
+// ── dist/ drift guard ────────────────────────────────────────────────────────
+// index.html serves committed dist/*.js directly (no build step on GitHub Pages),
+// so a src/*.jsx edit with a forgotten `npm run build` ships stale JS silently —
+// exactly how the original Lighthouse fix regressed unnoticed. Rebuild and diff
+// before every push so drift fails loud instead of shipping quiet.
+function checkDistDrift() {
+    try {
+        execSync('npm run build', { cwd: ROOT, stdio: 'pipe' });
+    } catch (e) {
+        console.error('\x1b[31m✖ `npm run build` failed — push blocked.\x1b[0m\n');
+        console.error((e.stdout || '').toString());
+        console.error((e.stderr || '').toString());
+        console.error('If babel isn\'t found, run `npm install` first — dist/ needs @babel/cli, which was added as a devDependency.\n');
+        process.exit(1);
+    }
+    const diff = execSync('git diff --name-only -- dist/', { cwd: ROOT }).toString().trim();
+    if (diff) {
+        console.error('\x1b[31m✖ dist/ is out of sync with src/*.jsx — push blocked.\x1b[0m');
+        console.error('  Stale/uncommitted compiled files:');
+        for (const f of diff.split('\n')) console.error(`    ${f}`);
+        console.error('\n  Run `npm run build` and commit the result.\n');
+        process.exit(1);
+    }
 }
 
 // ── Main ──────────────────────────────────────────────────────────────────────
 
 (async () => {
+    checkDistDrift();
+
     // Start local server
     const server = spawn('npx', ['serve', ROOT, '-l', String(PORT), '--no-clipboard'], {
         stdio: 'ignore', shell: true,
@@ -73,11 +94,15 @@ function isBreaking(msg) {
         const tab  = await browser.newPage();
         const errs = [];
 
+        // An uncaught top-level page error (thrown exception, redeclaration, etc.) is
+        // blocking regardless of its Error subclass — matching against a fixed list of
+        // class-name substrings (the old approach) missed real breakage whose message
+        // doesn't happen to contain "TypeError"/"SyntaxError"/etc., e.g. V8's redeclaration
+        // error "Identifier 'x' has already been declared", which let a page that failed
+        // to render at all (empty #root) pass this check silently.
         tab.on('pageerror', err => {
             const text = err.message;
-            if (!isIgnored(text) && isBreaking(text)) {
-                errs.push({ kind: 'error', blocking: true, text });
-            }
+            if (!isIgnored(text)) errs.push({ kind: 'uncaught', blocking: true, text });
         });
 
         tab.on('console', msg => {
@@ -89,11 +114,6 @@ function isBreaking(msg) {
             // 404 resource failures are warnings; JS errors in our own scripts are blocking
             const isOwn = loc?.url && loc.url.includes(`localhost:${PORT}`) && !loc.url.match(/\.(css|png|jpg|webp|ttf|woff|mp3|json)$/);
             errs.push({ kind: isOwn ? 'js-error' : '404/missing', blocking: isOwn, text: detail });
-        });
-
-        tab.on('pageerror', err => {
-            const text = err.message;
-            if (!isIgnored(text) && isBreaking(text)) errs.push({ kind: 'uncaught', text });
         });
 
         try {
