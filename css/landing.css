@@ -221,6 +221,7 @@ section { padding-block: clamp(var(--space-12), 9vw, var(--space-24)); position:
 /* ── Footer ──────────────────────────────────────── */
 .foot { padding-block: var(--space-12); border-top: 1px solid var(--rule); font-family: var(--font-display); font-size: 14px; color: var(--ink-muted); }
 .foot .wrap { display: flex; flex-wrap: wrap; gap: var(--space-6); justify-content: space-between; align-items: center; }
+.foot-credits { display: flex; flex-direction: column; gap: 4px; }
 .foot nav { display: flex; flex-wrap: wrap; gap: var(--space-6); }
 .foot a { color: var(--ink-muted); text-decoration: none; }
 .foot a:hover { color: var(--ink); }

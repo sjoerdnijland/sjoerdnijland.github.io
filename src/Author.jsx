@@ -189,7 +189,10 @@ function SiteFooter() {
         </div>
         <div className="footer-bottom">
           <span>© 2026 STUART NYLAND · ALL RIGHTS, QUIETLY, RESERVED.</span>
-          <span>DESIGN BY <a href="https://rubreart.com/" target="_blank" rel="noopener" style={{ color: 'inherit' }}>RUBRE ART</a></span>
+          <span style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+            <span>EDITED BY <a href="https://reedsy.com/laura-josephsen" target="_blank" rel="noopener" style={{ color: 'inherit' }}>LAURA JOSEPHSEN</a> AND <a href="https://www.linkedin.com/in/james-allan-lloyd/" target="_blank" rel="noopener" style={{ color: 'inherit' }}>JAMES ALLAN LLOYD</a></span>
+            <span>DESIGN BY <a href="https://rubreart.com/" target="_blank" rel="noopener" style={{ color: 'inherit' }}>MARISKA MAAS (RUBRE ART)</a></span>
+          </span>
           <span>
             <a href="legal.html" style={{ color: 'var(--muted)', textDecoration: 'none', marginRight: 14 }}>Privacy &amp; Terms</a>
             <a href="https://the-unfolding.net/legal.html#contact" style={{ color: 'var(--muted)', textDecoration: 'none', marginRight: 14 }}>Contact</a>
