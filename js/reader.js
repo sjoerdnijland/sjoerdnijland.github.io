@@ -2043,11 +2043,11 @@ const SHOP_ENABLED = !!(window.TU_FEATURES && window.TU_FEATURES.shop);
 const PART_CONFIGS = {
   1: {
     bookTitle: 'Mairee',
-    chapterCount: 24,
+    chapterCount: 25,
     firstChapter: 0,           // 0 = Prologue
     chapterDir: 'data/chapters',
     freeLimit: 8,
-    names: { 0:'Prologue', 1:'Assembly', 2:'The Startend', 3:'Doubt and Certainty', 4:'The Grid', 5:'Two Courses', 6:'Levers of Command', 7:'Scrapper vs. Juggernaut', 8:'Through the Vurnshaft', 9:'The Bris', 10:'Rebound', 11:'A New Science', 12:'The Walls have Ears', 13:'Ex Nihilo', 14:'The Jester', 15:'Wings', 16:'Undercurrents', 17:'It’s Raining Below', 18:'Song that Silence Mothers', 19:'Portamus Futurum', 20:'At the Edge of Everything', 21:'Full Reverse', 22:'The Bridge', 23:'The Endstart', 24:'Next' },
+    names: { 0:'Prologue', 1:'Assembly', 2:'The Startend', 3:'Doubt and Certainty', 4:'The Grid', 5:'Two Courses', 6:'Levers of Command', 7:'Scrapper vs Juggernaut', 8:'Hotel Stingray', 9:'Through the Vurnshaft', 10:'The Bris', 11:'Rebound', 12:'A New Science', 13:'The Walls Have Ears', 14:'Ex Nihilo', 15:'The Jester', 16:'Wings', 17:'Undercurrents', 18:'It’s Raining Below', 19:'Mother’s Song', 20:'Portamus Futurum', 21:'At the Edge of Everything', 22:'Full Reverse', 23:'The Bridge', 24:'The Endstart', 25:'Next' },
   },
   2: {
     bookTitle: 'Undergrowth',
@@ -2480,7 +2480,7 @@ async function openGiftModal() {
         <div class="gift-path-btn gift-path-btn--passive">
           <div class="gift-path-icon">🎧</div>
           <div class="gift-path-body">
-            <div class="gift-path-title">Listen to all 24 chapters</div>
+            <div class="gift-path-title">Listen to all ${CHAPTER_COUNT} chapters</div>
             <div class="gift-path-sub">
               <span class="gift-progress-bar"><span class="gift-progress-fill" style="width:${Math.round((completedCount / CHAPTER_COUNT) * 100)}%"></span></span>
               <span class="gift-progress-text">${completedCount} / ${CHAPTER_COUNT} chapters narrated</span>

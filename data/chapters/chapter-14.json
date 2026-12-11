@@ -1,342 +1,457 @@
 {
-  "title": "The Jester",
-  "sections": [
+ "title": "Ex Nihilo",
+ "opener": "mechanic",
+ "icon": "depeche",
+ "sections": [
+  {
+   "paragraphs": [
     {
-      "type": "epigraph",
-      "paragraphs": [
-        "From nothing, an illusion.[#pause] That's what power is.[#pause] The ruler is but a slave to the system. Its most visible servant.[#pause] A name and a face to mock.",
-        "That's the big joke, and Ulre would never get it.[#pause2] After all, the Savior is sacred.[#pause] Beyond mockery."
-      ]
+     "text": "When even the walls grow quiet, the mind starts digging, looking for… something, and it has no idea what. Most of what it brings up is noise. Every so often, though, it hits a conversation that never ended right, and there you are, rehearsing the argument you’ll never actually have, or the joke you thought of too late, or that ‘sorry’ you’ll never say, and you know, that one fight you’ll never patch up.",
+     "pause_before": 1000
     },
     {
-      "heading": "18 CLICKS POST UNFOLDING \nOFFICER QUARTERS PANTRY FNS BRISINGER",
-      "paragraphs": [
-        "Alistair Hale sat on a crate with a small bottle of frazzer and a pack of crunchy peanuts. Across from him, Lena Hague frowned, running another diagnostic on her medical pulsor.",
-        "Marcus Carlson was pacing up and down the pantry. He had shaved the stubble from his jaw, revealing a gaunt face, but one less haunted. He had regained a hint of his old authority as XO again.",
-        {
-          "text": "\"[steady]It's quieted down out there,\" he reported.",
-          "speaker": "marcus-carlson"
-        },
-        "A figure appeared around the corner. A young crewman, probably not even twenty, with a headful of chestnut curls running down past his shoulders. Alistair didn't recognize him at first. But then realized it was Jason Galindo, a holo-media technician who occasionally hosted creative performances. He moved in a strange, dreamlike way, skipping as if he heard music no one else could.",
-        "His uniform jacket was inside out and open. He stopped near their door, noticed them, and gave a conspiratorial wink. Then he hopped away, humming a strange tune.",
-        {
-          "text": "\"[muttered]Jason the fucking jester. How jolly,\" Alistair muttered into his bottle. \"[muttered]Still as mad as a mingled box of bolts.\"",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "\"[skeptical]Are they, though?\" Marcus stopped his pacing and looked at Alistair and Lena. \"[skeptical]They're not unreasonable. Corbin's coup. His Grid.[#pause] That's a much colder kind of madness.\"",
-          "speaker": "marcus-carlson"
-        },
-        {
-          "text": "\"[grim]All demons,\" Alistair said, \"[grim]from different tribes of hell.\"",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "Marcus shrugged. \"[resigned]Maybe.\"",
-          "speaker": "marcus-carlson"
-        },
-        {
-          "text": "Lena Hague looked up from her pulsor. \"[analytical]The *Bris* is still on course for the orbital anchor. Another six, seven clicks, what happens then?[#pause] What happens when Gupta and our 'crew' arrive in Mairee's orbit?\"",
-          "speaker": "lena-hague"
-        },
-        {
-          "text": "\"[grim]Quarantine,\" Marcus said. \"[grim]He could try to stop us from docking altogether.\"",
-          "speaker": "marcus-carlson"
-        },
-        {
-          "text": "\"[low]They're already inside us,\" Adrian muttered. \"[probing]All of us. Even you, Hale.[#pause] You went through it. What was it like exactly, your transit through the Fold?\"",
-          "speaker": "adrian-farley"
-        },
-        "Alistair flicked a peanut across the pantry. It skittered into a corner.",
-        {
-          "text": "\"[evasive]I dunno. Goofy.\"",
-          "speaker": "alistair-hale"
-        },
-        "A faint blush rose on his neck. It was clear there was more to it, but he changed the subject.",
-        {
-          "text": "\"[redirecting]Westhoff aims to keep the Directorate in the dark.\"",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "\"[concerned]That's short-term,\" Marcus said. \"[concerned]Once we reach orbit, they'll see for themselves that something's off. We're a plague ship, headed straight for—\"",
-          "speaker": "marcus-carlson"
-        },
-        "As he spoke, the humming of the Jason became audible, and he skipped back into view. He stopped in front of them and held up a finger as if saying, 'Watch this.' Then he bent his leg backward at the knee in one smooth, fluid motion, [#soft-click]producing a soft click, followed by a faint, rubbery creak.",
-        {
-          "text": "\"[startled]What the hell?\" Alistair jumped to his feet.",
-          "speaker": "alistair-hale"
-        },
-        "Jason made a show of lowering his pants. His penis was tucked between the petals of an orchid-like flower growing directly from his skin. It was bright orange and purple. It was throbbing. Jason let out a low, odd moan, and the flower puffed a small cloud of yellow pollen. Alistair heard a [#squelch]wet squelching sound, as if someone were squeezing an overripe peach. Jason dropped to the floor and inhaled the cloud with a loud [#sniff]sniff. His body went stiff in a brief, ecstatic spasm. Then the color drained from his face, and his mouth tightened as if he were swallowing something back.",
-        "Alistair grabbed his pistol, and [#pistol-whine]the weapon's charge indicator whined to life. Jason squeaked in surprise, pulled up his pants, and hopped away.",
-        {
-          "text": "Alistair lowered his pistol, disbelieving. \"[disbelief]How very fucking reasonable,\" he said. \"[sarcastic]All quiet out there, my ass…\"",
-          "speaker": "alistair-hale"
-        },
-        "[#female-scream]A scream echoed down the hall. It was Stacey's. Alistair ran out of the pantry, weapon ready again. He turned the corner and saw her pressed against a bulkhead. She looked disgusted. Jason pulled up his pants again while hopping around the far end of the corridor, flopping his leg around. Stacey's hand shook as she pointed, her eyes wide with horror.",
-        {
-          "text": "\"[horror]He… he just…\"",
-          "speaker": "stacey-kiran"
-        },
-        {
-          "text": "\"[smirking]Yeah.\" Alistair smirked. \"[jesting]We saw. Get me the flamethrower,\" he jested.",
-          "speaker": "alistair-hale"
-        },
-        "He leaned toward Stacey.",
-        {
-          "text": "\"[gentle]Hey. You alright?\"",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "\"[snapping]I'm fine,\" she snapped, still shaky. \"[shaky]Just processing an anomalous event.\"",
-          "speaker": "stacey-kiran"
-        },
-        {
-          "text": "\"[redirecting]You know what we need?\" Alistair nodded toward the training room down the hall. \"[playful]Smashout rematch!\"",
-          "speaker": "alistair-hale"
-        },
-        "It was a transparent attempt to redirect her attention. Stacey's disgust was instantly replaced by a competitive fire.",
-        {
-          "text": "\"[challenging]I'll beat your ass this time, Heyoka,\" she challenged.",
-          "speaker": "stacey-kiran"
-        }
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "paragraphs": [
-        "They cleared the rummaged Smashout court. The walls bore marks from countless matches. Smashout was a fast-paced racket game, something between tennis and padel, played against a three-dimensional grid of glowing panels.",
-        "The aim was to smash out a full row on your opponent's back wall. A lucky hit could even restore one of your own squares—if it matched the same color. Once a row was gone, the match entered Smashout. From that point on, a single clean shot to the back grid ended the game.",
-        "Alistair killed the main lights. Colorful gridlines lit the court as they coded their panels. [#shirt-buttons-pop]He unsealed his flight suit, fingers working the clasps.",
-        {
-          "text": "\"[casual]Alright, hold up,\" he said, tugging his arms free and letting the suit fall. \"[casual]I won't sweat my suit any more than I have. Try not to get distracted.\"",
-          "speaker": "alistair-hale"
-        },
-        "Underneath, he wore tight dark gray boxer briefs. Stacey rolled her eyes and smirked. She [#zipper]unzipped her uniform and stepped out of it smoothly. After folding her jumpsuit and placing it on a crate, she stood in only her black compression bra and matching shorts.",
-        {
-          "text": "\"[teasing]You're the one who should be worried.[#pause] Less padding for a body shot.\"",
-          "speaker": "stacey-kiran"
-        },
-        "The gridlines shone on their skin. Stacey picked up the hard rubber ball and tossed it to Alistair, who snatched it from the air.",
-        {
-          "text": "\"[firm]Standard rules,\" she said. \"[firm]And this time, Heyoka, no more 'creative' interpretations of the rules.[#pause] Play clean.\"",
-          "speaker": "stacey-kiran"
-        },
-        "Alistair grinned, took position, and squared his shoulders.",
-        {
-          "text": "\"[grinning]You wound me, Abacus. My play is always creative.[#pause] You're already staging excuses.\"",
-          "speaker": "alistair-hale"
-        },
-        "He served. [#thwack]The yellow neon ball shot off his racquet at a sharp angle. Stacey was ready, pushing off the floor and twisting in midair to meet it. [#thwack2]She sent it back with a loud thwack.",
-        "For the first few pulses, they didn't speak, lost in the physical chess match. He was all power, but she countered it with athletics. Alistair's body was a collection of lean, efficient lines, built for high-G endurance. His shoulders were broad but not bulky, and his muscles tightened with every shot.",
-        "Stacey was smaller and leaner. Her legs were strong and defined, letting her push off surfaces with [#footsqueek]quick twists. Her short dark hair spun, tracing a halo.",
-        "Sweat gathered on Alistair's forehead as he worked off his tension. The madness.",
-        "He scored. A red panel on Stacey's side went dark.",
-        {
-          "text": "\"[panting]Your coverage is too low, Abacus,\" he panted.",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "\"[focused]Check your own footwork,\" she shot [#panelhit]back and hit a blue panel.",
-          "speaker": "stacey-kiran"
-        },
-        {
-          "text": "\"[dismissive]That was luck,\" he said.",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "\"[smug]That was geometry.\" She grinned.",
-          "speaker": "stacey-kiran"
-        },
-        {
-          "text": "\"[breathy]So,\" he said, catching his breath. \"[curious]That flower thing…\"",
-          "speaker": "alistair-hale"
-        },
-        "Stacey slowed and shuddered.",
-        {
-          "text": "\"[shuddering]It's like it was part of him.\"",
-          "speaker": "stacey-kiran"
-        },
-        {
-          "text": "Alistair smiled. \"[wry]I've seen worse.\"",
-          "speaker": "alistair-hale"
-        },
-        "He served.",
-        {
-          "text": "\"[skeptical]Liar,\" she said, reacting fast.",
-          "speaker": "stacey-kiran"
-        },
-        "His focus wavered at her accusation. He lunged for the return but [#woosh-thud]collided with the wall and missed. The purple panel in the top left blinked out.",
-        "He recovered, pushing off the wall.",
-        {
-          "text": "\"[grinning]I once joined a riot control unit against a mob of nude exo-environmentalists.\"",
-          "speaker": "alistair-hale"
-        },
-        "He stopped in the center of the court.",
-        {
-          "text": "\"[quiet]Yeah,\" he said quietly. \"[admitting]And I got tanked. Seen some crazy shit in there.\"",
-          "speaker": "alistair-hale"
-        },
-        "He moved back to his spot. Frustrated, he grabbed a new ball and [#thwack]racked the serve. The ball twanged, barely clearing the net, but Stacey caught it anyway. [#]Alistair leapt, stumbling, but returned it. Stacey was ready and smacked it into his far-left corner. [#panelhit]Another of his panels went dark. A green one.",
-        {
-          "text": "\"[unsteady]The Tank,\" she said, her voice a bit unsteady. \"[admitting]I spent some time there, too.\"",
-          "speaker": "stacey-kiran"
-        },
-        "Alistair froze, staring at her across the net.",
-        {
-          "text": "\"[surprised]Wait,\" he muttered. \"[surprised]You…\"",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "\"[soft]Yes,\" Stacey said, soft but clear. \"[soft]Addiction rehabilitation.[#pause] Three months.\"",
-          "speaker": "stacey-kiran"
-        },
-        "Alistair bounced the ball, caught it, and served again, [#netserve]listlessly hitting the net. The game paused. They approached the net. A charged silence hung between them as they locked eyes. Stacey snorted, her laugh breaking the tension.",
-        {
-          "text": "\"[playful]You're up. Let's go, 'slomo'!\"",
-          "speaker": "stacey-kiran"
-        },
-        "The game resumed with a new intensity. For another pulse, there was no sound but grunts and the thwack of the ball. Alistair started to heat up, scored twice, but then he [#footsqueek]slipped on a patch of his own sweat where he had fallen before. Stacey didn't hesitate and [#thwack]slammed the ball into his exposed side. She knocked another one out [#panelhit]while retrieving one of her own. He walked to the net.",
-        {
-          "text": "\"[wincing]Dirty, Stace.\"",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "\"[grinning]You taught me,\" she shot back, grinning.",
-          "speaker": "stacey-kiran"
-        },
-        "They played several more rallies as Alistair found his rhythm and caught up. After an intense rally, he slipped again. Stacey aimed for the kill shot but hesitated and held back. She obviously regretted it right away. He recovered and smashed the ball hard. It [#rimclip]hit the rim of her racquet, spun oddly, and clipped the last corner of a panel. The last one in the row.",
-        "[#smashout]All of Stacy's panels on her side flashed with swirling neon colors. The grid lines disappeared, replaced by a wall of light. She was now in 'Smashout,' and that meant her entire wall became the final target.",
-        {
-          "text": "\"[shouting]Smashout, Abacus!\" Alistair shouted.",
-          "speaker": "alistair-hale"
-        },
-        "It was her serve. He didn't swing. Instead, he exploded off the floor toward the ball and intercepted it with [#ball-smack]his chest. He gasped. He kicked the ball midair across the net. It wasn't a powerful kick, but it was completely unexpected, and the rules allowed it. The ball arced lazily. Stacey moved to intercept it, but she slipped off-balance. The ball bounced and gently tapped her wall.",
-        "[#claxon]BWWAAAAH. The buzzer rang. Her wall of light flashed a brilliant, solid red, then went completely dark. Game over.",
-        "They met at the net in seconds, both flushed and breathing hard. Stacey clearly wasn't happy.",
-        {
-          "text": "\"[whispered]You went easy on me and made me believe I had a chance,\" she whispered.",
-          "speaker": "stacey-kiran"
-        },
-        {
-          "text": "\"[soft]Never.\"",
-          "speaker": "alistair-hale"
-        },
-        "He reached out and brushed a damp strand of her dark hair from her face as the net stowed in the floor between them.",
-        {
-          "text": "\"[hesitant]Why did you spend time in the Tank?\" Stacey asked a little hesitantly.",
-          "speaker": "stacey-kiran"
-        },
-        {
-          "text": "\"[evasive]Maybe for something silly. [#pause2]Maybe something terrible,\" he said, his eyes dropping to her lips.",
-          "speaker": "alistair-hale"
-        },
-        "She stepped closer, wrapping her hand around his neck and pulling him into a deep kiss. With his hand pressed firmly against her waist, he pulled their bodies tight together. She moaned softly, both demanding and giving in, her fingers sliding down his chest.",
-        "He broke the kiss and rested his forehead against hers.",
-        {
-          "text": "\"[whispered]Stace,\" he whispered.",
-          "speaker": "alistair-hale"
-        },
-        "She didn't answer. Instead, she pressed her lips to his sweaty neck. She pulled back slightly as if to say something, to either stop it or push it further. Stacey ran her hand through his damp hair. Their lips met again. Alistair's hand moved down her neck, shoulder, and back, lower each time.",
-        {
-          "text": "\"[murmured]Why the Tank, really?\" she murmured, ending the kiss.",
-          "speaker": "stacey-kiran"
-        },
-        "He hesitated.",
-        {
-          "text": "\"[heavy]Faulty sensor. Bad judgment.[#pause] I was piloting a speeder at a wedding ceremony. Lost control. It clipped a support arch, which sent us spinning through the crowd.[#pause] Someone got hurt badly. The bride. Still can't walk.[#pause2] It should've been a celebration. Best day.[#pause] Turned out to be the worst.[#pause] Doc said the Tank might help me forgive myself.\"",
-          "speaker": "alistair-hale"
-        },
-        "She pressed closer, her cheek against his.",
-        {
-          "text": "\"[tender]You still carry it.\"",
-          "speaker": "stacey-kiran"
-        },
-        {
-          "text": "\"[admitting]Yeah,\" he admitted. \"[soft]But not now. Not with you.\"",
-          "speaker": "alistair-hale"
-        },
-        "Stacey closed her eyes.",
-        {
-          "text": "\"[confessing]Well. My turn.[#pause] The addiction. Sleep-cycle boosters, stress suppressors, anything to keep the edge. Even Zups.[#pause] I would've lost my slot if it wasn't for Westhoff.\"",
-          "speaker": "stacey-kiran"
-        },
-        "He kissed her temple, gently.",
-        {
-          "text": "\"[tender]You came back sharper. Braver.\"",
-          "speaker": "alistair-hale"
-        },
-        "She smiled. They leaned into each other. And whatever waited beyond the court had lost its gravity."
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "paragraphs": [
-        "Marcus Carlson stood at the pantry counter. He held a flask and tilted it so a single drop fell onto the polished steel. In the ship's gravity, the drop held its shape for a moment, a shimmering bubble, before it collapsed. He let another drop fall, and another.",
-        "Across from him, Lena Hague cared for a small hydroponics tray. A few weak sprigs pushed up through the nutrient gel under the soft lamp. She used her medical scissors to carefully snip a browning leaf.",
-        "In the corner, Adrian Farley lay on a thin cot. His hands rested behind his head. His eyes were closed. He wasn't asleep, just lost in thought.",
-        {
-          "text": "\"[lilting]The little Colors are stretching their legs,\" Marcus said, his voice ringing higher than usual. \"[observant]That pilot, Hale. He's erratic, explosive. Blunt.\"",
-          "speaker": "marcus-carlson"
-        },
-        {
-          "text": "[#spray]Lena misted the tray. \"[amused]But easy to read.[#pause] And easier still to look at.\"",
-          "speaker": "lena-hague"
-        },
-        {
-          "text": "\"[soft]The girl…\" Adrian murmured, his eyes still closed. \"[contemplative]She, too, has notes in the margins.[#pause] A subtext we've yet to unravel.\"",
-          "speaker": "adrian-farley"
-        },
-        "None of them looked at each other. None of them needed to.",
-        {
-          "text": "\"[knowing]They barely feel it.\" Marcus released another drop. \"[knowing]But they will have to attune eventually.\"",
-          "speaker": "marcus-carlson"
-        },
-        {
-          "text": "Lena gently stroked a tiny leaf. \"[curious]And us? Why are we different?\"",
-          "speaker": "lena-hague"
-        },
-        {
-          "text": "\"[explaining]The Library needed a translator, the Garden a cultivator, and the Gate a keeper,\" Adrian explained, finally looking up.",
-          "speaker": "adrian-farley"
-        },
-        {
-          "text": "Marcus sighed. \"[impatient]Their attunement is too slow.\"",
-          "speaker": "marcus-carlson"
-        },
-        {
-          "text": "\"[patient]Patience, Carlson,\" Hague said. \"[patient]No garden grows overnight.[#pause] We need to nurture them.\"",
-          "speaker": "lena-hague"
-        },
-        "Adrian sat up slowly, his eyes now open. Marcus swept the counter dry with his arm.",
-        {
-          "text": "\"[grave]And while we are being patient, our wellspring is running dry.\"",
-          "speaker": "marcus-carlson"
-        },
-        "As he spoke, he stared at Lena's hydroponics tray. The small sprigs were no longer struggling. During their conversation, they had grown. Their leaves were now a bright, unnatural green, and a single flower had bloomed blue.",
-        "Jason poked his head in. When he saw it was only the three of them, he stepped inside. He moved with grace and pointed a trembling finger at the flower in Lena's tiny garden and whispered,",
-        {
-          "text": "\"[reverent]She is waking up.\"",
-          "speaker": "jason-galindo"
-        },
-        {
-          "text": "\"[gentle]Who is waking up?\" Adrian asked.",
-          "speaker": "adrian-farley"
-        },
-        "Jason's eyes darted toward the ceiling, as if looking through the hull, out into the void.",
-        {
-          "text": "\"[reverent]Mommy.\"",
-          "speaker": "jason-galindo"
-        },
-        "He giggled and bent low toward Adrian.",
-        {
-          "text": "\"[conspiratorial]The other Colors are blending.\"",
-          "speaker": "jason-galindo"
-        }
-      ]
+     "text": "There *is* a place that never grows quiet. Where the drills bore down and [#pause]the Maw keeps grinding. Where the fucking feedback between your ears can keep feeding itself forever. [#pause2]It’s called *the Plateau*."
     }
-  ]
+   ],
+   "type": "epigraph"
+  },
+  {
+   "heading": "17 CLICKS POST UNFOLDING\nEN ROUTE TO PLATEAU ANCHOR",
+   "paragraphs": [
+    {
+     "text": "Through the window of his executive shuttle, Ulre could at last see the industrial backbone that used to be the *FNS Ivaldi*. On the *Depeche*, the trip to the Plateau took sixteen beats. Below him the ochre and rust-red plains of Mairee ran out into a wide gray stretch of broken rock, ice, and volcanic glass. To Ulre it looked like scar tissue, harsh and lifeless."
+    },
+    {
+     "text": "When the Depeche had docked and [#doorhiss]the airlock slid open, a single guardian was waiting for him and saluted. So no fanfare. Ulre Corbin stepped out in the insulated layers of his Köldur thermal suit into the cold of the Ivaldi Operations Base. The Ivaldi was a factory ship, built for one journey only. That journey had ended here, with her anchored in the Plateau’s rock."
+    },
+    {
+     "text": "Even so, the cold came through the Köldur, and he pulled his collar shut and sealed the helmet."
+    },
+    {
+     "text": "*There is no bad weather, only bad clothing, Ulre told himself, which held true even on the Plateau, where a man without protection would not last a pulse. Everybody parroted the slogan, ‘Köldur chills the cold,’ and in fairness the suit did keep workers fully operational in a cold that would otherwise kill them. Mostly. Among the crews it went by “Coffin,” being rigid and close-fitting, and if it failed you were already dressed for your own funeral.*",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "Through the mask he still smelled burnt metal and ozone, and the mineral dust. He took the grav-lift down. It was a long way, and all the way the big ore processors and geothermal turbines droned, low enough that he got it through his boots first and his ears second. The lift let him out on the observation deck above the main fabrication bay, where automated gantries went back and forth putting together parts for the atmospheric generators."
+    },
+    {
+     "text": "A broad man stood at the railing with his back to Ulre, watching the work below, and the first thing Ulre noticed was the grease and oil on his Köldur."
+    },
+    {
+     "text": "[weathered]“Director,” the man said, and didn’t turn around. “You picked a good moment. Power flux is stable, for once. Most days she’s up and down, drops, surges, and next beat, who knows?!”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "Ulre looked past him down into the bay, where ‘*the Maw*’ worked under the lights."
+    },
+    {
+     "text": "She was huge, several levels of gears and conveyors and magnetic plates running on rails. [#crushing]At the near end, robotic arms fed truck-sized pieces of ore into her grinding jaws, and the Maw crushed them to gravel with a loud crunch. Conveyors took [#shuddering-plates]the grit on through chemical baths and magnetic separators, and out at the far end came a small stream of silvery ore dust."
+    },
+    {
+     "text": "Each time the breakers came down the deck shook, and he had to bite down to keep his teeth from chattering."
+    },
+    {
+     "text": "[resigned]“She’s a temperamental beast, Director.” Now the man turned around. [resigned]“But then, she’s chewing on diamonds. Strains the whole system.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "“The *Dáinn*’s cargo will correct that,” Ulre answered.",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "Behind the visor was Heston’s hollow-cheeked face. Heston had taken command of the *Ivaldi* before the landing, the Anvil, as the crew called her, and he was the one who had slammed her down onto the Plateau, without flinching. It was a controlled crash more than a landing. She had the aerodynamics of a brick, and with the “suicide burn” one heartbeat off, the Plateau would be a crater now. The impact drove the tungsten anchors into the rock, and the colony’s industrial heart stood on top of them.",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "“Oh, she’s more than welcome, the *Dáinn*.” The chief wiped a greasy glove on a rag. “Won’t fix it, though, new processors. The probes promised us one kind of geology and we got another. Rock’s denser, good veins are deeper down. [#pause]Every meter costs me more power and more wear on the equipment.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "Heston pointed the rag down at his workers. From up here they looked like ants on the huge machines. [bitter]“And my people, Director. They’re suffering. The grav-plating in the lower shafts won’t hold steady, and the deep-core drills shake everything day and night. They’re tough, mind you. Only if it’s not their backs that break it’s their skulls that split, [#pause]and we’re only getting started.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "Ulre expected what was coming. Heston would press for shorter shifts, more rations, and some relief. That frustration was an energy resource, and Ulre had a specific target for it."
+    },
+    {
+     "text": "Heston’s eyes burned through his visor. [angry]“With the Grid, with the new ration schedules… You see the numbers. I see men pissing in their suits so they won’t miss their quota. [#pause]If this continues, I will lose good men I can’t replace.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "Ulre met his fiery gaze. “No, Chief. Your job is to keep them productive, and that means alive. If they’re dying, you’re not doing your job well. But they simply have to make up for the *Dáinn*’s delay.” He lowered his voice, almost conspiratorial. “We’ll have to manage with whatever came through the Fold. Your men pay the price. They carry the burden. But the cause is the *Dáinn*. Every beat she’s late, your crews pay for it. Their relief is in that ship’s cargo hold.”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "He waited for that to sink in, then dealt a calculated blow. [calculating]“I will give you the man responsible: Captain Benjamin Westhoff. I’ll reassign him to your command. [#pause]Do with him as you please.” Ulre paused, his eyes cold. [cold]“He owes your men. Make sure he pays them back.”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "*Give them a scapegoat. If they hate Westhoff, they’ll hate me less.*",
+     "inner_voice": "ulre-corbin"
+    },
+    {
+     "text": "Ulre took in the Maw. A dozen heartbeats passed. Heston apparently had nothing to say to that. “Good,” Ulre went on, “show me around. I want to see everything running like clockwork.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "Chief Heston led Director Corbin away from the worst of the noise of the Maw and into the habitation sector of the *Ivaldi* base. The corridors were narrow and practical, cut straight through the basaltic rock. There was no room for decoration, but there were plenty of crudely etched obscenities. Ulre was greeted by such vulgar classics as ‘Grav-fucker,’ ‘Coffin-cuddler,’ ‘Ration-raper,’ ‘Vibrocock,’ and ‘Slag-gaggar.’ They walked under a rough arch shaped into a stylized anvil with seven stars. Below it, the ship’s motto read: EX NIHILO MATERIA."
+    },
+    {
+     "text": "*From Nothing, Matter.*"
+    },
+    {
+     "text": "The *Ivaldi* crew were a different breed. They were close-knit and kept to themselves, valuing skill and competence above everything. According to their traditions, they were not simply miners and machinists, but Smiths and Runemasters."
+    },
+    {
+     "text": "The whole undertaking had been both Spartan and Herculean. A brute feat of strength. Already a legend, told with both pride and dark humor. They were finding it hard to swallow that Earth would never hear the rest of their story."
+    }
+   ],
+   "time": "17 CLICKS POST UNFOLDING",
+   "place": "EN ROUTE TO PLATEAU ANCHOR",
+   "icon": "depeche"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "Ulre and Heston walked into a common area where off-duty workers consumed their rations, some even licking their plates clean. There was no laughter. They nursed their mugs and stared at flickering Grid screens, watching their ration credits dwindle with every refill."
+    },
+    {
+     "text": "Heston stopped and pointed to a dispenser. “Director? A Smütch?”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "[#sludge]A sticky liquid sludged into a metal cup. This was their version of coffee: a stiff, stimulant-heavy brew that could drag you through even a double shift. Ulre took the cup, pushed a sterile straw through a self-sealing hole in his Köldur below his visor, and drank. It went down harsh and bitter and coated his tongue like chalk. For a liquid, it tasted dry, almost medicinal, with undissolved powder still clinging to the bottom. It definitely didn’t quench his thirst."
+    },
+    {
+     "text": "Heston watched him with a wry glint in his eyes. [dry]“Don’t worry; what’s in this reservoir is only on its fifth reclamation cycle. [#pause]You can’t taste the shit through this shit.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "Ulre kept drinking. He decided to appreciate the drink for its efficiency, not its taste. His vision sharpened, his awareness grew, and his fatigue faded. He grew warm, and the warmth turned into a fierce arousal. *Not in the Coffin.* His heart pounded."
+    },
+    {
+     "text": "“They’re all on heavy Zups,” Heston said. [grim]“The Grid keeps them functional, but this place… while we’re grinding it, it’s grinding us.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "Ulre resolved to pick up the pace. He had no time for morale reports or sharing drinks. He had something else at the top of his backlog. “You said in your last report that there was an anomaly in the lower shafts. I want to see it.”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "Heston hesitated. [hesitant]“Yeah. Omega-2. The deepest level so far. Reached it three clicks ago and sealed it off right away. [#pause]Needs a proper geological survey, but we don’t have the people for it.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "He led Ulre to a heavy-duty grav-lift that took them down into the crust. From the lift, they entered a fresh-cut tunnel, its walls glittering with basalt. A guardian took them to a sealed section and unlocked it."
+    },
+    {
+     "text": "They stepped into a huge cavern. Somewhere behind them the drills fell silent, but Ulre had eyes only for the wall of obsidian-like crystal. Its smooth surface swallowed the light from their lamps."
+    },
+    {
+     "text": "[reverent]“My men call it the Star Chamber,” Heston said.",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "Inside the black crystal, thousands of tiny flickering lights moved like fireflies, forming constellations and geometric shapes. They were star systems dancing in slow motion."
+    },
+    {
+     "text": "[hushed]“We ran every basic scan,” Heston whispered. [hushed]“It’s not volcanic. No radiation. Energy signature is almost zero. Lights react to vibration. [#pause]Drills make them move faster. When it’s quiet, they slow down.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "Ulre stepped closer. How could shapes inside a natural formation dance this intelligently? The thing was as patient as geology, and yet it responded like something alive. It was as if evolution had taken a turn he’d never been taught to expect."
+    },
+    {
+     "text": "[hushed]“And then there’s this,” Heston said, shining his light down at the floor.",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "There, etched into the floor around the crystal, were smooth grooves forming a complex pattern. Entranced by the crystal, Ulre was considering what it would take to run a full scientific survey in these conditions. Heston’s head snapped up. He listened closely to his earpiece."
+    },
+    {
+     "text": "[sharp]“What’s about to blow?!” he called into the slate on his wrist.",
+     "speaker": "mateo-heston"
+    }
+   ]
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "[#blast]A *WHOOMPH* echoed from above. The tunnel’s emergency lights flickered, then died, then dimly returned. Ulre tried to catch Heston’s eye, but the chief turned away, a hand to his earpiece."
+    },
+    {
+     "text": "[urgent]“On our way!” Heston looked back to Ulre. [urgent]“There’s a critical failure. Damned geothermal conduit blew again! We go now,” he ordered, heading for the grav-lift without waiting for an answer.",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "At the top the emergency strobes were flashing everywhere, and workers were coming up from the lower levels, shouting across the hall to each other. “Grid is down! It’s down!”"
+    },
+    {
+     "text": "A dozen workers left their posts as soon as they heard and ran for the nearest dispenser, to get extra rations out of it before the system came back up and could see what they took."
+    },
+    {
+     "text": "[shouting]“Return to your duties!” Heston bellowed over the chaos. He was one of them, and they listened. [commanding]“This isn’t a damn free-for-all! Drillers! Get to the blast zone and start search and rescue! Spark-Sniffers, damage report. And keep those gawkers back!” He faced Ulre. “This isn’t safe. Too volatile. Go to the quarters.” He flicked his chin to the guardian. “Make sure the director gets there.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "Ulre wanted to refuse and remind them who was in charge. He checked the wrist-slate on his Köldur instead. A red icon blinked: LOCAL GRID CONNECTION: SEVERED. So the surge from the explosion had only knocked this sector off the main network."
+    },
+    {
+     "text": "The guardian was as broad as a ship’s prow and looked like he could take a storm head-on, his black armor tight on a body that seemed carved more than grown. He gave a short nod. “This way, Director,” he said, pointing to a corridor behind them."
+    },
+    {
+     "text": "Ulre hesitated. He felt control slipping away as the chaos spread. Still, Heston was right: here he was only in the way. He followed the guardian into the rock-carved corridor."
+    },
+    {
+     "text": "“Here, Director,” the guardian said, his voice muffled by his helmet. “It’s quicker this way.”",
+     "speaker": "guardian"
+    },
+    {
+     "text": "They walked through a dark tunnel. As they turned a corner, three figures appeared. Over their Köldur they wore aprons marked with a hammer. Smiths. [#baton-crackle]One of them raised an industrial plasma cutter."
+    },
+    {
+     "text": "Ulre stopped abruptly. His hand went straight to the emergency trigger on his wrist-slate, which connected directly to the guardian command network. He pressed it."
+    },
+    {
+     "text": "Nothing happened. The indicator light on the interface was dead. Besides, down here everything ran through the Grid."
+    },
+    {
+     "text": "One of the Smiths stepped forward, his shadow stretched by a distant emergency light. “Our glorious Director,” he growled. “Finally come down from your shiny throne to see how things really are down here in hell? Then we’ll give you the real tour.”",
+     "speaker": "mason"
+    },
+    {
+     "text": "A second figure spoke. “We’ve been running the numbers too. And you know what? We think there’s one more ‘inefficiency’ to cut.” He aimed the plasma cutter at Ulre, its tip glowing blue-white."
+    },
+    {
+     "text": "Heat seared across Ulre’s face and he pulled back instinctively. Out of the corner of his eye, he gauged the traitor guardian’s stance and searched for a chance to escape. There was none."
+    },
+    {
+     "text": "The guardian prodded Ulre forward. “Keep moving, Director.”",
+     "speaker": "guardian"
+    },
+    {
+     "text": "Ulre obeyed. *No fanfare at the dock. But down here, they know exactly who I am.*"
+    },
+    {
+     "text": "The Smith fell in beside him. “Be professional and don’t piss yourself. [#pause]We’re just taking you off your ledger.”",
+     "speaker": "mason"
+    },
+    {
+     "text": "They marched him to a blank expanse of the basaltic wall. A Smith pressed his hand to the rock, and where Ulre had seen nothing but stone, a door slid open to a hidden passage. “Not on your Grid,” he said, motioning Ulre to go ahead.",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "They slipped through a tunnel carved with surgical precision. After about a hundred meters, they stopped at a square door, which gleamed with a silver inlay: a ship bent into a ring, bow against stern, its mast a hammer’s haft and its sail the hammer’s head. Another guardian stood sentry, silent and unmoving. On his apron was a symbol: a square plate with crossed axes. The guardian simply stepped aside to let them pass."
+    },
+    {
+     "text": "The door opened, unveiling a perfectly proportioned chamber that, despite the circumstances, took his breath away. The floor was laid out like a tafl board in white marble and black basalt, with a king’s square in the middle. The domed ceiling glittered with a star chart so detailed it resembled a real window into space. Four long white satin banners draped the eastern wall: HAGLEIKR, AFL, VIT, HÓF."
+    },
+    {
+     "text": "Ulre was shoved forward again and halted at the base of three broad steps. The guardian who had brought him wheeled in front of him. “Wrong answers have cost heads before.” A Smith presented a plain white apron to the guardian, who donned it. A battle-ax was stitched on it.",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "[ritual]“Before you ascend,” rumbled the guardian, “answer: what is the foundation of labor?”",
+     "speaker": "guardian"
+    },
+    {
+     "text": "Ulre’s mind spun. He had no context at all for this ritual. “Order!” he barked, his eyes darting around the chamber."
+    },
+    {
+     "text": "A strong hand clamped down on his shoulder and thrust him up the first step."
+    },
+    {
+     "text": "[ritual]“What is the purpose of all that labor?”",
+     "speaker": "guardian"
+    },
+    {
+     "text": "Ulre snorted. “Survival.”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "The guardian pointed to the next step. [ritual]“Why do you speak?”",
+     "speaker": "guardian"
+    },
+    {
+     "text": "The question jarred him. [furious]“Cut this nonsense!” His voice echoed through the chamber. [arrogant]“I’m the director. I speak because I command! [#pause]Now move aside.”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "The guardian swung aside. Ulre surged past him and strode straight onto the main floor. On a raised platform stood an altar, a broad block of veined stone. Shallow grooves were cut into it with geometric precision, and they all ran toward a hollow in the middle. What was meant to flow down them? Liquid, or light? Around the edges were etchings Ulre didn’t recognize, and he only saw them when the light caught them at an angle. Next to the altar, on a plinth of the same proportions, lay a sarcophagus without a single seam. It looked as if the whole chamber had been cut out of the rock around it."
+    },
+    {
+     "text": "Ulre tried to estimate the man-hours. *All that theater. All of it waste.*"
+    },
+    {
+     "text": "The three Smiths and the guardian fanned out to the four cardinal points. A new figure then stepped from a shadowed alcove in the eastern wall. He was an older man. He did not wear a Köldur but a heavy robe flecked with silver stars across his shoulders. His nose and mouth were masked, but despite the freezing cold, he wore no visor. His face was gray. On his chest hung a silver sun wheel. A *Runemaster*."
+    },
+    {
+     "text": "[solemn]“Director Corbin.” The Runemaster halted before Ulre. “You answered with command, and with logic, and with force, and still you stand here raw ore, unworked. [#pause]Now step before the Wellglass.”",
+     "speaker": "magician"
+    },
+    {
+     "text": "Two Smiths carried in a large rectangular slab of shiny black stone and stood it upright on two silver brackets in front of the altar, facing Ulre. Up close it turned out to be a kind of dark glass. Faint constellations and geometric shapes glowed deep inside it, like the ones in the wall Heston had shown him."
+    },
+    {
+     "text": "The Runemaster beckoned him closer. [ceremonial]“Meaningful work starts with true sight.”",
+     "speaker": "magician"
+    },
+    {
+     "text": "Ulre stepped in front of the Wellglass. Behind his warped reflection the stars kept moving and changing, as if they were mapping his soul, and he got gooseflesh."
+    },
+    {
+     "text": "“True sight costs. Ask the one-eyed. [solemn]Now, Director, seal your fate. [#pause]Remove your glove and place your hand on the glass.”",
+     "speaker": "magician"
+    },
+    {
+     "text": "Ulre’s mouth became even drier as he removed his glove, though he couldn’t tell what compelled him. The cold crept underneath his fingernails. He reached out and placed his palm on the glass. It was warm. *Alive*. Under his fingers the [#pulse]lights flared up, and the constellations inside the glass moved into new patterns. A memory came up with them, one he had kept down for a long time, and now he had to look at it."
+    },
+    {
+     "text": "He came downstairs with his backpack on. His mother sat at the kitchen table, staring at a mug of coffee she hadn’t touched. She didn’t look up. His stepfather was walking down the hallway, muttering to himself about being late for work and all the things he had to do. He didn’t look up either. The boy stood at the foot of the stairs, waiting for one of them to say something to him. More days of tense silence, slammed doors, half-heard arguments. Promises forgotten before dark. It would be better if he left."
+    },
+    {
+     "text": "He pulled the front door shut behind him. Nobody had ever really waited for him. Never really listened to him. Never really felt for him. Least of all his mother. He did not cry. He did not look back. He just kept going, doggedly, and instead of being railroaded into other people’s destinies, he would start laying down his own tracks."
+    },
+    {
+     "text": "At the first stop, a woman who would be his wife was waiting for him with her arms open even though he had never met her before. At the second, a daughter he had never held jumped into his arms. At the third stood a radiant queen, who looked as if she had been expecting him all along."
+    },
+    {
+     "text": "As the vision faded he tried to take his hand off the glass and couldn’t, though nothing visible held it there. The symbols in the Wellglass shifted into constellations he didn’t know and ancient sigils: an interlaced triangle, a spiral, a crossed circle."
+    },
+    {
+     "text": "The Runemaster spoke. [probing]“What do you build that lasts forever, Director?”",
+     "speaker": "magician"
+    },
+    {
+     "text": "Ulre tried to answer, but *‘the Grid’* got stuck in his throat. Pressure built behind his eyes. Traces of light branched from his palm across the whole glass."
+    },
+    {
+     "text": "It showed him a city from above, cradled in a basin, embedded within a jungle. The crowned city was full of gardens. Sunlight glided along a golden ring that kept the wilderness outside at bay. Then he was digging in one of the gardens, quiet and at peace, and could smell the fertile earth stuck to his fingers."
+    },
+    {
+     "text": "In a clearing a boy crouched by a cluster of stalks with translucent caps, and when the boy shifted his weight, the stalks leaned with him. The boy reached out, then slowly pulled his hand back, as if unsure whether touch counted as harm."
+    },
+    {
+     "text": "A girl was kneeling in the grit close by, trying to draw some creature that wouldn’t keep still in one shape long enough to be drawn. First it was a shell, then a frond, then even a lattice, and each old shape hung there a moment as a faint outline, like an afterimage burned into the air. She rubbed her drawing out with a frown and started again."
+    },
+    {
+     "text": "Plants panted against the back of his neck. When a pebble dropped at his feet, the moss pulled away from it and then crept back around it until the gap had closed. The children went carefully, with something like reverence, and named anything that held still long enough to seem solid. They kept making up words for this world, and it kept slipping past the words without their noticing."
+    },
+    {
+     "text": "Ulre was now walking across a market square humming with life. His hands brushed the rough reed of a woven basket. He took a fruit from it. It was warm, sweet and rotten at once, and still his mouth watered. The air was also thick with the smell of freshly baked bread. From the bathhouse nearby came the splash and murmur of water. Musicians played on an improvised stage, while young and old danced freely across the square."
+    },
+    {
+     "text": "From outside the vision, Ulre felt the Runemaster step closer and heard him whisper, [whispered]“Speak it. [#pause]Speak her name.”",
+     "speaker": "magician"
+    },
+    {
+     "text": "“Væra,” Ulre said, as if the Runemaster spoke the word through him. On his tongue lingered the taste of the fruit, sweet and a little rotten.",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "The lights in the glass blazed and the vision faded. His hand finally came free and he stumbled back. The Wellglass glowed with his palm print. The cold bit his bare hand again, and he yanked the glove back on in a heartbeat."
+    },
+    {
+     "text": "The Runemaster waved his long, embroidered sleeve toward a square on the tafl floor."
+    },
+    {
+     "text": "But Ulre lost his patience. [furious]“Enough with this pointless theater! [#pause]You will address me with the respect that I deserve.”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "The Runemaster shook his head. [calm]“This theater is all you, Director.”",
+     "speaker": "magician"
+    },
+    {
+     "text": "Ulre’s retort died in his throat as a heat filled the chamber. Smoke curled out from under the sarcophagus lid."
+    },
+    {
+     "text": "[commanding]“Step over here,” the Runemaster commanded.",
+     "speaker": "magician"
+    },
+    {
+     "text": "Ulre’s feet carried him to his designated spot. His mind was racing through countless threat response scenarios."
+    },
+    {
+     "text": "A grinding sound came from the box. A figure rose. Her skin looked pale and shiny, like she had stepped out of an oiled bath. She stood, stately. Her golden-blonde hair fell in waves to her knees. Her face looked ageless above a long, graceful neck. Her body was unblemished, spotless from her breasts and belly to her legs and feet. He studied her face again. She was the queen from his dream."
+    },
+    {
+     "text": "The heat was already ebbing. The brutal cold of the Plateau’s deep rock did not seem to affect her, but it cut Ulre sharply, even through his Köldur. He shivered as he watched her so exposed."
+    },
+    {
+     "text": "Behind her, a golden hexagonal grid appeared and resolved into a honeycomb structure. The light slid over her, and her body merged with the hive, her limbs elongating. The geometry behind her unfolded into wings. She became half woman, half queen bee."
+    },
+    {
+     "text": "She spoke solemnly. [judgment]“All my bees shall work honestly so that they may live peacefully. [#pause]This is our virtue. [#pause2]You’ve condemned them to an endless night. [#pause]How can we feed their heads when you starve their hearts and grind their bodies to dust?”",
+     "speaker": "queen"
+    },
+    {
+     "text": "It was a judgment."
+    },
+    {
+     "text": "[decree]“You will provide relief,” the Runemaster said. [decree]“Restore the rations and rest cycles. [#pause]Our work is sacred. You will treat it with its due reverence.”",
+     "speaker": "magician"
+    },
+    {
+     "text": "The Queen raised her hand. [decree]“No virtue, no labor, no home.”",
+     "speaker": "queen"
+    },
+    {
+     "text": "The Runemaster went on, “Here we lie at Anchor. In a peaceful harbor, where the wicked cease from troubling, so the weary may find their rest.”",
+     "speaker": "magician"
+    },
+    {
+     "text": "When he said “rest,” the glowing patterns faded into tiny golden lights. The woman, now simply herself again, knelt and sank back into the stone."
+    },
+    {
+     "text": "The Runemaster stepped forward. His gray appearance was no trick of the light. His skin really was gray, and looked rough to the touch. Thin dark lines ran across his temple, like veins in stone. He pushed Ulre’s visor up so they could see eye to eye, but the cold bit Ulre hard and blinded him."
+    },
+    {
+     "text": "The Runemaster’s words struck even deeper. [grave]“She is the soul of this place. [#pause]Her hive is our hive. Do not disturb her nest again. [#pause]You will yield to her benevolent plea, or this will become your tomb.”",
+     "speaker": "magician"
+    },
+    {
+     "text": "Ulre scrabbled for his visor and pulled it down. He blinked, but his sight remained blurry."
+    },
+    {
+     "text": "The Runemaster gave a small, barely noticeable nod. The guardian stepped forward and crossed the room. He took off his ceremonial apron with practiced ease, set it aside, and was simply a guardian again. He motioned for Ulre to follow. The audience was over."
+    },
+    {
+     "text": "The guardian led him out through the square door back into the tunnel."
+    },
+    {
+     "text": "When he entered the main halls of the *Ivaldi* base, Chief Heston was waiting for him beside the primary conduit. The light was a steady white again, the emergency strobes dark. Business as usual, as far as usual went in a place like this."
+    },
+    {
+     "text": "Heston spotted them immediately. He gave the guardian a single nod; the guardian saluted at once and left without a backward glance. “Grid is up, for now,” Heston said as if nothing else of import had occurred.",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "A local failure, a short blackout. Ulre calculated the chances. It was too exact. Too well timed. “The accident,” he said. “It was a demonstration.” The whole display was an abomination to him. Galling, too.",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "Heston’s eyes glinted with grim satisfaction. [grim-satisfied]“We have come to an understanding, Director. [#pause]That’s what’s important here.” He snapped his fingers at Ulre and headed for the grav-lifts.",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "[resigned]“You’re not taking me to the quarters,” Ulre observed.",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "“Your time here was short and effective. [#pause]I’m sure you can appreciate that. You can leave now. Your shuttle is ready.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "As the grav-lift carried him to the dock, he shifted, uneasy. In the palm that had touched the Wellglass sat a warmth that wasn’t his. New variables. He still had to factor them in."
+    }
+   ]
+  }
+ ]
 }

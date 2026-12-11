@@ -66,7 +66,7 @@
     "affil": "Thieman / Caldera Resistance",
     "aliases": "The Garden, Thieman's base",
     "desc": "A crown-shaped volcanic valley discovered via vurnshaft tunnels. Rich soil, sheltered by high walls. Marco Thieman establishes a site here.",
-    "chapter": 9,
+    "chapter": 10,
     "image": "/assets/locations/caldera.webp",
     "id": "the-caldera",
     "narration": "A volcanic valley shaped like a crown, hidden inside the jungle. Thieman found it. He brought his people there. They will run out of reasons to come back."
@@ -114,7 +114,7 @@
     "affil": "Ivaldi Base",
     "aliases": "Omega-2",
     "desc": "A deep cavern in the Plateau containing a wall of obsidian-like crystal with thousands of moving lights inside — forming constellations and geometric shapes. Reactive to vibration.",
-    "chapter": 10,
+    "chapter": 11,
     "image": "",
     "id": "the-star-chamber",
     "narration": "A cavern at the bottom of the Plateau where the wall is alive. Lights move inside the crystal. The drills make them dance faster. When we stop, they slow. The planet has noticed us."
@@ -126,7 +126,7 @@
     "affil": "Guild of Masons",
     "aliases": "The Queen's Chamber",
     "desc": "A secret chamber inside the Ivaldi base with a checkerboard floor, star-chart dome, six white banners, a Trestle Board of dark glass, and a stone sarcophagus.",
-    "chapter": 10,
+    "chapter": 11,
     "image": "",
     "id": "the-anchor",
     "narration": "A perfect room hidden in the rock. Checkerboard floor. Star-chart ceiling. Six banners. A sarcophagus. The Masons did not build this. Or — if they did — they were doing the bidding of someone older."
@@ -330,7 +330,7 @@
     "affil": "Mission Command",
     "aliases": "The Holm",
     "desc": "A covert, asymmetrical station at the Yreus Relay, commandeered by General Dennis Reed.",
-    "chapter": 12,
+    "chapter": 13,
     "image": "assets/locations/holm.webp",
     "id": "yreus-station-the-holm",
     "narration": "A covert station at the Yreus relay. Asymmetrical. Sketchy. Commandeered by General Reed for purposes he has not yet explained. He will. Probably."

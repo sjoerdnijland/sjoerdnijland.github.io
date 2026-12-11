@@ -19,7 +19,7 @@
     "time": "1 Pulse before Unfolding",
     "title": "Laura's Secret Log",
     "desc": "Aboard the FNS Alsvin, Laura Savannen records a final log for Oliver, revealing the true purpose of the COG: to help humanity survive first contact.",
-    "chapter": 24,
+    "chapter": 25,
     "image": "",
     "id": "laura-alsvin-log"
   },
@@ -82,7 +82,7 @@
     "time": "14 Clicks Post-Unfolding",
     "title": "Grief at The Leaf",
     "desc": "After losing recruit Ahmed Nasr to the bog, Kirsten Strand and Sarah Farley clash over the survival of the survey team in the hostile Delta.",
-    "chapter": 10,
+    "chapter": 11,
     "image": "",
     "id": "nasr-loss"
   },
@@ -90,7 +90,7 @@
     "time": "16 Clicks Post-Unfolding",
     "title": "Cymatics and Voices",
     "desc": "Muro realizes the planet is using the station’s power grid as an antenna. Gary the CIX begins speaking with Muro's own voice and speech patterns.",
-    "chapter": 12,
+    "chapter": 13,
     "image": "",
     "id": "muro-cymatics"
   },
@@ -98,7 +98,7 @@
     "time": "17 Clicks Post-Unfolding",
     "title": "The Masonic Ritual",
     "desc": "Ulre Corbin is ambushed by the 'Masons' at Ivaldi Base and forced to witness a vision of the city Væra in the Star Chamber.",
-    "chapter": 13,
+    "chapter": 14,
     "image": "",
     "id": "corbin-star-chamber"
   },
@@ -106,7 +106,7 @@
     "time": "18 Clicks Post-Unfolding",
     "title": "Strand’s Last Stand",
     "desc": "As DROP Seven is evacuated, Kirsten Strand is left behind and overwhelmed by a Dartswarm. She is seemingly carried away by an angelic figure.",
-    "chapter": 15,
+    "chapter": 16,
     "image": "",
     "id": "strand-death"
   },
@@ -114,7 +114,7 @@
     "time": "19 Clicks Post-Unfolding",
     "title": "It's Raining Below",
     "desc": "Sarah Farley finds the downed Hopper but is forced into a confrontation with Centurion Jax, leading to her being shot down and labeled rogue.",
-    "chapter": 17,
+    "chapter": 18,
     "image": "",
     "id": "sarah-farley-rogue"
   },
@@ -122,7 +122,7 @@
     "time": "29 Clicks Post-Unfolding",
     "title": "Jensen's Awakening",
     "desc": "Joana examines Jensen, a ranger who returned changed from the Delta. He dies after warning that 'the soil is waking up.'",
-    "chapter": 18,
+    "chapter": 19,
     "image": "",
     "id": "jensen-death"
   },
@@ -130,7 +130,7 @@
     "time": "31 Clicks Post-Unfolding",
     "title": "The Handover",
     "desc": "Captain Westhoff surrenders the Dáinn to Corbin and is reassigned to the Plateau. Ionie Jia is promoted to Captain and told to find the 'Captain's Log.'",
-    "chapter": 19,
+    "chapter": 20,
     "image": "",
     "id": "dainn-surrender"
   },
@@ -138,7 +138,7 @@
     "time": "32 Clicks Post-Unfolding",
     "title": "The Edge of Everything",
     "desc": "Alistair and Stacey calibrate the Stingray and share a moment of intimacy before the Brisinger begins its hot descent to Freya Port.",
-    "chapter": 20,
+    "chapter": 21,
     "image": "",
     "id": "stingray-calibration"
   },
@@ -146,7 +146,7 @@
     "time": "33 Clicks Post-Unfolding",
     "title": "The Endstart",
     "desc": "The Brisinger crashes. Oliver retrieves the COG Egg and meets Læsa.",
-    "chapter": 24,
+    "chapter": 25,
     "image": "",
     "id": "brisinger-groundfall"
   }

@@ -26,7 +26,7 @@ const TAG_LABELS = {
   biology: 'Biology',
 };
 
-const MAX_CHAPTER = 24;
+const MAX_CHAPTER = 25;
 const DEFAULT_CHAPTER = 3; // shown before user sets a chapter
 
 // Scramble chars — deliberately alien-looking
