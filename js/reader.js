@@ -2236,7 +2236,12 @@ const DATA_FILES = [
 
 async function buildWikiIndex() {
   const all = await Promise.all(DATA_FILES.map(f => fetch(f).then(r => r.json()).catch(() => [])));
+  // Part I text never links to entries that first appear in Part II (chapter 26+)
+  const lastLinkable = CURRENT_PART === 1 ? PART_CONFIGS[1].chapterCount : Infinity;
   all.flat().forEach(entry => {
+    if (entry.id) wikiById[entry.id] = entry;
+    if ((entry.chapter ?? 1) > lastLinkable) return;
+    if (entry.nolink) return;   // names that are ordinary words (e.g. "Next") never auto-link
     const names = [entry.name || entry.title];
     if (entry.aliases) names.push(...entry.aliases.split(',').map(a => a.trim()));
     names.filter(Boolean).forEach(n => {

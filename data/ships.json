@@ -9,7 +9,17 @@
     "chapter": 1,
     "image": "/assets/fleet/freya.webp",
     "id": "fns-freya",
-    "narration": "FNS Freya. The flagship. Named for the Norse goddess of fertility and struggle. Settled down on Mairee. Surrounded by a mountain range called the Sickle. Repurposed as a village. The Homestead."
+    "narration": "FNS Freya. The flagship. Named for the Norse goddess of fertility and struggle. Settled down on Mairee. Surrounded by a mountain range called the Sickle. Repurposed as a village. The Homestead.",
+    "updates": [
+      {
+        "chapter": 43,
+        "text": "On the night of the Dawning a Valkyrie lifts the children's section out of her Keel."
+      },
+      {
+        "chapter": 47,
+        "text": "The Homestead is lost."
+      }
+    ]
   },
   {
     "name": "FNS Brisinger",
@@ -21,7 +31,25 @@
     "chapter": 2,
     "image": "/assets/fleet/brisinger.webp",
     "id": "fns-brisinger",
-    "narration": "FNS Brisinger. The last ship through the door before it slammed shut. Came out the other side wearing flowers. Do not ask. Do not board."
+    "narration": "FNS Brisinger. The last ship through the door before it slammed shut. Came out the other side wearing flowers. Do not ask. Do not board.",
+    "updates": [
+      {
+        "chapter": 27,
+        "text": "Crashed into Freya Port. The wreck piles up into a new mountain between the antennas."
+      },
+      {
+        "chapter": 31,
+        "text": "Integrated survivors build a spiral tower of scrap and mycelium beside her."
+      },
+      {
+        "chapter": 43,
+        "text": "Fractal spires rise from her and glow like torches. The shimmerstorm rolls out of her."
+      },
+      {
+        "chapter": 47,
+        "text": "A long line of people follows a winged creature into the wreck. \"The Bris is… theirs.\""
+      }
+    ]
   },
   {
     "name": "FNS Dáinn",
@@ -33,7 +61,17 @@
     "chapter": 1,
     "image": "/assets/fleet/dainn.webp",
     "id": "fns-dáinn",
-    "narration": "FNS Dáinn. The toolbox. Reactors. Ore processors. The engines of the next century. Without her, it's back to Stone Age."
+    "narration": "FNS Dáinn. The toolbox. Reactors. Ore processors. The engines of the next century. Without her, it's back to Stone Age.",
+    "updates": [
+      {
+        "chapter": 29,
+        "text": "On a low-thrust burn toward Yreus Station, with a grav-cycler turnover that kills Malewicz."
+      },
+      {
+        "chapter": 44,
+        "text": "Locks eight tether lines onto the Holm."
+      }
+    ]
   },
   {
     "name": "FNS Yggdrasil",
@@ -57,7 +95,13 @@
     "chapter": 3,
     "image": "/assets/fleet/ivaldi.webp",
     "id": "fns-ivaldi",
-    "narration": "FNS Ivaldi. The Anvil. Dropped onto the Plateau and told to stay there. The Smiths live in her belly now. They built a temple in the basement. Of course they did."
+    "narration": "FNS Ivaldi. The Anvil. Dropped onto the Plateau and told to stay there. The Smiths live in her belly now. They built a temple in the basement. Of course they did.",
+    "updates": [
+      {
+        "chapter": 28,
+        "text": "Below Ivaldi lies a shaft to a crystal nobody human built."
+      }
+    ]
   },
   {
     "name": "FNS Bygul",
@@ -69,7 +113,13 @@
     "chapter": 5,
     "image": "/assets/fleet/bygul-trjegul.webp",
     "id": "fns-bygul",
-    "narration": "FNS Bygul. Two million tons of cargo, tethered in orbit, waiting patiently to be unloaded. Patiently is generous. Her captain is not."
+    "narration": "FNS Bygul. Two million tons of cargo, tethered in orbit, waiting patiently to be unloaded. Patiently is generous. Her captain is not.",
+    "updates": [
+      {
+        "chapter": 47,
+        "text": "Sends down shuttle-haulers to evacuate the Homestead."
+      }
+    ]
   },
   {
     "name": "FNS Trjegul",
@@ -81,7 +131,17 @@
     "chapter": 5,
     "image": "/assets/fleet/bygul-trjegul.webp",
     "id": "fns-trjegul",
-    "narration": "FNS Trjegul. Bygul's twin. Same cargo. Different captain — the one who reads the Fleet Charter at the Directorate on an open channel. Patience ran out about a click ago."
+    "narration": "FNS Trjegul. Bygul's twin. Same cargo. Different captain — the one who reads the Fleet Charter at the Directorate on an open channel. Patience ran out about a click ago.",
+    "updates": [
+      {
+        "chapter": 47,
+        "text": "Sends down shuttle-haulers to evacuate the Homestead."
+      },
+      {
+        "chapter": 55,
+        "text": "Comes down into the caldera on four blue columns."
+      }
+    ]
   },
   {
     "name": "FNS Mimir",
@@ -141,7 +201,17 @@
     "chapter": 6,
     "image": "/assets/fleet/stingray.webp",
     "id": "stingray",
-    "narration": "Stingray. Built to absorb light and questions. When somebody needs to look at something nobody is supposed to look at, this is what they take out."
+    "narration": "Stingray. Built to absorb light and questions. When somebody needs to look at something nobody is supposed to look at, this is what they take out.",
+    "updates": [
+      {
+        "chapter": 35,
+        "text": "Scarred and heat-pitted, Nabiha flies her into the Delta."
+      },
+      {
+        "chapter": 48,
+        "text": "Opened up on the caldera plain so her power cell can feed the suppressors."
+      }
+    ]
   },
   {
     "name": "Depeche",
@@ -177,6 +247,34 @@
     "chapter": 7,
     "image": "/assets/fleet/vanguard.webp",
     "id": "vanguard",
-    "narration": "Vanguard. Bellamy's gun. A small escort with teeth, parked on Orbital Command. Brought out when the Directorate has run out of polite words."
+    "narration": "Vanguard. Bellamy's gun. A small escort with teeth, parked on Orbital Command. Brought out when the Directorate has run out of polite words.",
+    "updates": [
+      {
+        "chapter": 47,
+        "text": "Lands Tom Keller in the ruined Homestead."
+      }
+    ]
+  },
+  {
+    "name": "Valkyries",
+    "tag": "ship",
+    "role": "Heavy-lift sky-cranes",
+    "affil": "Freya Homestead",
+    "aliases": "Valkyrie",
+    "desc": "The heavy-lift craft that can take the Homestead apart piece by piece and carry it away, each the size of a small chapel, named for the women who carried men from battlefields. The Homestead was built to be dismantled because Orbit One's eight years of survey data showed that every five or six Mayas the Sickle brings a storm it can't survive. There are nine.",
+    "chapter": 43,
+    "image": "",
+    "id": "valkyries",
+    "narration": "A town built to be packed up. Nine angels to carry it. On the night it mattered, three of them got off the ground.",
+    "updates": [
+      {
+        "chapter": 43,
+        "text": "On the night of the Dawning three of the nine lift. One carries the children's section of the Keel over the crest."
+      },
+      {
+        "chapter": 47,
+        "text": "Another came down on the Freydome. What became of the third, Ben prefers not to think about."
+      }
+    ]
   }
 ]

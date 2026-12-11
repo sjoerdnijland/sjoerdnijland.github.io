@@ -26,7 +26,8 @@ const TAG_LABELS = {
   biology: 'Biology',
 };
 
-const MAX_CHAPTER = 25;
+const MAX_CHAPTER = 55;          // Part I: 1–25 · Part II: 26–54 · 55 = Part II epilogue
+const PART2_FIRST = 26;
 const DEFAULT_CHAPTER = 3; // shown before user sets a chapter
 
 // Scramble chars — deliberately alien-looking
@@ -112,14 +113,14 @@ function buildSpoilerBar() {
   const pills = document.getElementById('chapter-pills');
   const options = [
     { label: 'Not started', value: 0 },
-    ...Array.from({ length: MAX_CHAPTER }, (_, i) => ({
-      label: `Ch ${i + 1}`,
-      value: i + 1,
-    })),
+    { part: 'Part I' },
+    ...Array.from({ length: PART2_FIRST - 1 }, (_, i) => ({ label: `Ch ${i + 1}`, value: i + 1 })),
+    { part: 'Part II' },
+    ...Array.from({ length: MAX_CHAPTER - PART2_FIRST }, (_, i) => ({ label: `Ch ${i + PART2_FIRST}`, value: i + PART2_FIRST })),
     { label: 'Finished', value: MAX_CHAPTER },
   ];
 
-  pills.innerHTML = options.map(o => `
+  pills.innerHTML = options.map(o => o.part ? `<span class="chapter-part">${o.part}</span>` : `
     <button
       class="chapter-pill${readerChapter === o.value ? ' active' : ''}"
       data-ch="${o.value}"
@@ -238,7 +239,7 @@ function renderSection(section) {
       // Only match on name/title — don't leak spoiler content via search
       return nameKey.toLowerCase().includes(q);
     }
-    return JSON.stringify(item).toLowerCase().includes(q);
+    return JSON.stringify(item, (k, v) => k === 'updates' ? (v || []).filter(u => (u.chapter ?? 1) <= readerChapter) : v).toLowerCase().includes(q);
   });
 
   if (section.type === 'cards')    renderCards(container, filtered);
@@ -367,6 +368,7 @@ function renderLore(container, items) {
       <div class="lore-block${item.narration ? ' lore-clickable' : ''}"${item.narration ? ` onclick="openModal(${safeItem})"` : ''}>
         <h3>${item.title}${playBtn}</h3>
         <p>${item.content}</p>
+        ${updatesHtml(item)}
         ${item.link ? `<a href="${item.link}" class="lore-link-btn" target="_blank" rel="noopener" onclick="event.stopPropagation()">${item.linkLabel || 'Open →'}</a>` : ''}
       </div>`;
   }).join('');
@@ -501,6 +503,7 @@ function openModal(item, opts = {}) {
           <p>${item.appearance}</p>
         </div>` : ''}
       <div class="modal-desc">${body}</div>
+      ${updatesHtml(item)}
       ${item.link ? `<a href="${item.link}" class="lore-link-btn" target="_blank" rel="noopener" onclick="event.stopPropagation()">${item.linkLabel || 'Open →'}</a>` : ''}
     </div>
   `;
@@ -508,6 +511,18 @@ function openModal(item, opts = {}) {
   document.body.style.overflow = 'hidden';
 
   if (item.narration) initModalAudio(item.narration, item.id, item.voice_id);
+}
+
+// Later developments: [{chapter, text}], each shown only once the reader is past that chapter.
+function updatesHtml(item) {
+  const ups = (item.updates || []).slice().sort((a, b) => (a.chapter ?? 1) - (b.chapter ?? 1));
+  if (!ups.length) return '';
+  const open = ups.filter(u => (u.chapter ?? 1) <= readerChapter);
+  const hidden = ups.length - open.length;
+  return `<div class="modal-updates">
+    ${open.map(u => `<div class="mu-item"><span class="mu-ch">Ch ${u.chapter}</span><p>${u.text}</p></div>`).join('')}
+    ${hidden ? `<p class="mu-hidden">◉ ${hidden === 1 ? 'One later development is' : hidden + ' later developments are'} hidden by your spoiler setting.</p>` : ''}
+  </div>`;
 }
 
 // ── Time-system soundbits (subtle row sfx in the lore card) ────

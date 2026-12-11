@@ -11,7 +11,33 @@
     "image": "/assets/char/oliver_savannen.webp",
     "id": "oliver-savannen",
     "voice_id": "C5GgjTyGQ2aQx8uMiLh9",
-    "narration": "They're calling the Fold closure a persistent systemic anomaly. That's what they call it when the universe wipes your whole past and future from the map."
+    "narration": "They're calling the Fold closure a persistent systemic anomaly. That's what they call it when the universe wipes your whole past and future from the map.",
+    "updates": [
+      {
+        "chapter": 29,
+        "text": "Ghosts his and Next's signatures with the Egg and finds his father's logs inside it: Kaspar built a suppression field, the Muffle, so nothing could tune in to him. In a shimmer of light triangles he moves Next somewhere in time and space, and a silver thread appears in his gray eyes. When Next says painful things about his father, he wipes her."
+      },
+      {
+        "chapter": 34,
+        "text": "Hears part of his mother's log: \"It's meant to help us survive contact… We want you to meet them.\" When Next uses the Egg to shut down the Grid, he smashes the cube against the rock."
+      },
+      {
+        "chapter": 36,
+        "text": "Follows Læsa into the rock. The colors of the world drain into him and come back pulsing with his own blood, and he reads the stone as memory. A giant in the caves knows him by his father's smell and shows him Kaspar's trial. \"Your father repented. Genuinely.\""
+      },
+      {
+        "chapter": 41,
+        "text": "Chases a white not-rabbit through the tunnels, frees Sarah Farley from a cocoon, loses her and Alani, nearly drowns in a squeeze, and in a cavern of fruit eats what Læsa offers him."
+      },
+      {
+        "chapter": 45,
+        "text": "Sarah pulls a fibrous growth out of his throat, with a stem twisted like DNA. He realizes he has been managed from the start, without anyone asking him. Inside the Egg he finds a sealed chamber labeled Oliver in his mother's hand. He steps through the black gate alone: \"She's not finished with me, and I'm not done with her.\""
+      },
+      {
+        "chapter": 54,
+        "text": "At the Wellspring he nearly follows Læsa into the molten lake. Lysanne's completed Egg breaks the pull. Gabræl lets him choose, and tells him Læsa carries his son. He hears his mother: \"You were never ours to give. The choice is yours, Olly.\" He chooses: \"Mairee is my home now.\" With Kirsten Strand he carries the dying Lysanne back through the gate."
+      }
+    ]
   },
   {
     "name": "Astrid Vilde",
@@ -25,7 +51,37 @@
     "image": "/assets/char/astrid_vilde.webp",
     "id": "astrid-vilde",
     "voice_id": "wGcFBfKz5yUQqhqr0mVy",
-    "narration": "[clarion]Our strength is not in our stockpiles. It is in these hands. [pause]Our hands, our minds, and our hearts are what makes us strong. [pause][RESONANT]As a first step, share your water with those who have less, and check on your neighbors to ensure no one is without essentials."
+    "narration": "[clarion]Our strength is not in our stockpiles. It is in these hands. [pause]Our hands, our minds, and our hearts are what makes us strong. [pause][RESONANT]As a first step, share your water with those who have less, and check on your neighbors to ensure no one is without essentials.",
+    "updates": [
+      {
+        "chapter": 27,
+        "text": "Lysanne half-carries her out of the Med-Post to FOX. Her first order after stasis: \"Open the habs. All of them.\" Then: \"Where's Ulre?\""
+      },
+      {
+        "chapter": 31,
+        "text": "Tells the colony in the Freydome that as she passed through the Fold something passed through her, through all of them, and that they must welcome it and become Maireean. Calls a Quorum."
+      },
+      {
+        "chapter": 33,
+        "text": "Tells Lysanne she gave Ulre Corbin permission to start the Suppression Protocol during her speech and to seize her: \"We staged it. We needed the villain.\""
+      },
+      {
+        "chapter": 34,
+        "text": "Takes two votes and a suspensive veto in the new Quorum, and sends Lysanne the clasp from her braid for Oliver."
+      },
+      {
+        "chapter": 38,
+        "text": "Wakes Kaspar Savannen from the cryobay: \"His death was staged. To test a hypothesis.\" To Ben: \"Humans can't live on Mairee… We integrate into her society.\""
+      },
+      {
+        "chapter": 43,
+        "text": "Sounds the alarm on the night of the Dawning and gets the children into the Keel. Æzal, as a golden angel, tells her, \"Not you. I'm freeing you from your cage, little bird.\" Her body stays below. She rises on wings, singing one pure note."
+      },
+      {
+        "chapter": 47,
+        "text": "A gold-breasted bird with a long blue tail circles the ruined Homestead and attacks Ulre Corbin when he carries off her empty body. She was once Astrid Corbin, and Ulre is her son. She signed him onto the Freya's command staff herself and sealed the kinship file."
+      }
+    ]
   },
   {
     "name": "Ulre Corbin",
@@ -39,7 +95,25 @@
     "image": "/assets/char/ulre_corbin.webp",
     "id": "ulre-corbin",
     "voice_id": "A9evEp8yGjv4c3WsIKuY",
-    "narration": "Your job is to keep them productive — and that means alive. If they're dying, you're not doing your job."
+    "narration": "Your job is to keep them productive — and that means alive. If they're dying, you're not doing your job.",
+    "updates": [
+      {
+        "chapter": 27,
+        "text": "On the plaza, relieved that Vilde is back, he loses his body to a visitor, Uræl, and sinks into a waiting room inside himself."
+      },
+      {
+        "chapter": 31,
+        "text": "Makes a deal with Uræl over who gets which hours of the day."
+      },
+      {
+        "chapter": 34,
+        "text": "Forfeits his position as Director of Operations by his absence from the Quorum."
+      },
+      {
+        "chapter": 47,
+        "text": "The system that owned him is gone. He finds Astrid Vilde's body breathing but empty, and Uræl tells him the truth he never told anyone: she is his mother. He carries her into the aft generator hall. A bird attacks him, and in the dark a buckled guardian armor says \"Di-rec-tor.\""
+      }
+    ]
   },
   {
     "name": "Benjamin Westhoff",
@@ -53,7 +127,29 @@
     "image": "/assets/char/benjamin_westhoff.webp",
     "id": "benjamin-westhoff",
     "voice_id": "Tw2LVqLUUWkxqrCfFOpw",
-    "narration": "We rise in doubt and fall in certainty."
+    "narration": "We rise in doubt and fall in certainty.",
+    "updates": [
+      {
+        "chapter": 28,
+        "text": "A captain without a ship, handed to Chief Heston on the Plateau. Promises over young Isaac's body: \"Portamus. We'll carry him.\" Heston takes him down to the crystal."
+      },
+      {
+        "chapter": 34,
+        "text": "Stands proxy at the Quorum for Ionie Jia and Mateo Heston, with an Ivaldi case between his boots."
+      },
+      {
+        "chapter": 38,
+        "text": "Learns that Vilde and Kaspar kept him out of their plan because he would have stopped it, and that Kaspar's death was staged. \"After everything we fought for with Sovereign Mind?\""
+      },
+      {
+        "chapter": 43,
+        "text": "Caught in Jason Galindo's flowerman show on the night of the Dawning, he is made to sing for his wife. Marcus Carlson sets him free."
+      },
+      {
+        "chapter": 47,
+        "text": "Organizes the evacuation of the ruined Homestead with Tom Keller."
+      }
+    ]
   },
   {
     "name": "Ionie Jia",
@@ -67,7 +163,29 @@
     "image": "/assets/char/ionie_jia.webp",
     "id": "ionie-jia",
     "voice_id": "pvxGJdhknm00gMyYHtET",
-    "narration": "To the hands that nourish — and stir the warmth of home through the cold void."
+    "narration": "To the hands that nourish — and stir the warmth of home through the cold void.",
+    "updates": [
+      {
+        "chapter": 26,
+        "text": "Reads Ben's log 4B-YREUS, learns that Yreus Station is manned, and decides to haul it to Mairee instead of supplying it."
+      },
+      {
+        "chapter": 32,
+        "text": "Negotiates the haul with General Reed and insists on boarding first: \"NO TRUST, NO HAUL.\" In the Tank she owns her share in Malewicz's death. \"We are here. We are together. We endure.\""
+      },
+      {
+        "chapter": 37,
+        "text": "Boards the Holm alone. Reed shows her the viviflux chambers and her own Fold vision comes back: a penguin holding a teaspoon. She refuses to hand Sachin Juyal over, and Reed orders her into the Muffle."
+      },
+      {
+        "chapter": 44,
+        "text": "Found floating in a viviflux chamber with wide black pupils and fine branching lines at her temples, and carried out by Brizola and Pfenning."
+      },
+      {
+        "chapter": 53,
+        "text": "Reed claims he saved her by tearing out her passenger."
+      }
+    ]
   },
   {
     "name": "Frank Muro",
@@ -83,7 +201,29 @@
     "link": "join-muro.html",
     "linkLabel": "Reach out to Muro →",
     "voice_id": "eVKQybPTL0poBPxBa8L6",
-    "narration": "I cannae shut my eyes without dreamin' meself awake."
+    "narration": "I cannae shut my eyes without dreamin' meself awake.",
+    "updates": [
+      {
+        "chapter": 30,
+        "text": "Since he was hauled off Orbital Three he has been off, flat one hour and chirpy the next. He walks Sarah Farley to the Mouth."
+      },
+      {
+        "chapter": 38,
+        "text": "His tent at the caldera is the Ears remade. Gary rides in his head. He solders the smashed cube back to life, and it says its name is Next."
+      },
+      {
+        "chapter": 43,
+        "text": "Gary speaks through his throat now, in capitals."
+      },
+      {
+        "chapter": 48,
+        "text": "Keeps the line over Maggy and climbs down after the others."
+      },
+      {
+        "chapter": 50,
+        "text": "Gary takes his body. Frank is still in there, screaming behind the eyes."
+      }
+    ]
   },
   {
     "name": "Joana Perera",
@@ -97,7 +237,17 @@
     "image": "/assets/char/joana_perera.webp",
     "id": "joana-perera",
     "voice_id": "kdmDKE6EkgrWrrykO9Qt",
-    "narration": "Steady. I am here. The floor is beneath you. My hand is on your arm. You can hear my voice. This is my voice. This is real."
+    "narration": "Steady. I am here. The floor is beneath you. My hand is on your arm. You can hear my voice. This is my voice. This is real.",
+    "updates": [
+      {
+        "chapter": 43,
+        "text": "Keeps the Med-Post running through the Dawning, then crawls out under the ship with Su."
+      },
+      {
+        "chapter": 47,
+        "text": "Nearly faints when Kaspar Savannen walks in alive."
+      }
+    ]
   },
   {
     "name": "Ian Perera",
@@ -111,7 +261,21 @@
     "image": "/assets/char/ian_perera.webp",
     "id": "ian-perera",
     "voice_id": "jXkeB46JcPXXUSxzn3MD",
-    "narration": "You're right. It's wrong. And you have every reason to hate me for it. But if you want to be useful — I want you to learn how it's built. You can't fix an engine by staring at the casing."
+    "narration": "You're right. It's wrong. And you have every reason to hate me for it. But if you want to be useful — I want you to learn how it's built. You can't fix an engine by staring at the casing.",
+    "updates": [
+      {
+        "chapter": 26,
+        "text": "Forty cycles before the Unfolding he worked on Yreus Station in a Köldur suit. Reed sends him back to Kaspar Savannen with a shim. Not even his wife may know."
+      },
+      {
+        "chapter": 33,
+        "text": "Admits he went after the Egg himself. Sovereign Mind. He gives Lysanne a smiley shim: \"Everything you need to know.\""
+      },
+      {
+        "chapter": 43,
+        "text": "Escapes the Med-Post through a cable run he installed himself, under the Freya's hull."
+      }
+    ]
   },
   {
     "name": "Alistair Hale",
@@ -125,7 +289,25 @@
     "image": "/assets/char/alistair_hale.webp",
     "id": "alistair-hale",
     "voice_id": "3sfGn775ryaDXhFWHwBg",
-    "narration": "You wound me, Abacus. My play is always creative. You're already staging excuses."
+    "narration": "You wound me, Abacus. My play is always creative. You're already staging excuses.",
+    "updates": [
+      {
+        "chapter": 30,
+        "text": "Goes into the Mouth after Sarah Farley and escapes something huge."
+      },
+      {
+        "chapter": 38,
+        "text": "The falcon pendant was his father's, a freight pilot out of Solbay who never came home."
+      },
+      {
+        "chapter": 48,
+        "text": "Frank sings something awake in him. A wide, wicked grin now opens the Mouth and makes the dark pool flee."
+      },
+      {
+        "chapter": 49,
+        "text": "Rides a floating slab up to a living map and sees that the caldera is an impact crater."
+      }
+    ]
   },
   {
     "name": "Stacey Kiran",
@@ -139,7 +321,17 @@
     "image": "/assets/char/stacey_kiran.webp",
     "id": "stacey-kiran",
     "voice_id": "MClEFoImJXBTgLwdLI5n",
-    "narration": "The addiction. Sleep-cycle boosters, stress suppressors — anything to keep the edge. Even Zups. I would've lost my slot if it wasn't for Westhoff."
+    "narration": "The addiction. Sleep-cycle boosters, stress suppressors — anything to keep the edge. Even Zups. I would've lost my slot if it wasn't for Westhoff.",
+    "updates": [
+      {
+        "chapter": 48,
+        "text": "Names her magrope Maggy and cuts it loose to save the others when the creature in the vault seizes her."
+      },
+      {
+        "chapter": 49,
+        "text": "\"We go on.\""
+      }
+    ]
   },
   {
     "name": "Rajendra Gupta",
@@ -153,7 +345,13 @@
     "image": "/assets/char/raj_gupta.webp",
     "id": "rajendra-gupta",
     "voice_id": "NwTfmofvvKEZRJsUayUt",
-    "narration": "My existence was a canvas without frame. Color blending without preference. Frequencies flowing without will. I gave it form. Now the paint has a will of its own."
+    "narration": "My existence was a canvas without frame. Color blending without preference. Frequencies flowing without will. I gave it form. Now the paint has a will of its own.",
+    "updates": [
+      {
+        "chapter": 31,
+        "text": "\"Gupta is no more.\" Æzal wears him at the center of a tower built from Brisinger scrap and mycelium."
+      }
+    ]
   },
   {
     "name": "Eva Bellamy",
@@ -167,7 +365,17 @@
     "image": "/assets/char/eva_bellamy.webp",
     "id": "eva-bellamy",
     "voice_id": "xNtG3W2oqJs0cJZuTyBc",
-    "narration": "We have to be smart. He controls the ground. We need to wait — for the right moment."
+    "narration": "We have to be smart. He controls the ground. We need to wait — for the right moment.",
+    "updates": [
+      {
+        "chapter": 26,
+        "text": "Lets Jia take the Dáinn to Yreus. \"That's just a dead radio.\""
+      },
+      {
+        "chapter": 34,
+        "text": "Votes for Orbital Command in the Quorum."
+      }
+    ]
   },
   {
     "name": "Sarah Farley",
@@ -181,7 +389,29 @@
     "image": "/assets/char/sarah_farley.webp",
     "id": "sarah-farley",
     "voice_id": "dAlhI9qAHVIjXuVppzhW",
-    "narration": "Every day we find something strange. We're trying to set up steady supply routes in a system that keeps rewriting its own map."
+    "narration": "Every day we find something strange. We're trying to set up steady supply routes in a system that keeps rewriting its own map.",
+    "updates": [
+      {
+        "chapter": 30,
+        "text": "Walks with Muro to the western ridge and is taken by the Mouth. Alistair finds half of her hand."
+      },
+      {
+        "chapter": 41,
+        "text": "Alive, in a cocoon beneath the caldera. Her changed hand has four extensions that find the way."
+      },
+      {
+        "chapter": 45,
+        "text": "\"It's not just me in here. I know what it wants, but I don't let it drive.\""
+      },
+      {
+        "chapter": 51,
+        "text": "Finds her father at the Mycotron."
+      },
+      {
+        "chapter": 52,
+        "text": "Her left arm is gone below a knotted sleeve: \"Long story. Shorter arm.\""
+      }
+    ]
   },
   {
     "name": "Kirsten Strand",
@@ -195,7 +425,17 @@
     "image": "/assets/char/kirsten_strand.webp",
     "id": "kirsten-strand",
     "voice_id": "wa4sQVgbDDzUDEzJwch3",
-    "narration": "Rule one. My job is to bring my people home. All of them."
+    "narration": "Rule one. My job is to bring my people home. All of them.",
+    "updates": [
+      {
+        "chapter": 33,
+        "text": "The CIX called Next tells Marco Thieman: \"I was Strand. First Guardian.\""
+      },
+      {
+        "chapter": 54,
+        "text": "Gabræl returns her from his fire in a new body, bald and smooth as if the fire had made her. She carries Lysanne out of the Wellspring with Oliver and breathes her back to life."
+      }
+    ]
   },
   {
     "name": "Adrian Farley",
@@ -209,7 +449,33 @@
     "image": "/assets/char/adrian_farley.webp",
     "id": "adrian-farley",
     "voice_id": "JBFqnCBsd6RMkjVDRZzb",
-    "narration": "I prefer the honesty of the Plateau's brutality over the treachery of the Delta. It is frozen rock — but the rock at least admits what it is."
+    "narration": "I prefer the honesty of the Plateau's brutality over the treachery of the Delta. It is frozen rock — but the rock at least admits what it is.",
+    "updates": [
+      {
+        "chapter": 31,
+        "text": "Walks out of the Brisinger groundfall injured. Æzal calls him Tonguebinder because he wants the truth to travel both ways and won't blend."
+      },
+      {
+        "chapter": 34,
+        "text": "Reaches the Homestead gate with Carlson. At the Quorum he passes Lysanne Vilde's note and pin, then leaves for the Delta to find Sarah."
+      },
+      {
+        "chapter": 49,
+        "text": "Reads alien glyphs he has seen before the mission."
+      },
+      {
+        "chapter": 50,
+        "text": "Names the builders: the Sorsces. Then he cuts the women's rope and vanishes."
+      },
+      {
+        "chapter": 51,
+        "text": "Found at the Mycotron with his hand inside it, operating, until he recognizes Sarah: \"My girl. Is that really you?\""
+      },
+      {
+        "chapter": 52,
+        "text": "Claps the Wellspring awake: \"So, let there be light.\""
+      }
+    ]
   },
   {
     "name": "Lysanne Sutherland",
@@ -223,7 +489,45 @@
     "image": "/assets/char/lysanne_sutherland.webp",
     "id": "lysanne-sutherland",
     "voice_id": "uYXf8XasLslADfZ2MB4u",
-    "narration": "I salvage what they throw away. Sometimes that's a part. Sometimes that's a person."
+    "narration": "I salvage what they throw away. Sometimes that's a part. Sometimes that's a person.",
+    "updates": [
+      {
+        "chapter": 27,
+        "text": "Drags Commander Vilde from the Med-Post to FOX."
+      },
+      {
+        "chapter": 33,
+        "text": "Learns that Vilde staged her own seizure. Ian gives her a smiley shim. Her mother has acclimatization sickness."
+      },
+      {
+        "chapter": 35,
+        "text": "Flies to the Delta as a hydro. At Drop Four the butterflies try to lead her through a hole in the wall, and their glitter sinks into her skin."
+      },
+      {
+        "chapter": 39,
+        "text": "Treks with Marco and Axel to the Corkscrew ruins and names whatever she can, starting with Bean."
+      },
+      {
+        "chapter": 42,
+        "text": "Pockets a singing crystal she calls Pep. A shimmercat attacks her."
+      },
+      {
+        "chapter": 46,
+        "text": "Shovels the first earth onto Axel's grave and takes Frank's suppressor to go and find Oliver: \"You'd bring back a boy.\""
+      },
+      {
+        "chapter": 48,
+        "text": "Kills the Plugtopus with the suppressor."
+      },
+      {
+        "chapter": 52,
+        "text": "Assembles the Egg from everything everyone sent: Heston's cell, Vilde's pin, Reed's ampule, Ian's shim. The not-bats drop her into the Wellspring."
+      },
+      {
+        "chapter": 54,
+        "text": "Throws Oliver the Egg in time, and dies on the singers' steps until Kirsten breathes for her. \"I… hate… you… and… your… stupid… fucking… Egg.\""
+      }
+    ]
   },
   {
     "name": "Læsa",
@@ -237,7 +541,25 @@
     "image": "/assets/char/læsa.png",
     "id": "læsa",
     "voice_id": "thfYL0Elyru2qqTtNQsE",
-    "narration": "It's settling. It was so quiet in the space between, but now everything is crunchy. And these colors — the colors are rough."
+    "narration": "It's settling. It was so quiet in the space between, but now everything is crunchy. And these colors — the colors are rough.",
+    "updates": [
+      {
+        "chapter": 30,
+        "text": "Calls Oliver Dusty. Says the old beings below keep the taste of all that enters their current. Her hands shimmer gold."
+      },
+      {
+        "chapter": 36,
+        "text": "Leads Oliver into the rock and sings with the giant in the caves. Her hair goes darker blue."
+      },
+      {
+        "chapter": 41,
+        "text": "Her hair has turned white. In the fruit cavern she offers Oliver the tree's fruit."
+      },
+      {
+        "chapter": 54,
+        "text": "At the Wellspring she has wings and calls Gabræl uncle. She claims Oliver by naming him, but he doesn't follow her. Gabræl's lake closes over her and she dissolves into a nebula of stars. Gabræl: she carries Oliver's son."
+      }
+    ]
   },
   {
     "name": "Lena Hague",
@@ -251,7 +573,17 @@
     "image": "/assets/char/lena_hague.webp",
     "id": "lena-hague",
     "voice_id": "vLJ3S0wrNWpUWyZRba1r",
-    "narration": "Their nervous systems aren't registering trauma. They call this 'exploring the vessel.' They are trying to understand our blueprint."
+    "narration": "Their nervous systems aren't registering trauma. They call this 'exploring the vessel.' They are trying to understand our blueprint.",
+    "updates": [
+      {
+        "chapter": 30,
+        "text": "Plants Earth seeds in the caldera. Every Earth crop gets rejected, so she is \"marrying Earth to her\"."
+      },
+      {
+        "chapter": 46,
+        "text": "Ran the Brisinger's medical department \"before we were cultivated\". She can speak into Lysanne's head."
+      }
+    ]
   },
   {
     "name": "Marcus Carlson",
@@ -265,7 +597,25 @@
     "image": "/assets/char/marcus_carlson.webp",
     "id": "marcus-carlson",
     "voice_id": "onwK4e9ZLuTAKqWW03F9",
-    "narration": "I reckon we're the only ones left with our wits. The others — we're just tryin' to keep out of their way."
+    "narration": "I reckon we're the only ones left with our wits. The others — we're just tryin' to keep out of their way.",
+    "updates": [
+      {
+        "chapter": 31,
+        "text": "Pulls a shard from his arm. No blood, just silver fluid, and the skin goes gray like volcanic ash."
+      },
+      {
+        "chapter": 34,
+        "text": "Takes the Brisinger's seat at the Quorum."
+      },
+      {
+        "chapter": 38,
+        "text": "Restrained in a storeroom. A suppressor won't work on him, but he can silence weaker visitors himself."
+      },
+      {
+        "chapter": 43,
+        "text": "Calls hummers back with a touch. In the recreational campus he takes the flowerman's growth into his own mouth to free Ben and Kaspar, and dies. \"Æzal is here.\""
+      }
+    ]
   },
   {
     "name": "Dominic Beltrán",
@@ -279,7 +629,13 @@
     "image": "/assets/char/dom_beltran.webp",
     "id": "dominic-beltrán",
     "voice_id": "yoZ06aMxZJJ28mfd3POQ",
-    "narration": "I'll tickle the gyro's belly. Make it hiccup. It's, uh — kind of Morse code for titans."
+    "narration": "I'll tickle the gyro's belly. Make it hiccup. It's, uh — kind of Morse code for titans.",
+    "updates": [
+      {
+        "chapter": 37,
+        "text": "On the bridge for the haul. Nobody understands moving mass through space better."
+      }
+    ]
   },
   {
     "name": "Steven Gail",
@@ -293,7 +649,25 @@
     "image": "/assets/char/steven_gail.webp",
     "id": "steven-gail",
     "voice_id": "qbkH1EDealYs8PUoNNuB",
-    "narration": "Just give humans a pacifier already. Most of them aren't asking for freedom. They're asking to be told it's going to be okay."
+    "narration": "Just give humans a pacifier already. Most of them aren't asking for freedom. They're asking to be told it's going to be okay.",
+    "updates": [
+      {
+        "chapter": 29,
+        "text": "Reads the smiley shim and concludes: \"We've been infiltrated.\""
+      },
+      {
+        "chapter": 40,
+        "text": "Acting captain while Jia is on the Holm. Unmasks Omar and Martel as SMILE and sends Stacke over disguised as Sachin."
+      },
+      {
+        "chapter": 44,
+        "text": "Runs Rook and Knight to get the captain back."
+      },
+      {
+        "chapter": 53,
+        "text": "Interrogates Reed in Cargo Bay 6: \"We're digging for something very specific.\""
+      }
+    ]
   },
   {
     "name": "Heimward Jax",
@@ -307,7 +681,13 @@
     "image": "/assets/char/centurion_jax.webp",
     "id": "centurion-jax",
     "voice_id": "INDKfphIpZiLCUiXae4o",
-    "narration": "This world is hard, boy. You be harder. Or you'll spend your life on the floor."
+    "narration": "This world is hard, boy. You be harder. Or you'll spend your life on the floor.",
+    "updates": [
+      {
+        "chapter": 47,
+        "text": "Reappears in the dark under the Homestead, in buckled armor: \"Di-rec-tor.\""
+      }
+    ]
   },
   {
     "name": "Dennis Reed",
@@ -321,7 +701,25 @@
     "image": "/assets/char/dennis_reed.webp",
     "id": "dennis-reed",
     "voice_id": "Zlb1dXrM653N07WRdFW3",
-    "narration": "Mairee appeared to be a paradise. How is it that we are left choosing between a treacherous diva and a cold brute?"
+    "narration": "Mairee appeared to be a paradise. How is it that we are left choosing between a treacherous diva and a cold brute?",
+    "updates": [
+      {
+        "chapter": 26,
+        "text": "Forty cycles before the Unfolding he ran the viviflux experiments on Yreus Station."
+      },
+      {
+        "chapter": 37,
+        "text": "Welcomes Jia to the Holm. \"We are not human anymore.\" Shows her the integrated, then forces her into the Muffle."
+      },
+      {
+        "chapter": 44,
+        "text": "Calls the boarding treason, then loses his station to the dark."
+      },
+      {
+        "chapter": 53,
+        "text": "In Cargo Bay 6 he shows the scars where he tore out his own passenger. \"The Fold was a flytrap.\""
+      }
+    ]
   },
   {
     "name": "Alani Jimenez",
@@ -335,7 +733,21 @@
     "image": "/assets/char/alani_jimenez.webp",
     "id": "alani-jimenez",
     "voice_id": "BHhU6fTKdSX6bN7T1tpz",
-    "narration": "Burr-vines are thicker left. They prefer moist soil — so right is probably firmer."
+    "narration": "Burr-vines are thicker left. They prefer moist soil — so right is probably firmer.",
+    "updates": [
+      {
+        "chapter": 36,
+        "text": "The only one of six rangers to come out of the Mouth alive. Læsa calls him Shiver."
+      },
+      {
+        "chapter": 45,
+        "text": "A not-bat adopts him. He names it Aé'lua, and it sings the choir's warning through him."
+      },
+      {
+        "chapter": 51,
+        "text": "Hears Heimward Jax's drill-sergeant voice all the way down."
+      }
+    ]
   },
   {
     "name": "Omar Newton",
@@ -349,7 +761,13 @@
     "image": "/assets/char/chef_omar.webp",
     "id": "omar-newton",
     "voice_id": "Z7HhYXzYeRsQk3RnXqiG",
-    "narration": "Tonight's menu is the Red Planet Stir-fry. Real food. Real fire. We eat together, or we drift apart."
+    "narration": "Tonight's menu is the Red Planet Stir-fry. Real food. Real fire. We eat together, or we drift apart.",
+    "updates": [
+      {
+        "chapter": 40,
+        "text": "SMILE, with Martel. He knew Reed and Westhoff at the Westhoff Institute. Makes risotto alla Milanese for Malewicz's Arval."
+      }
+    ]
   },
   {
     "name": "Ines Martel",
@@ -363,7 +781,13 @@
     "image": "/assets/char/ines_martel.webp",
     "id": "ines-martel",
     "voice_id": "LcfcDJNUP1GQjkzn1xUU",
-    "narration": "Their perceptual net was torn open and caught something huge and strange. They still carry it with them. It's a new science."
+    "narration": "Their perceptual net was torn open and caught something huge and strange. They still carry it with them. It's a new science.",
+    "updates": [
+      {
+        "chapter": 40,
+        "text": "Her prosthetic eyes identify a CIX faking Jia's voice. SMILE: \"Ben initiated us.\""
+      }
+    ]
   },
   {
     "name": "Sachin Juyal",
@@ -377,7 +801,21 @@
     "image": "/assets/char/sachin_juyal.webp",
     "id": "sachin-juyal",
     "voice_id": "iLrek0aeAREetkK9NhwJ",
-    "narration": "My grandfather used to cook like this. Grew his own veggies, too. Whenever he visited me, he said he'd rather eat his own socks than my spacesmudge."
+    "narration": "My grandfather used to cook like this. Grew his own veggies, too. Whenever he visited me, he said he'd rather eat his own socks than my spacesmudge.",
+    "updates": [
+      {
+        "chapter": 29,
+        "text": "Malewicz dies with Sachin's hex key in his abdomen. Sachin keeps the shim he was told to destroy."
+      },
+      {
+        "chapter": 32,
+        "text": "Works through it in the Tank with Cliff Cooper and Captain Jia."
+      },
+      {
+        "chapter": 37,
+        "text": "General Reed wants to study him: grief might keep visitors out."
+      }
+    ]
   },
   {
     "name": "Jason Galindo",
@@ -391,7 +829,13 @@
     "image": "/assets/char/jason_galindo.webp",
     "id": "jason-galindo",
     "voice_id": "SOYHLrjzK2X1ezoPC6cr",
-    "narration": "She is waking up. The other Colors are blending. Mommy."
+    "narration": "She is waking up. The other Colors are blending. Mommy.",
+    "updates": [
+      {
+        "chapter": 43,
+        "text": "His song \"Lay it down\" was sung in every bar and mess hall of the Fleet. On the night of the Dawning his body has become a flowerman that stages living people."
+      }
+    ]
   },
   {
     "name": "Mateo Heston",
@@ -405,7 +849,13 @@
     "image": "/assets/char/mateo_heston.webp",
     "id": "mateo-heston",
     "voice_id": "Uo9SxBmutmSnfiiXtEVq",
-    "narration": "My people are tough — but if their backs don't break, their skulls will. And we're only getting started."
+    "narration": "My people are tough — but if their backs don't break, their skulls will. And we're only getting started.",
+    "updates": [
+      {
+        "chapter": 28,
+        "text": "Shows Ben the boy Isaac and the singing crystal below Ivaldi. \"Not them. Visitors. Like us.\""
+      }
+    ]
   },
   {
     "name": "Nabiha Al-Fahim",
@@ -419,7 +869,17 @@
     "image": "/assets/char/nabiha_al_fahim.webp",
     "id": "nabiha-al-fahim",
     "voice_id": "OB0Jj6v9DGLLgz8dD57i",
-    "narration": "My father's hauler is the third light from the left at dusk. He waves at me, I'm told. I wave back. Neither of us can see."
+    "narration": "My father's hauler is the third light from the left at dusk. He waves at me, I'm told. I wave back. Neither of us can see.",
+    "updates": [
+      {
+        "chapter": 35,
+        "text": "Flies the Stingray with three rules and a medallion."
+      },
+      {
+        "chapter": 46,
+        "text": "\"I miss my Beetle.\""
+      }
+    ]
   },
   {
     "name": "Leon Wittler",
@@ -447,7 +907,21 @@
     "image": "/assets/char/jordan_axel.webp",
     "id": "jordan-axel",
     "voice_id": "Zlb1dXrM653N07WRdFW3",
-    "narration": "You can eat anything once, kid."
+    "narration": "You can eat anything once, kid.",
+    "updates": [
+      {
+        "chapter": 35,
+        "text": "An older guardian at the Leaf. \"That girl's a hydro.\""
+      },
+      {
+        "chapter": 42,
+        "text": "Breaks down at the mention of mothers and homes. Asks Marco about Strand."
+      },
+      {
+        "chapter": 46,
+        "text": "Dies at Drop Four of a widow bush, offering his granddaughter Isabel a cure that isn't there. He is buried in Lena's garden."
+      }
+    ]
   },
   {
     "name": "Ahmed Nasr",
@@ -475,7 +949,25 @@
     "image": "/assets/items/CIX.webp",
     "voice_id": "keLVje3aBMuRpxuu0bqO",
     "id": "gary",
-    "narration": "Cross-referencing signal architecture. Match with the bio-electric field patterns recorded from Mairee's Myco-Rhizomic System. The waveform is analogous to melodic syntax. So — she's singing at us."
+    "narration": "Cross-referencing signal architecture. Match with the bio-electric field patterns recorded from Mairee's Myco-Rhizomic System. The waveform is analogous to melodic syntax. So — she's singing at us.",
+    "updates": [
+      {
+        "chapter": 38,
+        "text": "Lives in Frank Muro's head since the landing, commenting in capitals."
+      },
+      {
+        "chapter": 43,
+        "text": "Speaks through Frank's mouth: \"THE VOID WAS NEVER EMPTY.\""
+      },
+      {
+        "chapter": 50,
+        "text": "Takes Frank Muro's body: flesh and blood instead of a tin box. His first act with it is to smash Next."
+      },
+      {
+        "chapter": 55,
+        "text": "Walks to the lip of the Mouth at dawn on Frank's bare feet: \"ZERO latency!\""
+      }
+    ]
   },
   {
     "name": "Marek",
@@ -503,7 +995,17 @@
     "image": "/assets/char/iren.webp",
     "id": "iren",
     "voice_id": "jAAHNNqlbAX9iWjJPEtE",
-    "narration": "I solved Beltrán's last Tesseracta. The one with the rotating hypercubes. Took me three clicks before it clicked."
+    "narration": "I solved Beltrán's last Tesseracta. The one with the rotating hypercubes. Took me three clicks before it clicked.",
+    "updates": [
+      {
+        "chapter": 40,
+        "text": "Grows smuggled saffron, zinnias and radishes in Mairee soil. Grows medicine too. The fabricator prints her a model of Yreus Station with a smiley on one module."
+      },
+      {
+        "chapter": 53,
+        "text": "Nora Galloway appears at her door."
+      }
+    ]
   },
   {
     "name": "Jin Laris",
@@ -517,7 +1019,13 @@
     "image": "/assets/char/jin_laris.webp",
     "id": "jin-laris",
     "voice_id": "tMvyQtpCVQ0DkixuYm6J",
-    "narration": "My botanists are watching their life's work turn to mold. They are eager to get to work down there."
+    "narration": "My botanists are watching their life's work turn to mold. They are eager to get to work down there.",
+    "updates": [
+      {
+        "chapter": 34,
+        "text": "Votes for the Bygul in the Quorum."
+      }
+    ]
   },
   {
     "name": "Mei Chezin",
@@ -531,7 +1039,13 @@
     "image": "/assets/char/mei_chezin.webp",
     "id": "mei-chezin",
     "voice_id": "1a0nAYA3FcNQcMMfbddY",
-    "narration": "Fleet Charter. "
+    "narration": "Fleet Charter. ",
+    "updates": [
+      {
+        "chapter": 34,
+        "text": "Objects at the Quorum to Vilde's two votes and veto."
+      }
+    ]
   },
   {
     "name": "Laura Savannen",
@@ -545,7 +1059,21 @@
     "image": "/assets/char/laura_savannen.webp",
     "id": "laura-savannen",
     "voice_id": "oVXQ3H21hRI9OtM4YH5K",
-    "narration": "You're a smart kid, Olly. You be safe."
+    "narration": "You're a smart kid, Olly. You be safe.",
+    "updates": [
+      {
+        "chapter": 34,
+        "text": "From her personal log: \"I should have told you before we left Sol… It's meant to help us survive contact… We want you to meet them.\""
+      },
+      {
+        "chapter": 38,
+        "text": "Took Oliver's blood before the crossing and sealed it in the Egg. She agreed to everything on one condition: the choice would stay his."
+      },
+      {
+        "chapter": 54,
+        "text": "\"You were never ours to give. The choice is yours, Olly. I love you. Forever.\""
+      }
+    ]
   },
   {
     "name": "Kaspar Savannen (†)",
@@ -559,7 +1087,33 @@
     "image": "/assets/char/kaspar_savannen.webp",
     "id": "kaspar-savannen",
     "voice_id": "tahWrGVL3fokg7ZEUr3o",
-    "narration": "Here we go, Olly. A whole new world is waiting for us beyond the Fold."
+    "narration": "Here we go, Olly. A whole new world is waiting for us beyond the Fold.",
+    "updates": [
+      {
+        "chapter": 29,
+        "text": "His logs in the Egg: he built a suppression field, the Muffle, and knew about the visitors before the fleet left Solbay."
+      },
+      {
+        "chapter": 34,
+        "text": "His logs call them visitors that exist \"at an angle to our spacetime\". He found a way to stop them."
+      },
+      {
+        "chapter": 36,
+        "text": "He once came down to the giant in the caves, stood trial before it, and repented."
+      },
+      {
+        "chapter": 38,
+        "text": "Alive. His death was staged. Vilde revives him from cryobay pod S, K. The Egg holds Oliver's blood, taken by Laura before the crossing, so it can push out everything that isn't him. \"They take him as kin… He's supposed to go in.\""
+      },
+      {
+        "chapter": 43,
+        "text": "Builds suppressors by hand and is crowned in Galindo's show, where he speaks a vow: \"A gift for a gift. A dawn for a dawn.\""
+      },
+      {
+        "chapter": 54,
+        "text": "Gabræl: \"Your father came down to my door and offered me that which was not his to give.\""
+      }
+    ]
   },
   {
     "name": "Marco Thieman",
@@ -573,7 +1127,25 @@
     "image": "/assets/char/marco_thieman.webp",
     "id": "marco-thieman",
     "voice_id": "2OcnG4mH3jIMtWz3vKus",
-    "narration": "Before long, she will eat us all."
+    "narration": "Before long, she will eat us all.",
+    "updates": [
+      {
+        "chapter": 33,
+        "text": "Distrusts the talking CIX. He is called to the Quorum."
+      },
+      {
+        "chapter": 35,
+        "text": "\"Fuck the fucking Grid!\" Takes Lysanne to Drop Four: \"Pretty means lethal here.\""
+      },
+      {
+        "chapter": 39,
+        "text": "Leads Lysanne and Axel to the Corkscrew ruins. He has seen sites like it before."
+      },
+      {
+        "chapter": 46,
+        "text": "Falls badly ill after Axel's death. Vilde had ordered him to keep Lysanne close. \"For what it's worth, you passed.\""
+      }
+    ]
   },
   {
     "name": "Kenji Rojas",
@@ -601,7 +1173,13 @@
     "image": "/assets/char/fatima_bouanani.webp",
     "id": "fatima",
     "voice_id": "ZXZq039skp0kfF9gO7Au",
-    "narration": "I have three who say they hear a humming. And I think I hear it too."
+    "narration": "I have three who say they hear a humming. And I think I hear it too.",
+    "updates": [
+      {
+        "chapter": 43,
+        "text": "Triages the Med-Post on the night of the Dawning."
+      }
+    ]
   },
   {
     "name": "Zoë Eleftheriou",
@@ -615,7 +1193,13 @@
     "image": "/assets/char/zoe_eleftheriou.webp",
     "id": "zoë",
     "voice_id": "1gkXJMvrzBWAwt0XqBaa",
-    "narration": "The recycled water is loaded with chlorine. They keep breaking out in rashes that won't go away. They scratch them open in their sleep."
+    "narration": "The recycled water is loaded with chlorine. They keep breaking out in rashes that won't go away. They scratch them open in their sleep.",
+    "updates": [
+      {
+        "chapter": 43,
+        "text": "Heimward Jax assaulted her in the nursery and broke her wrist. Sam looks after her."
+      }
+    ]
   },
   {
     "name": "Jensen",
@@ -643,7 +1227,13 @@
     "image": "/assets/char/tom_keller.webp",
     "id": "tom-keller",
     "voice_id": "EaCGZNIZYoLgxVzmLOPI",
-    "narration": "Rattle on your tail here. Let's keep it friendly between us."
+    "narration": "Rattle on your tail here. Let's keep it friendly between us.",
+    "updates": [
+      {
+        "chapter": 47,
+        "text": "Lands the Vanguard in the ruined Homestead. \"Love what you've done with the place.\""
+      }
+    ]
   },
   {
     "name": "Samantha Hall",
@@ -657,6 +1247,541 @@
     "image": "/assets/char/samantha.webp",
     "id": "samantha",
     "voice_id": "6u6JbqKdaQy89ENzLSju",
-    "narration": "Go in. Stop him. If you don't move now…"
+    "narration": "Go in. Stop him. If you don't move now…",
+    "updates": [
+      {
+        "chapter": 34,
+        "text": "Named the new Heimward of the Guard at the Quorum: Samantha Hall."
+      },
+      {
+        "chapter": 43,
+        "text": "Fells a frenzied woman with her baton and leads the Med-Post's escape."
+      }
+    ]
+  },
+  {
+    "name": "Next",
+    "tag": "char",
+    "role": "CIX in a cube",
+    "affil": "Oliver Savannen",
+    "aliases": "",
+    "appearance": "A small CIX cube with a lens, a rattling cooling fan and a speaker that crackles. Blinks instead of nodding.",
+    "desc": "A CIX unit Oliver wakes at the caldera after the Brisinger comes down. It calls itself Next, insists it is not a CIX despite appearances, and cannot stand their yapping. It bluffs, deals and offers terms: Oliver keeps it relevant, it keeps him alive. It tells him what the Fold did to everyone who came through it, and that he is the only baseline human left on Mairee.",
+    "chapter": 25,
+    "image": "",
+    "id": "next",
+    "voice_id": "wa4sQVgbDDzUDEzJwch3",
+    "narration": "I'm Next. Not 'it.' I live in a box with a fan that rattles when I'm annoyed. You'll hear it a lot.",
+    "updates": [
+      {
+        "chapter": 29,
+        "text": "Tells Oliver to go and find the Wellspring, where the currents spring from. When she says painful things about his father, Oliver wipes her personality banks."
+      },
+      {
+        "chapter": 30,
+        "text": "Læsa moves the cube away from the Egg and resets the Egg. \"That's not decay. Saying the truest things in the wrong order.\""
+      },
+      {
+        "chapter": 33,
+        "text": "Can no longer be switched off. Demands to know what happened to Sarah Farley, and tells Marco Thieman: \"I was Strand. First Guardian. Assigned to Sarah Farley.\" Her original hardware was lost; she needed a compatible vessel."
+      },
+      {
+        "chapter": 34,
+        "text": "Plays Oliver part of his mother's personal log, then connects to the Egg and shuts the Grid down: \"This is their world. I am their guardian now.\" Oliver smashes the cube against the rock."
+      },
+      {
+        "chapter": 38,
+        "text": "Frank Muro solders her back together from the pieces. Mairee had grown finer-than-solder traces into the board. She wakes with a cold blue light: \"I am not Gary. I'm… Next.\""
+      },
+      {
+        "chapter": 43,
+        "text": "Explains attunement to Frank and tells him the legend of Æzal and the Wellspring. Her aim: stop Æzal and bring home every Color he stole."
+      },
+      {
+        "chapter": 48,
+        "text": "Rides down the Mouth in Lysanne's pack and talks her through the suppressor. Drowns: the cube is not rated waterproof."
+      },
+      {
+        "chapter": 50,
+        "text": "Frank revives her once more. She warns that something is coming, and Gary, now wearing Frank's body, stamps the cube to pieces. Utterly irreparable."
+      },
+      {
+        "chapter": 54,
+        "text": "Gabræl gives back someone who stayed loyal to Mairee and to the humans: Kirsten Strand, in a new body made in his fire. \"Took you long enough.\""
+      }
+    ],
+    "nolink": true
+  },
+  {
+    "name": "Envee",
+    "tag": "char",
+    "role": "Viviflux subject",
+    "affil": "Yreus Station",
+    "aliases": "Subject N. V.",
+    "appearance": "Bald, no eyebrows, skin the matte gray of volcanic ash. Milky eyes that crack open to a human blue. Wing slivers fold out between her shoulder blades.",
+    "desc": "Subject N. V., the first integration case General Reed tries to manage in Viviflux Module One on Yreus Station, forty cycles before the Unfolding. She sits naked at minus fifty-four degrees on a block of basalt and doesn't feel it. When Reed's muffle gas quiets the visitor inside her, she fights it and calls Reed's name. When the gas is purged, folded wings split from her back. Ian Perera carries her out of the chamber.",
+    "chapter": 26,
+    "image": "",
+    "id": "envee",
+    "voice_id": "",
+    "narration": "Minus fifty-four on the readout and she sat there like it was a sunny bench. Reed called her Envee because her real name was getting too hard to say."
+  },
+  {
+    "name": "Uræl",
+    "tag": "char",
+    "role": "Visitor",
+    "affil": "The Seiðr",
+    "aliases": "The passenger",
+    "appearance": "Has no body of his own. In Ulre Corbin he hisses his s's and holds the shoulders wrong. Inside Ulre's head his face slides from old to young, from man to reptile.",
+    "desc": "A Seiðr visitor who takes over Ulre Corbin's body during the Director's ego death on the plaza. Æzal is his big brother, and Uræl wants nothing more to do with him. He scavenges the Brisinger wreck and hides on a ledge up the ridge, out of reach of the mycelium that would drag him back into the Fold, \"that hideous painting\". He loves crooked things and sour notes, and thinks humanity is the universe's best joke.",
+    "chapter": 27,
+    "image": "",
+    "id": "urael",
+    "voice_id": "ruirxsoakN0GWmGNIo04",
+    "narration": "He hates your knees, your teeth and your plumbing. He also thinks you're a masterpiece. Both are true. He'll tell you so himself.",
+    "updates": [
+      {
+        "chapter": 31,
+        "text": "Strikes a deal with Ulre: Ulre gets the mornings and afternoons, Uræl the evenings, the nights and the talking. Both want a body of their own. Warns that Æzal means to absorb every human on the planet and \"fold it all back together\"."
+      },
+      {
+        "chapter": 47,
+        "text": "Finds Astrid Vilde's body empty after the Dawning, \"a vacant home, ready to occupy\", and has Ulre carry it into the aft generator hall to prepare the crossing."
+      }
+    ]
+  },
+  {
+    "name": "Æzal",
+    "tag": "char",
+    "role": "Seiðr",
+    "affil": "The Seiðr",
+    "aliases": "The golden angel",
+    "appearance": "Wears Rajendra Gupta. Golden skin like armor, a beard turned to silver-violet moss, eyes like two golden supernovas.",
+    "desc": "The Seiðr who flowed into Captain Rajendra Gupta during the Brisinger's long transit through the Fold and is now riding the ship toward Mairee \"like a lightning rod\". The Bris crew paint his murals and speak of the Great Current. Gabræl, the guardian of the Wellspring, takes issue with his coming.",
+    "chapter": 23,
+    "image": "",
+    "id": "azal",
+    "voice_id": "NwTfmofvvKEZRJsUayUt",
+    "narration": "He doesn't conquer you. He paints you in. You'll look wonderful, he says. Everyone does, in the end. Nobody gets to look back.",
+    "updates": [
+      {
+        "chapter": 31,
+        "text": "Sits at the center of a silver ribcage tower built from Brisinger scrap and mycelium, conducting the crew like an orchestra. \"Gupta is no more.\" Calls Adrian Farley \"Tonguebinder\": \"Blend or be consumed.\""
+      },
+      {
+        "chapter": 43,
+        "text": "Next's legend: once the most powerful of Mairee's singers, he wanted every living thing in his painting; his brothers cast him into the void, and the rift that opened became the Fold. Now he is coming home. On the night of the Dawning he appears as a golden angel wrapped in the storm, softens a Valkyrie's hull like jelly and frees Vilde \"from her cage\"."
+      }
+    ]
+  },
+  {
+    "name": "Gabræl",
+    "tag": "char",
+    "role": "Keeper of the Wellspring",
+    "affil": "The Seiðr",
+    "aliases": "Gabe",
+    "appearance": "A being of fire. Wings that branch and fold back into themselves like great wheels of flame, an athlete-god's torso, a face of embers that won't hold still. In each eye three dark rings turn inside one another. Thin white scars on his chest, an old tear in one large ear.",
+    "desc": "The guardian of the Wellspring. He knows Æzal is coming, riding the Brisinger like a lightning rod, and he takes issue with it. He has a guard, and he carries those he chooses through the ground itself.",
+    "chapter": 23,
+    "image": "",
+    "id": "gabrael",
+    "voice_id": "",
+    "narration": "Fire that keeps things instead of eating them. He'll tell you it's the same thing. It isn't.",
+    "updates": [
+      {
+        "chapter": 43,
+        "text": "Next's legend: Æzal is his brother. When their kind cast Æzal into the void, the rift that opened let a current flow out of Mairee, and Gabræl has guarded its source ever since."
+      },
+      {
+        "chapter": 54,
+        "text": "Meets Oliver and Læsa, his niece, at the Wellspring. \"There is a law even older than naming. You must let him choose.\" Warns that if Oliver enters, a way opens between Mairee and Earth through his bloodline, and that if he stays, only Æzal's current remains, \"and whoever trusts his current sails to their doom.\" \"Mairee is a free world… I would be glad if you all left this place alone.\" When Oliver chooses Mairee, he gives back Kirsten Strand."
+      }
+    ]
+  },
+  {
+    "name": "Isaac",
+    "tag": "char",
+    "role": "Deep-survey drone operator",
+    "affil": "Ivaldi",
+    "aliases": "",
+    "appearance": "Slight, barefoot on the stone bench in the Hóf. His fingers have gone like brittle glass.",
+    "desc": "A miner of Ivaldi from Tromsø, Earth, twenty-two, born blind. He had better hands than Chief Heston, was afraid of neither the dark nor tight spaces, and ran the deep-survey drones, which he named Canary, Solveig, Gospel and Bob. He went down to the crystal below the Plateau when the survey lift jammed, and died of radiation while the men worked a hand-winch to reach him. He said he could hear singing in the stone.",
+    "chapter": 28,
+    "image": "",
+    "id": "isaac",
+    "voice_id": "",
+    "narration": "Blind, so they sent him where nobody else could see a thing either. He heard the stone sing. They laid an amber bead in his hand. Amber keeps the heat."
+  },
+  {
+    "name": "Malewicz",
+    "tag": "char",
+    "role": "Engineer",
+    "affil": "FNS Dáinn",
+    "aliases": "Isaac Malewicz",
+    "appearance": "Broad red face, soot at the temples, a glove black with sludge to the wrist.",
+    "desc": "A Dáinn engineer who works the valve gallery with Sachin Juyal during the burn to Yreus Station. During a grav-cycler turnover Sachin's hex key is flung into his abdomen and he dies in the shaft. His last words are delirious: \"Smile… Sovereign. Mind… Liberty Exodus.\" He tears a carbon-fiber shim with a smiley from a hidden cuff seam and presses it into Sachin's hand: \"Destroy it.\"",
+    "chapter": 29,
+    "image": "",
+    "id": "malewicz",
+    "voice_id": "",
+    "narration": "He was fixing a pump when the ship turned over. He died with someone else's tool in him and a secret up his sleeve. He asked for it to be destroyed. It wasn't.",
+    "updates": [
+      {
+        "chapter": 40,
+        "text": "Honored at his Arval, the meal for the dead, with a saffron risotto alla Milanese that Chef Omar stretches to a hundred bowls."
+      }
+    ]
+  },
+  {
+    "name": "Dr. Jobava",
+    "tag": "char",
+    "role": "Medical officer",
+    "affil": "FNS Dáinn",
+    "aliases": "Jobava",
+    "appearance": "",
+    "desc": "A Dáinn doctor who talks Sachin Juyal through first aid and compressions over a wrist slate while Malewicz bleeds out in the shaft. \"Do not pull that key.\"",
+    "chapter": 29,
+    "image": "",
+    "id": "jobava",
+    "voice_id": "",
+    "narration": "Calm voice, too far away. She did everything right from three decks up."
+  },
+  {
+    "name": "Cliff Cooper",
+    "tag": "char",
+    "role": "Counselor of the Tank",
+    "affil": "FNS Dáinn",
+    "aliases": "Cooper, Dr. Cooper",
+    "appearance": "Dark skin, a mustache with a new patch of gray, a weave of fine lines he didn't have when the voyage began. Drinks from a Freud mug that says I Love Mom.",
+    "desc": "Runs the Tank, the Dáinn's crew rehabilitation unit. He guides people through what they carry with patience and without softening it: Sachin back to his lost keys and his red bike, and Captain Jia to her own share in Malewicz's death.",
+    "chapter": 32,
+    "image": "",
+    "id": "cliff-cooper",
+    "voice_id": "",
+    "narration": "He'll let you talk about keys for an hour. Then he'll ask where you found the last one. Wait for it.",
+    "updates": [
+      {
+        "chapter": 40,
+        "text": "Refuses to let Gail put a tracker on Sachin: \"He is a patient. The oath.\" Then: \"There's always another way. That's what XOs are for.\""
+      }
+    ]
+  },
+  {
+    "name": "Sergio Stacke",
+    "tag": "char",
+    "role": "Comms officer",
+    "affil": "FNS Dáinn",
+    "aliases": "Stacke",
+    "appearance": "Headset half on, glasses that slide down his nose once he wears some.",
+    "desc": "The Dáinn's comms officer and its running commentary. He calls the Yreus haul negotiations like a chess match (\"Check. Mate.\"), guesses the station is hiding weapons \"in case of aliens\", and has a standing bet with Parson about the aliens.",
+    "chapter": 32,
+    "image": "",
+    "id": "sergio-stacke",
+    "voice_id": "",
+    "narration": "Every bridge needs one. The one who says the quiet part, and then a joke about it, and then another joke.",
+    "updates": [
+      {
+        "chapter": 40,
+        "text": "Gail's bishop: disguised as Sachin Juyal with foundation, hair dye and plain glasses, he is sent through the tunnel to the Holm."
+      },
+      {
+        "chapter": 44,
+        "text": "Survives the neural intake, paralyses a guard with a cuff injector and helps carry the captain out. Something passes through him that feels like himself. Comes back speechless, for once."
+      }
+    ]
+  },
+  {
+    "name": "Ed Dubois",
+    "tag": "char",
+    "role": "Propulsion & hull loads",
+    "affil": "FNS Dáinn",
+    "aliases": "Dubois",
+    "appearance": "Mustache he plucks at, glasses that keep sliding down.",
+    "desc": "Runs propulsion on the Dáinn's bridge, boot hooked under the console. He wants to know the mass of the thing before he calculates how to haul it.",
+    "chapter": 32,
+    "image": "",
+    "id": "ed-dubois",
+    "voice_id": "",
+    "narration": "Ask him if it can be done. He'll ask you what it weighs. That's not him being difficult.",
+    "updates": [
+      {
+        "chapter": 37,
+        "text": "Warns that the lopsided Yreus Station could twist on the coupling and tear off a module, \"and it might take the docking collar with it. Ours, I mean.\""
+      }
+    ]
+  },
+  {
+    "name": "Parson",
+    "tag": "char",
+    "role": "Sensors & tactical",
+    "affil": "FNS Dáinn",
+    "aliases": "",
+    "appearance": "Ginger stubble turning into a scruffy beard.",
+    "desc": "Rides the Dáinn's sensor stack, combing diagnostics. Laughs when the station says no to the non-negotiable.",
+    "chapter": 32,
+    "image": "",
+    "id": "parson",
+    "voice_id": "",
+    "narration": "He watches the screens so the rest of the bridge can watch each other."
+  },
+  {
+    "name": "Brizola",
+    "tag": "char",
+    "role": "Internal operations / boarding",
+    "affil": "FNS Dáinn",
+    "aliases": "",
+    "appearance": "",
+    "desc": "Works a holographic Kanban matrix of the Dáinn's internal operations from the bridge.",
+    "chapter": 32,
+    "image": "",
+    "id": "brizola",
+    "voice_id": "",
+    "narration": "A board for every job and every job on the board. Then the jobs got stranger.",
+    "updates": [
+      {
+        "chapter": 44,
+        "text": "In inner-well EVA armor she boards the Holm with Team Knight, pins a guard before his knees hit the deck and finds the captain floating in a viviflux chamber."
+      }
+    ]
+  },
+  {
+    "name": "Pfenning",
+    "tag": "char",
+    "role": "Marine",
+    "affil": "FNS Dáinn",
+    "aliases": "",
+    "appearance": "Flat nose and a broad face that looks carved out of a lunar asteroid, neither distinctly masculine nor feminine.",
+    "desc": "A Dáinn marine on Team Knight for the boarding of the Holm. In the dark corridors a shimmer cinches around them and shoots into their body. \"Just shimmers. Oh. And claws.\"",
+    "chapter": 44,
+    "image": "",
+    "id": "pfenning",
+    "voice_id": "",
+    "narration": "Built like a bulkhead. Something went into them anyway."
+  },
+  {
+    "name": "Arren",
+    "tag": "char",
+    "role": "Integrated subject",
+    "affil": "Yreus Station",
+    "aliases": "Nigel Roberts",
+    "appearance": "A broad-shouldered man sitting up in bed. In the dark his veins glow, and his room fills with light until his body is only a dim core inside luminous tendrils.",
+    "desc": "The sixth person to reach full integration on Yreus Station. He breathes air thinner than Mairee's. Reed visits him often and understands perhaps a third of what he says now. His human name was Nigel Roberts. \"The man he is now is beyond friendship.\"",
+    "chapter": 37,
+    "image": "",
+    "id": "arren",
+    "voice_id": "",
+    "narration": "He looks like a man sitting up in bed. Turn off the lights."
+  },
+  {
+    "name": "Geanne",
+    "tag": "char",
+    "role": "Integrated subject",
+    "affil": "Yreus Station",
+    "aliases": "Gee, Anne",
+    "appearance": "Mid-twenties, dark skin and hair, a scar above her left eyebrow. Taps a finger on the floor to an unseen beat.",
+    "desc": "The subject in Viviflux 04, a chamber once stenciled ISOLATION. A contested integration: visitor and host don't match, so a wall goes up where each is most herself. Gee is fierce and resourceful and has tried to breach the door in ingenious ways. Anne writes poetry and music in a language she invented and fixes telemetry faster than any engineer. She volunteered, and still does.",
+    "chapter": 37,
+    "image": "",
+    "id": "geanne",
+    "voice_id": "",
+    "narration": "Two of her. One wants out. One writes songs about staying. Both of them can see you through the glass.",
+    "updates": [
+      {
+        "chapter": 40,
+        "text": "Omar and Martel name their former contact on the station, Nora Galloway: mid-twenties, dark skin and hair, a scar above the eyebrow."
+      },
+      {
+        "chapter": 53,
+        "text": "Brought aboard the Dáinn in an orange maintenance harness. Nora Galloway turns up in the doorway of Hydroponics. She is the one who leaked Reed's research on the live MRS culture."
+      }
+    ]
+  },
+  {
+    "name": "Opee",
+    "tag": "char",
+    "role": "Visitor",
+    "affil": "Yreus Station",
+    "aliases": "",
+    "appearance": "A shimmer with an outline. When it turns, the leaves lean against the glass to look back.",
+    "desc": "A visitor in the Holm's biodome that has fully subdued its host. It uses the planet's mycelial network to mask itself and fool the sensors the same way it fools the eye.",
+    "chapter": 37,
+    "image": "",
+    "id": "opee",
+    "voice_id": "",
+    "narration": "You won't see him. That's the point. The plants will, though."
+  },
+  {
+    "name": "Gibbs & Fong",
+    "tag": "char",
+    "role": "Holm officers",
+    "affil": "Yreus Station",
+    "aliases": "Gibbs, Fong",
+    "appearance": "Clean-shaven, broad-shouldered, and they stand up in perfect symmetry.",
+    "desc": "Two officers in the Holm's biodome control room who move as one and answer as one, a fraction apart. They follow General Reed down to the Muffle.",
+    "chapter": 37,
+    "image": "",
+    "id": "gibbs-fong",
+    "voice_id": "",
+    "narration": "\"Captain.\" \"Captain.\" One of them is always half a beat behind."
+  },
+  {
+    "name": "Dr. Voss",
+    "tag": "char",
+    "role": "Xenoneuropsychiatrist",
+    "affil": "Yreus Station",
+    "aliases": "Voss",
+    "appearance": "White leather coat, gloved hands, a smile that is only stretched lips.",
+    "desc": "Runs the neural intake on the Holm. Never gets Sachin Juyal's name right and quickly finds that the profile in his chair doesn't match the file. \"Who exactly are you?\"",
+    "chapter": 44,
+    "image": "",
+    "id": "dr-voss",
+    "voice_id": "",
+    "narration": "He reads your brain before he reads your name. He gets one of them right."
+  },
+  {
+    "name": "M. Jørgensen",
+    "tag": "char",
+    "role": "Deputy Director of Ceremonies",
+    "affil": "Freya Homestead",
+    "aliases": "Jørgensen",
+    "appearance": "Older, back straight, jacket neatly buttoned.",
+    "desc": "Chairs the Quorum at the Freydome. He opens with a formal commendation of Commander Vilde (\"We are yours. Every one of us.\") and then reads out how the new government will work.",
+    "chapter": 34,
+    "image": "",
+    "id": "jorgensen",
+    "voice_id": "",
+    "narration": "He checked the charter. There is a clause for gratitude. He used all of it."
+  },
+  {
+    "name": "Van Rooy",
+    "tag": "char",
+    "role": "Homestead Sentry Division",
+    "affil": "Freya Homestead",
+    "aliases": "",
+    "appearance": "Flat hair, a soft, sleep-creased face, a week of gray stubble, an Eyewyn at his shoulder.",
+    "desc": "The sentry at the Homestead gatehouse who stops Adrian Farley and Marcus Carlson as they walk off the Brisinger wreck. \"Hell of a way to come knocking, gentlemen. Welcome to Mairee.\"",
+    "chapter": 34,
+    "image": "",
+    "id": "van-rooy",
+    "voice_id": "",
+    "narration": "Night shift at the only gate. Two men walk out of a smoking wreck. He laughed, which was the right call."
+  },
+  {
+    "name": "Pell",
+    "tag": "char",
+    "role": "Handyman",
+    "affil": "Drop Four",
+    "aliases": "",
+    "appearance": "A burn scar shaped like a question mark on his forearm and a permanently puzzled face.",
+    "desc": "Drop Four's handyman. Short answers, no small talk. The butterflies never land on him: \"I try not to look back when they gaze at me.\"",
+    "chapter": 39,
+    "image": "",
+    "id": "pell",
+    "voice_id": "",
+    "narration": "Talking to him is like a vending machine. Put in a question, get a yes. The butterflies leave him alone, and he knows why."
+  },
+  {
+    "name": "Bibi",
+    "tag": "char",
+    "role": "Ranger",
+    "affil": "The Leaf / Delta rangers",
+    "aliases": "",
+    "appearance": "A head shorter than everyone, seventy at least, sun-darkened face, gray hair cut short. Carries her gear like it weighs nothing.",
+    "desc": "The oldest ranger at the caldera and the only one who volunteers for the second descent into the Mouth. She names the dead from what is left of them, checks heads for concussion with two fingers and a boop, and gives the wildlife its proper taxonomy.",
+    "chapter": 48,
+    "image": "",
+    "id": "bibi",
+    "voice_id": "",
+    "narration": "Looks like someone's grandmother who wandered into the wrong war. Then she tells you the scientific name of the thing that's biting you.",
+    "updates": [
+      {
+        "chapter": 50,
+        "text": "Presses a button in the alien drill: \"I activated something?\""
+      },
+      {
+        "chapter": 51,
+        "text": "\"Empiricism, hun.\""
+      }
+    ]
+  },
+  {
+    "name": "Aé'lua",
+    "tag": "char",
+    "role": "Not-bat",
+    "affil": "The undergrowth",
+    "aliases": "Moon-breath",
+    "appearance": "Small and white, with wings and tiny hands, oversized ears (one bent at the tip), a pink ringed tail.",
+    "desc": "A not-bat that comes out of the calcite curtains and settles on Alani Jimenez's hands, then refuses to leave. It rides in his breast pocket. Sung back and forth, its name comes out as Aé'lua, which means something like moon-breath. It sings the glyph corridor awake.",
+    "chapter": 45,
+    "image": "",
+    "id": "aelua",
+    "voice_id": "",
+    "narration": "Alani's grandmother said you don't name something until it sings its name to you. This one sang.",
+    "updates": [
+      {
+        "chapter": 45,
+        "text": "In the amphitheater of stone singers it sings the warning song through Alani, ages to gray as it sings, and turns to stone as the newest member of the silent choir."
+      },
+      {
+        "chapter": 54,
+        "text": "Cracks out of the choir again, still gray, lands on Lysanne's arm and sings her breath back."
+      }
+    ]
+  },
+  {
+    "name": "Mhā'ru",
+    "tag": "char",
+    "role": "Not-bat",
+    "affil": "The undergrowth",
+    "aliases": "Her Highness",
+    "appearance": "Smoke-gray and gritty, silver around the muzzle, one ear split nearly in two, black claws, wings that look too big and too thin.",
+    "desc": "An ancient not-bat that cracks out of the oldest row of the stone choir like a chick from an egg. A grump with standards. It sings Alani's and Sarah's names back at them and leads them deeper. Lysanne calls it Her Highness.",
+    "chapter": 51,
+    "image": "",
+    "id": "mharu",
+    "voice_id": "",
+    "narration": "Older than the choir it sang in. Bows like a courtier, swears like a sailor, and will not be carried."
+  },
+  {
+    "name": "Rosemary",
+    "tag": "char",
+    "role": "Player",
+    "affil": "Freya Homestead",
+    "aliases": "",
+    "appearance": "A girl in a soaked gown with an empty basket.",
+    "desc": "One of the people strung up as players in Jason Galindo's flowerman show during the Dawning. She gives Ben Westhoff an invisible sprig of rosemary, \"for remembrance\", and he sees his wife's kitchen but not her face.",
+    "chapter": 43,
+    "image": "",
+    "id": "rosemary",
+    "voice_id": "",
+    "narration": "She hands you a flower that isn't there. Then it is. Then you remember the thing you'd forgotten you'd forgotten."
+  },
+  {
+    "name": "Isabel",
+    "tag": "char",
+    "role": "Granddaughter",
+    "affil": "Earth",
+    "aliases": "",
+    "appearance": "A photo on a chit tucked behind a rifle's cheek pad: a girl with a ridiculous amount of hair.",
+    "desc": "Jordan Axel's granddaughter on Earth. She stammered. She has an illness Earth could not cure, and Axel came to Mairee because he had heard it would bring miracles.",
+    "chapter": 46,
+    "image": "",
+    "id": "isabel",
+    "voice_id": "",
+    "narration": "The reason one old guardian crossed the stars. She's seventeen now. If."
+  },
+  {
+    "name": "Dierks & Paulsen",
+    "tag": "char",
+    "role": "Rangers",
+    "affil": "The Leaf / Delta rangers",
+    "aliases": "Dierks, Paulsen",
+    "appearance": "",
+    "desc": "Two rangers of the first rescue party into the Mouth. Bibi names them from what the creature in the vault left.",
+    "chapter": 48,
+    "image": "",
+    "id": "dierks-paulsen",
+    "voice_id": "",
+    "narration": "They went in to bring someone back. Bibi made sure their names came back up."
   }
 ]

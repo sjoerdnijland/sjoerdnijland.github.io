@@ -57,7 +57,13 @@
     "chapter": 4,
     "image": "/assets/locations/theleaf.webp",
     "id": "the-leaf",
-    "narration": "The colony's foothold in the Delta. A scar in the forest, ringed with turrets. The forest is patient. The turrets are not."
+    "narration": "The colony's foothold in the Delta. A scar in the forest, ringed with turrets. The forest is patient. The turrets are not.",
+    "updates": [
+      {
+        "chapter": 35,
+        "text": "A clearing of tents and habitat modules. Without the Grid, Marco wants it to stay down."
+      }
+    ]
   },
   {
     "name": "The Caldera",
@@ -69,7 +75,17 @@
     "chapter": 10,
     "image": "/assets/locations/caldera.webp",
     "id": "the-caldera",
-    "narration": "A volcanic valley shaped like a crown, hidden inside the jungle. Thieman found it. He brought his people there. They will run out of reasons to come back."
+    "narration": "A volcanic valley shaped like a crown, hidden inside the jungle. Thieman found it. He brought his people there. They will run out of reasons to come back.",
+    "updates": [
+      {
+        "chapter": 30,
+        "text": "The expedition camp sits just under the rim, and the Mouth opens in the western ridge."
+      },
+      {
+        "chapter": 49,
+        "text": "It isn't a volcano. It's an impact crater, and someone drilled into it."
+      }
+    ]
   },
   {
     "name": "Orbital Three",
@@ -105,7 +121,17 @@
     "chapter": 3,
     "image": "/assets/locations/freyops.webp",
     "id": "freyops-central",
-    "narration": "The Directorate's surface office. Holoscreens. Guardians. A polished floor that has never seen mud. From here, the Grid is watching."
+    "narration": "The Directorate's surface office. Holoscreens. Guardians. A polished floor that has never seen mud. From here, the Grid is watching.",
+    "updates": [
+      {
+        "chapter": 27,
+        "text": "Vilde walks back in: \"Open the habs.\""
+      },
+      {
+        "chapter": 43,
+        "text": "On the night of the Dawning the officers start to sing."
+      }
+    ]
   },
   {
     "name": "The Star Chamber",
@@ -141,7 +167,17 @@
     "chapter": 2,
     "image": "/assets/locations/fold.webp",
     "id": "the-zaytsev-aperture-fold",
-    "narration": "The door we came through. Closed behind us. We watched it close. Nobody has yet said the word permanently. Permanently."
+    "narration": "The door we came through. Closed behind us. We watched it close. Nobody has yet said the word permanently. Permanently.",
+    "updates": [
+      {
+        "chapter": 43,
+        "text": "In Next's legend, the rift left when Æzal was cast into the void."
+      },
+      {
+        "chapter": 53,
+        "text": "Reed: \"The Fold was a fucking flytrap.\""
+      }
+    ]
   },
   {
     "name": "Freya Harbor / Port",
@@ -153,7 +189,13 @@
     "chapter": 2,
     "image": "/assets/locations/harbor.webp",
     "id": "freya-harbor-port",
-    "narration": "Where we dock the things we still have. Cranes. Cargo drones. The Brisinger landed here. Landed is generous."
+    "narration": "Where we dock the things we still have. Cranes. Cargo drones. The Brisinger landed here. Landed is generous.",
+    "updates": [
+      {
+        "chapter": 27,
+        "text": "The Brisinger lies wrecked in the port."
+      }
+    ]
   },
   {
     "name": "The Corridor",
@@ -285,7 +327,13 @@
     "desc": "The surveillance and weather monitoring station in close orbit around Mairee. Originally part of the FNS Yggdrasil network. Tracks atmospheric events, spore storm formation, and surface movement. Data feeds directly to Orbital Command and FreyOps Central. Also known, less charitably, as the Peeping Tom. Nobody asks who else it watches.",
     "chapter": 2,
     "image": "/assets/locations/orbit-one-the-eyes.webp",
-    "narration": "Watches the weather. Tells us when the spore storms are coming. Also watches us. Less charitable name: the Peeping Tom. Nobody asks who else she watches."
+    "narration": "Watches the weather. Tells us when the spore storms are coming. Also watches us. Less charitable name: the Peeping Tom. Nobody asks who else she watches.",
+    "updates": [
+      {
+        "chapter": 43,
+        "text": "Eight years of its survey data showed the Sickle storms that the Homestead was built to flee."
+      }
+    ]
   },
   {
     "id": "orbit-two-the-lungs",
@@ -325,15 +373,29 @@
   },
   {
     "name": "Yreus Relay",
-    "tag": "ship",
-    "role": "Covert research station",
+    "tag": "loc",
+    "role": "Relay station",
     "affil": "Mission Command",
-    "aliases": "The Holm",
-    "desc": "A covert, asymmetrical station at the Yreus Relay, commandeered by General Dennis Reed.",
-    "chapter": 13,
+    "aliases": "Yreus Array, Yreus Station",
+    "desc": "The relay on the Yreus side of the Fold, meant to carry transmissions home across the gap. The manifest lists it as unmanned. With the Fold gone it relays nothing.",
+    "chapter": 1,
     "image": "assets/locations/holm.webp",
     "id": "yreus-station-the-holm",
-    "narration": "A covert station at the Yreus relay. Asymmetrical. Sketchy. Commandeered by General Reed for purposes he has not yet explained. He will. Probably."
+    "narration": "The other end of the phone line home. Unmanned, says the manifest. Manifests say a lot of things.",
+    "updates": [
+      {
+        "chapter": 26,
+        "text": "Not unmanned at all. It's an outpost with labs, life support and a viviflux deck of four modules, where General Reed runs integration experiments. With the Fold gone it can't sustain itself."
+      },
+      {
+        "chapter": 37,
+        "text": "Its crew call it the Holm, Old Norse for a small island. A 200-meter spine of dark composite with modules at odd angles, a crown of relay panels, and twelve modules that aren't on the blueprints. Inside: viviflux chambers, a biodome, and the Muffle."
+      },
+      {
+        "chapter": 44,
+        "text": "Boarded by the Dáinn. Before power can be cut, the station goes dark on its own, and its corridors fill with shimmers, cold and loops."
+      }
+    ]
   },
   {
     "name": "Homestead Dome",
@@ -345,7 +407,21 @@
     "chapter": 1,
     "image": "/assets/locations/homestead-dome.webp",
     "id": "homestead-dome",
-    "narration": "The Hearth. A soap bubble at the center of everything. We gather here when there's something to say. We were gathered here when the lights went out."
+    "narration": "The Hearth. A soap bubble at the center of everything. We gather here when there's something to say. We were gathered here when the lights went out.",
+    "updates": [
+      {
+        "chapter": 31,
+        "text": "Called the Freydome. Vilde tells the colony to welcome what came through the Fold."
+      },
+      {
+        "chapter": 34,
+        "text": "Seats the first Quorum."
+      },
+      {
+        "chapter": 47,
+        "text": "A falling Valkyrie tears it open."
+      }
+    ]
   },
   {
     "name": "Comms-Bay",
@@ -358,5 +434,331 @@
     "image": "/assets/locations/comms-bay.webp",
     "id": "comms-bay",
     "narration": "The communications center at Freya Homestead. The one place connecting humanities most remote settlement back to Earth. The one place you don't want to go silent."
+  },
+  {
+    "name": "The Hóf",
+    "tag": "loc",
+    "role": "Resting chamber",
+    "affil": "Ivaldi",
+    "aliases": "Hóf",
+    "desc": "A small chamber at Ivaldi on the Plateau, reached through a low gap behind a banner reading HÓF on the tafl floor's eastern wall. White stones glow like reefs in niches in the black walls. The dead lie on a low stone bench until the miners decide what to do with them.",
+    "chapter": 28,
+    "image": "",
+    "id": "the-hof",
+    "narration": "Behind the banner it's warmer. That's where they put you when you've stopped needing it."
+  },
+  {
+    "name": "The Deep below Ivaldi",
+    "tag": "loc",
+    "role": "Anomaly site",
+    "affil": "Ivaldi / Smiths",
+    "aliases": "The crystal, Anomaly 134",
+    "desc": "A shaft below Ivaldi deeper than anything the Smiths have cut, reached by a welded cage on a single cable. The walls light up with glowing reefs of plants in the stone. At the bottom, terraced rings step down toward an amber crystal heart in which lights drift like schools of fish. Grooves run to the center and crystal shapes bow toward it, and above it hangs an upside-down glowing tree. The radiation runs past forty rem. Those who go down hear a song that reaches them without passing through the ears. Heston: \"Not them. Visitors. Like us.\"",
+    "chapter": 28,
+    "image": "",
+    "id": "ivaldi-deep",
+    "narration": "Somebody built a temple around a light and left. The light stayed. It sings if you're quiet enough. Don't sit down."
+  },
+  {
+    "name": "Caldera camp",
+    "tag": "loc",
+    "role": "Expedition camp",
+    "affil": "Delta Expedition",
+    "aliases": "The camp",
+    "desc": "The expedition camp just under the caldera's rim, against the inner wall beneath an overhang of dark rock: nine pressurized tents, a water reclaimer and a cargo net staked to the rock. The Stingray lands on a flat stretch nearby. Lena Hague turns a few square meters of soil into what she insists will be a garden. People don't sleep well there. The ground breathes.",
+    "chapter": 30,
+    "image": "",
+    "id": "caldera-camp",
+    "narration": "Nine tents and a garden that isn't one yet. The ground licks your boots when you stand still. Don't stand still.",
+    "updates": [
+      {
+        "chapter": 46,
+        "text": "Jordan Axel is buried in the middle of Lena's garden, \"so he's still got work to do\"."
+      },
+      {
+        "chapter": 48,
+        "text": "The Stingray is opened up on the plain so her reserve cell and oxygen can feed the suppressors."
+      },
+      {
+        "chapter": 55,
+        "text": "At dawn the hauler Trjegul comes down through the glowing cloud into the caldera on four blue columns of thrust."
+      }
+    ]
+  },
+  {
+    "name": "The Mouth",
+    "tag": "loc",
+    "role": "Cave entrance",
+    "affil": "The Caldera",
+    "aliases": "The throat",
+    "desc": "A seam in the basalt of the caldera's western ridge, eight meters wide where it meets the ground and pinching in toward the top. Inside, the floor slopes down and gives a little underfoot. The walls are ridged and warm like the roof of a mouth, the air is charged, and a body-warm stream carries a glowing film. It leads to a pool under interlocking stones laced with mycelium, and below that to a vast flooded vault where something huge moves.",
+    "chapter": 30,
+    "image": "",
+    "id": "the-mouth",
+    "narration": "Cave was the wrong word. So was gap. It's a mouth. It opens when it wants to, and it eats when someone feeds it.",
+    "updates": [
+      {
+        "chapter": 36,
+        "text": "After six rangers go in, the Mouth closes behind them."
+      },
+      {
+        "chapter": 48,
+        "text": "Demolition charges only widen the seam. It opens to Alistair Hale's grin, and so does the pool below."
+      }
+    ]
+  },
+  {
+    "name": "The skinwalls",
+    "tag": "loc",
+    "role": "Passages",
+    "affil": "Under the caldera",
+    "aliases": "Skinwall",
+    "desc": "The passages Læsa opens beneath the caldera: rubbery, wet walls of mycelium that give off a sugarcane-blue light, too soft for rock and more like skin. They swell as you breathe in and shrink as you breathe out. Touching them sends heat up your arm. \"Keep one hand on the wall. It wants your touch.\"",
+    "chapter": 36,
+    "image": "",
+    "id": "skinwalls",
+    "narration": "Put your hand on it. Warm. Now notice it's breathing with you. Now try to stop."
+  },
+  {
+    "name": "The selenite tower",
+    "tag": "loc",
+    "role": "Chamber",
+    "affil": "Under the caldera",
+    "aliases": "The tree, the spiral",
+    "desc": "A chamber under the caldera floored with broad mushroom caps, cream to pink, that darken under boots, shape themselves to a body and swell overnight into chair backs. Moss curtains of mycelium hang on the walls. At the center a milky-white spiral of selenite with rose-gray veins rises toward the surface, hung with natural tapestries. Its steps tilt and change size, made for feet that don't move like ours. Passages branch from it at odd heights. A mist that smells like hand cream sends you to sleep.",
+    "chapter": 36,
+    "image": "",
+    "id": "selenite-tower",
+    "narration": "Best bed on the planet. That's what worried him.",
+    "updates": [
+      {
+        "chapter": 54,
+        "text": "Seen from the far side of the gate, the spiral is a golden tree at the heart of a cathedral courtyard, smaller outside than the spaces inside it."
+      }
+    ]
+  },
+  {
+    "name": "The fruit cavern",
+    "tag": "loc",
+    "role": "Chamber",
+    "affil": "Under the caldera",
+    "aliases": "",
+    "desc": "A cavern of white stone veined with gold where fruit hangs high and low, some still unripe, some split open. It is reached through a flooded squeeze. It is where the tree gives away what it holds most dear.",
+    "chapter": 41,
+    "image": "",
+    "id": "fruit-cavern",
+    "narration": "It smells like ripe fruit. Don't come here hungry. Don't come here at all."
+  },
+  {
+    "name": "The calcite curtains",
+    "tag": "loc",
+    "role": "Cave",
+    "affil": "Under the caldera",
+    "aliases": "",
+    "desc": "Deep below the caldera, sheets of white, cream and honey-colored calcite hang in folds that chime against each other in the draft. Fossil mats of giant membranes show inside the stone. It was warm and wet here once. Not-bats nest in the folds.",
+    "chapter": 45,
+    "image": "",
+    "id": "calcite-curtains",
+    "narration": "The stone rings like curtains of bells. Something sleeps in every fold."
+  },
+  {
+    "name": "The glyph corridor",
+    "tag": "loc",
+    "role": "Passage",
+    "affil": "Under the caldera",
+    "aliases": "",
+    "desc": "A corridor too straight and smooth to have formed on its own, walled with seamless calcite slabs. Sing to a slab and faint glyphs bleed into the wall: barbed arcs hooked into one another.",
+    "chapter": 45,
+    "image": "",
+    "id": "glyph-corridor",
+    "narration": "The walls answer if you sing. Nobody here knows what they're saying back."
+  },
+  {
+    "name": "The singers' amphitheater",
+    "tag": "loc",
+    "role": "Chamber",
+    "affil": "Under the caldera",
+    "aliases": "The stone choir, the black gate",
+    "desc": "An amphitheater sloping down in shallow steps toward a mirror-black gate set between two spiraling columns. Row upon row, stone figures of not-bats stand facing the gate, chins raised, mouths open mid-song. The oldest rows at the back are worn to lumps. On the lowest step a fist-sized hollow has been pried empty. The walls ring in tune with any song. When the song is finished, the columns spin and the gate's stone turns to liquid and evaporates.",
+    "chapter": 45,
+    "image": "",
+    "id": "singers-gate",
+    "narration": "A choir that sang itself to stone. There's an empty place in the front row. Someone took it.",
+    "updates": [
+      {
+        "chapter": 52,
+        "text": "Adrian Farley: the Sorsces who drilled here took what sat in the hollow. \"All this time the choir has been singing around its empty place.\""
+      }
+    ]
+  },
+  {
+    "name": "Drop Four",
+    "tag": "loc",
+    "role": "Water reclamation post",
+    "affil": "The Leaf / Delta",
+    "aliases": "Drop",
+    "desc": "A reclamation post on a wide brown bend of river, leaning against a rocky ridge. Its modular hexes stand in three staggered tiers, the lowest almost under water. A ring of black emitter stakes hums at the waterline, and deep gouges mark the wall. Inside there are grit channels, sediment troughs, sand-filter cylinders, a membrane stage added later, and pumps. Pale roots have grown through the filters and the wiring. It has just lost its hydro.",
+    "chapter": 35,
+    "image": "",
+    "id": "drop-four",
+    "narration": "Built for one reason: thirst. The planet decided the filters were the contaminant. Then it developed a taste for hydros.",
+    "updates": [
+      {
+        "chapter": 46,
+        "text": "Jordan Axel dies there on a cot, under dull gray panels."
+      }
+    ]
+  },
+  {
+    "name": "The Corkscrew ruins",
+    "tag": "loc",
+    "role": "Ruins",
+    "affil": "The Delta",
+    "aliases": "Corkscrew, the ring bowl, the Flaperture",
+    "desc": "Deep in the uncharted jungle a bare stone ridge opens onto a shallow bowl of concentric rings narrowing to a dark center, with terraces stepping down that are too wide for a human stride. In the center a round, edged shaft drops into the rock with a worn spiral stair that doesn't fit human feet (Lysanne's name for it: the Crusty Corkscrew with Grisly Groove). At sunset a golden beam lights it a full turn down. Below lie a gallery of empty niches, a corridor whose ceiling climbs in steps, and a vast gate carved seamlessly from the rock, its frame later scratched with symbols (wings, bowls, eyes, trees, staves, webs) and hung with a rotted drape. Beyond it is a hall of slanted pillars that turn into root cords higher up, and in one of them a body in resin.",
+    "chapter": 39,
+    "image": "",
+    "id": "the-corkscrew",
+    "narration": "Someone got here first. They built stairs for feet we don't have, and they left one of themselves in the wall.",
+    "updates": [
+      {
+        "chapter": 42,
+        "text": "Farther in: a chamber with a marble-sized drain, a chamber of six sloping pools of thick sludge, and at the bottom of a steep spiral a small cathedral with a fractal dome like artichoke skin and acoustics that turn a hum into a symphony. Alcoves hold urchin-spined spheres whose dots move into sound patterns, and a stack of blobs is topped by a clear crystal with a gold spark at its heart. Nine wall sockets hold die-sized geodes, five of them empty. Lower still, the way is grown shut by a mycelial web."
+      }
+    ]
+  },
+  {
+    "name": "The Tank",
+    "tag": "loc",
+    "role": "Crew rehabilitation unit",
+    "affil": "FNS Dáinn",
+    "aliases": "Tank",
+    "desc": "The Dáinn's crew rehabilitation unit: a corridor just wide enough for two, opening onto three rooms (a cot and a steam-scrubber, a gym, and the meditation room). The meditation room has earth-toned cushions and smells of vetiver, frankincense and bergamot. Dozens of cords hang from the ceiling, each ending in a polished stone. Cliff Cooper runs it. Captains don't go in, or so Ionie Jia thought.",
+    "chapter": 32,
+    "image": "",
+    "id": "the-tank",
+    "narration": "Cushions, incense and a ceiling full of stones on strings. Nowhere else on the ship do you forget you're in a can. That's what it's for."
+  },
+  {
+    "name": "The Orrery",
+    "tag": "loc",
+    "role": "Laboratory",
+    "affil": "FNS Dáinn",
+    "aliases": "Orrery",
+    "desc": "Dr. Ines Martel's lab on the Dáinn, lit by a slowly turning hologram of a neural topology that fills nearly the whole room. She builds it from her own mapping since the collapse and from the brain profiles on the smiley shim.",
+    "chapter": 40,
+    "image": "",
+    "id": "the-orrery",
+    "narration": "A brain the size of a room, turning. The blue bits are the ones that aren't only human anymore."
+  },
+  {
+    "name": "The Keel",
+    "tag": "loc",
+    "role": "Ship's spine",
+    "affil": "FNS Freya",
+    "aliases": "Keel",
+    "desc": "The oldest and deepest part of the Freya. In flight it was her backbone, carrying holds, rings and reactor like meat hanging from a rail. An iron spiral stair winds down past a mezzanine, ballast pumps and trim tanks to the keel-plate, a wide bronze slab set into the rock with green edges, engraved with names in remembrance, out of love, and a little out of mischief. Sections can be sealed and lifted out by heavy-lift craft.",
+    "chapter": 43,
+    "image": "",
+    "id": "the-keel",
+    "narration": "Everyone who carved their name in the bronze thought they were being funny. Then it became a memorial.",
+    "updates": [
+      {
+        "chapter": 43,
+        "text": "On the night of the Dawning the children are gathered at the keel-plate and their section is lifted out of the ship by a Valkyrie."
+      }
+    ]
+  },
+  {
+    "name": "The floating bridge",
+    "tag": "loc",
+    "role": "Gravity well",
+    "affil": "Under the caldera",
+    "aliases": "The slabs",
+    "desc": "A vast chamber where gravity grows lighter the deeper you go: packs weigh less and water drops hang in the air. A path of dinner-plate slabs floats across the void with nothing holding it. Stand in the middle and a slab holds; lean, and it carries you wherever you lean, up slanted shafts into the rock. Glyphs on the edge explain the crossing to anyone who can read them.",
+    "chapter": 49,
+    "image": "",
+    "id": "gravity-bridge",
+    "narration": "Stand still and it holds. Lean and it goes. Don't lean on a feeling. Somebody did."
+  },
+  {
+    "name": "The map room",
+    "tag": "loc",
+    "role": "Chamber",
+    "affil": "Under the caldera",
+    "aliases": "The map",
+    "desc": "A polished, angular shaft ending in a floor-to-ceiling panel of barbed, layered inscriptions. Behind it every surface is covered in glowing fungi that form a living map of the whole underground system: tunnels branching like a tree, coming together far below in a dense knot. Touching it, you can feel where everyone is.",
+    "chapter": 49,
+    "image": "",
+    "id": "the-map-room",
+    "narration": "A map of everything down here, grown on the walls. It shows you where your friends are. It also shows you who's with them."
+  },
+  {
+    "name": "The drill",
+    "tag": "loc",
+    "role": "Alien machine",
+    "affil": "The Sorsces",
+    "aliases": "Drill",
+    "desc": "At the bottom of a steep shaft sits the butt end of a colossal drill, as wide as a shuttle pad, pitted and scarred, with spiral grooves left by its descent. Mycelia are packed around it in tight rings and grip every mechanism. No farther, Mairee decided. A hatch opens on ruined consoles, glyphs, and a seat where one of its makers still sits.",
+    "chapter": 50,
+    "image": "",
+    "id": "the-drill",
+    "narration": "Someone tried to drill to the heart of the planet. The planet held their machine in a fist. It's still holding.",
+    "updates": [
+      {
+        "chapter": 51,
+        "text": "Woken by a button, it breaks loose and falls through the shaft into the central tower. The driver wasn't at the controls. The driver was the controls."
+      }
+    ]
+  },
+  {
+    "name": "The Mycotron",
+    "tag": "loc",
+    "role": "Alien machine",
+    "affil": "Under the caldera",
+    "aliases": "Mycotron",
+    "desc": "A vast pump-like machine filling a chamber: three dark lobes around a central spindle, membranous sacs that contract, thick translucent veins running into the walls, mineral plates grown over some parts and flaked off others to show valves and bearings. It answers to a pitch. Adrian Farley boots it with his hand inside it.",
+    "chapter": 51,
+    "image": "",
+    "id": "the-mycotron",
+    "narration": "A heart the size of a hall. Someone has to squeeze it to make it beat. Don't volunteer."
+  },
+  {
+    "name": "The central tower",
+    "tag": "loc",
+    "role": "Structure",
+    "affil": "Under the caldera",
+    "aliases": "The trunk",
+    "desc": "At the bottom of the system, where all the branches meet: a hollow trunk of huge ribs spiraling round an empty core, its growth rings stretched into stairs, bridges crossing the void at odd angles, hundreds of openings glowing white, gold, violet and fungal blue down into haze. A falling drill barely chipped it.",
+    "chapter": 51,
+    "image": "",
+    "id": "central-tower",
+    "narration": "You're inside a tree that grew upside down into the planet. Try not to look down. There's no down."
+  },
+  {
+    "name": "The Wellspring",
+    "tag": "loc",
+    "role": "Source",
+    "affil": "Mairee",
+    "aliases": "Wellspring",
+    "desc": "Named by Captain Gupta in the Brisinger's last days: the source he means to reach before it runs dry, and rejoin.",
+    "chapter": 20,
+    "image": "",
+    "id": "the-wellspring",
+    "narration": "Where the currents spring from. Everyone on this planet wants it. Most of them want it for themselves.",
+    "updates": [
+      {
+        "chapter": 43,
+        "text": "Next's legend: the source of the current that flowed out of Mairee into space when Æzal was cast into the void, guarded ever since by Gabræl."
+      },
+      {
+        "chapter": 52,
+        "text": "A chamber deep below the caldera: white slivers hanging in blue-violet light, a parliament of not-bats on every ledge, a breeding mass full of their young, glowing isopods and root cords, and a pool that isn't water. When Adrian Farley claps, the colony scatters and the whole place lights up."
+      },
+      {
+        "chapter": 54,
+        "text": "Past the black gate lies a cathedral that keeps unfolding, a golden tree, and a garden with a mirror-smooth lake from which rivers flow out in every direction, upward too. Under Gabræl's fire the lake turns to molten glass. From here, Læsa says, they could go anywhere."
+      }
+    ]
   }
 ]

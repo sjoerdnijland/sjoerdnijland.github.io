@@ -9,7 +9,17 @@
     "desc": "A sleek, low-slung quadruped roughly the size of a large domestic cat. Bioluminescent patches along the spine pulse faintly in cool blues and greens, particularly when hunting or distressed. Its fur is fine and dark, absorbing ambient light. ",
     "chapter": 3,
     "image": "/assets/bio/shimmercat.webp",
-    "narration": "[sardonic]You won't see it coming. You'll feel it. [pause]A line of cold along the back of your neck. [pause]A breath that wasn't yours. [pause]Just enough to mark the moment your luck ran out. The Shimmercat. [pause]Not much bigger than the housecat back home. That part is the joke. The rest is that it survived a world that ate its competition for breakfast. You're not on its menu. You're just on its land. [pause]It only wants you to know you weren't invited."
+    "narration": "[sardonic]You won't see it coming. You'll feel it. [pause]A line of cold along the back of your neck. [pause]A breath that wasn't yours. [pause]Just enough to mark the moment your luck ran out. The Shimmercat. [pause]Not much bigger than the housecat back home. That part is the joke. The rest is that it survived a world that ate its competition for breakfast. You're not on its menu. You're just on its land. [pause]It only wants you to know you weren't invited.",
+    "updates": [
+      {
+        "chapter": 42,
+        "text": "One attacks Lysanne in the jungle, biting and clawing, until Pep drives it off."
+      },
+      {
+        "chapter": 46,
+        "text": "Throws Jordan Axel into a widow bush."
+      }
+    ]
   },
   {
     "id": "clackers",
@@ -106,5 +116,153 @@
     "chapter": 19,
     "image": "/assets/bio/scrudgar.webp",
     "narration": "Mud-caked. Blubbery. Mostly submerged. Tusks it almost never uses. The scrudgar spends its days and nights up to its small beady eyes in a muddy pool, munching on roots and — as best we can tell — more roots. At dusk they grunt. The sound carries for kilometers down the valleys. On Mairee, almost everything that wants to kill you announces itself differently. The scrudgar's grunt is, mostly, the sound of a creature being content. The crew loves them. Nobody looks too closely at the tusks."
+  },
+  {
+    "name": "Hiraë",
+    "tag": "biology",
+    "role": "Fauna · Butterflies",
+    "affil": "Delta / Drop Four",
+    "aliases": "Drop Four butterflies",
+    "desc": "Long-bodied butterflies with eyespots whose wings shift from blue to green to violet. They cover Drop Four in sheets that the building seems to breathe in and out, and they glow in the dark. They beat their wings in unison until thousands of eyespots become one gaze, then flip them into glyphs, row after row, like a sentence. Lysanne says their name before she knows where it came from.",
+    "chapter": 35,
+    "image": "",
+    "id": "hirae",
+    "narration": "If it glows, shimmers or blooms, leave it alone. These do all three, and they want to show you the way."
+  },
+  {
+    "name": "Acid frogs",
+    "tag": "biology",
+    "role": "Fauna · Amphibians",
+    "affil": "Delta jungle",
+    "aliases": "",
+    "desc": "See-through frogs the size of a paperclip, piled on roots by the hundred and moving together like one snake. They secrete a corrosive, enzyme-rich fluid to stay slick. Wrapped around prey, their combined secretions dissolve armor, skin and bone.",
+    "chapter": 39,
+    "image": "",
+    "id": "acid-frogs",
+    "narration": "Too cute to be harmful. That's how they get you."
+  },
+  {
+    "name": "Sporewife",
+    "tag": "biology",
+    "role": "Fauna · Flyer",
+    "affil": "Delta jungle",
+    "aliases": "Bitchfly",
+    "desc": "Thumb-sized, furred and brown. It flies like it's drunk and lands on bare skin. It doesn't sting; it plants spores that seep through the skin. Rub ointment on the spot, or it has to be cut out.",
+    "chapter": 39,
+    "image": "",
+    "id": "sporewife",
+    "narration": "Doesn't sting. Plants. You'd rather it stung."
+  },
+  {
+    "name": "Sapseat",
+    "tag": "biology",
+    "role": "Flora · Trap tree",
+    "affil": "Delta jungle",
+    "aliases": "Bootygrabber, Muckbum",
+    "desc": "A trunk with a broad, flat, pale seat right where your legs give out, worn smooth as if many have sat there. Sit down, and sticky resin wells up through the bark. Lysanne named it.",
+    "chapter": 39,
+    "image": "",
+    "id": "sapseat",
+    "narration": "A dry seat, right when you need one. Nothing out here is that kind."
+  },
+  {
+    "name": "Widow bush",
+    "tag": "biology",
+    "role": "Flora · Shrub",
+    "affil": "Delta jungle",
+    "aliases": "Vein-vine",
+    "desc": "A larger, angrier cousin of the burr-vine. Its thorns snap off in the skin and keep growing, spinning fine threads along blood vessels and between muscle fibers. A medical monitor can only call it metabolic interference. Marco Thieman named it; Lysanne prefers vein-vine.",
+    "chapter": 46,
+    "image": "",
+    "id": "widow-bush",
+    "narration": "Burr-vines let go once they've caught you. This one moves in."
+  },
+  {
+    "name": "Fanged bloom",
+    "tag": "biology",
+    "role": "Flora · Guardian plant",
+    "affil": "Corkscrew ruins",
+    "aliases": "The shrieking flower",
+    "desc": "A thick-stemmed plant that pushes out of the mycelial web sealing the lowest passage of the Corkscrew ruins. Its swollen head smells of sweet rot and peels open like a mouth around a ring of ivory, fang-shaped spines, and then it shrieks at a pitch that needles the brain.",
+    "chapter": 42,
+    "image": "",
+    "id": "fanged-bloom",
+    "narration": "It doesn't chase. It doesn't have to. It just tells you, very loudly, to go back up."
+  },
+  {
+    "name": "Bark crawlers",
+    "tag": "biology",
+    "role": "Fauna · Swarm",
+    "affil": "Delta jungle",
+    "aliases": "",
+    "desc": "What looks like loose bark the color of dried blood around the base of a tree: overlapping flakes, each one a creature with long jointed legs and antennae. When they rattle, the trunk spits a jet of acid, and pale fibers grow over whatever it dissolves.",
+    "chapter": 42,
+    "image": "",
+    "id": "bark-crawlers",
+    "narration": "The bark moved. Then the tree spat. Throw it your pack and run."
+  },
+  {
+    "name": "Not-rabbit",
+    "tag": "biology",
+    "role": "Fauna",
+    "affil": "Under the caldera",
+    "aliases": "",
+    "desc": "A white, rabbit-sized creature with proportions that are off: a short flat snout, large empty black eyes, a small smile, pointed fluffy ears, front legs set too wide, long folded hind legs, and a silky tail that trails behind it like a bridal veil. It waits at every junction to show the way.",
+    "chapter": 41,
+    "image": "",
+    "id": "not-rabbit",
+    "narration": "It looks like a rabbit drawn by someone who'd heard about rabbits. Follow it if you like. It knows where it's going."
+  },
+  {
+    "name": "Not-bats",
+    "tag": "biology",
+    "role": "Fauna · Flyers",
+    "affil": "Under the caldera",
+    "aliases": "Chiropteroids",
+    "desc": "Small white flyers like a bat crossed with the not-rabbit, with wings and tiny hands both, oversized ears and a pink ringed tail. They nest in the folds of the calcite curtains and sing to the stone, which answers in glyphs. A whole life can be spent in a single song: they age as they sing, and turn to stone.",
+    "chapter": 45,
+    "image": "",
+    "id": "not-bats",
+    "narration": "Bats don't have hands. These have hands. They also have opinions.",
+    "updates": [
+      {
+        "chapter": 52,
+        "text": "Their colony lives at the Wellspring, hundreds strong, with a breeding mass of young curled in mycelium-bound sacs. They can light the whole underground and they keep the choir."
+      }
+    ]
+  },
+  {
+    "name": "The tree's fruit",
+    "tag": "biology",
+    "role": "Flora · Fruit",
+    "affil": "Under the caldera",
+    "aliases": "",
+    "desc": "Peach-shaped fruit with arteries under the skin and nectar beading at the stem. The flesh is deep amber, threaded with something darker, with small seeds curled up like sleepers. Sweet at first, then sour like tamarind, then a burning heat that blooms into visions of colorful geometry. \"Spores are for strangers, but this fruit is for you.\"",
+    "chapter": 41,
+    "image": "",
+    "id": "tree-fruit",
+    "narration": "It tastes like it's tasting you back. Some fruit is meant for seeds. This one was meant for him."
+  },
+  {
+    "name": "Plugtopus",
+    "tag": "biology",
+    "role": "Fauna · Cave giant",
+    "affil": "The Mouth",
+    "aliases": "The monster in the vault",
+    "desc": "Something huge and translucent in the flooded vault below the Mouth: glowing outlines, blue-green shimmer breaking into pink, long tentacles. It answers song with rings of light and has kept watch there a long time.",
+    "chapter": 30,
+    "image": "",
+    "id": "plugtopus",
+    "narration": "Too big for a lamp to find the end of. Alistair went in after Sarah, and it spat him back out.",
+    "updates": [
+      {
+        "chapter": 36,
+        "text": "Læsa sings with it; it knows Oliver by his father's smell and shows him Kaspar's trial."
+      },
+      {
+        "chapter": 48,
+        "text": "It was the black pool itself, holding the water like a plug. Its tentacles sprout hooked barbs from dimples. Lysanne kills it with the suppressor's second charge and names it the Plugtopus."
+      }
+    ]
   }
 ]

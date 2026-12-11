@@ -114,5 +114,93 @@
     "image": "",
     "id": "galley-draw-tradition",
     "narration": "Five names drawn at random every Voweday. Strangers cook a meal together. They eat at the same table. They become — for one evening — what they swore in for. Chef Omar's contribution to keeping a ship from killing itself with loneliness."
+  },
+  {
+    "id": "integration-states",
+    "title": "Integration states",
+    "chapter": 37,
+    "image": "",
+    "content": "General Reed's scale for what happens when a visitor meets a host. Stage one, full control: the visitor runs the body and the person is still in there, submerged like a shadow. Stage two, contest: both fight, and the body is where they argue. Stage three, concordance: both are in charge, as if they had agreed. Last, fusion: they become one, neither survives the merge, and what's left is new. Everyone who came through the Fold is somewhere on that spectrum, with exceptions. Every adaptation shows up first in dreams; the visitors call that a courtesy.",
+    "narration": "Control, contest, concordance, fusion. Reed drew it as a line. It felt more like a tide.",
+    "updates": [
+      {
+        "chapter": 37,
+        "text": "The exception Reed shouldn't have mentioned: grief. Acute trauma seems to repel visitors altogether."
+      }
+    ]
+  },
+  {
+    "id": "attunement",
+    "title": "Attunement",
+    "chapter": 43,
+    "image": "",
+    "content": "Next to Frank Muro: \"Attunement is not unison. It is every voice finding harmony without surrendering its own song.\" It is how Next has changed bodies, and the terms Marcus Carlson says he and his visitor came to during the crossing. The singers under the caldera sing it as a warning: stay here, stay near, attune.",
+    "narration": "Not everyone singing the same note. Everyone singing their own, and it still working. Harder than it sounds."
+  },
+  {
+    "id": "legend-of-aezal",
+    "title": "The legend of Æzal and the Wellspring",
+    "chapter": 43,
+    "image": "",
+    "content": "As Next tells it: those born of Mairee sang their own songs and made their own art, and both had the power to shape the world and mold other beings. One of them grew so powerful he wanted every living thing in his painting, so that no one could be anything but what he made of them. His brothers rose against him with the other free spirits of Mairee and cast him into the void between all things. As he vanished, a rift tore open, and a current flowed out of Mairee through it into space and into other dimensions. It still springs from here. His brother Gabræl has guarded its source ever since: the Wellspring. Æzal and all the Colors he had trapped seeped into every soul that flowed down that current, and the Brisinger became his chosen vessel home.",
+    "narration": "Once upon a time a painter wanted everyone in his picture. They threw him out of the frame. The hole he left is the Fold. You came in through it."
+  },
+  {
+    "id": "westhoff-institute",
+    "title": "The Westhoff Institute",
+    "chapter": 37,
+    "image": "",
+    "content": "An institute on Earth from before the mission, tied to the Westhoff name. General Reed lectured there on computational ethics applied to contact scenarios. Ben Westhoff told him he was right on the principles and entirely wrong on the framework, and they argued about it for years.",
+    "narration": "Where Reed and Westhoff learned to disagree properly.",
+    "updates": [
+      {
+        "chapter": 38,
+        "text": "It trained crews to run ships without relying on AI. Kaspar Savannen's parents spent time there."
+      },
+      {
+        "chapter": 40,
+        "text": "SMILE reached the fleet through the Institute; Ben initiated Omar and Martel. Omar knew Reed and Westhoff there: \"They ordered each other out of my kitchen often enough.\""
+      }
+    ]
+  },
+  {
+    "id": "the-arval",
+    "title": "The Arval",
+    "chapter": 40,
+    "image": "",
+    "content": "The Dáinn's meal to honor the dead, held at first sitting. For Malewicz, Chef Omar makes risotto alla Milanese with Iren's saffron, stretches it to a hundred bowls, and makes orzotto with pearl barley for the rest.",
+    "narration": "You eat together so the dead have somewhere to sit."
+  },
+  {
+    "id": "siday",
+    "title": "Siday",
+    "chapter": 30,
+    "image": "",
+    "content": "A day of the week, as Lena Hague keeps it: a day for spirit-work, for giving and receiving guidance.",
+    "narration": "Lena planted seeds on it. The ground took them."
+  },
+  {
+    "id": "the-dawning",
+    "title": "The Dawning",
+    "chapter": 43,
+    "image": "",
+    "content": "The night the song takes the Homestead after the Grid goes down. Officers at FreyOps start shouting at windows, sneezing, dancing, biting. The ground quakes and mycelium pushes up through the cracks. A shimmerstorm rolls up the basin from the Brisinger wreck, its spores fill everyone's hair, mouths and lungs, and people bloom in colors no one has names for. Vilde sounds the old alarm and orders the Emergency Muster; three Valkyries lift. By morning the Homestead is lost, and a long line of people follows a winged creature into the wreck.",
+    "narration": "Some nights stay with people forever, even when nobody agrees on what happened. This was one of those."
+  },
+  {
+    "id": "rook-and-knight",
+    "title": "Rook and Knight",
+    "chapter": 44,
+    "image": "",
+    "content": "Steven Gail's boarding of the Holm to get the captain back. The Dáinn locks eight tether lines onto the station's spine and habitat ring. Team Rook, four specialists in heavy vacuum armor, cuts in through the ventral hull; Team Knight goes in through defunct maintenance ports in pairs. Reed calls it treason. Before Gail can cut the power, the station goes dark on its own, and the corridors start doing things corridors shouldn't.",
+    "narration": "A chess player boarding a laboratory. He brought a bishop dressed as an engineer. The board had more players than he counted."
+  },
+  {
+    "id": "caldera-impact",
+    "title": "The caldera, from below",
+    "chapter": 49,
+    "image": "",
+    "content": "Reading the living map under the caldera, Alistair Hale sees the whole system branch down like a tree from a single point, as if caused by an impact: not a volcano but a crater, \"a cosmic lightning strike\". Rings, chambers and dead-straight shafts were made at different depths by someone not human, and a straight line runs down with another spiraling round it. Frank: \"They drilled here. And took something out of the ground.\"",
+    "narration": "It isn't a volcano. Something came down from the sky and the planet answered. Someone else came later with a drill."
   }
 ]
