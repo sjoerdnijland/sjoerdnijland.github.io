@@ -142,6 +142,43 @@ function toggleAmbient() {
   }
 }
 
+// Narration stage: scene icon + place, chapter, progress, and who is speaking
+function sceneMetaFor(scene) {
+  for (let k = scene; k >= 1; k--) if (sceneMeta[k] && (sceneMeta[k].place || sceneMeta[k].icon)) return sceneMeta[k];
+  return { icon: currentChapterData?.icon || null };
+}
+function updateNarrationStage(pid, scene, index) {
+  const meta  = sceneMetaFor(scene);
+  const label = currentChapterData?.label || chapterLabel(currentChapter);
+  const title = chapterNames[currentChapter] || currentChapterData?.title || '';
+  const organic = currentChapterData?.opener === 'organic';
+  document.getElementById('narration-counter').innerHTML = `
+    ${meta.icon ? `<span class="tu-icon tu-icon--sm${organic ? ' tu-icon--organic' : ''} nst-icon" data-icon="${escAttr(meta.icon)}" aria-hidden="true"></span>` : ''}
+    <span class="nst-where">
+      ${meta.time ? `<span class="nst-time">${meta.time}</span>` : ''}
+      ${meta.place ? `<span class="nst-place">${meta.place}</span>` : ''}
+      <span class="nst-meta">${label}${title && title !== label ? ` · ${title}` : ''} · ${index + 1} / ${narrationParaIds.length}</span>
+    </span>`;
+  const overlay = document.getElementById('narration-overlay');
+  overlay.dataset.opener = currentChapterData?.opener || 'mechanic';
+  // speaker portrait: only for attributed lines (the narrator stays unseen)
+  const el  = document.getElementById(pid);
+  const spk = speakerEntry(el?.dataset.speaker || '');
+  const box = document.getElementById('narration-speaker');
+  if (!box) return;
+  if (spk) {
+    if (box.dataset.id !== spk.id) {
+      box.innerHTML = `<button type="button" class="nsp-btn" onclick="openWikiPopupById('${escAttr(spk.id)}')" title="About ${escAttr(spk.name)}">
+          <img src="${escAttr(spk.image)}" alt=""/><span class="nsp-name">${spk.name}</span></button>`;
+      box.dataset.id = spk.id;
+    }
+    box.classList.add('on');
+  } else {
+    box.classList.remove('on');
+    box.dataset.id = '';
+  }
+}
+
 function getSceneForPara(pid) {
   const el = document.getElementById(pid);
   if (!el) return 1;
@@ -678,14 +715,7 @@ async function narrationGoTo(index) {
   const isCode = !!document.getElementById(pid)?.closest('.code-block');
   // Note: code-mode class applied later, after scene pause, to avoid flicker
   const chName = chapterNames[currentChapter] || `Chapter ${currentChapter}`;
-  document.getElementById('narration-counter').innerHTML =
-    `<span style="color:var(--rose);letter-spacing:0.22em">CH. ${currentChapter}</span>`
-    + `<span style="color:var(--line-strong);margin:0 10px">·</span>`
-    + `<span style="color:var(--teal-soft)">${chName}</span>`
-    + `<span style="color:var(--line-strong);margin:0 10px">·</span>`
-    + `<span>Scene ${scene}</span>`
-    + `<span style="color:var(--line-strong);margin:0 10px">·</span>`
-    + `<span style="color:var(--muted)">${index + 1} / ${narrationParaIds.length}</span>`;
+  updateNarrationStage(pid, scene, index);
 
   // Refresh thread sidebar if open
   if (narrationThreadOpen) {
@@ -2734,7 +2764,13 @@ function preloadChapterSfx(ch) {
   if (tags.size) console.log('[SFX] Preloading ' + tags.size + ' effect(s):', [...tags].join(', '));
 }
 
+// Chapter data and per-scene place/icon, for the narration stage
+let currentChapterData = null;
+let sceneMeta = {};
+
 function renderChapter(ch) {
+  currentChapterData = ch;
+  sceneMeta = { 1: { icon: ch.icon || null, time: null, place: null } };
   const el = document.getElementById('chapter-content');
 
   let paraIndex = 0;
@@ -2789,6 +2825,7 @@ function renderChapter(ch) {
     // ── Uplink interlude ──
     if (sec.type === 'uplink') {
       sceneIndex++; // uplinks count as scene breaks for audio purposes
+      sceneMeta[sceneIndex] = { icon: null, time: null, place: sec.heading || 'UPLINK', uplink: true };
       const isTemporalOrientation = (sec.heading || '').toLowerCase().includes('temporal');
       const isAssets = sec.subtype === 'assets';
       const labelHtml = isTemporalOrientation
@@ -3020,6 +3057,7 @@ function renderChapter(ch) {
           ${sec.time ? `<span class="tu-scene__time">${sec.time}</span>` : ''}
           <span class="tu-scene__place">${sec.place || sec.heading}</span>
         </span>` : null;
+      sceneMeta[sceneIndex] = { icon: sec.icon || null, time: sec.time || null, place: sec.place || sec.heading.split('\n').pop() };
       html += `<p class="para heading-para ${hClass}${sceneHtml ? ' ds ch-scene-para' : ''}"
          id="${hpid}"
          data-para-id="${hpid}"

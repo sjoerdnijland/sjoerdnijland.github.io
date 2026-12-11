@@ -1748,3 +1748,36 @@ body.wiki-hints-on .para.active .wiki-link {
 button.ch-cast-item { background: none; border: 0; padding: 0; cursor: pointer; }
 button.spk-mark { padding: 0; border: 0; background: none; cursor: pointer; pointer-events: auto; }
 button.spk-mark:hover { opacity: 1; }
+/* ── Narration stage: cover line art, scene icon + place, speaking character ── */
+.narration-overlay { isolation: isolate; overflow: hidden; }
+.narration-art { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .22;
+  background: linear-gradient(160deg, var(--ice) 0%, var(--iris) 55%, var(--bloom) 100%);
+  -webkit-mask: url(/assets/ui/frames/frame-mechanic.webp) center / 100% 100% no-repeat;
+          mask: url(/assets/ui/frames/frame-mechanic.webp) center / 100% 100% no-repeat;
+  filter: drop-shadow(0 0 6px rgba(179,156,255,.6)); transition: opacity 1.2s ease; }
+.narration-overlay[data-opener="organic"] .narration-art {
+  background: linear-gradient(160deg, var(--bloom) 0%, var(--glow) 40%, var(--iris) 100%);
+  -webkit-mask-image: url(/assets/ui/frames/frame-organic.webp); mask-image: url(/assets/ui/frames/frame-organic.webp); }
+.narration-overlay[data-opener="combined"] .narration-art {
+  background: linear-gradient(160deg, var(--bloom) 0%, var(--iris) 50%, var(--ice) 100%);
+  -webkit-mask-image: url(/assets/ui/frames/frame-mechanic.webp), url(/assets/ui/frames/frame-organic.webp);
+          mask-image: url(/assets/ui/frames/frame-mechanic.webp), url(/assets/ui/frames/frame-organic.webp);
+  -webkit-mask-size: 100% 100%, 100% 100%; mask-size: 100% 100%, 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.narration-overlay.code-mode .narration-art { opacity: .1; }
+
+.narration-counter.ds { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 28px; font-family: var(--font-display); text-transform: uppercase; }
+.narration-counter .nst-icon { width: 44px; height: 44px; filter: drop-shadow(0 0 8px rgba(156,197,232,.35)); }
+.narration-counter .nst-where { display: grid; justify-items: center; gap: 4px; }
+.narration-counter .nst-time { font-size: 11px; letter-spacing: .3em; color: var(--ink-muted); }
+.narration-counter .nst-place { font-size: 13px; font-weight: 600; letter-spacing: .22em; color: var(--ink); }
+.narration-counter .nst-meta { font-size: 10px; letter-spacing: .24em; color: var(--line); margin-top: 4px; }
+
+.narration-speaker { height: 0; overflow: visible; display: flex; justify-content: center; opacity: 0; transform: translateY(6px); transition: opacity .5s ease, transform .5s ease; }
+.narration-speaker.on { height: auto; margin-bottom: 22px; opacity: 1; transform: none; }
+.narration-speaker .nsp-btn { display: grid; justify-items: center; gap: 8px; background: none; border: 0; padding: 0; cursor: pointer; color: var(--ink-muted); }
+.narration-speaker img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: center 25%;
+  border: 2px solid transparent; background: linear-gradient(var(--ground), var(--ground)) padding-box, linear-gradient(135deg, var(--glow), var(--iris) 55%, var(--ice)) border-box;
+  box-shadow: 0 0 28px rgba(255,92,200,.25), 0 0 60px rgba(179,156,255,.18); }
+.narration-speaker .nsp-name { font-family: var(--font-display); font-size: 12px; letter-spacing: .26em; text-transform: uppercase; }
+.narration-speaker .nsp-btn:hover { color: var(--ink); }
+@media (max-width: 640px) { .narration-speaker img { width: 60px; height: 60px; } .narration-counter .nst-icon { width: 34px; height: 34px; } }
