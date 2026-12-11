@@ -125,7 +125,7 @@
     "aliases": "Drop Four butterflies",
     "desc": "Long-bodied butterflies with eyespots whose wings shift from blue to green to violet. They cover Drop Four in sheets that the building seems to breathe in and out, and they glow in the dark. They beat their wings in unison until thousands of eyespots become one gaze, then flip them into glyphs, row after row, like a sentence. Lysanne says their name before she knows where it came from.",
     "chapter": 35,
-    "image": "",
+    "image": "/assets/bio/hirae.webp",
     "id": "hirae",
     "narration": "If it glows, shimmers or blooms, leave it alone. These do all three, and they want to show you the way."
   },
@@ -137,7 +137,7 @@
     "aliases": "",
     "desc": "See-through frogs the size of a paperclip, piled on roots by the hundred and moving together like one snake. They secrete a corrosive, enzyme-rich fluid to stay slick. Wrapped around prey, their combined secretions dissolve armor, skin and bone.",
     "chapter": 39,
-    "image": "",
+    "image": "/assets/bio/acid-frogs.webp",
     "id": "acid-frogs",
     "narration": "Too cute to be harmful. That's how they get you."
   },
@@ -149,7 +149,7 @@
     "aliases": "Bitchfly",
     "desc": "Thumb-sized, furred and brown. It flies like it's drunk and lands on bare skin. It doesn't sting; it plants spores that seep through the skin. Rub ointment on the spot, or it has to be cut out.",
     "chapter": 39,
-    "image": "",
+    "image": "/assets/bio/sporewife.webp",
     "id": "sporewife",
     "narration": "Doesn't sting. Plants. You'd rather it stung."
   },
@@ -161,7 +161,7 @@
     "aliases": "Bootygrabber, Muckbum",
     "desc": "A trunk with a broad, flat, pale seat right where your legs give out, worn smooth as if many have sat there. Sit down, and sticky resin wells up through the bark. Lysanne named it.",
     "chapter": 39,
-    "image": "",
+    "image": "/assets/bio/sapseat.webp",
     "id": "sapseat",
     "narration": "A dry seat, right when you need one. Nothing out here is that kind."
   },
@@ -173,7 +173,7 @@
     "aliases": "Vein-vine",
     "desc": "A larger, angrier cousin of the burr-vine. Its thorns snap off in the skin and keep growing, spinning fine threads along blood vessels and between muscle fibers. A medical monitor can only call it metabolic interference. Marco Thieman named it; Lysanne prefers vein-vine.",
     "chapter": 46,
-    "image": "",
+    "image": "/assets/bio/widow-bush.webp",
     "id": "widow-bush",
     "narration": "Burr-vines let go once they've caught you. This one moves in."
   },
@@ -197,7 +197,7 @@
     "aliases": "",
     "desc": "What looks like loose bark the color of dried blood around the base of a tree: overlapping flakes, each one a creature with long jointed legs and antennae. When they rattle, the trunk spits a jet of acid, and pale fibers grow over whatever it dissolves.",
     "chapter": 42,
-    "image": "",
+    "image": "/assets/bio/bark-crawlers.webp",
     "id": "bark-crawlers",
     "narration": "The bark moved. Then the tree spat. Throw it your pack and run."
   },
@@ -209,7 +209,7 @@
     "aliases": "",
     "desc": "A white, rabbit-sized creature with proportions that are off: a short flat snout, large empty black eyes, a small smile, pointed fluffy ears, front legs set too wide, long folded hind legs, and a silky tail that trails behind it like a bridal veil. It waits at every junction to show the way.",
     "chapter": 41,
-    "image": "",
+    "image": "/assets/bio/not-rabbit.webp",
     "id": "not-rabbit",
     "narration": "It looks like a rabbit drawn by someone who'd heard about rabbits. Follow it if you like. It knows where it's going."
   },
@@ -221,7 +221,7 @@
     "aliases": "Chiropteroids",
     "desc": "Small white flyers like a bat crossed with the not-rabbit, with wings and tiny hands both, oversized ears and a pink ringed tail. They nest in the folds of the calcite curtains and sing to the stone, which answers in glyphs. A whole life can be spent in a single song: they age as they sing, and turn to stone.",
     "chapter": 45,
-    "image": "",
+    "image": "/assets/bio/not-bats.webp",
     "id": "not-bats",
     "narration": "Bats don't have hands. These have hands. They also have opinions.",
     "updates": [
@@ -239,7 +239,7 @@
     "aliases": "",
     "desc": "Peach-shaped fruit with arteries under the skin and nectar beading at the stem. The flesh is deep amber, threaded with something darker, with small seeds curled up like sleepers. Sweet at first, then sour like tamarind, then a burning heat that blooms into visions of colorful geometry. \"Spores are for strangers, but this fruit is for you.\"",
     "chapter": 41,
-    "image": "",
+    "image": "/assets/bio/tree-fruit.webp",
     "id": "tree-fruit",
     "narration": "It tastes like it's tasting you back. Some fruit is meant for seeds. This one was meant for him."
   },
@@ -251,7 +251,7 @@
     "aliases": "The monster in the vault",
     "desc": "Something huge and translucent in the flooded vault below the Mouth: glowing outlines, blue-green shimmer breaking into pink, long tentacles. It answers song with rings of light and has kept watch there a long time.",
     "chapter": 30,
-    "image": "",
+    "image": "/assets/bio/plugtopus.webp",
     "id": "plugtopus",
     "narration": "Too big for a lamp to find the end of. Alistair went in after Sarah, and it spat him back out.",
     "updates": [
