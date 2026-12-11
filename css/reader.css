@@ -1284,13 +1284,13 @@ body.wiki-hints-on .para.active .wiki-link {
   color: rgba(236,232,246,0.55);
 }
 .nw.current {
-  color: var(--ivory);
-  text-shadow: 0 0 32px rgba(227,154,203,0.5);
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255,92,200,0.55), 0 0 30px rgba(179,156,255,0.35);
 }
 /* Character voice sentence highlight — rose-tinted, slightly warmer */
 .nw.current.char-voice {
-  color: var(--rose-soft) !important;
-  text-shadow: 0 0 28px rgba(227,154,203,0.45), 0 0 8px rgba(227,154,203,0.2);
+  color: #ffd6f0 !important;
+  text-shadow: 0 0 8px rgba(255,92,200,0.7), 0 0 26px rgba(255,92,200,0.45), 0 0 48px rgba(179,156,255,0.3);
 }
 .nw.nw-italic  { font-style: italic; }
 .nw.nw-bold    { font-weight: 600; }
@@ -1365,20 +1365,20 @@ body.wiki-hints-on .para.active .wiki-link {
 .narration-overlay.code-mode .narration-text {
   font-family: var(--mono);
   font-size: clamp(1rem, 1.6vw, 1.3rem);
-  color: rgba(125,112,171,0.3);
+  color: rgba(156,197,232,0.3);
   letter-spacing: 0.08em;
 }
-.narration-overlay.code-mode .nw         { color: rgba(125,112,171,0.3); }
-.narration-overlay.code-mode .nw.spoken  { color: rgba(125,112,171,0.55); }
+.narration-overlay.code-mode .nw         { color: rgba(156,197,232,0.3); }
+.narration-overlay.code-mode .nw.spoken  { color: rgba(156,197,232,0.7); text-shadow: 0 0 10px rgba(156,197,232,0.35); }
 .narration-overlay.code-mode .nw.current {
-  color: #9cc5e8;
-  text-shadow: 0 0 24px rgba(125,112,171,0.6);
+  color: #d9ecff;
+  text-shadow: 0 0 8px rgba(156,197,232,0.8), 0 0 26px rgba(156,197,232,0.5);
 }
 .narration-overlay.code-mode::after {
   content: '◉ TRANSMISSION';
-  position: absolute; top: 80px; left: 50%; transform: translateX(-50%);
+  position: absolute; bottom: 110px; left: 50%; transform: translateX(-50%);
   font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.35em;
-  color: var(--teal-soft); opacity: 0.6; text-transform: uppercase;
+  color: #9cc5e8; opacity: 0.8; text-transform: uppercase; text-shadow: 0 0 10px rgba(156,197,232,0.6);
 }
 .narration-loading {
   font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.2em;
@@ -1766,11 +1766,12 @@ button.spk-mark:hover { opacity: 1; }
 .narration-overlay.code-mode .narration-art { opacity: .1; }
 
 .narration-counter.ds { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 28px; font-family: var(--font-display); text-transform: uppercase; }
-.narration-counter .nst-icon { width: 44px; height: 44px; filter: drop-shadow(0 0 8px rgba(156,197,232,.35)); }
+.narration-counter .nst-icon { width: 76px; height: 76px; margin-bottom: 4px; filter: drop-shadow(0 0 6px rgba(156,197,232,.8)) drop-shadow(0 0 18px rgba(179,156,255,.45)); }
+.narration-counter .nst-icon.tu-icon--organic { filter: drop-shadow(0 0 6px rgba(255,92,200,.8)) drop-shadow(0 0 18px rgba(179,156,255,.45)); }
 .narration-counter .nst-where { display: grid; justify-items: center; gap: 4px; }
 .narration-counter .nst-time { font-size: 11px; letter-spacing: .3em; color: var(--ink-muted); }
 .narration-counter .nst-place { font-size: 13px; font-weight: 600; letter-spacing: .22em; color: var(--ink); }
-.narration-counter .nst-meta { font-size: 10px; letter-spacing: .24em; color: var(--line); margin-top: 4px; }
+.narration-counter .nst-meta { font-size: 10px; letter-spacing: .24em; color: var(--ink-muted); margin-top: 4px; }
 
 .narration-speaker { height: 0; overflow: visible; display: flex; justify-content: center; opacity: 0; transform: translateY(6px); transition: opacity .5s ease, transform .5s ease; }
 .narration-speaker.on { height: auto; margin-bottom: 22px; opacity: 1; transform: none; }
@@ -1780,7 +1781,7 @@ button.spk-mark:hover { opacity: 1; }
   box-shadow: 0 0 28px rgba(255,92,200,.25), 0 0 60px rgba(179,156,255,.18); }
 .narration-speaker .nsp-name { font-family: var(--font-display); font-size: 12px; letter-spacing: .26em; text-transform: uppercase; }
 .narration-speaker .nsp-btn:hover { color: var(--ink); }
-@media (max-width: 640px) { .narration-speaker img { width: 60px; height: 60px; } .narration-counter .nst-icon { width: 34px; height: 34px; } }
+@media (max-width: 640px) { .narration-speaker img { width: 60px; height: 60px; } .narration-counter .nst-icon { width: 52px; height: 52px; } }
 
 /* Ships in this chapter: wide thumbnails (or the ship's icon) */
 .ch-ships { margin-top: 22px; }
