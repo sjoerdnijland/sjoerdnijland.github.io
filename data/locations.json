@@ -115,7 +115,7 @@
     "aliases": "Omega-2",
     "desc": "A deep cavern in the Plateau containing a wall of obsidian-like crystal with thousands of moving lights inside — forming constellations and geometric shapes. Reactive to vibration.",
     "chapter": 11,
-    "image": "",
+    "image": "/assets/locations/starchamber.webp",
     "id": "the-star-chamber",
     "narration": "A cavern at the bottom of the Plateau where the wall is alive. Lights move inside the crystal. The drills make them dance faster. When we stop, they slow. The planet has noticed us."
   },

@@ -89,9 +89,9 @@
     "role": "Stranded freighter",
     "affil": "Straggler — Sol side",
     "aliases": "Mimir",
-    "desc": "One of the 'Stragglers' caught on the Sol side when the Fold collapsed. Frank Muro's adopted son Mo serves aboard it.",
+    "desc": "One of the 'Stragglers' caught on the Sol side when the Fold collapsed.",
     "chapter": 4,
-    "image": "",
+    "image": "/assets/fleet/mimir.webp",
     "id": "fns-mimir",
     "narration": "FNS Mimir. Sol side. We sing for her in the dark. She does not hear us. Frank's son is aboard. He still writes."
   },
@@ -101,9 +101,9 @@
     "role": "Fabrication ship",
     "affil": "Straggler — Sol side",
     "aliases": "Alsvin",
-    "desc": "The fabrication vessel assigned to orbital components. One of the 'Stragglers' caught on the Sol side when the Fold collapsed. Laura Savannen (Oliver's mother) is station here.",
+    "desc": "The fabrication vessel assigned to orbital components. One of the 'Stragglers' caught on the Sol side when the Fold collapsed. Laura Savannen (Oliver's mother) is stationed here, and so is Frank Muro's son Mo.",
     "chapter": 4,
-    "image": "",
+    "image": "/assets/fleet/alsvin.webp",
     "id": "fns-alsvin",
     "narration": "FNS Alsvin. The fabrication ship. Oliver's mother boarded her for the next transit. There was no next transit. She is still aboard. Probably."
   },
@@ -115,7 +115,7 @@
     "aliases": "Muninn",
     "desc": "Sensor and science vessel. One of the 'Stragglers' caught on the Sol side when the Fold collapsed. Without it, the colony remains mostly blind to Mairee's weather and spore storms.",
     "chapter": 4,
-    "image": "",
+    "image": "/assets/fleet/muninn.webp",
     "id": "fns-muninn",
     "narration": "FNS Muninn. The eyes we don't have. Lost to the Fold. The reason we don't know what the spore storms are going to do until they are already doing it."
   },
@@ -127,7 +127,7 @@
     "aliases": "Hugin",
     "desc": "Second science vessel. One of the 'Stragglers' caught on the Sol side when the Fold collapsed. Loss compounds the colony's inability to further explore the Yreus system.",
     "chapter": 4,
-    "image": "",
+    "image": "/assets/fleet/hugin.webp",
     "id": "fns-hugin",
     "narration": "FNS Hugin. Muninn's twin. Also lost. We are now a colony of very thoughtful guesses."
   },
