@@ -11,22 +11,33 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Zeyada&display=swap"
       media="print" onload="this.media='all'"/>
 <noscript>
   <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@400;500;600&display=swap"/>
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Zeyada&display=swap"/>
 </noscript>
 <link rel="stylesheet" href="css/styles.css"/>
 <link rel="stylesheet" href="css/wiki.css"/>
 <link rel="stylesheet" href="css/fold-gate.css"/>
+<link rel="stylesheet" href="css/mark.css" />
 </head>
 <body class="grain">
 
 <!-- ── NAV ─────────────────────────────────────────────── -->
 <nav class="nav" id="nav">
   <a href="index.html" class="nav-logo">
-    <span class="dot"></span>
+    <svg class="mark" viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
+<defs><linearGradient id="tu-sheen-g" gradientUnits="userSpaceOnUse" x1="4" y1="2" x2="28" y2="30"><stop offset="0" stop-color="var(--glow,#ff5cc8)"/><stop offset=".55" stop-color="var(--iris,#b39cff)"/><stop offset="1" stop-color="var(--ice,#9cc5e8)"/></linearGradient></defs>
+<g fill="none" stroke="url(#tu-sheen-g)" stroke-linecap="round" stroke-linejoin="round">
+<path pathLength="1" class="mk-wave" d="M10 3.2 Q16 0.2 22 3.2" stroke-width=".8"/><path pathLength="1" class="mk-wave mk-wave2" d="M12.4 0.9 Q16 -1 19.6 0.9" stroke-width=".7"/>
+<g class="mk-bloom"><path pathLength="1" class="mk-rim" d="M28.20 9.00 Q28.13 9.46 26.23 9.84 Q27.48 10.49 26.99 10.91 Q26.38 11.31 24.20 11.36 Q24.55 12.14 23.61 12.44 Q22.58 12.71 20.55 12.41 Q19.93 13.17 18.71 13.29 Q17.47 13.37 16.00 12.78 Q14.53 13.37 13.29 13.29 Q12.07 13.17 11.45 12.41 Q9.42 12.71 8.39 12.44 Q7.45 12.14 7.80 11.36 Q5.62 11.31 5.01 10.91 Q4.52 10.49 5.77 9.84 Q3.87 9.46 3.80 9.00 Q3.87 8.54 5.77 8.16 Q4.52 7.51 5.01 7.09 Q5.62 6.69 7.80 6.64 Q7.45 5.86 8.39 5.56 Q9.42 5.29 11.45 5.59 Q12.07 4.83 13.29 4.71 Q14.53 4.63 16.00 5.22 Q17.47 4.63 18.71 4.71 Q19.93 4.83 20.55 5.59 Q22.58 5.29 23.61 5.56 Q24.55 5.86 24.20 6.64 Q26.38 6.69 26.99 7.09 Q27.48 7.51 26.23 8.16 Q28.13 8.54 28.20 9.00 Z" stroke-width="1"/>
+<ellipse pathLength="1" class="mk-throat" cx="16" cy="9.6" rx="3.2" ry="1.3" stroke-width=".8"/>
+<path pathLength="1" class="mk-rib" d="M26.95 9.28 Q24.21 18.44 16 21.5" stroke-width=".6"/><path pathLength="1" class="mk-rib" d="M25.51 10.98 Q23.13 18.87 16 21.5" stroke-width=".6"/><path pathLength="1" class="mk-rib" d="M21.49 12.43 Q20.12 19.23 16 21.5" stroke-width=".6"/><path pathLength="1" class="mk-rib" d="M16.00 12.96 Q16.00 19.37 16 21.5" stroke-width=".6"/><path pathLength="1" class="mk-rib" d="M10.51 12.43 Q11.88 19.23 16 21.5" stroke-width=".6"/><path pathLength="1" class="mk-rib" d="M6.49 10.98 Q8.87 18.87 16 21.5" stroke-width=".6"/><path pathLength="1" class="mk-rib" d="M5.05 9.28 Q7.79 18.44 16 21.5" stroke-width=".6"/></g>
+<path pathLength="1" class="mk-stem" d="M16 21.5 L16 30" stroke-width="1"/>
+<path pathLength="1" class="mk-curl" d="M16 27 C13.2 27 11.8 25.2 12.6 23.9 C13.3 22.9 14.6 23.5 14.1 24.4" stroke-width=".7"/>
+<path pathLength="1" class="mk-curl" d="M16 25.4 C18.8 25.4 20.2 23.6 19.4 22.3 C18.7 21.3 17.4 21.9 17.9 22.8" stroke-width=".7"/>
+</g></svg>
     <span>THE UNFOLDING</span>
   </a>
   <div class="nav-links">
@@ -35,7 +46,7 @@
     <a href="index.html" class="nav-back-link">
       <span class="nav-back-arrow">←</span> Back to the book
     </a>
-    <a href="index.html#buy" class="nav-buy-btn always-show">Buy the Book</a>
+    <a href="enter.html" class="nav-buy-btn nav-join-btn always-show">Join the Fold</a>
   </div>
 </nav>
 

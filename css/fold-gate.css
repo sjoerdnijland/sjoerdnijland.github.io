@@ -30,8 +30,8 @@ body.fg-open { overflow: hidden; }
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse at 50% 30%, rgba(139,58,47,0.18), transparent 60%),
-    rgba(6, 14, 16, 0.78);
+    radial-gradient(ellipse at 50% 30%, rgba(148,57,122,0.18), transparent 60%),
+    rgba(13, 11, 28, 0.78);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   cursor: pointer;
@@ -44,42 +44,42 @@ body.fg-open { overflow: hidden; }
   max-width: 460px;
   padding: 36px 32px 28px;
   background:
-    radial-gradient(ellipse at 50% 0%, rgba(139,58,47,0.06), transparent 60%),
-    #f4efe1;
-  border: 1px solid rgba(45,40,32,0.18);
-  border-top: 2px solid #1a1a1a;
-  border-bottom: 2px solid #1a1a1a;
+    radial-gradient(ellipse at 50% 0%, rgba(148,57,122,0.06), transparent 60%),
+    #fbf9f6;
+  border: 1px solid rgba(23,20,42,0.18);
+  border-top: 2px solid #17142a;
+  border-bottom: 2px solid #17142a;
   border-radius: 2px;
   box-shadow: 0 24px 60px rgba(0,0,0,0.5);
   transform: translateY(12px);
   transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
-  font-family: Georgia, "Times New Roman", serif;
-  color: #1a1a1a;
+  font-family: 'EB Garamond', Georgia, serif;
+  color: #17142a;
   line-height: 1.6;
 }
 .fg-overlay.fg-in .fg-card { transform: none; }
 
 .fg-eyebrow {
-  font-family: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 11px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: #8b3a2f;
+  color: #94397a;
   margin-bottom: 14px;
 }
 .fg-heading {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: 'EB Garamond', Georgia, serif;
   font-weight: 400;
   font-size: clamp(1.4rem, 3.5vw, 1.7rem);
   line-height: 1.2;
-  color: #1a1a1a;
+  color: #17142a;
   margin: 0 0 14px;
 }
 .fg-body {
-  font-family: Georgia, serif;
+  font-family: 'EB Garamond', Georgia, serif;
   font-size: 1rem;
   line-height: 1.6;
-  color: #2d2820;
+  color: #3a3263;
   margin: 0 0 24px;
 }
 
@@ -94,7 +94,7 @@ body.fg-open { overflow: hidden; }
   background: #5865F2;
   border: 1px solid #5865F2;
   color: #fff;
-  font-family: ui-monospace, monospace;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.72rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -116,11 +116,11 @@ body.fg-open { overflow: hidden; }
   position: relative;
   text-align: center;
   margin: 22px 0 6px;
-  font-family: ui-monospace, monospace;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.6rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #8a826f;
+  color: #8a84a3;
 }
 .fg-or::before, .fg-or::after {
   content: "";
@@ -128,13 +128,13 @@ body.fg-open { overflow: hidden; }
   top: 50%;
   width: 36%;
   height: 1px;
-  background: rgba(45,40,32,0.18);
+  background: rgba(23,20,42,0.18);
 }
 .fg-or::before { left: 0; }
 .fg-or::after  { right: 0; }
 .fg-or span { background: transparent; padding: 0 6px; }
 @media (prefers-color-scheme: dark) {
-  .fg-or::before, .fg-or::after { background: rgba(232,227,214,0.16); }
+  .fg-or::before, .fg-or::after { background: rgba(236,232,246,0.16); }
 }
 
 /* ── Discord callback banner (visible during the round-trip) ── */
@@ -147,7 +147,7 @@ body.fg-open { overflow: hidden; }
   padding: 12px 22px;
   background: #5865F2;
   color: #fff;
-  font-family: ui-monospace, monospace;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.66rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -157,38 +157,38 @@ body.fg-open { overflow: hidden; }
   transition: opacity 0.2s, transform 0.2s;
 }
 .fg-discord-banner.fg-discord-banner--in { opacity: 1; transform: translate(-50%, 0); }
-.fg-discord-banner.fg-discord-banner--error { background: #c72f63; }
+.fg-discord-banner.fg-discord-banner--error { background: #954c8b; }
 
 /* ── Form ── */
 .fg-form { display: flex; flex-direction: column; gap: 4px; }
 .fg-label {
-  font-family: ui-monospace, monospace;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.66rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #6b6358;
+  color: #57526e;
   margin: 14px 0 6px;
 }
-.fg-label .req { color: #8b3a2f; margin-left: 4px; }
+.fg-label .req { color: #94397a; margin-left: 4px; }
 .fg-input {
   width: 100%;
-  background: #fbf8f2;
-  border: 1px solid rgba(45,40,32,0.25);
+  background: #fbf9f6;
+  border: 1px solid rgba(23,20,42,0.25);
   border-radius: 2px;
   padding: 11px 13px;
-  color: #1a1a1a;
-  font-family: Georgia, serif;
+  color: #17142a;
+  font-family: 'EB Garamond', Georgia, serif;
   font-size: 1rem;
   line-height: 1.4;
   transition: border-color 0.15s, background 0.15s;
 }
-.fg-input::placeholder { color: rgba(107,99,88,0.6); }
-.fg-input:hover  { border-color: rgba(45,40,32,0.5); }
+.fg-input::placeholder { color: rgba(87,82,110,0.6); }
+.fg-input:hover  { border-color: rgba(23,20,42,0.5); }
 .fg-input:focus  {
   outline: none;
-  border-color: #8b3a2f;
-  background: #fffdf6;
-  box-shadow: 0 0 0 3px rgba(139,58,47,0.1);
+  border-color: #94397a;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(148,57,122,0.1);
 }
 
 /* ── Reader-state radio pills (matches /enter form structure) ── */
@@ -204,16 +204,16 @@ body.fg-open { overflow: hidden; }
   display: inline-flex;
   align-items: center;
   padding: 8px 12px;
-  border: 1px solid rgba(45,40,32,0.25);
+  border: 1px solid rgba(23,20,42,0.25);
   border-radius: 2px;
-  background: #fbf8f2;
-  font-family: Georgia, serif;
+  background: #fbf9f6;
+  font-family: 'EB Garamond', Georgia, serif;
   font-size: 0.92rem;
-  color: #2d2820;
+  color: #3a3263;
   cursor: pointer;
   transition: border-color 0.15s, background 0.15s, color 0.15s;
 }
-.fg-pill:hover { border-color: rgba(45,40,32,0.5); }
+.fg-pill:hover { border-color: rgba(23,20,42,0.5); }
 .fg-pill input[type="radio"] {
   position: absolute;
   opacity: 0;
@@ -221,25 +221,25 @@ body.fg-open { overflow: hidden; }
   pointer-events: none;
 }
 .fg-pill:has(input:checked) {
-  background: #1a1a1a;
-  border-color: #1a1a1a;
-  color: #fbf8f2;
+  background: #17142a;
+  border-color: #17142a;
+  color: #fbf9f6;
 }
 .fg-pill input:focus-visible + span {
-  outline: 2px solid #8b3a2f;
+  outline: 2px solid #94397a;
   outline-offset: 3px;
 }
 @media (prefers-color-scheme: dark) {
   .fg-pill {
-    background: #0f0d0b;
-    border-color: rgba(232,227,214,0.22);
-    color: #e8e3d6;
+    background: #07060f;
+    border-color: rgba(236,232,246,0.22);
+    color: #ece8f6;
   }
-  .fg-pill:hover { border-color: rgba(232,227,214,0.5); }
+  .fg-pill:hover { border-color: rgba(236,232,246,0.5); }
   .fg-pill:has(input:checked) {
-    background: #d97559;
-    border-color: #d97559;
-    color: #1a1815;
+    background: #e39acb;
+    border-color: #e39acb;
+    color: #171331;
   }
 }
 
@@ -247,10 +247,10 @@ body.fg-open { overflow: hidden; }
   margin-top: 22px;
   width: 100%;
   padding: 13px 22px;
-  background: #1a1a1a;
-  border: 1px solid #1a1a1a;
-  color: #fbf8f2;
-  font-family: ui-monospace, monospace;
+  background: #17142a;
+  border: 1px solid #17142a;
+  color: #fbf9f6;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.72rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -259,27 +259,27 @@ body.fg-open { overflow: hidden; }
   cursor: pointer;
   transition: background 0.15s, border-color 0.15s, transform 0.1s;
 }
-.fg-submit:hover  { background: #8b3a2f; border-color: #8b3a2f; }
+.fg-submit:hover  { background: #94397a; border-color: #94397a; }
 .fg-submit:active { transform: translateY(1px); }
-.fg-submit:focus-visible { outline: 2px solid #8b3a2f; outline-offset: 3px; }
+.fg-submit:focus-visible { outline: 2px solid #94397a; outline-offset: 3px; }
 .fg-submit[disabled] {
-  background: rgba(26,26,26,0.5);
-  border-color: rgba(26,26,26,0.5);
+  background: rgba(23,20,42,0.5);
+  border-color: rgba(23,20,42,0.5);
   cursor: not-allowed;
 }
 
 .fg-status {
   min-height: 22px;
   margin-top: 14px;
-  font-family: ui-monospace, monospace;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.66rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   text-align: center;
 }
-.fg-status[data-tone="loading"] { color: #6b6358; }
-.fg-status[data-tone="error"]   { color: #c72f63; }
-.fg-status[data-tone="success"] { color: #4f7f57; }
+.fg-status[data-tone="loading"] { color: #57526e; }
+.fg-status[data-tone="error"]   { color: #954c8b; }
+.fg-status[data-tone="success"] { color: #b0157f; }
 
 /* Second OR separator — sits between the signup form and the skip option,
    so the soft-gate escape has its own visual lane. */
@@ -293,24 +293,24 @@ body.fg-open { overflow: hidden; }
   margin: 0 auto 14px;
   background: none;
   border: none;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: 'EB Garamond', Georgia, serif;
   font-size: 0.96rem;
   font-weight: 500;
   letter-spacing: 0.01em;
   text-transform: none;
-  color: #1a1a1a;
+  color: #17142a;
   cursor: pointer;
   text-decoration: underline;
-  text-decoration-color: rgba(26,26,26,0.5);
+  text-decoration-color: rgba(23,20,42,0.5);
   text-underline-offset: 3px;
   padding: 6px 8px;
   transition: color 0.15s, text-decoration-color 0.15s;
 }
 .fg-skip:hover {
-  color: #8b3a2f;
-  text-decoration-color: #8b3a2f;
+  color: #94397a;
+  text-decoration-color: #94397a;
 }
-.fg-skip:focus-visible { outline: 2px solid #8b3a2f; outline-offset: 3px; }
+.fg-skip:focus-visible { outline: 2px solid #94397a; outline-offset: 3px; }
 
 /* Dismiss — quieter than skip. "I want to leave" rather than "I'm already in". */
 .fg-dismiss {
@@ -318,23 +318,23 @@ body.fg-open { overflow: hidden; }
   margin: 0 auto;
   background: none;
   border: none;
-  font-family: ui-monospace, monospace;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.6rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #8a826f;
+  color: #8a84a3;
   cursor: pointer;
   text-decoration: underline;
-  text-decoration-color: rgba(138,130,111,0.4);
+  text-decoration-color: rgba(138,132,163,0.4);
   padding: 4px 6px;
 }
-.fg-dismiss:hover { color: #1a1a1a; }
+.fg-dismiss:hover { color: #17142a; }
 
 .fg-frequency {
-  font-family: Georgia, serif;
+  font-family: 'EB Garamond', Georgia, serif;
   font-style: italic;
   font-size: 0.82rem;
-  color: #8a826f;
+  color: #8a84a3;
   text-align: center;
   margin: 14px 0 0;
 }
@@ -342,10 +342,10 @@ body.fg-open { overflow: hidden; }
 /* ── Success state — citizen ID reveal ── */
 .fg-id-card {
   position: relative;
-  border: 1px solid rgba(45,40,32,0.18);
+  border: 1px solid rgba(23,20,42,0.18);
   border-radius: 2px;
   padding: 22px 18px;
-  background: #efe9dd;
+  background: #f3f0f8;
   text-align: center;
   margin: 6px 0 18px;
 }
@@ -355,9 +355,9 @@ body.fg-open { overflow: hidden; }
   top: -10px;
   left: 50%;
   transform: translateX(-50%);
-  background: #4f7f57;
-  color: #f4efe1;
-  font-family: ui-monospace, monospace;
+  background: #b0157f;
+  color: #fbf9f6;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.58rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -366,58 +366,58 @@ body.fg-open { overflow: hidden; }
   border-radius: 2px;
 }
 .fg-id-label {
-  font-family: ui-monospace, monospace;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.6rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: #6b6358;
+  color: #57526e;
   margin-bottom: 8px;
 }
 .fg-id {
-  font-family: ui-monospace, monospace;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: clamp(1.2rem, 4vw, 1.6rem);
   font-weight: 500;
   letter-spacing: 0.08em;
-  color: #1a1a1a;
+  color: #17142a;
 }
 .fg-success-note {
   text-align: center;
   font-style: italic;
-  color: #4f7f57;
+  color: #b0157f;
   margin-bottom: 0;
 }
 
 /* ── Inline "locked" surface that each gated page can render
    in place of the gated content. Triggers the gate when clicked. ── */
 .fg-lock {
-  border: 1px dashed rgba(244,234,217,0.28);
+  border: 1px dashed rgba(236,232,246,0.28);
   border-radius: 4px;
   padding: 36px 28px;
   text-align: center;
-  background: rgba(6,22,25,0.45);
+  background: rgba(13,11,28,0.45);
   margin: 28px auto;
   max-width: 540px;
 }
 .fg-lock-eyebrow {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.62rem;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: #e94a7c;
+  color: #e39acb;
   margin-bottom: 14px;
 }
 .fg-lock-heading {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'EB Garamond', Georgia, serif;
   font-weight: 300;
   font-size: clamp(1.4rem, 3vw, 1.9rem);
   line-height: 1.2;
-  color: #f4ead9;
+  color: #ece8f6;
   margin: 0 0 12px;
 }
 .fg-lock-body {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'EB Garamond', Georgia, serif;
   font-style: italic;
-  color: #f4ead9;
+  color: #ece8f6;
   font-size: 1.25rem;
   line-height: 1.6;
   margin: 0 0 28px;
@@ -430,10 +430,10 @@ body.fg-open { overflow: hidden; }
   align-items: center;
   gap: 10px;
   padding: 13px 24px;
-  background: #e94a7c;
-  border: 1px solid #e94a7c;
+  background: #e39acb;
+  border: 1px solid #e39acb;
   color: #2a0814;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.72rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -443,7 +443,7 @@ body.fg-open { overflow: hidden; }
   text-decoration: none;
   transition: background 0.15s, border-color 0.15s;
 }
-.fg-lock-cta:hover { background: #c72f63; border-color: #c72f63; }
+.fg-lock-cta:hover { background: #954c8b; border-color: #954c8b; }
 
 @media (max-width: 520px) {
   .fg-card { padding: 28px 22px 22px; }
@@ -455,35 +455,35 @@ body.fg-open { overflow: hidden; }
 @media (prefers-color-scheme: dark) {
   .fg-card {
     background:
-      radial-gradient(ellipse at 50% 0%, rgba(217,117,89,0.10), transparent 60%),
-      #1a1815;
-    border-color: rgba(232,227,214,0.18);
-    border-top-color: #d97559;
-    border-bottom-color: #d97559;
-    color: #e8e3d6;
+      radial-gradient(ellipse at 50% 0%, rgba(227,154,203,0.10), transparent 60%),
+      #171331;
+    border-color: rgba(236,232,246,0.18);
+    border-top-color: #e39acb;
+    border-bottom-color: #e39acb;
+    color: #ece8f6;
   }
-  .fg-eyebrow { color: #d97559; }
-  .fg-heading, .fg-body { color: #f0ead9; }
-  .fg-label   { color: #8f8676; }
-  .fg-input   { background: #0f0d0b; border-color: rgba(232,227,214,0.18); color: #e8e3d6; }
-  .fg-input::placeholder { color: rgba(143,134,118,0.6); }
-  .fg-input:focus { background: #14110f; }
-  .fg-submit { background: #d97559; border-color: #d97559; color: #1a1815; }
-  .fg-submit:hover { background: #c25c43; border-color: #c25c43; }
-  .fg-id-card { background: #14110f; }
-  .fg-id-label, .fg-dismiss, .fg-frequency { color: #8f8676; }
-  .fg-dismiss:hover { color: #f0ead9; }
+  .fg-eyebrow { color: #e39acb; }
+  .fg-heading, .fg-body { color: #f1eee9; }
+  .fg-label   { color: #a9a3c6; }
+  .fg-input   { background: #07060f; border-color: rgba(236,232,246,0.18); color: #ece8f6; }
+  .fg-input::placeholder { color: rgba(169,163,198,0.6); }
+  .fg-input:focus { background: #0d0b1c; }
+  .fg-submit { background: #e39acb; border-color: #e39acb; color: #171331; }
+  .fg-submit:hover { background: #b0157f; border-color: #b0157f; }
+  .fg-id-card { background: #0d0b1c; }
+  .fg-id-label, .fg-dismiss, .fg-frequency { color: #a9a3c6; }
+  .fg-dismiss:hover { color: #f1eee9; }
   /* Skip stays bright in dark mode so it doesn't lose the visual weight
      we just added; ember tint on hover for consistency with light mode. */
   .fg-skip {
-    color: #f0ead9;
-    text-decoration-color: rgba(240,234,217,0.5);
+    color: #f1eee9;
+    text-decoration-color: rgba(241,238,233,0.5);
   }
   .fg-skip:hover {
-    color: #d97559;
-    text-decoration-color: #d97559;
+    color: #e39acb;
+    text-decoration-color: #e39acb;
   }
-  .fg-id { color: #f0ead9; }
+  .fg-id { color: #f1eee9; }
 }
 
 @media (prefers-reduced-motion: reduce) {
