@@ -24,16 +24,16 @@
     "narration": "The visitors is what we called them. And it is what they called us. They wear our crew like clothes. They are not united. Neither are we. Æzal wants to spread. Gabræl wants to preserve. They disagree on us politely."
   },
   {
-    "name": "Guild of Masons & Order of Magicians",
+    "name": "The Smiths & the Runemasters",
     "tag": "org",
     "role": "Secret fraternal order",
     "affil": "Ivaldi Base / Heston",
-    "aliases": "Masons, Magicians, the Guild",
-    "desc": "A secret society within the Ivaldi mining crew. Members are Masons (workers) and Magicians (leaders). They maintain a hidden ritual chamber and hold genuine political power on the Plateau.",
+    "aliases": "Smiths, Runemasters, the Guild",
+    "desc": "A secret society within the Ivaldi mining crew. Members are Smiths (workers) and Runemasters (leaders). They maintain a hidden ritual chamber and hold genuine political power on the Plateau.",
     "chapter": 11,
     "image": "/assets/factions/masons.webp",
     "id": "guild-of-masons-order-of-magicians",
-    "narration": "A brotherhood hiding inside a mining crew. Masons swing the hammers. Magicians read the stars. They have ritual. They have a sarcophagus. They have decided what happens on the Plateau."
+    "narration": "A brotherhood hiding inside a mining crew. Smiths swing the hammers. Runemasters read the stars. They have ritual. They have a sarcophagus. They have decided what happens on the Plateau."
   },
   {
     "name": "SMILE",

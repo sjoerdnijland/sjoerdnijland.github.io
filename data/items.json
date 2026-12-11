@@ -158,8 +158,8 @@
   {
     "name": "Trestle Board",
     "tag": "item",
-    "role": "Masonic artifact",
-    "affil": "Guild of Masons",
+    "role": "The Smiths' artifact",
+    "affil": "The Smiths",
     "aliases": "The Board",
     "desc": "A large rectangular slab of dark glass with glowing constellations and geometries inside. Displays visions when touched.",
     "chapter": 11,
