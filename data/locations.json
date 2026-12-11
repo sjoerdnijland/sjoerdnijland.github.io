@@ -7,7 +7,7 @@
     "aliases": "She",
     "desc": "Earth-like planet orbiting Yra, a G-type star. Has a breathable atmosphere, liquid water, three moons (Skuld, Verdandi, Urdra), and is home to the planet-wide Myco-Rhizomic System.",
     "chapter": 1,
-    "image": "assets/locations/mairee.png",
+    "image": "assets/locations/mairee.webp",
     "id": "mairee",
     "narration": "Our second home. The promise. The lie. From orbit, she looks like a jewel. We are the infection. She knows it."
   },
@@ -19,7 +19,7 @@
     "aliases": "Freya Homestead, Gamma-3",
     "desc": "A geologically stable basin shielded by a semi-circular mountain range. Site of the main colony. Has phosphorescent green mists at the mountain summits.",
     "chapter": 1,
-    "image": "/assets/fleet/freya.png",
+    "image": "/assets/fleet/freya.webp",
     "id": "the-sickle",
     "narration": "A basin between mountains, shielded from the worst of the weather. We built a town here. The mountains glow at the summits — green, phosphorescent — and nobody has bothered to ask why."
   },
@@ -31,7 +31,7 @@
     "aliases": "Ivaldi Base, The Anvil, Beta-2",
     "desc": "A geologically ancient basaltic shield. Cold (-60°C to -18°C), thin-aired, radioactive. Site of the Ivaldi industrial base, the Maw ore processor, and the Masonic chambers.",
     "chapter": 3,
-    "image": "/assets/fleet/ivaldi.png",
+    "image": "/assets/fleet/ivaldi.webp",
     "id": "the-plateau",
     "narration": "The opposite of paradise. Cold. Thin air. Radiation. We dropped the Ivaldi onto it and called it home. The Masons built a temple in the basement. Of course they did."
   },
@@ -43,7 +43,7 @@
     "aliases": "The Leaf, Alpha-7",
     "desc": "A rich, highly dangerous jungle biome. Lethally integrated ecosystem: shimmercat predators, burr-vines, dartswarms, clackers, gramophone plants, vurnshafts, and the active MRS.",
     "chapter": 4,
-    "image": "/assets/locations/delta.png",
+    "image": "/assets/locations/delta.webp",
     "id": "the-delta",
     "narration": "A churning petri dish. The perfect place to plant a garden — if you like crops that bite back. Everything here is alive. Most of it is opinionated."
   },
@@ -55,7 +55,7 @@
     "aliases": "",
     "desc": "Survey Camp “The Leaf” (Site Prospect Alpha-7, Mairee Delta) is the colony’s primary high-risk outpost for foraging and water extraction, overseeing a distributed network of DROP sites that supply roughly 20% of total potable water. Embedded within the volatile Myco-Rhizomic System (MRS), the camp sits in an environment likened to a “churning petri dish,” marked by extreme humidity, sweet-rotting compost odors, and recurring psychedelic spore storms, where terrain can unpredictably liquefy or calcify. Physically, it forms a defensive “scar in the forest,” composed of hexagonal modular habitats clustered around a central command tent and enclosed by a fortified hexagonal perimeter of barricades, automated turrets, and sonic deterrents. The site operates under constant biological threat—from predatory fauna such as Shimmercats, Clackers, and Dartswarms to invasive flora including microscopic Burr-vines and reactive Gramophone Plants—resulting in a persistently unstable operational state where overstretched personnel maintain only a fragile equilibrium against an ecosystem actively attempting to reclaim the installation.",
     "chapter": 4,
-    "image": "/assets/locations/theleaf.png",
+    "image": "/assets/locations/theleaf.webp",
     "id": "the-leaf",
     "narration": "The colony's foothold in the Delta. A scar in the forest, ringed with turrets. The forest is patient. The turrets are not."
   },
@@ -67,7 +67,7 @@
     "aliases": "The Garden, Thieman's base",
     "desc": "A crown-shaped volcanic valley discovered via vurnshaft tunnels. Rich soil, sheltered by high walls. Marco Thieman establishes a site here.",
     "chapter": 9,
-    "image": "/assets/locations/caldera.png",
+    "image": "/assets/locations/caldera.webp",
     "id": "the-caldera",
     "narration": "A volcanic valley shaped like a crown, hidden inside the jungle. Thieman found it. He brought his people there. They will run out of reasons to come back."
   },
@@ -79,7 +79,7 @@
     "aliases": "03, Oh-Three, The Ears",
     "desc": "Small orbital relay and comms station where Lieutenant Muro monitors the void. Now silent after the Fold's collapse. Muro's isolation here drives him to the edge of madness.",
     "chapter": 2,
-    "image": "/assets/locations/ears.png",
+    "image": "/assets/locations/ears.webp",
     "id": "orbital-three-the-ears",
     "narration": "Muro's man cave. Mostly listens to static now. The static, lately, listens back."
   },
@@ -91,7 +91,7 @@
     "aliases": "OC, The Trunk, Yggrdrasil",
     "desc": "The orbital command station formed from the Trunk section of the FNS Yggdrasil. Controls the Corridor guidance system, Vanguard patrol craft, and all orbital logistics.",
     "chapter": 3,
-    "image": "/assets/fleet/yggdrasil.png",
+    "image": "/assets/fleet/yggdrasil.webp",
     "id": "orbital-command",
     "narration": "The trunk of the old Yggdrasil. The brain that decides what moves where through the Corridor. Bellamy lives here. So does her wine."
   },
@@ -103,7 +103,7 @@
     "aliases": "FOX",
     "desc": "The Directorate's surface command center at the rim of the Homestead residential district. Location of the Grid control room and main holoscreens monitoring the colony.",
     "chapter": 3,
-    "image": "/assets/locations/freyops.png",
+    "image": "/assets/locations/freyops.webp",
     "id": "freyops-central",
     "narration": "The Directorate's surface office. Holoscreens. Guardians. A polished floor that has never seen mud. From here, the Grid is watching."
   },
@@ -139,7 +139,7 @@
     "aliases": "The Fold, the Aperture, Zaytsev Fold",
     "desc": "A spatial fold discovered near Sol connecting to the Yreus system. Collapsed after the Brisinger's transit. Its loss strands the colony permanently.",
     "chapter": 2,
-    "image": "/assets/locations/fold.png",
+    "image": "/assets/locations/fold.webp",
     "id": "the-zaytsev-aperture-fold",
     "narration": "The door we came through. Closed behind us. We watched it close. Nobody has yet said the word permanently. Permanently."
   },
@@ -151,7 +151,7 @@
     "aliases": "Freya Port, the Harbor",
     "desc": "The main docking and landing facility at the Homestead. Contains docking cranes, cargo drones on magnetic rails, and the landing grid. Site of the Brisinger's crash.",
     "chapter": 2,
-    "image": "/assets/locations/harbor.png",
+    "image": "/assets/locations/harbor.webp",
     "id": "freya-harbor-port",
     "narration": "Where we dock the things we still have. Cranes. Cargo drones. The Brisinger landed here. Landed is generous."
   },
@@ -331,7 +331,7 @@
     "aliases": "The Holm",
     "desc": "A covert, asymmetrical station at the Yreus Relay, commandeered by General Dennis Reed.",
     "chapter": 12,
-    "image": "assets/locations/holm.png",
+    "image": "assets/locations/holm.webp",
     "id": "yreus-station-the-holm",
     "narration": "A covert station at the Yreus relay. Asymmetrical. Sketchy. Commandeered by General Reed for purposes he has not yet explained. He will. Probably."
   },

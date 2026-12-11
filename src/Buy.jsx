@@ -380,13 +380,13 @@ function Buy({ id = 'buy' }) {
           overflow: hidden;
           background:
             linear-gradient(180deg, rgba(6,22,25,0.82), rgba(6,22,25,0.92)),
-            url('assets/hardcover-stack.png') center / cover no-repeat;
+            url('assets/hardcover-stack.webp') center / cover no-repeat;
           transition: background 0.4s ease, border-color 0.25s;
         }
         .bl-card--soon:hover {
           background:
             linear-gradient(180deg, rgba(6,22,25,0.65), rgba(6,22,25,0.82)),
-            url('assets/hardcover-stack.png') center / cover no-repeat;
+            url('assets/hardcover-stack.webp') center / cover no-repeat;
         }
 
         .bl-card-top {

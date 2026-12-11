@@ -25,7 +25,7 @@ function Hero({
       opacity: fade
     }
   }, /*#__PURE__*/React.createElement("img", {
-    src: "assets/still-mairee.png",
+    src: "assets/still-mairee.webp",
     alt: "",
     className: "cinema-img",
     width: "1638",
@@ -140,7 +140,7 @@ function Hero({
   }, /*#__PURE__*/React.createElement("div", {
     className: "cover-wrap"
   }, /*#__PURE__*/React.createElement("img", {
-    src: "assets/cover.png",
+    src: "assets/cover.webp",
     alt: "The Unfolding \u2014 Part I: Mairee, by S. Nyland",
     className: "cover-img",
     width: "1500",

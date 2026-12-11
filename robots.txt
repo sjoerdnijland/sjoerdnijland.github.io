@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /dashboard.html
+Disallow: /chapter-editor.html
+Disallow: /speaker-tester.html
+Disallow: /test-speaker-detection.html
+Disallow: /metrics-export.html
+Disallow: /podcast.html
+Disallow: /arc.html
+Disallow: /feed.html
+Disallow: /emails/
+Disallow: /supabase/
+Disallow: /scripts/
+Disallow: /src/
+Disallow: /assets/the-unfolding.epub
