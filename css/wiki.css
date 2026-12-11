@@ -548,7 +548,7 @@
 .modal-appearance p {
   font-family: var(--serif); font-size: 1rem;
   color: var(--ivory-2); line-height: 1.65; margin: 0;
-  font-style: italic;
+  font-style: normal;
 }
 
 .modal-desc {
@@ -606,7 +606,7 @@
 .ts-intro {
   font-family: var(--serif);
   font-size: 1rem;
-  font-style: italic;
+  font-style: normal;
   color: var(--ivory-2);
   line-height: 1.65;
   margin-bottom: 28px;
