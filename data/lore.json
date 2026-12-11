@@ -86,7 +86,7 @@
     "title": "Smashout",
     "content": "A fast-paced racket game played on a three-dimensional grid of glowing panels. The aim is to smash out a full row on the opponent's back wall.",
     "chapter": 1,
-    "image": "/assets/items/smashout.webp",
+    "image": "/assets/items/smashout-court.webp",
     "link": "/smashout/smashout.html",
     "linkLabel": "⚡ SMASHOUT DEMO",
     "narration": "A racket game on a three-dimensional grid of glowing panels. Played for sport. Played for redirection. Played for the truths you wouldn't tell in another room."
