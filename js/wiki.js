@@ -422,7 +422,7 @@ function renderEmailGateModal(item) {
   if (window._track) window._track('email_gate_shown', { source: 'wiki_modal', entry: item.id || label });
   content.innerHTML = `
     <div class="modal-body">
-      <div class="fg-lock" style="margin:0;max-width:none;background:rgba(6,22,25,0.35);">
+      <div class="fg-lock" style="margin:0;max-width:none;background:rgba(13,11,28,0.35);">
         <div class="fg-lock-eyebrow">◈ Citizen credentials required</div>
         <h2 class="fg-lock-heading">The archive is selective.</h2>
         <p class="fg-lock-body">

@@ -11,7 +11,7 @@
     if(Math.hypot(x-350,y-170)<60||Math.hypot(x-350,y-1150)<70) continue;
     const c=document.createElementNS('http://www.w3.org/2000/svg','circle');
     c.setAttribute('cx',x); c.setAttribute('cy',y);
-    c.setAttribute('r',r(.25,1.5)); c.setAttribute('fill','#f4ead9');
+    c.setAttribute('r',r(.25,1.5)); c.setAttribute('fill','#ece8f6');
     c.setAttribute('opacity',r(.08,.55)); sf.appendChild(c);
   }
 })();

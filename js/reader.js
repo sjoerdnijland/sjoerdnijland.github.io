@@ -463,7 +463,7 @@ function showIosTapToContinue() {
   el.style.cssText = [
     'position:fixed', 'inset:0', 'z-index:9999',
     'display:flex', 'align-items:center', 'justify-content:center',
-    'background:rgba(6,22,25,0.85)', 'backdrop-filter:blur(8px)',
+    'background:rgba(13,11,28,0.85)', 'backdrop-filter:blur(8px)',
     'cursor:pointer'
   ].join(';');
   el.innerHTML = '<div style="text-align:center;pointer-events:none">'
@@ -514,7 +514,7 @@ function showIosTapPrompt() {
   el.style.cssText = [
     'position:fixed;inset:0;z-index:9999',
     'display:flex;align-items:center;justify-content:center',
-    'background:rgba(6,22,25,0.75);backdrop-filter:blur(8px)',
+    'background:rgba(13,11,28,0.75);backdrop-filter:blur(8px)',
     'cursor:pointer',
   ].join(';');
   el.innerHTML = '<div style="display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;padding:0 40px">'
@@ -961,7 +961,7 @@ async function narrationGoTo(index) {
       textEl.innerHTML = `<div style="text-align:center;padding:20px 0">
           <div style="font-family:var(--mono);font-size:0.65rem;letter-spacing:0.18em;color:var(--muted);margin-bottom:20px">${isTimeout ? '⟳ Connection timed out' : '⚠ Could not load audio'}</div>
           <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-            <button onclick="narrationGoTo(${index})" style="background:rgba(233,74,124,0.12);border:1px solid var(--rose);color:var(--rose);font-family:var(--mono);font-size:0.65rem;letter-spacing:0.15em;padding:10px 20px;cursor:pointer;border-radius:2px">↺ Retry</button>
+            <button onclick="narrationGoTo(${index})" style="background:rgba(227,154,203,0.12);border:1px solid var(--rose);color:var(--rose);font-family:var(--mono);font-size:0.65rem;letter-spacing:0.15em;padding:10px 20px;cursor:pointer;border-radius:2px">↺ Retry</button>
             <button onclick="narrationGoTo(${index + 1})" style="background:transparent;border:1px solid var(--line-strong);color:var(--muted);font-family:var(--mono);font-size:0.65rem;letter-spacing:0.12em;padding:10px 16px;cursor:pointer;border-radius:2px">Skip →</button>
             <button onclick="stopNarration()" style="background:transparent;border:none;color:var(--muted);font-family:var(--mono);font-size:0.65rem;padding:10px 12px;cursor:pointer">✕</button>
           </div>
@@ -1189,13 +1189,13 @@ async function narrationGoTo(index) {
   // For code blocks: show TRANSMISSION label above word highlights
   // Transcript speaker label shown above karaoke text in narration overlay
   const transcriptLabelHtml = transcriptSpeakerLabel
-    ? `<div style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.32em;text-transform:uppercase;color:#6ecfde;margin-bottom:24px;text-align:center;display:flex;align-items:center;justify-content:center;gap:12px">
-        <span style="display:inline-block;width:28px;height:1px;background:#4a9aaa;opacity:0.6"></span>
+    ? `<div style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.32em;text-transform:uppercase;color:#9cc5e8;margin-bottom:24px;text-align:center;display:flex;align-items:center;justify-content:center;gap:12px">
+        <span style="display:inline-block;width:28px;height:1px;background:#9cc5e8;opacity:0.6"></span>
         <span style="display:inline-flex;align-items:center;gap:7px">
-          <span class="tx-dot" style="display:inline-block;width:6px;height:6px;border-radius:50%;background:#6ecfde;box-shadow:0 0 8px #6ecfde;animation:txPulse 1.4s ease-in-out infinite"></span>
+          <span class="tx-dot" style="display:inline-block;width:6px;height:6px;border-radius:50%;background:#9cc5e8;box-shadow:0 0 8px #9cc5e8;animation:txPulse 1.4s ease-in-out infinite"></span>
           ${escHtml(transcriptSpeakerLabel)}
         </span>
-        <span style="display:inline-block;width:28px;height:1px;background:#4a9aaa;opacity:0.6"></span>
+        <span style="display:inline-block;width:28px;height:1px;background:#9cc5e8;opacity:0.6"></span>
       </div>
       <style>.tx-dot{} @keyframes txPulse{0%,100%{opacity:0.4;transform:scale(0.85)}50%{opacity:1;transform:scale(1.2)}}</style>`
     : '';
@@ -2084,8 +2084,8 @@ async function injectReaderEndCard(n, chapterTitle) {
   let primaryActionsHtml;
   let paywallNote = '';
   if (!hasNext) {
-    // Last chapter — no Continue. Goodreads only (EPUB lives in the top bar).
-    primaryActionsHtml = `<a href="https://www.goodreads.com/book/show/251501817-the-unfolding" class="cec-btn primary" target="_blank" rel="noopener">★ Add on Goodreads</a>`;
+    // Last chapter — no Continue. The new edition follows in spring 2027: invite them into the Fold.
+    primaryActionsHtml = `<a href="enter.html" class="cec-btn primary">Join the Fold →</a>`;
   } else if (reachedPaywall) {
     if (paid) {
       primaryActionsHtml = `<button class="cec-btn continue" onclick="continueToNextChapter(${n + 1})">Continue to Chapter ${n + 1} →</button>`;
@@ -2518,7 +2518,7 @@ function showReviewThanksPane(rating) {
     <div class="gift-header">
       <div class="gift-header-icon">🌿</div>
       <div class="gift-header-title">Thank you.</div>
-      <div class="gift-header-sub">Your review is filed. Your <strong style="color:#7fb289">50% off</strong> shop code is now unlocked — click the 🎁 in the top bar any time.</div>
+      <div class="gift-header-sub">Your review is filed. Your <strong style="color:#ff5cc8">50% off</strong> shop code is now unlocked — click the 🎁 in the top bar any time.</div>
     </div>
 
     <div class="review-thanks-rating">${stars}</div>
@@ -2578,10 +2578,10 @@ async function handlePaymentSuccessRedirect() {
   if (window._track) window._track('purchase_completed', { user_id: currentUser?.id || null });
   // Show a one-shot toast with a quick EPUB download CTA
   const toast = document.createElement('div');
-  toast.style.cssText = 'position:fixed;top:20px;left:50%;transform:translateX(-50%);background:#7fb289;color:#0a1f15;padding:14px 22px;border-radius:4px;font-family:var(--mono);font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,0.4);display:flex;align-items:center;gap:14px';
+  toast.style.cssText = 'position:fixed;top:20px;left:50%;transform:translateX(-50%);background:#ff5cc8;color:#1f0418;padding:14px 22px;border-radius:4px;font-family:var(--mono);font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,0.4);display:flex;align-items:center;gap:14px';
   toast.innerHTML = `
     <span>✓ Purchase complete — all chapters unlocked</span>
-    <button style="background:transparent;border:1px solid #0a1f15;color:#0a1f15;padding:6px 12px;font-family:inherit;font-size:0.66rem;letter-spacing:0.15em;text-transform:uppercase;cursor:pointer;border-radius:2px" onclick="downloadEpub(event)">📖 EPUB</button>`;
+    <button style="background:transparent;border:1px solid #1f0418;color:#1f0418;padding:6px 12px;font-family:inherit;font-size:0.66rem;letter-spacing:0.15em;text-transform:uppercase;cursor:pointer;border-radius:2px" onclick="downloadEpub(event)">📖 EPUB</button>`;
   document.body.appendChild(toast);
   setTimeout(() => toast.remove(), 8000);
 }
@@ -3401,7 +3401,7 @@ function applyWikiHints() {
   const btn = document.getElementById('hints-btn');
   if (btn) {
     btn.textContent = wikiHintsOn ? '◈ Hints on' : '◈ Hints';
-    btn.style.color = wikiHintsOn ? 'var(--teal-bright, #4a9aaa)' : '';
+    btn.style.color = wikiHintsOn ? 'var(--teal-bright, #9cc5e8)' : '';
     btn.style.borderColor = wikiHintsOn ? 'var(--teal-soft)' : '';
   }
 }
@@ -3447,8 +3447,7 @@ function showNarrationChapterEnd() {
     <div class="cec-actions">
       ${hasNext
         ? `<button class="cec-btn primary" onclick="continueToNextChapter(${n + 1})">Continue to Chapter ${n + 1} →</button>`
-        : `<a href="index.html#buy" class="cec-btn primary">Buy the eBook →</a>
-           <a href="https://www.goodreads.com/book/show/251501817-the-unfolding" class="cec-btn secondary" target="_blank" rel="noopener">★ Add on Goodreads</a>`}
+        : `<a href="enter.html" class="cec-btn primary">Join the Fold →</a>`}
     </div>`;
 
   // Show inside the narration overlay text area
