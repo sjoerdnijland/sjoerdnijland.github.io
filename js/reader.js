@@ -164,6 +164,18 @@ function updateNarrationStage(pid, scene, index) {
   // speaker portrait: only for attributed lines (the narrator stays unseen)
   const el  = document.getElementById(pid);
   const spk = speakerEntry(el?.dataset.speaker || '');
+  // ships named in the current line
+  const shipBox = document.getElementById('narration-ships');
+  if (shipBox) {
+    const ships = shipsMentioned((el?.dataset.raw || '').replace(/\*|\[[^\]]*\]/g, '')).slice(0, 2).map(h => h[1]);
+    const key = ships.map(e => e.id).join(',');
+    if (shipBox.dataset.ids !== key) {
+      shipBox.innerHTML = ships.map(e => `<button type="button" class="nsh-btn ch-ship" onclick="openWikiPopupById('${escAttr(e.id)}')" title="About ${escAttr(e.name)}">
+          ${shipThumb(e)}<span>${(e.name || '').replace(/^FNS\s+/, '')}</span></button>`).join('');
+      shipBox.dataset.ids = key;
+    }
+    shipBox.classList.toggle('on', ships.length > 0);
+  }
   const box = document.getElementById('narration-speaker');
   if (!box) return;
   if (spk) {
@@ -2766,6 +2778,30 @@ function preloadChapterSfx(ch) {
   if (tags.size) console.log('[SFX] Preloading ' + tags.size + ' effect(s):', [...tags].join(', '));
 }
 
+// Ships named in a text (full name, bare name without "FNS", or alias), as [index, entry] in order of first mention
+function shipsMentioned(text) {
+  const hits = [];
+  Object.values(wikiById).filter(e => e.tag === 'ship').forEach(e => {
+    const names = [e.name, (e.name || '').replace(/^FNS\s+/, ''), ...String(e.aliases || '').split(',')]
+      .map(n => n && n.trim()).filter(n => n && n.length >= 4);
+    let first = Infinity;
+    names.forEach(n => {
+      const m = new RegExp(`(?<![\\p{L}\\d-])${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\d-])`, 'iu').exec(text);
+      if (m && m.index < first) first = m.index;
+    });
+    if (first < Infinity) hits.push([first, e]);
+  });
+  return hits.sort((a, b) => a[0] - b[0]);
+}
+function shipThumb(e) {
+  const icon = (e.id || '').replace(/^fns-/, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  return e.image
+    ? `<img src="${escAttr(e.image)}" alt="" loading="lazy"/>`
+    : DS_ICONS.has(icon)
+      ? `<span class="ch-ship-icon"><span class="tu-icon" data-icon="${escAttr(icon)}"></span></span>`
+      : `<span class="ch-ship-icon"><span class="ch-ship-initial">${escAttr((e.name || '?').replace(/^FNS\s+/, '').charAt(0))}</span></span>`;
+}
+
 // Location / ship icons available in the design system (css/components.css)
 const DS_ICONS = new Set(['alsvin','beetle','brisinger','caldera','dainn','delta','depeche','freyops','holm','homestead','leaf','o3','orbital-command','plateau','solbay','stingray','undergrowth']);
 
@@ -2805,28 +2841,12 @@ function renderChapter(ch) {
     ...(sec.paragraphs || []).map(p => typeof p === 'string' ? p : p.text),
     ...((sec.stanzas || []).flatMap(st => Array.isArray(st) ? st : (st.lines || []))),
   ]).join(' \n ').replace(/\*|\[[^\]]*\]/g, '');
-  const shipHits = [];
-  Object.values(wikiById).filter(e => e.tag === 'ship').forEach(e => {
-    const names = [e.name, (e.name || '').replace(/^FNS\s+/, ''), ...String(e.aliases || '').split(',')]
-      .map(n => n && n.trim()).filter(n => n && n.length >= 4);
-    let first = Infinity;
-    names.forEach(n => {
-      const m = new RegExp(`(?<![\\p{L}\\d-])${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\d-])`, 'iu').exec(chText);
-      if (m && m.index < first) first = m.index;
-    });
-    if (first < Infinity) shipHits.push([first, e]);
-  });
-  shipHits.sort((a, b) => a[0] - b[0]);
+  const shipHits = shipsMentioned(chText);
   const shipsHtml = shipHits.length ? `
       <div class="ch-cast ch-ships" aria-label="Ships in this chapter">
         <span class="ch-cast-label">Ships</span>
         <div class="ch-cast-list">${shipHits.map(([, e]) => {
-          const icon = (e.id || '').replace(/^fns-/, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-          const thumb = e.image
-            ? `<img src="${escAttr(e.image)}" alt="" loading="lazy"/>`
-            : DS_ICONS.has(icon)
-              ? `<span class="ch-ship-icon"><span class="tu-icon" data-icon="${escAttr(icon)}"></span></span>`
-              : `<span class="ch-ship-icon"><span class="ch-ship-initial">${escAttr((e.name || '?').replace(/^FNS\s+/, '').charAt(0))}</span></span>`;
+          const thumb = shipThumb(e);
           return `<button type="button" class="ch-cast-item ch-ship" onclick="openWikiPopupById('${escAttr(e.id)}')" title="${escAttr(e.name)}">
             ${thumb}<span>${(e.name || '').replace(/^FNS\s+/, '')}</span></button>`;
         }).join('')}</div>
