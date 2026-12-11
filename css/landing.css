@@ -176,8 +176,8 @@ section { padding-block: clamp(var(--space-12), 9vw, var(--space-24)); position:
 .read .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(var(--space-8), 6vw, var(--space-16)); align-items: start; }
 .excerpt { background: var(--surface); padding: clamp(var(--space-6), 4vw, var(--space-12)); }
 .excerpt .voice {  /* the Grid's voice: italic, but set for the screen */
-  font-style: italic; font-weight: 500; font-size: 1.1em; line-height: 1.7;
-  letter-spacing: .012em; word-spacing: .05em; color: var(--ink);
+  font-family: 'Newsreader', var(--font-serif); font-style: italic; font-weight: 400; font-size: 1.12em; line-height: 1.75;
+  letter-spacing: .005em; color: var(--ink);
   font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased;
 }
 .excerpt .tu-scene { padding-block: var(--space-6); }

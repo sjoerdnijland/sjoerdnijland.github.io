@@ -705,10 +705,12 @@ body.wiki-hints-on .para.active .wiki-link {
 /* .para.epigraph-para inherits all .para interactivity;
    these rules only override the visual treatment */
 .epigraph-block .para {
+  font-family: 'Newsreader', var(--serif);  /* a screen-made italic: Garamond's italic is too calligraphic for long passages */
   font-style: italic;
-  font-weight: 500;              /* the thin 400 italic is hard to read on screen */
-  letter-spacing: 0.012em;
-  word-spacing: 0.05em;
+  font-weight: 400;
+  font-size: 1.24rem;
+  line-height: 1.85;
+  letter-spacing: 0.005em;
   color: var(--ivory-2);
   margin-bottom: 0.8em;
 }
@@ -767,7 +769,7 @@ body.wiki-hints-on .para.active .wiki-link {
   margin-bottom: 16px;
 }
 .poem-block .para.poem-stanza-para {
-  font-family: var(--serif) !important;
+  font-family: 'Newsreader', var(--serif) !important;
   font-style: italic;
   font-size: 1.08rem;
   line-height: 1.85;
@@ -1292,7 +1294,7 @@ body.wiki-hints-on .para.active .wiki-link {
   color: #ffd6f0 !important;
   text-shadow: 0 0 8px rgba(255,92,200,0.7), 0 0 26px rgba(255,92,200,0.45), 0 0 48px rgba(179,156,255,0.3);
 }
-.nw.nw-italic  { font-style: italic; }
+.nw.nw-italic  { font-style: italic; font-family: 'Newsreader', var(--serif); }
 .nw.nw-bold    { font-weight: 600; }
 .nw.nw-smcaps  { font-variant: small-caps; letter-spacing: 0.06em; }
 
