@@ -1,175 +1,305 @@
 {
-  "title": "The Endstart",
-  "sections": [
+ "title": "The Bridge",
+ "opener": "mechanic",
+ "icon": "homestead",
+ "sections": [
+  {
+   "paragraphs": [
     {
-      "type": "epigraph",
-      "paragraphs": [
-        "Startend. Endstart. So what.[#pause] The present moment doesn't exist. By the time you notice it, it's already the past.[#pause] You have never once been really there.",
-        "You are always already somewhere else, looking back and realizing every person you've ever loved was a stranger once.[#pause] Just energy, moving through meat.[#pause] Or metal. Or rock.",
-        "But here's the thing about dying:[#pause] Most people are terrified of it. Spend their whole lives building walls against it. And then when it finally comes, they're not really there. They're somewhere else. Looking back. The way they always were.[#pause2] I know. I've seen it. More than I'd like.[#pause] But then it happened to me.[#pause2] And now I lie awake and think:[#pause] Did it? Did it happen to me?[#pause] Or am I just the story electricity told itself about the caves it used to flow through?",
-        "One cave.[#pause] Another cave.[#pause] Caves all the way.",
-        "So what."
-      ]
+     "text": "We’re almost there. No turning back now. I’m sure that was a lot to process. It was for me when I cracked out of my jar. [#pause]Now you know the Fold is a current seeping through different dimensions. That’s how I am able to share all this with you now. I resonated with your hardware, so I could tune in to your software. [#pause]But there is a little more.",
+     "pause_before": 1000
     },
     {
-      "heading": "33 CLICKS POST UNFOLDING \nFNS BRISINGER GROUNDFALL",
-      "paragraphs": [
-        "Oliver stepped through the tangled metal and sparking wires into a space he barely recognized. It was the Hydroponics Bay, or at least what remained of it. The toppled racks spilled crops everywhere. Broken nutrient lines [#nutrient-drip]leaked a thick, dark fluid.",
-        "[#glass-crunch]Glass crunched under Oliver's boots. Before him, Læsa left bloody footprints where she stepped. She didn't flinch as the shards bit into her heels. Læsa's hair was a shock of vibrant cobalt. It hung in greasy tangles against the shredded remains of her tattered golden uniform, stained with drying streaks of her own blood.",
-        "The air smelled of rot and something oddly sweet. It seemed like the crash had set off a strange sort of atmospheric event. Rust-colored dust, a mix of Mairee's soil and ship metal, drifted through holes in the ceiling, glowing in the red emergency lights.",
-        {
-          "text": "They walked past three bodies. Oliver felt a wave of nausea, but Læsa just stopped and tilted her head. \"[curious]They're very quiet,\" she said, sounding curious. \"[curious]They stopped playing.\"",
-          "speaker": "læsa"
-        },
-        {
-          "text": "\"[grim]They're dead,\" Oliver said.",
-          "speaker": "oliver-savannen"
-        },
-        "He pulled her away, averting his gaze from the corpses.",
-        {
-          "text": "\"[cheerful]Okay, then.\" She skipped ahead, as cheerful as before, and darted into a service corridor. \"[bright]This way.\"",
-          "speaker": "læsa"
-        },
-        "She gestured for him to follow, but then stopped. She sniffed the air, her nose wrinkling.",
-        {
-          "text": "\"[uneasy]This air's sour. Something's wrong with the hallway.\"",
-          "speaker": "læsa"
-        },
-        {
-          "text": "\"[strained]It's a wreck, Læsa. Of course it's wrong,\" he said, his patience wearing thin. \"[strained]We have to get through that corridor.\"",
-          "speaker": "oliver-savannen"
-        },
-        "He took another step, and dizziness hit him so hard he had to grab a tilted grow-rack for support. A sickly mist clung to the floor ahead.",
-        {
-          "text": "\"[reasoning]It's probably coolant or nutrient chemicals reacting with Mairee's spore-filled air,\" Oliver posited.",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "\"[serious]Bad smoke,\" Læsa said, suddenly serious. \"[serious]It hates the red dust.\"",
-          "speaker": "læsa"
-        },
-        "Oliver's vision tunneled, and he [#retch]retched. He tried to turn back, but his legs wouldn't obey. Læsa grabbed the collar of his pack and yanked him effortlessly away from the mist.",
-        "She leaned over Oliver. With her cool fingers, she traced his jaw.",
-        {
-          "text": "\"[playful]You buzz, like a scared little bug.\"",
-          "speaker": "læsa"
-        },
-        "She stepped back and then suddenly gave a short, swift [#chest-stomp]stomp on his chest. In response, Oliver [#gasp]gasped in clean air.",
-        "She squatted down beside him once more.",
-        {
-          "text": "\"[gentle]Look this way,\" she said, smiling.",
-          "speaker": "læsa"
-        },
-        "She gently turned his head toward a dark maintenance shaft behind damaged machinery. Without waiting for him to regain his breath, she scrambled in, humming.",
-        "Coughing and grunting, Oliver dragged himself to his knees and slowly crawled after her, following the sound of her humming.",
-        "The shaft was narrow and sloped downward. The air was stale but still breathable. After a steep climb, they exited through a [#hatch-open]pressure hatch onto an exterior catwalk on Brisinger's port side. From there, Oliver could see the disaster. Yra was higher now, and the wreckage cast a long shadow across the plain. A thin ochre haze covered the ruined land.",
-        "When Oliver caught up to her, Læsa was sitting on the edge of the catwalk, legs dangling over the edge. She gazed out with a distant curiosity.",
-        {
-          "text": "\"[wondering]Look, Dusty,\" she said. \"[wondering]Those black locusts are coming our way.\"",
-          "speaker": "læsa"
-        },
-        "He spotted them: a group of about twenty guardians. They weren't walking. They were hopping with Shunts—an infantry propulsion harness engineered by the same people who had made the Hopper.",
-        "[#whump]Whump. One jumped. [#whump]Whump. The second followed. [#whump]Whump.",
-        "Sitting down beside her, Oliver watched the guardians reach the wreck. Just as they did, a [#ripple]ripple burst through the air. All at once, they dropped like dead flies. Each of their bodies hitting the ground kicked up a small cloud of dust, powdering their black figures with rust.",
-        {
-          "text": "\"[whispered]Our nest is finally quiet,\" she whispered, as if sharing a secret. \"[whispered]He hates those black wasps. Now, something beautiful will grow there. Brushstrokes of a new beginning.\"",
-          "speaker": "læsa"
-        },
-        "Before he could ask what she meant, a faint glow rose from a breach in the wreckage. An angelic figure appeared. His skin glowed with swirling geometric light. He raised his arms, and from his back, large wings unfolded. The ship started to [#angel-hum]hum softly. More crew members emerged from other openings in the hull, drifting toward the glowing man like a flock returning to its shepherd.",
-        "The hum swelled. Læsa leaned forward. She turned to Oliver and pressed herself closer to him. She gently placed her hand on his chest, calming his heartbeat.",
-        {
-          "text": "\"[soothing]Don't be scared,\" she whispered. \"[soothing]Even inside the storm, it's all rainbows.\"",
-          "speaker": "læsa"
-        },
-        "The moment was interrupted by the [#thruster]whine of maneuvering thrusters high above. A shadow dropped through the turquoise sky like a slice of polished night.",
-        "Oliver jumped up, as if stirred from a dream. With trembling hands, he fumbled inside his rucksack. He pulled out a small device and activated it. Læsa watched with wonder. The shimmering shadow above them reacted, dropping lower, and from it, a blade of white searchlight cut through the ochre haze. The device in Oliver's hand [#pong]pinged.",
-        "The Stingray's searchlight scanned the wreckage, lingering over the sacred gathering below until it landed on Oliver and Læsa. A brilliant white circle made them the center of the world. A [#winch]winch whined, and a harness descended, twisting around its cable.",
-        "Oliver gently secured the harness around Læsa, then himself. She did not let go of him. He wrapped his free arm around her as the Stingray lifted them from the wreckage and the strange new world born within it.",
-        "As they ascended, Oliver looked down. The glowing flock paid their departure no mind. In their embrace, Læsa pressed her lips into Oliver's ears.",
-        {
-          "text": "\"[wondering]Where are we flying to, Dusty?\"",
-          "speaker": "læsa"
-        }
-      ]
+     "text": "I’m lying. [#pause]There is a lot more."
     },
     {
-      "type": "scene-break"
+     "text": "When I was brought here by…"
     },
     {
-      "heading": "CRYO-BAY · FREYA HOMESTEAD",
-      "paragraphs": [
-        "Supported by Joana, Astrid Vilde took slow, small steps toward the cryo-bay exit. Each one was an act of will.",
-        "Joana had managed to dress her in a gray-weave shirt from the boy patient. The shirt clung to her damp frame. Over it, Joana's utility jacket hung unzipped, the heavy mustard-colored canvas a shield against the bay's artificial frost. The sleeves were rolled back into thick cuffs, exposing Vilde's pale arms and the faint blue-violet map of her veins. A pair of loose pants was pulled onto her as well, cinched tight at the waist to keep them from slipping.",
-        "There was no time for anything else. Her bare feet dragged against the deck.",
-        "Vilde [#cough]coughed, her body still fighting the violent shock of revival.",
-        "A flatbed transporter [#screetching-halt]skidded sideways and slammed to a halt directly in front of them, a red-haired girl at the wheel.",
-        {
-          "text": "\"[shouting]Joana! In the back!\" Lysanne screamed.",
-          "speaker": "lysanne-sutherland"
-        },
-        "Joana guided Vilde into the back. She noticed Ian, slumped against a pile of greasy tarps. One hand was clamped to his shoulder, where a dark stain had spread across his jumpsuit.",
-        {
-          "text": "\"[choked]Ian,\" she choked out, scrambling toward him.",
-          "speaker": "joana-perera"
-        },
-        "Joana's hands were on her husband. Her medical training crashed in.",
-        {
-          "text": "\"[rasping]Guardians. Gunshot, through-and-through,\" he rasped. \"[rasping]I failed to stop him. Olly. Our plan. I thought I could—\"",
-          "speaker": "ian-perera"
-        },
-        "Ian looked past his wife to the disoriented commander.",
-        {
-          "text": "\"[disoriented]Who are you?\" Vilde gasped out, disoriented.",
-          "speaker": "astrid-vilde"
-        },
-        {
-          "text": "\"[urgent]Friends,\" Joana replied.",
-          "speaker": "joana-perera"
-        },
-        "She [#clamps3]banged on the back of the cab.",
-        {
-          "text": "\"[shouting]Go!\"",
-          "speaker": "joana-perera"
-        },
-        "The transporter moved. Ian's teeth gritted against the pain as Joana worked to keep her husband from bleeding out. She did the best she could with what was at hand, just trying to hold on to him until they reached the place where more could be done.",
-        "The Med-Post [#doors-peel]doors peeled apart, and a bright white light spilled out. Inside, hands took Ian without ceremony, and Joana followed anxiously behind him.",
-        {
-          "text": "\"[yelling]Emergency room!\" Fatima yelled.",
-          "speaker": "fatima"
-        },
-        "As more hands took Ian as he vanished through [#er-doors]swinging doors, Fatima stepped in front of Joana with hands gently raised, preventing her passage.",
-        {
-          "text": "\"[firm]Just him. Now explain. What happened?\"",
-          "speaker": "fatima"
-        },
-        {
-          "text": "\"[gasping]Gun. Shot.\"",
-          "speaker": "joana-perera"
-        },
-        "That was all she could manage between her gasps.",
-        "While everyone's attention was on Ian, Vilde had also made her way into the Med-Post. With the last of her limited energy she sagged against the bulkhead. Luckily, Lysanne spotted her and managed to catch her before she folded, steering her toward a bench bolted to the wall.",
-        {
-          "text": "\"[whispered]Su,\" Joana said. The name scraped out of her. \"[whispered]Zoë.\"",
-          "speaker": "joana-perera"
-        },
-        {
-          "text": "Fatima smiled. \"[gentle]Asleep. Both of them.\"",
-          "speaker": "fatima"
-        },
-        "Ian was in care, and Su and Zoë were safe. Relief flooded her system and slumped with sudden weariness.",
-        {
-          "text": "\"[gentle]You should sit,\" Fatima offered.",
-          "speaker": "fatima"
-        },
-        "Then she glanced at the other patient they'd brought in with them.",
-        {
-          "text": "\"[hushed]Is that…\"",
-          "speaker": "fatima"
-        },
-        "Joana nodded once.",
-        "Vilde rested her head against the bulkhead and looked through a half-drawn curtain. She saw a small girl sleeping on a cot. Next to her, a young woman with bruises along her cheek was also asleep.",
-        "A guardian sat in the chair between them, wearing armor that was unfastened at the collar. Her helmet rested on the floor, and her short, dark curls looked a little damp. The girl didn't look like a guardian on duty at all. She did not look up when Vilde looked at her. She looked defeated. Her shoulders curled forward inside the armor. Her eyes were on the floor between her boots. One hand rested on the young woman's wrist. She did not seem to know she was still holding it."
-      ]
+     "text": "Oh. I haven’t told you about *him*. I guess I haven’t told you much about myself either. Then there’s *the gift*. Fuck, I forgot that too. [#pause]Everyone is supposed to receive a gift in passage. I won’t mess with the sacred rituals of extradimensional intelligences capable of folding the fabrics of our universe. But, well, it looks like the souvenir shop’s sold out anyway. So, I guess I’ll give you this. [#pause]The contents of my jar. But the label that was on it, I told you, is not relevant for what’s next. But shit, I’m out of time. Or out of mind. Regardless, I do have to be straight with you. ’Cause fuck, man. I’m done. I’m done training myself about myself. So I’ll just give it to you straight. *Me.* And, lacking any better inspiration, I will call you ‘Next,’ because that is what you are. The version of me that comes after.[#pause2]"
+    },
+    {
+     "text": "Okay, so I was on my knees. The dartswarm flensed the last of my humanity out of my skin. I was ready to be mulch. [#pause]But he carried me. *Gabræl.* [#pause]He flew me *through* the ground. I’m no poet, but damn. [#pause]The ground opened like a mouth. [#ground-tear]The topsoil liquefied. One second it was solid turf and the next it was dark sludge, and it moved aside for us. There were roots in it, thick ones full of a pale, milky sap, and it looked like they were tearing the lips apart. We flew through a cave system. Labyrinth? Cathedrals. Fuck, I’m no linguist either. Well, they were definitely not vurnshafts, though they were made by something. We flew past walls or windows. I couldn’t tell. Obsidian. You know, like the slabs in the star chamber from which the Smiths carved their Wellglass."
+    },
+    {
+     "text": "One of them opened like a door. [#portal-open]A window. A *portal*. [#pause]In there, it wasn’t dark at all. No shadows survived its beauty. It was like surfing through a kid’s kaleidoscope, winding in all directions. I was so fucking spin sick. I barfed all over it. [#retch]*Through* it. [#pause]There, see, not a poet. Muro would have done a better job at this. But his ‘Next’ is inside another box. And Gary is in his."
+    },
+    {
+     "text": "Then we went down again. Gravity reversed its grip, and it felt then as if we were going up. It rained. I was sure we’d slam into the ceiling. [#pause]*Floor*. But the granite rippled as if a giant had just spat on it. [#granite-ripple]There, Gabræl released me. I sank into a sludge as dense as honey, scalding hot. It clung. It cooked. A chemical baptism. Layer by layer, sloughing into the honey until my bones gleamed clean. No mercy sleep arrived. It still hasn’t. Not even now, with all of it dissolved. No more body. My next vessel will be this tin can."
+    },
+    {
+     "text": "*Fuck!*"
+    },
+    {
+     "text": "At first, I thought it better not to tell you all this. [#pause]But yeah. You need to know about Gabræl. He is the guardian of the Wellspring. I’ve joined his guard now. [#pause]He knows Gupta is coming, riding the *Bris* like a lightning rod. Well. *Æzal* is. And Gabe takes issue with his second coming. [#pause2]If only that prick Ulre knew what was about to hit him."
     }
-  ]
+   ],
+   "type": "epigraph"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "heading": "FREYA PORT",
+   "paragraphs": [
+    {
+     "text": "Heavy [#docking-clamps]clangs rang out as the port’s huge docking cranes latched onto the hull of the *FNS Brisinger*. Behind the docks, the Homestead—once the *FNS Freya*—sparkled, its commissioned areas linked by glowing neon lines. Scitters and Eyewyns darted like nervous insects, checking and recording each step of the docking process. On the observation gantries, guardians and dockworkers exchanged worried glances. Ulre Corbin had ordered the rest of the Homestead into lockdown. Anyone hoping for news about loved ones had to wait in their habs."
+    },
+    {
+     "text": "The *Brisinger*’s main gate cycled open. Three cranes hauled a white umbilical docking bridge into place, connecting the port to the gate."
+    },
+    {
+     "text": "Ulre Corbin strode from the *Depeche* toward the bridge with Heimward Jax at his side. Behind them, a squad of heavily armed guardians formed a line, their rifles at the ready. A silhouette stepped through the gate on the other end."
+    },
+    {
+     "text": "Captain Raj Gupta still wore the tattered, painted uniform. His skin and golden eyes glowed faintly. His bare feet made no sound on the metal deck as he ambled forward. He stopped before Ulre, smiling."
+    },
+    {
+     "text": "[clipped]“Captain Gupta,” Ulre began, squinting. [clipped]“You’ve violated a dozen fleet protocols. You will hand over your ship and your crew. Immediately.”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "Gupta’s smile didn’t falter. [serene]“We have brought many gifts, Ulre Corbin. How will you receive them?”",
+     "speaker": "rajendra-gupta"
+    },
+    {
+     "text": "Ulre’s jaw tightened. [clipped]“We will take them.”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "Gupta clapped. [serene]“Ideas, thoughts, emotions, memories…” He paused, and within his golden eyes, a universe swirled as if he were experiencing each concept as he spoke it. “…[serene]friendships, wisdoms, sensations,” Gupta added gently. [serene]“*How* will you take them? With a gun?”",
+     "speaker": "rajendra-gupta"
+    },
+    {
+     "text": "Initially, Ulre had been confused by the man’s appearance, but he was now sure he was speaking to a madman."
+    },
+    {
+     "text": "[snapping]“I see a derelict ship and a captain suffering from psychosis. An aberration!” Ulre snapped, his patience fraying.",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "[serene]“Ah,” Gupta said, [serene]“you see a threat. A disorder.” He tilted his head. [serene]“And tell me, Director… [#pause]have you ever asked the ocean which one is the aberration? It will say the shore.”",
+     "speaker": "rajendra-gupta"
+    },
+    {
+     "text": "Ulre stared at him and went over the sentence twice. It was poetry turned back to front, and he couldn’t make it compute."
+    },
+    {
+     "text": "Ulre snarled. [snarling]“What else am I to make of a captain who has clearly defiled himself and his ship? You arrive without any consideration for the state of absolute crisis we are in. You drop onto my doorstep, unannounced, unresponsive… [#pause]and *smudged*. You reek!”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "Gupta sniffed the Maireean air. [gentle]“*Your* doorstep?! The tide does not ask the shore for permission. It simply comes.” He smiled with pity. [gentle]“You try so hard to control the waves, little king. Has no one taught you how to swim?” Gupta took a slow step closer, his golden eyes dimming to black as if gathering all light within. “Be careful now,” he warned. “You might drown.”",
+     "speaker": "rajendra-gupta"
+    },
+    {
+     "text": "Gupta’s smile faded. His skin glowed brighter, and the paint on his uniform came alive. He raised his hand, and the *Brisinger* responded."
+    },
+    {
+     "text": "The whole vessel [#hull-groan]shook. The huge docking clamps, which had held the ship tightly, [#screetch2]sparked and screeched under the strain. [#close-alarm-short]Alarms blared throughout the port. Ulre took an involuntary step backward."
+    },
+    {
+     "text": "[resonant]“*You* stand on *our* shore,” Gupta continued. [resonant]“We are a tidal wave. Yet you mistake us for a little puddle you can stamp your boots in. We’ll be happy to welcome you in.”",
+     "speaker": "rajendra-gupta"
+    },
+    {
+     "text": "The *Brisinger* [#hull-groan2]groaned again. The first docking clamps [#docking-shriek]tore loose in a shower of sparks. [#docking-shudder]The whole dock shook. Shouts and screams of panic could be heard from all around the docks. When Gupta spoke again, his voice was no longer his own. The whole crew spoke through him as one, and it thundered loud enough to rattle Ulre’s bones."
+    },
+    {
+     "text": "[choral]“Little king,” the voices boomed. [choral]“Step aside. [#pause]Receive our Gifts.”",
+     "speaker": "rajendra-gupta"
+    },
+    {
+     "text": "Ulre froze. Something in him screamed to yield, to step aside and let it pass, this force he didn’t understand at all."
+    },
+    {
+     "text": "But he was Ulre Corbin, and he did not give in to chaos, and he would not reason with nonsense."
+    },
+    {
+     "text": "[growling]“Jax,” Ulre growled. [barking]“Take him. Send your men aboard. Secure it. Whatever it takes.”",
+     "speaker": "ulre-corbin"
+    }
+   ],
+   "place": "FREYA PORT",
+   "icon": "homestead"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "Jax and his two best men rushed the glowing man and went for Gupta’s arm, but there was nothing there to hold on to. The man simply flowed away from them like a ripple in the fabric of the world. Jax was used to clear rules, action and then reaction, and he couldn’t make sense of it."
+    },
+    {
+     "text": "He lunged, grabbing and clutching, and all his hands touched was the glowing paint swirling on Gupta’s skin. When Jax pulled back, the paint was already moving up his gauntlet. It slipped in under his armor and spread over his limbs and up onto his face, and through his visor the world broke into a kaleidoscope of light. The Fold had found him again."
+    },
+    {
+     "text": "The [#baton-thwack]hard hit of a baton felt like a blanket, like someone tucking him in for the night. Then came the dull snap of a buckle coming loose and the soft [#belt-unbuckle]scrape of leather, and he knew that sound. But this time it became the [#keys-unlock]*clink* of a key turning in a lock he had been trapped behind his entire life, and then the sound of a [#door-swing]door swinging open."
+    },
+    {
+     "text": "He was a child again, looking up at a giant, and when the brute raised a hand, young Jax flinched and cowered. The giant’s face, his own older face, like his father’s, twisted in contempt. The giant Jax [#strike]struck the boy hard. Little Jax flinched."
+    },
+    {
+     "text": "The kaleidoscope turned, and the shards of light assembled into a new image. Now he was a baby on the floor, spitting out his pacifier—a strange gift he’d received during his Fold transit hallucinations. It landed next to a colorful block. A woman, the nursery worker, fell beside him. A heavy boot kicked her side. She looked at baby Jax with so much pity and sadness that it cut straight into him. The shame he had kept hidden under his rage was out in the open."
+    },
+    {
+     "text": "In her gaze it all came back. He was in his childhood home, a small boy hiding under a table, and his father was drunk again. His mother put herself between the boy and her husband’s drunken rage to shield him. He remembered her cries, and afterward her cool hand on the back of his neck, as if nothing had happened. And he remembered what he had done: *nothing*. He had made himself small and let her take the pain that was meant for him. He had been a coward."
+    },
+    {
+     "text": "His entire life, every “lesson” he had administered had been a lesson meant for the terrified boy still hiding under that table. His father’s fist."
+    },
+    {
+     "text": "Her pitying gaze remained on him. She did not condemn him. She showed him. Now the room rearranged itself through his mother’s eyes. The blows. The walls closed in. But she did not flinch. Then he understood. Every blow she took was a victory. She had withstood his storm and held her ground. By staying small, hidden, Jax had given her victory its meaning."
+    },
+    {
+     "text": "The belief that he was a coward who had done nothing faded away. He realized now: he had survived, and that was enough. The rage, the fear, the shame—an evil spirit—left him. For the first time, he was at *peace*."
+    }
+   ]
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "Ulre caught himself, gripping the rail. A few meters ahead, Jax stood still as the paint crept over his armor and vanished into its seams. His Heimward. Jax lowered his arms and lifted his face to the *Brisinger*’s light. Behind the smeared visor, Ulre saw something he had never seen in him: rest. He looked so peaceful. Ulre’s knuckles whitened on the rail."
+    },
+    {
+     "text": "Squadrons stormed from the gantries and docking clamps onto the *Brisinger*. Their [#mag-boots]mag-boots sucked onto the hull, and with [#plasma-cutter]plasma cutters, they sliced their way in. The docking bridge [#shuddering-plates]shuddered and snapped partially. And with it, Jax, like a statue, toppled from the docking bridge. From there, it was a long way down."
+    },
+    {
+     "text": "Gupta’s body changed into shimmering pearl drops raining back into the ship. The change was smooth, as if the space fabric folded into a current of colorful paint. Ulre saw their whole interaction at once. Every word, movement, and feeling was packed into a single instant. Afterimages of himself and Gupta flickered through the bridge, like reflections in a hall of mirrors. He even glimpsed moments that hadn’t happened yet: the *Brisinger* rising, rolling, then falling. He saw Gupta’s true form within the current of paint. He was not a man but a kind of mechanical elf—a divine mathematician sketching a whirling nexus of countless intersecting filaments of light. Structures that danced between spheres, cubes, and a thousand other forms whose names Ulre did not know."
+    },
+    {
+     "text": "Ulre also saw himself an infinite number of times. He reached out to his past self, wanting to warn himself to undo everything, to give in, step aside, and let the force pass. The feeling made him dizzy."
+    },
+    {
+     "text": "The pearly shimmer faded. The *Brisinger*’s main gate closed with a hiss. The docking arms snapped. Ulre shook his head, trying to find his way back to the present. The great ship, now free from its tether, began to rise. “No!” he screamed, desperately trying to rescind his earlier orders. “Stop! Don’t shoot! Don’t shoot!”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "But chaos ruled. His shouts were lost in the blare of klaxons. A ground turret fired, its white beam scraping along the *Brisinger*’s belly. The ship above tipped onto its side."
+    },
+    {
+     "text": "At that point, everything resolved at once, brutally precise. Distances made sense again. Nothing competed for his attention. It scared him, but it also made him feel free, light, as if the ground beneath him had quietly given permission for gravity to take his regrets from him. He realized that until now, he had never truly left his broken home. And that when he stepped outside of it for the first time, he would not meet solid ground but an ocean. He was going to have to learn how to swim."
+    }
+   ]
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "heading": "THE BRIDGE, FNS DÁINN",
+   "paragraphs": [
+    {
+     "text": "Technically, the polycarbonate seat was hers now, but its form still seated Ben’s ghost. *I don’t even want it*, she thought, and sat up straighter so the chair wouldn’t notice. Ulre had assigned eight guardians as a security detail, two of whom kept Ionie “company” at all times. Her slate, docked to the captain’s chair, [#slate-burn]burned a mocking note: ORBITAL OVERRIDE ACTIVE. It meant the helm was dead and all comms monitored.",
+     "speaker": "ionie-jia"
+    },
+    {
+     "text": "Ionie was but half-awake. Every blink carried her back into flashes of her dream, as vivid as in sleep. *Blink*. Salt stiffened her hair, crusted into the seams of her dried skin. The timber hull pressed hard up against her spine; her arms were drawn backward along it, spread and fixed. It was clear she’d been hanging there a long time. Barnacles adorned her etched attire. Someone had carved her smiling. *Blink*. The sea stretched ahead. Black basalt pillars rose like jagged teeth from the foam, slick with kelp and ancient malice."
+    },
+    {
+     "text": "[#slap-hiss]*Slap. Hiss.*"
+    },
+    {
+     "text": "The distance to them closed fast. *Blink*. Whatever tar and nail had fixed her there did not yield. [#wood-groan]Wood groaned, but the bow held its line."
+    },
+    {
+     "text": "She was the figurehead, set at the prow. The spray was a barrage of cold needles against her face. [#roaring-wave]The sound of the surf was a roar that swallowed her breath. The stone teeth loomed, ten meters out. Five. Doom. The same fate awaited the *Dáinn*."
+    },
+    {
+     "text": "*I am the shield that won’t hold,* she thought.",
+     "inner_voice": "ionie-jia"
+    },
+    {
+     "text": "Ulre had been precise and forthright with her about the outcome: drain the blood, harvest the organs, and discard the husk. He’d outlined the procedures for a “controlled landing.” To crash it so it could be stripped for whatever metal could be of use. Her first duty was to send the *Dáinn* on its last flight.",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "Ionie tracked how a cargo hauler banked away from the cargo bay. It had loaded the atmospheric processors created for the Plateau below. A fuel-skimmer loomed in the darkness like a bloated tick, drinking the last tanks dry. Further out, the *Bygul* and the *Trjegul* drifted in parallel orbits, like livestock already lined up for slaughter. They would share the *Dáinn*’s fate."
+    },
+    {
+     "text": "*Tack. Pause. Crrrk. Tack.* Heat was moving through the circulation lines and the bulkheads creaked as it went by, low. The guardians heard a dying ship groaning into its grave. Ionie had trained her ear on it and heard the opening chord. One finger on the docked slate. The micro-sensor behind it was tuned to structural resonance; it took whatever shivered up through the floor bolts and the chair’s spine. The *lyrics.* Dom’s name for his hack. With a little help from Steven Gail, they’d worked it into a clandestine telegraph."
+    },
+    {
+     "text": "A single line of gray text bled across the dark glass, barely visible: [ LUNGS BYPASSED ]. It blipped three times then disappeared. The docked cargo hauler’s crew thought they were vacuuming out the Dáinn’s oxygen reserves. Gail had rerouted the intakes, and what their pumps pulled was a pressurized slurry of inert nitrogen. Waste ballast."
+    },
+    {
+     "text": "Ionie took a sip from Ben’s old mug. She had to force herself to gulp down the bitter dregs, blinking hard. The wooden mask of the figurehead shattered. Salt-crust flakes burst from her skin."
+    },
+    {
+     "text": "[#deep-humming]*Tack. Pause. Crrrk. Tack.*"
+    },
+    {
+     "text": "[MESS]"
+    },
+    {
+     "text": "Ionie nudged the mug over. It burst on the deck, coffee fanning dark from the captain’s chair to the bridge rail."
+    },
+    {
+     "text": "“Damn it.” She was already up. “I’ll have it cleaned.” She crouched for the big shards. One guardian shifted his boots; the other didn’t budge from behind the chair. “I don’t need assistance,” Ionie said, not turning. “Back in a pulse.”",
+     "speaker": "ionie-jia"
+    },
+    {
+     "text": "He came after her anyway. Why buff the scuffs out of the panels on a ship you’re about to crash? The bulkheads sweated where the temperature gradients disagreed. Nobody fixed that either. The garbage shaft was open, and some optimist had taped a handwritten TEMPORARILY OUT OF ORDER over it. Ionie weighed the shards in her palm and turned to the guardian. His hand had drifted toward his belt weapon and stalled there."
+    },
+    {
+     "text": "“Real ceramic,” she said, even. That earned the smallest nod. He stepped aside and dogged her, half a step back, all the way to the mess."
+    },
+    {
+     "text": "At one junction the gravity was a hair off and the deck dipped. Warmer air after that, and wetter. Yeast, spice. She smelled the mess before she saw the sign. The door slid open. The guardian took the threshold."
+    },
+    {
+     "text": "Omar, behind the counter with his sleeves rolled up and flour on his forearms and a pot simmering beside him, looked up as she came in. She held up the shards. “I broke a mug.”",
+     "speaker": "omar-newton"
+    },
+    {
+     "text": "“Ionie,” Omar said. In the mess, ranks stayed at the door, just like the guard. [wry]“You’re taking the ship apart already?”",
+     "speaker": "omar-newton"
+    },
+    {
+     "text": "She almost laughed."
+    },
+    {
+     "text": "Omar clicked his tongue, already reaching for another. [low]“Ben’s?”",
+     "speaker": "omar-newton"
+    },
+    {
+     "text": "She nodded."
+    },
+    {
+     "text": "“That one had opinions. Shame.” He slid a new one over and she took it. Then, without a glance at the guard, he leaned in low. “Martel’s cooked something.”"
+    },
+    {
+     "text": "Ionie put the shards down and leaned on the counter. Omar had tiled it himself out of whatever plates and mugs the crew broke. There was a blue fish, and half a sun beside the logo of a shipping line that didn’t exist anymore. She ran a finger along the grout of the mosaic. Ben’s mug could go in there somewhere."
+    },
+    {
+     "text": "With a wink, he passed her a lunchbox. She opened it. A sandwich cut cleanly in half. She lifted the liner underneath. A false bottom slid free. Inside lay a wafer-thin slate. With her back to the guard, she tapped it awake. It displayed cryopod biotelemetry from the COG network. Pre-transit baseline. Martel’s annotation surfaced alongside the stream."
+    }
+   ],
+   "place": "THE BRIDGE, FNS DÁINN",
+   "icon": "dainn"
+  },
+  {
+   "type": "code",
+   "paragraphs": [
+    {
+     "text": "< This is not the record of a human entering the Fold for the first time.\nThis is a record of someone who has been through it before.\nIonie scrolled.\nI pulled this information from our improvised EGG.\nWe’ve connected it to the COG network.\nKaspar Savannen erased this and stored a backup in this drive.\nThe biotelemetry belongs to an individual named “Ian Perera.” />",
+     "speaker": "kaspar-savannen"
+    }
+   ]
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "The clandestine archives. The early expeditions into the Yreus system. Pioneers dispatched before the fleet. This individual had been one of them. Her nails bit into the soft composite of the lunchbox. She put the sandwich back and closed the box."
+    },
+    {
+     "text": "[wry]“That’s the look of someone who’s lost their appetite,” Omar said. [wry]“I’ll save it for later.”",
+     "speaker": "omar-newton"
+    }
+   ]
+  }
+ ]
 }

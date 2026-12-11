@@ -1,438 +1,634 @@
 {
-  "title": "A New Science",
-  "sections": [
+ "title": "Rebound",
+ "opener": "combined",
+ "icon": "leaf",
+ "sections": [
+  {
+   "paragraphs": [
     {
-      "type": "epigraph",
-      "paragraphs": [
-        "It obviously doesn't make sense. [#pause]But you'll figure this out.[#pause] This new science.",
-        "Smile. Nod. Take notes.[#pause] Or pretend to. [#pause]That's what I did. And here we are.[#pause2] Here's what I got."
-      ]
-    },
-    {
-      "heading": "A BEAT LATER \nTIC, FNS DÁINN",
-      "paragraphs": [
-        "The meeting broke up. Lieutenant Ionie Jia stepped up beside her captain. Her eyes darted nervously.",
-        {
-          "text": "\"[nervous]What about the *Bris*, Cap?[#pause] Shouldn't this have been on the table?\"",
-          "speaker": "ionie-jia"
-        },
-        "Ben tightened his jaw and gave her a slight tilt of his head as a silent command to follow. He led her away from the command decks and down quiet corridors to a rarely visited part of the *Dáinn*. Though not a science vessel, the *Dáinn* housed an Astrometrics & Cartography lab called the Orrery. [#doorhiss]The room was circular and dim, [#hum-throb]lined with humming server racks. In the center, a complex holographic model of the Yreus system was spinning.",
-        "Yra was a bright G-type star, a little smaller than Sol. The closest planet was Muspel, a scorched, iron-rich world. Next came Mairee. Beyond Mairee lay Ysk, a cold desert with a thin carbon dioxide atmosphere and polar ice caps of frozen water. It might have served as a future outpost, though it would have been a difficult one. Impossible now. After that was the Ginnunga Gap, a wide, dense asteroid belt much larger than Sol's. Beyond the belt were two giant planets. First was Ymir, dark and majestic with charcoal rings. Farthest out was Nefir, a smaller ice giant that glowed deep blue in the distant twilight.",
-        "A woman stood before the hologram, her back to them. She was tall and rail-thin, with white hair cut in a severe, asymmetrical style. She wore the dark blue uniform of the Science division.",
-        {
-          "text": "\"[introducing]Ines Martel,\" Ben introduced.",
-          "speaker": "benjamin-westhoff"
-        },
-        "She turned, and Ionie immediately noticed her eyes. They were artificial, mercury-bright spheres. Ionie had heard that Martel lost her original eyes to a genetic disease, so they had been replaced with bio-engineered optics.",
-        {
-          "text": "\"[dry]Captain. Lieutenant,\" she said in a quiet voice. \"[dry]Here I was, hoping to find a little peace in this sanctuary for the rest of the ride.[#pause] Now I'll guess I have to find another place to hide.\"",
-          "speaker": "ines-martel"
-        },
-        {
-          "text": "\"[firm]Not before you share what you've been brooding on, Ines,\" Ben said.",
-          "speaker": "benjamin-westhoff"
-        },
-        "A smile appeared on Martel's lips. She gestured toward the main display, where a series of complex brain-scan schematics and neurochemical graphs materialized.",
-        {
-          "text": "\"[explaining]This is our crew's standard biometric log from the transit,\" she explained. \"[explaining]Notice the spikes. The brain attempts to process a non-Euclidean event by generating a controlled hallucination. Symptoms such as vertigo and unusual visual patterns are common experiences among the crew, even after the Fold passage.\"",
-          "speaker": "ines-martel"
-        },
-        "She swiped her hand, and a new set of data appeared, a chaotic explosion of color, its graphs spiking off the chart.",
-        {
-          "text": "\"[focused]This,\" she said, her silver eyes swirling, \"[focused]comes from the *Brisinger*'s logs, which I accessed through the *Stingray* uplink. When I analyzed the data, I found something unusual. Their transit was different.\" She fidgeted with her fingers. \"[hesitant]They got…[#pause] entangled.\"",
-          "speaker": "ines-martel"
-        },
-        {
-          "text": "Ionie folded her hands behind her back. \"[puzzled]Help me make sense of that.\"",
-          "speaker": "ionie-jia"
-        },
-        "Martel paused and stared at the swirling hologram.",
-        {
-          "text": "\"[measured]The Fold alters both space and consciousness. Consider our perception of reality as a net. As we live our lives, we pull this net through the universe, and our perception of reality is determined by the structure of the net and what it captures, such as what we can measure, name, and categorize. However, the net contains holes, allowing most of the universe to pass through unnoticed by our consciousness.\"",
-          "speaker": "ines-martel"
-        },
-        "She glanced from Ionie to Ben.",
-        {
-          "text": "\"[explaining]When we enter the Fold, the controlled inversion of spacetime temporarily alters the structure of our perceptual net, enabling us to perceive these phenomena.\" As she spoke, her hands traced the motion of unfolding a pair of socks.",
-          "speaker": "ines-martel"
-        },
-        "Ionie's brow furrowed as she tried to follow the logic. Martel pointed at the *Brisinger*'s chaotic data.",
-        {
-          "text": "\"[grave]Because they were exposed for so long, their perceptual net was torn open and caught something huge and strange. They still carry it with them.[#pause] I believe their nets became entangled with another one from another dimension. The Fold did not simply collapse, Captain.[#pause] They are now dragging it with them.\" She folded the fingers of both her hands together.",
-          "speaker": "ines-martel"
-        },
-        {
-          "text": "\"[pressing]So, you're absolutely positive?\" Ben pressed.",
-          "speaker": "benjamin-westhoff"
-        },
-        "Dr. Martel's silver eyes fixed on him.",
-        {
-          "text": "\"[steady]I don't have a name for this yet, Captain.[#pause] It's a new science.[#pause2]\"",
-          "speaker": "ines-martel"
-        }
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "heading": "BRIDGE, FNS BRISINGER",
-      "paragraphs": [
-        "Stroke by stroke, Captain Raj Gupta repurposed the bridge of the FNS *Brisinger* into a cathedral. The entire viewport was now fully covered in nutrient paste and glowing algae.",
-        "Gupta sat cross-legged on the floor before the captain's chair, methodically painting symbols on the deck plates. Adrian Farley observed from the captain's chair, Carlson kept an eye on the consoles, and Stacey Kiran worked at the comms station, trying to restore the uplink.",
-        {
-          "text": "\"[reflective]Captain,\" Adrian Farley said, \"[reflective]the problem is the separation. Some see the mind as separate from the body. Others do not.[#pause] But that dualism still shapes how we understand ourselves.\"",
-          "speaker": "adrian-farley"
-        },
-        "Gupta paused his work. His golden eyes found Farley's.",
-        {
-          "text": "\"[amused]A human thing to think,\" he said. \"[musing]You look at a shadow on the wall and call it the Self.[#pause] You believe sacred thought and Soul could not have risen from the mundane mud, from lowly matter. So they must be visitors.[#pause] But from where?[#pause] You wonder.\"",
-          "speaker": "rajendra-gupta"
-        },
-        {
-          "text": "\"[countering]But that separation may be justified,\" Adrian countered. \"[countering]The body is a biological process. Life emerges from amino acids, light, and water.[#pause] But consciousness—intelligence, thought, dreams—what are those made of?\"",
-          "speaker": "adrian-farley"
-        },
-        {
-          "text": "\"[musing]What you do is make distinctions because otherwise you cannot sense it. You scoop with little cups and stick labels on them.[#pause] Useful inventions.\"",
-          "speaker": "rajendra-gupta"
-        },
-        "Gupta glanced around, past the consoles, the deck, the arc of the bridge window.",
-        {
-          "text": "\"[knowing]The brain creates and labels: me here, you there. Only afterward does it remember:[#pause] ah… we, together.[#pause] Without this and that, there is no world for you. Only for us.[#pause2] Even matter is not a fixed thing. What you experience as solid is slowed,[#pause] because you can't keep up, can you?\"",
-          "speaker": "rajendra-gupta"
-        },
-        {
-          "text": "Adrian could not keep up but nodded anyway. \"[uncertain]I don't think so.[#pause] But you can, right?[#pause] You can grasp it yourself?\"",
-          "speaker": "adrian-farley"
-        },
-        {
-          "text": "\"[slow]My existence,\" Gupta said slowly, \"[slow]was a canvas without frame.[#pause] Color blending without preference. Frequencies flowing without will.[#pause] I gave it form.\" He smiled crookedly. \"[intrigued]Now the paint has a will of its own. It splashes in every direction.[#pause] It shapes itself without knowing what it is doing. That's where it clashes.\"",
-          "speaker": "rajendra-gupta"
-        },
-        {
-          "text": "Adrian rubbed his face. \"[searching]Why aren't the others like you?\"",
-          "speaker": "adrian-farley"
-        },
-        {
-          "text": "Gupta opened his palms. \"[confiding]Because I had to choose.[#pause] Not everything fits inside this captain.\" His gaze slid briefly, accusingly, toward Adrian. \"[matter-of-fact]Your existence folded into ours.[#pause] And voilà.\" He spread his hands, indicating the rest of the *Bris*.",
-          "speaker": "rajendra-gupta"
-        },
-        {
-          "text": "Adrian frowned. \"[apprehensive]And now?\"",
-          "speaker": "adrian-farley"
-        },
-        {
-          "text": "\"[booming]Now we paint on your canvas,\" Gupta boomed, \"[booming]and together we swim against the Great Current!\"",
-          "speaker": "rajendra-gupta"
-        },
-        "As he spoke, a wave of dizziness swept through Adrian, as if he were falling backward. A realization flashed through him: he was not falling backward—everything was flowing through him too fast.",
-        "Gupta chuckled, as if recalling a private joke to temper his mood.",
-        {
-          "text": "\"[joyful]The flow is in a rush. More than you are.[#pause] Ah, this life is a beautiful rebellion!\"",
-          "speaker": "rajendra-gupta"
-        },
-        "Gupta's expression shifted, as though he were retrieving the posture of the old captain.",
-        {
-          "text": "\"[soft]So you believe your body is made of matter,\" he said softly, \"[soft]but your soul is not.[#pause] And so you asked yourself how something non-physical could ever be held inside something physical.[#pause] You think of it as a mechanism, but it is only rhythm.\"",
-          "speaker": "rajendra-gupta"
-        },
-        "His gaze did not leave Adrian.",
-        {
-          "text": "\"[reverent]The body only appears solid from our subjective experience.[#pause] In truth, it is a slow and beautiful thought, unfolding steadily—like a song, or a painting.[#pause] And within that unfolding, the self emerges. And like every thought, it will fade, making space for the next.\"",
-          "speaker": "rajendra-gupta"
-        },
-        "Gupta looked at Adrian with brief surprise, as though gazing into a mirror.",
-        {
-          "text": "\"[wondering]One thought does not recognize itself in the other.\"",
-          "speaker": "rajendra-gupta"
-        },
-        "The falling accelerated, and he spun. There was no more center to hold on to.",
-        {
-          "text": "\"[whispering]So…[#pause] who thought me?\" he whispered toward Gupta, toward himself, toward whatever still felt real.",
-          "speaker": "adrian-farley"
-        },
-        "But it appeared Gupta did not know the answer, even as he feverishly searched for it.",
-        {
-          "text": "*Cogito, ergo sum,* Adrian thought.",
-          "inner_voice": "adrian-farley"
-        },
-        "But another thought followed that did not recognize its predecessor.",
-        {
-          "text": "*Do I exist when I am not thinking?*",
-          "inner_voice": "adrian-farley"
-        },
-        "Adrian reached into his pocket, desperate to grasp onto something solid. He clutched a fragment of ancient rock found near his family's old homestead in Peru. Multiple scans had confirmed it: the internal molecular structure was too orderly, as if the stone had been \"worked\" by a lost technology. But as he turned it over, his thumb traced the unnaturally smooth, almost polished surface. He had kept it on him for that reason. As evidence that whatever had shaped it had slipped out of history.",
-        {
-          "text": "*A stone exists,* he reasoned. And in that moment, Adrian was no longer certain whether he was thinking about the stone…[#pause] or whether the stone was trying to understand itself through him.",
-          "inner_voice": "adrian-farley"
-        },
-        {
-          "text": "*A stone that thinks it is a stone is not just a stone.*",
-          "inner_voice": "adrian-farley"
-        }
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "paragraphs": [
-        "At the comms station, Stacey let out a frustrated sigh. Bypass cables were scattered across the floor, showing how long she'd been working without success.",
-        {
-          "text": "\"[frustrated]It's no good, Carlson,\" she said.",
-          "speaker": "stacey-kiran"
-        },
-        "Marcus merely shrugged.",
-        {
-          "text": "Stacey muttered, \"[muttering]The main comms relays aren't even broken. How am I supposed to fix something that isn't broken?\" She looked at Gupta, her lips pressed into a thin, angry line. She rolled her eyes and walked over to him. \"[firm]Captain, I need access to restore comms.\"",
-          "speaker": "stacey-kiran"
-        },
-        "Gupta looked up, eyes twinkling.",
-        {
-          "text": "\"[playful]Little Color, speak less. Paint more.\"",
-          "speaker": "rajendra-gupta"
-        },
-        {
-          "text": "\"[exasperated]Paint?! Right.\"",
-          "speaker": "stacey-kiran"
-        },
-        {
-          "text": "\"[coaxing]You have to teach her,\" Adrian said. \"[coaxing]Draw her the shape of your song.\"",
-          "speaker": "adrian-farley"
-        },
-        "Gupta veered up and walked barefoot to the comms station. He used his smudged finger to draw a wavy line across the console's dark screen. He sat back down, cross-legged.",
-        {
-          "text": "\"[encouraging]Try now,\" Adrian urged Stacey.",
-          "speaker": "adrian-farley"
-        },
-        "Stacey scoffed, knowing that smearing paint would have no effect, but walked back to the messy station. Her fingers followed the odd, flowing shape Gupta had drawn. Nothing happened at first. Then [#clickclack]a series of relays clicked on, and their lights changed from dull red to bright green. The algae brightened in response. [#chime]\"UPLINK ESTABLISHED,\" her console chirped.",
-        {
-          "text": "Stacey stared at her screen, completely surprised. \"[astonished]It…[#pause] it works.\"",
-          "speaker": "stacey-kiran"
-        },
-        {
-          "text": "Gupta laughed. \"[triumphant]You see! Nature opens its eyes to those who paint!\"",
-          "speaker": "rajendra-gupta"
-        },
-        "He pointed his dripping finger at the mural on the main viewport.",
-        {
-          "text": "\"[booming]And, Professor,\" Gupta boomed, \"[booming]do you still think that window ever looked out?\"[#pause2]",
-          "speaker": "rajendra-gupta"
-        }
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "heading": "STINGRAY",
-      "paragraphs": [
-        "Lena Hague finally relaxed in the cramped cockpit of the *Stingray*. For hours, she'd been a data courier, sending the *Brisinger*'s medical and science logs through the *Stingray*'s tight-beam link to the *Dáinn*. Her job was almost done.",
-        {
-          "text": "\"[#static][playful]Alright, Doc.\" Hale's voice crackled in her headset. \"[playful]You look like you could use a breath of fresh air.[#pause]\"",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "\"Strap tight. I'm taking you for a spin.\"",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "\"[excited]A spin?\" Lena replied with unmasked excitement.",
-          "speaker": "lena-hague"
-        },
-        "Hale grinned. [#clamps]The *Stingray*'s magnetic clamps released from the docking bay floor.",
-        "Stacey had managed to power up the main docking bay, giving them a proper place to dock. As far as Lena knew, Hale still hadn't figured out how to get out of the maintenance shaft. But that didn't stop him.",
-        {
-          "text": "\"[nervous]You're sure this is a good idea?\" Lena wrapped her fingers along the console rail as the shuttle veered backward.",
-          "speaker": "lena-hague"
-        },
-        {
-          "text": "\"[purring]Most definitely,\" Hale purred. \"[purring]Going in was easy.[#pause] Now we get to do the fun part.\"",
-          "speaker": "alistair-hale"
-        },
-        "The *Stingray* slid out of the scaffold, moving backward into the shaft. A huge Gravgrip swung toward them.",
-        "[#alert-pong]Proximity alerts blared on Lena's console.",
-        {
-          "text": "\"[alarmed]Hale, you're going to—\"",
-          "speaker": "lena-hague"
-        },
-        "At the last possible moment, Hale [#thruster-burst]yanked the yoke and slammed the lateral thruster. The *Stingray* jerked, dodging the Gravgrip by inches.",
-        {
-          "text": "\"[gasping]What are you doing?!\" Lena gasped.",
-          "speaker": "lena-hague"
-        },
-        {
-          "text": "\"[grunting]Reversing,\" Hale grunted, keeping his eyes fixed ahead.",
-          "speaker": "alistair-hale"
-        },
-        "The *Stingray* flipped, a flat spin that put their belly through a gut-wrenching G-force, pressing them deep into their gel-couches. The Gravgrip grabbed them with a [#clamps2]clunk. Hale let the controls go as the *Stingray* swept into the Magglider, which carried them through the industrial gravlock. After they slid through the locks, Hale was eager to take back the controls. The space was so tight that Lena had to mute the constant collision warnings.",
-        "For an exhilarating ten seconds, they sailed like a dragonfly through a canyon.",
-        {
-          "text": "\"[focused]A little to port,\" she urged, eyes locked on the telemetry. \"[focused]You're a half-meter off-center.\"",
-          "speaker": "lena-hague"
-        },
-        {
-          "text": "\"[terse]I'm not off-center,\" Hale bit out, his focus absolute. \"[terse]The shaft's warped.\"",
-          "speaker": "alistair-hale"
-        },
-        "He wasn't looking at his instruments. Instead, he kept his eyes ahead, making quick corrections. She could feel the ship drifting.",
-        "[#screetch]A loud, violent SCREEEEE of metal against metal ripped through the cockpit as the *Stingray*'s port wingtip scraped the wall. The whole shuttle [#shuddering-plates]shuddered. A shower of sparks burst outside Lena's window.",
-        {
-          "text": "\"[yelling]Too close!\" she yelled.",
-          "speaker": "lena-hague"
-        },
-        {
-          "text": "\"[calm]Just perfect,\" Hale noted, never taking his eyes off the tunnel. [#thruster-burst]He fired a micro-burst from a starboard thruster. The darkness of the shaft gave way to a star field.",
-          "speaker": "alistair-hale"
-        },
-        "She glanced at Hale, who casually stretched his fingers like he had just finished a simple parking maneuver.",
-        {
-          "text": "\"[wry]You,\" she exhaled, \"[wry]are an absolute menace.\"",
-          "speaker": "lena-hague"
-        },
-        {
-          "text": "\"[grinning]Yeah,\" Hale replied, turning to her with a wide, infectious grin. \"[grinning]A jab for a jab.[#pause] But you feel better now, don't you?\"",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "\"[dry]Next time,\" Lena said, \"[dry]I'm taking the stairs.\"",
-          "speaker": "lena-hague"
-        },
-        "They flew around the giant ship in a lap of honor. She was impressive.",
-        "The *Brisinger* was one of the fleet's older and more reliable ships, a super-freighter from the Sol system's expansion era that had been repurposed many times. She was bulky. Her windows and lights were scattered and uneven. Some windows were completely dark, but others glowed in a spectrum of hues.",
-        {
-          "text": "\"[whispering]She's a stark beauty, isn't she?\" Lena whispered.",
-          "speaker": "lena-hague"
-        },
-        {
-          "text": "Hale gazed out with a sad respect. \"[reverent]Yes,\" he agreed, \"[reverent]she is.\"",
-          "speaker": "alistair-hale"
-        },
-        "The *Stingray* dove, spiraling down toward a large, brightly lit docking bay.",
-        {
-          "text": "\"[calm]Alright,\" Hale said. \"[calm]That's enough sightseeing.\"",
-          "speaker": "alistair-hale"
-        },
-        "#landing]Hale leveled the shuttle and [landed it lightly on the docking bay floor. The magnetic clamps locked in place with a [#clamps]CLUNK. The cockpit stayed quiet while they waited for the [#airhiss]pressurization to finish.",
-        {
-          "text": "\"[curious]Hale, can I ask you something?\"",
-          "speaker": "lena-hague"
-        },
-        "He glanced at her, one eyebrow raised.",
-        {
-          "text": "\"[wry]You just did.\"",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "Lena rolled her eyes. \"[pressing]No, seriously.[#pause] You and Stacey Kiran, you two go way back, right?\"",
-          "speaker": "lena-hague"
-        },
-        "Hale's eyes flickered. Lena braced for the joke. The dodge. Instead, he let out a slow breath.",
-        {
-          "text": "\"[vulnerable]A little.[#pause] But I'm just now starting to really get to know her.[#pause] And she's getting to know me, too.[#pause] That scares me.\"",
-          "speaker": "alistair-hale"
-        },
-        {
-          "text": "Lena's curiosity was getting the better of her. \"[curious]So, is there more between you two?\"",
-          "speaker": "lena-hague"
-        },
-        "Hale turned away, now staring at the docking bay lights. For once, he sounded vulnerable.",
-        {
-          "text": "\"[vulnerable]She's the one I want to keep around.[#pause] And that terrifies me...[#pause2]\"",
-          "speaker": "alistair-hale"
-        }
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "heading": "CAPTAIN'S READY ROOM, FNS DÁINN",
-      "paragraphs": [
-        "Ben adjusted the projector's hue by a slight degree. Kiran had appeared too greenish.",
-        {
-          "text": "\"[#static2][efficient]Captain Gupta has agreed to talk,\" Kiran said.",
-          "speaker": "stacey-kiran"
-        },
-        {
-          "text": "Ben nodded. \"[calm]Patch him through.\"",
-          "speaker": "benjamin-westhoff"
-        },
-        "[#holopong]His image came to life, cross-legged on the floor of his painted cathedral. Too orangey.",
-        {
-          "text": "\"[warm]Raj,\" Ben began, captain to captain. \"[warm]It's good to see you.\"",
-          "speaker": "benjamin-westhoff"
-        },
-        {
-          "text": "\"[joyful]Ah, Ben![#pause] You've been knocking a long time.\"",
-          "speaker": "rajendra-gupta"
-        },
-        {
-          "text": "\"[urgent]Raj, listen.[#pause] The Fold is gone. Corbin has taken control of Mairee and is holding Vilde in biostasis.\"",
-          "speaker": "benjamin-westhoff"
-        },
-        "Gupta kept smiling. He tilted his head, looking curious and pitying.",
-        {
-          "text": "\"[pitying]No, no.[#pause] The bird is not in her cage. The cage is in her.\" He gestured around his bridge as if that would explain everything.",
-          "speaker": "rajendra-gupta"
-        },
-        "Ben realized he wasn't getting through.",
-        {
-          "text": "\"[careful]Her life is at risk, Raj.[#pause] And your crew…[#pause] Our people. The integrity of their bodies and minds must be respected.[#pause] We have a duty to them.\" He spoke carefully.",
-          "speaker": "benjamin-westhoff"
-        },
-        {
-          "text": "\"[delighted]Ah, their vessels!\" [#clap]Gupta clapped his hands, a joyful boom that no longer shuddered the ship. \"[delighted]Of course! We are only exploring them, learning the sound of their music and their colors so we can sing and paint together.\"",
-          "speaker": "rajendra-gupta"
-        },
-        {
-          "text": "\"[firm]Integrity, Raj![#pause] Their bodies and minds are sacred to us.\"",
-          "speaker": "benjamin-westhoff"
-        },
-        "Gupta kept smiling and tilted his head again.",
-        {
-          "text": "\"[musing]Ah.[#pause] You mean…[#pause] to be a single, perfect being.\"",
-          "speaker": "rajendra-gupta"
-        },
-        {
-          "text": "\"[measured]Yes. Something like that.[#pause] Not violated.\"",
-          "speaker": "benjamin-westhoff"
-        },
-        {
-          "text": "\"[pleased]A beautiful idea!\" Gupta said, [#clap]clapping his hands again. He leaned forward. \"[earnest]However, a seed does not have integrity like a stone.[#pause] Its purpose is to break open and become something greater.[#pause] The seed must give up its form to grow, just as we must.\"",
-          "speaker": "rajendra-gupta"
-        },
-        "Ben had already found this conversation to be deeply tiring.",
-        {
-          "text": "\"[pleading]At least…[#pause] promise me this.[#pause] Let those who are still…[#pause] seeds…[#pause] remain as they choose.\"",
-          "speaker": "benjamin-westhoff"
-        },
-        "Gupta went quiet. He glanced at the signs on his floor, then back at the flickering image of his old friend.",
-        {
-          "text": "\"[soft]The little Colors…\" he said in a soft, strange whisper. \"[soft]I will let them splash as they please and mingle as they wish.[#pause] They already do.[#pause] But… I have no idea what will appear on the canvas.\" He raised his voice back to its booming volume. \"[booming]But let's see!\"",
-          "speaker": "rajendra-gupta"
-        },
-        "It passed as the smallest reassurance to Ben. And for now, it would have to be enough.",
-        {
-          "text": "\"[grave]There is a threat,\" Ben said. \"[grave]The ESP.\"",
-          "speaker": "benjamin-westhoff"
-        },
-        "Gupta's expression changed. His joyful smile faded.",
-        {
-          "text": "\"[defiant]The ocean cannot be contained in a jar.\"",
-          "speaker": "rajendra-gupta"
-        },
-        {
-          "text": "\"[warning]Yes, Raj,\" Ben said. \"[warning]It cannot scoop the ocean, but it can scoop you.\"",
-          "speaker": "benjamin-westhoff"
-        },
-        "Gupta's smile returned as he tapped his temple.",
-        {
-          "text": "\"[playful]No, Ben.[#pause] I have a bigger jar!\"",
-          "speaker": "rajendra-gupta"
-        }
-      ]
+     "text": "Can’t be unseen. Can’t be unthought. [#pause]And, the gooey, yeah. Don’t touch that. [#pause]Don’t even *think* about touching that.",
+     "pause_before": 1000
     }
-  ]
+   ],
+   "type": "epigraph"
+  },
+  {
+   "heading": "15 CLICKS POST UNFOLDING\nSURVEY CAMP “THE LEAF”, MAIREE DELTA",
+   "paragraphs": [
+    {
+     "text": "[screaming]“FUUUCK!” Kirsten’s screams reached the camp before she did.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "The spore storm was over, and the jungle appeared peaceful again. They were a man short. No, a *boy*. The space where Nasr should have been was a gaping wound in their formation."
+    },
+    {
+     "text": "Once inside the air shield, the squad scattered. The veteran Axel met the First Guardian’s eyes, as worn out as she was, and turned away."
+    },
+    {
+     "text": "Kirsten didn’t stop at the washing station. [#muddy-boots]She marched straight through camp, her heavy boots muddying the deck plates. She entered her post and [#doorslam]slammed the hatch, and for a moment, it was quiet. Then [#crash]a crash, [#roar-female2]followed by another roar from within."
+    },
+    {
+     "text": "A pulse later, Sarah followed her in. The post was already a mess. A supply crate lay thrown against the far wall."
+    },
+    {
+     "text": "[soft]“Kirsten, please,” Sarah said softly. [soft]“This is not your fault.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[curt]“Get out,” Kirsten said, her back still turned away. Her broad shoulders shuddered. Her anger threatened to spill over.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[firm]“I am the one responsible,” Sarah said.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[bitter]“Responsible?” Kirsten turned around. Her eyes were full of tears, but also fire. [bitter]“You think this is about duty? We lost a kid. A kid! He was barely twenty.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[unflinching]“I know,” Sarah replied, unflinching. [unflinching]“I was there.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[roaring]“Tell that to his family! Tell them how you were *there*. Tell them what you did to stop me!”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[steady]“And how would you have it?” Sarah asked, chin up.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[venomous]“How dare you!” Kirsten’s roar sank to a venomous quiet. [venomous]“I’d have the boy back.” She stepped closer, voice a low, trembling growl that rose again: [trembling]“Rule one: My job is to bring my people back alive. All of them. Yours is to learn from this FUCKING HELLHOLE, so it doesn’t swallow another recruit!”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "The anger left Kirsten’s eyes. She slumped onto the overturned crate."
+    },
+    {
+     "text": "Sarah sat down beside her and, after a pause, put an arm around Kirsten’s armored shoulders. Kirsten seemed much smaller now. She rested her head against Sarah’s, their wet cheeks touching, sealing a peace words couldn’t have brokered."
+    },
+    {
+     "text": "Sarah took Kirsten’s trembling hand and pressed it flat against her own chest. [soft]“Do you feel that?” Sarah said softly. [soft]“My heart is racing. [#pause]I’m scared. [#pause2]I need you.”",
+     "speaker": "sarah-farley"
+    }
+   ],
+   "time": "15 CLICKS POST UNFOLDING",
+   "place": "SURVEY CAMP “THE LEAF”, MAIREE DELTA",
+   "icon": "leaf"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "Alani Jimenez and Jordan Axel had stayed together, cleaning and sorting their equipment in an ashen silence. A wiry, tanned man approached them: Marco Thieman, who led the other ranger team. The citrus smell of his insect-repelling ointment reached them from a distance. His squad was gearing up behind him, ready to head out."
+    },
+    {
+     "text": "“Axel. Jimenez.” Thieman greeted them with a grim nod. “Nasr?”",
+     "speaker": "marco-thieman"
+    },
+    {
+     "text": "Axel shook his head wearily."
+    },
+    {
+     "text": "Thieman knew enough. “What a bitch of a world.”",
+     "speaker": "marco-thieman"
+    },
+    {
+     "text": "[level]“Are you heading out, sir?” Axel asked.",
+     "speaker": "jordan-axel"
+    },
+    {
+     "text": "Thieman smiled, but there was no joy in it. [joyless]“Indeed. We’re going underground. Found another vurnshaft that might lead all the way down into a node.” He tapped his wristband. “We could map a nexus.”",
+     "speaker": "marco-thieman"
+    },
+    {
+     "text": "[quiet]“So late?” Jimenez asked quietly, looking up from his rifle. [quiet]“And after what happened to Nasr?”",
+     "speaker": "alani-jimenez"
+    },
+    {
+     "text": "Thieman looked up at the darkening sky and the trail ahead. “Before long, she will eat us all.”",
+     "speaker": "marco-thieman"
+    },
+    {
+     "text": "He gave them a final, curt nod. Then he and his team headed out, and the gloom of the jungle swallowed them."
+    },
+    {
+     "text": "Axel finished reassembling his rifle. [quiet]“He’s right,” he said quietly. [quiet]“Before long.”",
+     "speaker": "jordan-axel"
+    }
+   ]
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "heading": "DAWN",
+   "paragraphs": [
+    {
+     "text": "Sarah pushed herself upright, straightened her jacket, and, with stiff shoulders and slow steps, made her way into the camp. The morning light crept sluggishly between the tents. The humid air was filled with the pungent smell of scorched vines. Each day, teams with plasma cutters fought back the creeping green, because the Leaf was a scar the forest kept trying to close. The water purifiers at the river delta were always in need of repairs, and the crew was already stretched too thin. Help from above wasn’t coming: the Directorate was holding back the supplies still circling Mairee in orbit."
+    },
+    {
+     "text": "She stepped into the command tent as [#alert-pong]a priority alert chimed from the main comms console. The message came from a water outpost by the river. “This is DROP Seven; we have an injury.”"
+    },
+    {
+     "text": "[focused]“Copy, DROP Seven, this is the Leaf,” Sarah responded. [focused]“Sitrep, please.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[#static2][strained]“Rojas fell. Bad. Leg’s broken. We need a medevac now, or a doctor here. We’re running on empty.”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "An internal tent door zipped open. Kirsten stepped through, her armor now spotless."
+    },
+    {
+     "text": "[#static2][strained]“There’s more,” the engineer on the comm said. [strained]“A pack of clackers has moved into the shallows.”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "Sarah knew these creatures. Clackers grew two meters long and lived half in the water, paddling on strong, flattened limbs. Their beaks could crush even giant shellfish."
+    },
+    {
+     "text": "[#static2][worried]“And now there are dartswarms too.”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "That was worse. Hand-sized, dragonfly-like bugs with shiny, saw-edged wings. A swarm would dive at you and strip the flesh from your bones in a few heartbeats. And if you survived, their venomous bites and cuts often festered."
+    },
+    {
+     "text": "[#static2][desperate]“We need help. There’s too few of us. Without Rojas…”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "Kirsten’s eyes went to the pulsing red icon on the mission board that showed the river outpost. “I’m ready.”"
+    },
+    {
+     "text": "[decisive]“We’ll hop over,” Sarah decided.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "Kirsten’s gaze went from the comms console to the landing pad outside, where the utility transport waited: the Hopper, fast but notoriously unstable. She looked Sarah in the eye and raised an eyebrow."
+    },
+    {
+     "text": "Sarah nodded at the medical crates: they couldn’t carry those on foot. But Sarah hesitated. Her mind flicked to the report of a Hopper that had recently crashed due to malfunctioning stabilizers. “You ever flown in one of those before?”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[curt]“No.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "Sarah smirked. [wry]“Just strap in tight.”",
+     "speaker": "sarah-farley"
+    }
+   ],
+   "place": "DAWN",
+   "icon": "leaf"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "While they secured the medical crates with magnetic clamps and the cargo net, Kirsten took in the Hopper. It was a flying flatbed truck: an armored platform five meters square, riding on gravitic thrusters. No sleek hull, no cockpit, only a compact control console and two fold-out seats with harnesses. It was designed for emergency jumps from one place to another."
+    },
+    {
+     "text": "Once everything was secure, Kirsten strapped herself in and locked her magboots to the deck. Sarah took the seat beside her and started up the controls. [#alarm-groan]The power cells kicked in with a low [#shuddering-plates]groan, and the deck plates trembled under Kirsten’s feet. The [#thruster]gravitic thrusters’ coils glowed blue-white. [#claxon]A klaxon sounded twice, warning of an imminent grav-lift departure. The air around the platform shimmered."
+    },
+    {
+     "text": "[yelling]“Here we go!” Sarah yelled over the noise, gripping the controls.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "“Waaait!” Someone was sprinting across the camp toward them. It was Jimenez, fumbling to clip his field pack onto his armor.",
+     "speaker": "alani-jimenez"
+    },
+    {
+     "text": "[bellowing]“Jimenez, get back!” Kirsten bellowed.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[defiant]“Negative!” he shouted, not slowing down.",
+     "speaker": "alani-jimenez"
+    },
+    {
+     "text": "[#alarm-groan]The klaxon blared a final warning."
+    },
+    {
+     "text": "[panicked]“Too late!” Sarah yelled. [panicked]“I can’t abort!”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "Jimenez ignored her. He dashed and vaulted over the side into the Hopper as it launched as if fired by a slingshot. It pressed Kirsten deep into her seat, while Jimenez slammed onto the deck. For five terrifying heartbeats, they rocketed, curving above the jungle canopy."
+    },
+    {
+     "text": "Jimenez fought the Gs until he caught a handhold and [#magboot]locked his magboots. At the top of the arc the upward thrust cut out. For a moment Kirsten floated in her slack harness, and her stomach kept going up. Jimenez gasped and steadied himself."
+    },
+    {
+     "text": "[growling]“You,” Kirsten growled from her harness, [growling]“are on my shit-list for the next click.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[gasping]“Yes, ma’am,” Jimenez panted, a triumphant, adrenaline-fueled grin on his face.",
+     "speaker": "alani-jimenez"
+    },
+    {
+     "text": "[sharp]“‘Ma’am’?! That’s two shit-clicks!”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "Then they fell. The [#thruster-burst]maneuvering thrusters fired in rough, [#thruster-burst]rattling bursts, keeping the platform mostly steady. They began a nerve-wracking glide toward the river."
+    },
+    {
+     "text": "[shouting]“Brace!” Sarah yelled.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "The landing was no more graceful than the launch. At the last moment, the reverse thrusters kicked in hard to slow them down. The Hopper [#rattling]shuddered again as they hit the landing pad’s anti-grav field. They came down hard on a plateau by the soggy riverbank with a bone-jarring thump. The thrusters wound down to silence. For a moment, [#insects]Kirsten couldn’t tell the frantic chirping of insects from the ringing in her ears."
+    },
+    {
+     "text": "Kirsten unclipped her harness, released her magboots, and walked over to Jimenez, who was groaning on the floor. [growling]“Where’s that smile now, huh?!” She leaned over him and hauled him up. [ordering]“Now grab that crate and make yourself useful.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "Jimenez staggered upright, holding his head. “Whoa,” he muttered, swaying as dizziness hit him. He tried to step and winced. Without a seat or harness, the landing had cost him more than his dignity.",
+     "speaker": "alani-jimenez"
+    },
+    {
+     "text": "[grunting]“Serves you right,” Kirsten grunted. [grunting]“Walk it off.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "Sarah grabbed her medkit and followed Kirsten, who had already started toward the outpost. They were met halfway by a wild-eyed engineer. “Thank you,” the man gasped out. “Wittler. Leon. Hydrology Tech Lead.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "Sarah picked up her pace and hurried past Wittler into the main hall, Kirsten not far behind. Rojas lay on a cot in the corner, his face pale. Sarah rushed to his side and cut away the makeshift splint around his leg. When she saw the bone sticking out, her face darkened. A compound fracture. “I can stabilize you,” she told him, steady and calm. “But you won’t make a hop. Not like this. You really do need a medevac.” She started filling out a request, but her slate chimed at once.",
+     "speaker": "sarah-farley"
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "paragraphs": [
+    {
+     "text": "< [#chime]FOX | MEDEVAC UNAVAILABLE />"
+    }
+   ]
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "[gentle]“What’s your first name, Rojas?” she asked.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[stuttering]“Ka-Kenji,” he stuttered, unclenching his jaw.",
+     "speaker": "kenji-rojas"
+    },
+    {
+     "text": "[gentle]“Lie still, Kakenji.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[strained]“Nnnggg. Just. Kenji,” he corrected.",
+     "speaker": "kenji-rojas"
+    },
+    {
+     "text": "[soothing]“Be still, okay?” she said as she started cleaning the wound. [focused]“It’s a rough break. The fibula is damaged, but the tibia looks fine.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[pleading]“J-Just patch me up. I’ll risk the hop.”",
+     "speaker": "kenji-rojas"
+    },
+    {
+     "text": "Sarah gave him a stern look. [stern]“You’re not going anywhere, bud. Not like this.”",
+     "speaker": "sarah-farley"
+    }
+   ]
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "[shouting]“Clackers at the pump housing! They’re tearing it apart!” Wittler shouted.",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "Kirsten ran back out. Cracking and splintering sounded from the river, then the screech of metal tearing. Shadows shifted in the water."
+    },
+    {
+     "text": "Then, behind her, [#hopper-thrust]the Hopper roared again. It was timed to return to its base pad at the Leaf. On its own, it veered drunkenly, one side dipping precariously as a thruster failed to fire in sync. It swatted a large bird from the air, spraying its colorful feathers. The vehicle wobbled before the thrusters wrenched it back onto its ballistic trajectory toward the Leaf."
+    },
+    {
+     "text": "Wittler and Jimenez came out after her. Wittler put a hand on her shoulder. “And the river’s rising.”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "Only now did Kirsten get a proper look at the lanky man. His greasy, sandy-blond hair hung in his eyes. Below his right eye, his cheekbone was swollen and purple. His tanned skin was dirty, covered with cuts and scratches."
+    },
+    {
+     "text": "[strained]“The clackers…” He pointed with a shaking finger at the main pump, where the animals were chewing on a support strut. [planning]“We could disrupt them with the pump’s sonic emitters. Drive them off for a while.”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "[focused]“How?” Kirsten stared at the huge creatures.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[explaining]“With your help. Normally the sonic emitters map the riverbed, but I can also use them to fire focused bursts into the mud. I can aim them at the clackers at the base of the pylon over there.” Wittler glanced at the dartswarm between them and the pump. [wary]“But the swarm’s in the way.”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "Kirsten turned to Jimenez. “Cover him. Wide pattern. Clear a path. You take left.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[disciplined]“On it, First Guardian.” Jimenez winced and grabbed his ankle, then crouched into position.",
+     "speaker": "alani-jimenez"
+    },
+    {
+     "text": "[roaring]“Fire!” Kirsten roared.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[#insects2]The insects’ high-pitched whine turned into furious shrieking."
+    },
+    {
+     "text": "“Run!” Kirsten yelled at Wittler.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "Wittler sprinted across the muddy ground to the pump’s control panel."
+    },
+    {
+     "text": "Kirsten tracked him through the sights. Despite the covering fire, the swarm darted toward him. His boots slipped in the mud. He skidded into the pump’s control panel with enough force to rattle it."
+    },
+    {
+     "text": "[muttered]“Come on,” she muttered.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He tore the access plate free. It dropped into the mud with a wet slap. Wittler swung the emitter toward the river. The water rippled, racing toward the pylon where the clackers clustered."
+    },
+    {
+     "text": "The swarm swerved around the covering fire, and part of it dove at him. The darts slashed his face, arms, and back. Still, he didn’t stop. He hit the controls again, sending [#sonic-emitter]a second burst. The clackers flinched; their bodies shuddered. They left the pylon and scuttled back through the murky water."
+    },
+    {
+     "text": "Wittler staggered toward the hall now, holding his bleeding arm."
+    },
+    {
+     "text": "The air smelled of burnt chitin. [shouting]“They’re ignoring our fire!” Jimenez shouted.",
+     "speaker": "alani-jimenez"
+    },
+    {
+     "text": "Kirsten didn’t waste another energy cell. “Flash-bang!” She reached for a canister on her belt. Jimenez was faster and threw his into the muddy ground directly between them and the retreating Wittler. [#flash-bang]It blew the darts apart. Wittler tripped but got up, half-blinded, and continued.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "Kirsten grabbed him around his waist, supporting him into the hall. Jimenez followed and slammed the door shut, and [#dartswarm-door]the swarm rattled against it like hail."
+    },
+    {
+     "text": "Kirsten eased Wittler down. He lowered his hands from where they had been clamped over his ears, then looked at them as if checking for blood. Sarah had stabilized Kenji Rojas and was now moving over to Wittler."
+    },
+    {
+     "text": "“Lie still,” she said, pressing a diagnostic scanner to a cut. The device [#scanner]whined as it analyzed the darts’ venom proteins. Analysis complete, she leaned into a medical crate and filled a syringe with a yellow antidote."
+    },
+    {
+     "text": "Wittler drew back at the sight of the needle. His shoulders tensed. Fingers curled protectively around his arm."
+    },
+    {
+     "text": "[warning]“This is going to burn,” Sarah warned, then injected.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "He grunted and stared at the wall, nostrils flared."
+    },
+    {
+     "text": "[dry]“You’ll live,” Sarah said, now checking the cuts.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "Rojas spoke up. [bitter]“We’re never going to meet the water quota under these conditions. We’re just a small station, for fuck’s sake! There’s no way we should be responsible for twenty percent of potable water replenishment.”",
+     "speaker": "kenji-rojas"
+    },
+    {
+     "text": "Kirsten checked her wristband. [quiet]“Steady signal through Oh-Three. Maybe it can patch us through to FOX.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[decisive]“Let’s try,” Sarah replied.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "Kirsten opened a direct call to FreyOps Central. [formal]“I’m at DROP Seven. We can’t hold this position. We’re besieged by aggressive wildlife, and the river is rising. This station is vital for our water supply.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "Instead of a liaison, she got Heimward Jax."
+    },
+    {
+     "text": "[cold]“First Guardian. It is your duty to secure it with the detail you’ve been assigned. We are preparing to deploy an entire squadron in five clicks. Hold out till then.”",
+     "speaker": "centurion-jax"
+    },
+    {
+     "text": "Kirsten took in the room. So this was the detail she’d been assigned. Sarah wiped blood from her gloves. Rojas’s outburst had taken it out of him, and he now lay pale and immobile on the cot. Wittler was hunched and shivering. Jimenez limped to an empty water canister. “Five clicks is going to be a stretch,” Kirsten muttered to her wristband.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[cold]“Then stretch it,” Jax replied and closed the call.",
+     "speaker": "centurion-jax"
+    },
+    {
+     "text": "Kirsten pressed her lips together, forcing down a scream that rose in her throat. *One day the Delta gets a taste of you, Jax. I want a front-row seat.*"
+    },
+    {
+     "text": "When she looked up, she met Sarah’s tired, understanding eyes. Wittler shuddered, his arm snapping tight against his side. His fingers clawed at nothing. Jimenez sat with his rifle across his knees, sweat beading on his brow."
+    },
+    {
+     "text": "Kirsten cleared her throat. [resolved]“We’ll hold.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "As she spoke, [#thruster2]the Hopper’s whine reverberated outside. Its thrusters scattered the swarm. The Hopper landed with a thump on the pad. A guardian stepped out. Kirsten threw the door open, gesturing for him to hurry inside."
+    },
+    {
+     "text": "[bellowing]“Heard you were having a party without me,” Axel bellowed over the noise.",
+     "speaker": "jordan-axel"
+    }
+   ]
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "heading": "TIC, FNS DÁINN",
+   "paragraphs": [
+    {
+     "text": "Like a reluctant pawn put back in its place, the *Dáinn* reversed course toward Mairee. Thud after thud, Orbital Command sent messages urging them to move faster. Captain Ben Westhoff ignored them."
+    },
+    {
+     "text": "He leaned forward, looking at a photo pinned to the wall. It showed Fleet Commander Astrid Vilde smiling alongside all the fleet’s captains. Ben stood next to her, his arm around her shoulder."
+    },
+    {
+     "text": "Behind him, the other three waited: XO Ionie Jia, Chief Dominic Beltrán, and Quartermaster Steven Gail."
+    },
+    {
+     "text": "Ben turned from the photo and sat down. [gravelly]“Let’s look at the board,” he said with a gravelly drawl.",
+     "speaker": "benjamin-westhoff"
+    },
+    {
+     "text": "Jia activated the holotable. [informative]“On Mairee, Corbin has been busy building his Directorate with something he calls ‘the Grid.’ People at the Homestead, on the Plateau, and even in orbit are already in its grip. It won’t be long before he expands to the Delta. He uses the Grid to hand out rations, limit movement, and curate communications. It even drugs people to keep them docile. He’s recruiting young officers with it to expand the guard.”",
+     "speaker": "ionie-jia"
+    },
+    {
+     "text": "“Maybe,” Gail said, clear and sharp, “we should think about whether Corbin’s actions, even if unpleasant, might be right.” The crossing had cost Gail kilos. He was pale and thin. His uniform lay smooth; his collarbones showed through the fabric. The tips of his mustache still curled up with flair.",
+     "speaker": "steven-gail"
+    },
+    {
+     "text": "“Let me play devil’s advocate,” Gail went on, fidgeting with his cuff, a slight smirk on his face. “Our supply line is gone. Our *life*line. People will panic, and when they do, they’ll lash out. Hysteria. We don’t have the supplies or the time to waste on that. Now that the Fold is closed, the rules of the game have changed, and Corbin understood that right away.”",
+     "speaker": "steven-gail"
+    },
+    {
+     "text": "Jia narrowed her eyes. [pointed]“Yes, but his first move was hostile.”",
+     "speaker": "ionie-jia"
+    },
+    {
+     "text": "Gail looked up, thinking. [conceding]“Fair,” he said, waving his hand. [contrarian]“But waiting might still have been worse.”",
+     "speaker": "steven-gail"
+    },
+    {
+     "text": "[firm]“That’s right,” Ben said. “But if we give up our humanity, we’re already extinct.”",
+     "speaker": "benjamin-westhoff"
+    },
+    {
+     "text": "Jia nodded. “The way he’s using [firm]the Grid violates the Fleet Charter. We need to shut it down before we get trapped in it ourselves.”",
+     "speaker": "ionie-jia"
+    },
+    {
+     "text": "Ben pressed his lips together. *Not yet*, he told himself. *I’ll inform her soon*.",
+     "inner_voice": "benjamin-westhoff"
+    },
+    {
+     "text": "[probing]“And how do you suggest we do that?” Gail asked, leaning forward a little.",
+     "speaker": "steven-gail"
+    },
+    {
+     "text": "Beltrán sat slumped in his chair. When he tried to sit upright, the motion stalled halfway. “If we mess with the web, the spider will know right away.” He slumped back again.",
+     "speaker": "dominic-beltrán"
+    },
+    {
+     "text": "Jia pressed her hand on the table. [resolute]“We rally the *Bygul* and *Trjegul*. We blockade Mairee with the fleet.”",
+     "speaker": "ionie-jia"
+    },
+    {
+     "text": "Gail chuckled. [mocking]“Blockade who? The people you want to save? That’s Corbin’s playbook.”",
+     "speaker": "steven-gail"
+    },
+    {
+     "text": "[firm]“He’s right,” Ben said, breaking through the argument. [grave]“Astrid Vilde isn’t his only hostage. We can’t win with a blockade or by fighting him head-on.”",
+     "speaker": "benjamin-westhoff"
+    },
+    {
+     "text": "The room went quiet."
+    },
+    {
+     "text": "[measured]“But he’s following the Emergency Suppression Protocol,” Ben went on, looking at each person in turn. [measured]“That protocol says a council, a new governing body, must be formed once the threat is suppressed. It doesn’t allow for the director to remain in charge.”",
+     "speaker": "benjamin-westhoff"
+    },
+    {
+     "text": "“He’s a logistician,” Gail mused, “not a politician. He’ll use levers you won’t, Captain.” He lowered his voice. “You know what I mean.”",
+     "speaker": "steven-gail"
+    },
+    {
+     "text": "Beltrán spoke up. [measured]“We will, of course, surrender the *Dáinn*. And you, Ben, will be relieved of your command. That is what Corbin won’t question. It’s exactly what he’ll have in mind.”",
+     "speaker": "dominic-beltrán"
+    },
+    {
+     "text": "Jia was about to protest, but Ben stopped her with a raised hand. *Relieved of your command.* Some tired part of him heard only the first word, and didn’t mind."
+    },
+    {
+     "text": "Beltrán continued, [scheming]“While the spider admires his new fly, he won’t be ready for the web we’ve woven.”",
+     "speaker": "dominic-beltrán"
+    },
+    {
+     "text": "Ben shifted in his chair, uneasy. His chair no longer fit him either. [planning]“Keep it clean and believable. We’ll stage a minor protest, but Corbin gets the win. Jia, draft a message to all the senior staff. Say we’ll comply with Directorate protocols, but make it sound as if I had no choice.” Ben rubbed his wrist. Jia nodded. Ben turned to the Quartermaster. “*Steven*. Who are our friends on the Plateau?”",
+     "speaker": "benjamin-westhoff"
+    },
+    {
+     "text": "Gail’s faint smirk returned. [measured]“I know a few people we can do business with. But, *Captain*, I don’t think they can move goods unseen. Whatever we ship down will be monitored. Corbin will weigh every last gram.”",
+     "speaker": "steven-gail"
+    },
+    {
+     "text": "“Right. Everything according to the manifest,” Ben said. “But that’s not all I plan to send down there.”",
+     "speaker": "benjamin-westhoff"
+    },
+    {
+     "text": "[quiet]“People, too?” Jia asked quietly.",
+     "speaker": "ionie-jia"
+    },
+    {
+     "text": "[measured]“Maybe,” Ben said. [measured]“But first, we need someone inside the Directorate. We have to find out what Corbin plans for me. One thing I know for sure: I’m not going to end up in a biostasis pod next to our Fleet Commander.”",
+     "speaker": "benjamin-westhoff"
+    },
+    {
+     "text": "Beltrán’s voice was low. [low]“*Muro*. All comms pass through ‘The Ears.’ I’m already in touch.”",
+     "speaker": "dominic-beltrán"
+    },
+    {
+     "text": "Jia jumped in. [wary]“Maybe they’re on to us. Maybe that’s why Corbin feels confident enough to use Vilde as leverage.”",
+     "speaker": "ionie-jia"
+    },
+    {
+     "text": "“Can we be sure Muro’s clean?” Gail said.",
+     "speaker": "steven-gail"
+    },
+    {
+     "text": "Beltrán surprised everyone by pushing himself out of his chair. He dragged his feet across the deck as if he were wearing magnetic boots set far too heavy. He reached the table and leaned on it to keep himself from spinning. [explaining]“The orbital insertion procedure is full of routine checks and system handshakes. It also contains a lot of legacy code. We’ll add more nonsense, bad jokes, and puns. At first, it’ll seem like we’re fooling around. If they get suspicious, all they’ll find is junk. They’ll think I’m just being a Nulgee again. But when we’re closer, I’ll whisper a key to Muro. With it, we can start making some poetry even Vogons will appreciate.”",
+     "speaker": "dominic-beltrán"
+    },
+    {
+     "text": "Ben nodded. [focused]“Alright. That gives us a potential line to Directorate intel.” He held up two fingers. “Second, the Grid.”",
+     "speaker": "benjamin-westhoff"
+    },
+    {
+     "text": "[reflective]“The Grid…” Gail frowned. [reflective]“The COG was Kaspar Savannen’s work, rest in peace. His son’s a smart kid. Been tinkering with electronics since he was little. Just like his father.”",
+     "speaker": "steven-gail"
+    },
+    {
+     "text": "By now, Beltrán was leaning heavily on the table with both hands. Ben looked at Gail. “Do you think that kid can help us?”",
+     "speaker": "benjamin-westhoff"
+    },
+    {
+     "text": "[noncommittal]“Maybe.” Gail shrugged. [measured]“If we can even find him. He’d be a civ at the Homestead. We were also running a version of the COG on this ship.”",
+     "speaker": "steven-gail"
+    },
+    {
+     "text": "Ben smiled and raised a third finger. His smile faded. [grim]“And lastly, there’s Vilde.”",
+     "speaker": "benjamin-westhoff"
+    },
+    {
+     "text": "[stating]“She’s in the Homestead stasis bay,” Jia said. [stating]“Undoubtedly guarded.”",
+     "speaker": "ionie-jia"
+    },
+    {
+     "text": "Ben looked from face to face. No one had an answer."
+    },
+    {
+     "text": "[quiet]“We’ll figure it out,” Ben said quietly. [quiet]“Let’s work with what we have for now.”",
+     "speaker": "benjamin-westhoff"
+    }
+   ],
+   "place": "TIC, FNS DÁINN",
+   "icon": "dainn"
+  }
+ ]
 }

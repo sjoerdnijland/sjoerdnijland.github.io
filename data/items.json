@@ -150,7 +150,7 @@
     "affil": "Delta Expedition",
     "aliases": "Shuvs",
     "desc": "Heated shovels that cut into soil like hot ice cream scoops. Used to dig into vurnshafts.",
-    "chapter": 9,
+    "chapter": 10,
     "image": "/assets/items/shuv.webp",
     "id": "shuvs",
     "narration": "Heated shovels. Cut through soil and root the way a hot spoon cuts ice cream. The vurnshafts hate them. The vurnshafts hate everything."
@@ -162,7 +162,7 @@
     "affil": "Guild of Masons",
     "aliases": "The Board",
     "desc": "A large rectangular slab of dark glass with glowing constellations and geometries inside. Displays visions when touched.",
-    "chapter": 10,
+    "chapter": 11,
     "image": "/assets/items/thresleboard.webp",
     "id": "trestle-board",
     "narration": "A slab of dark glass in the Anchor. Place your palm on it. It will show you the road you didn't take. Then it will name what you've buried. You will not enjoy this."
@@ -174,7 +174,7 @@
     "affil": "FNS Dáinn",
     "aliases": "Magrope",
     "desc": "Magnetic rescue rope used for EVA extractions.",
-    "chapter": 11,
+    "chapter": 12,
     "image": "/assets/items/magrope.webp",
     "id": "mag-rope",
     "narration": "A magnetic rope for fishing people out of the void. Works on bodies. Works on bodies that are still trying."

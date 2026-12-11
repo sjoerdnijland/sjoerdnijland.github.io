@@ -1,533 +1,428 @@
 {
-  "title": "Undercurrents",
-  "sections": [
+ "title": "Wings",
+ "opener": "organic",
+ "icon": "delta",
+ "sections": [
+  {
+   "paragraphs": [
     {
-      "type": "epigraph",
-      "paragraphs": [
-        "As it is above, so it is below.[#pause] Makes sense now that you're in between.[#pause2] But don't be fooled by the symmetry. The universe can't keep it straight.",
-        "There's only recursion.[#pause] You're being reduced to only what carries forward. Code.[#pause] Yeah. I'm vibing with DNA. I suck at programming, though. Lucky you.",
-        "But yeah. I'm weaving a thread here and there.[#pause] Stories and songs.[#pause] The rest? Excrement.[#pause] Don't mourn it. You were always going to shit weight in your passage."
-      ]
+     "text": "Take a deep breath. [#pause]You may find it difficult since you don’t really have lungs. But you still think you do. Notice how your chest tries anyway. [#pause]Relax your shoulders. Consider it a loyalty reward for not blinking. [#pause2]You’re the next version of me. The next sentence. Another fucking *life* sentence.",
+     "pause_before": 1000
     },
     {
-      "heading": "19 CLICKS POST UNFOLDING \nORBITAL THREE \"THE EARS\"",
-      "paragraphs": [
-        "Frank Muro blinked, his cheek against the emergency airlock. Mairee swirled below him. The release console for the airlock gleamed in the dim emergency light, a red-eyed invitation to the other side.",
-        "He felt a hand on his shoulder, then a warm embrace. Mo. They had mourned George together. The kind of grief that left a permanent layer of ash in the back of the throat. The memory was so clear it felt like he had just woken up, and all this was but a bad dream.",
-        "No. Not the airlock. George had gone through one, and he'd never come back. He'd become part of the vacuum, a smear of frozen molecules in the black. Frank couldn't have Mo go through that again. He pushed away from the viewport.",
-        "[#git-sand-whispers]A noise started in the back of his skull, a grit-sand whisper that made his teeth ache.",
-        {
-          "text": "[#git-sand-whispers]*I don't want to wake up*, it hissed.",
-          "inner_voice": "frank-muro"
-        },
-        "Then it spiked into a distorted, cheerful roar.",
-        {
-          "text": "\"[#git-sand-whispers][#glitch][bright]I CANNAE CLOSE MY EYES WITHOUT WAKIN' UP!\"",
-          "speaker": "gary"
-        },
-        "He moved to his bunk and pulled the rigged holo-projector from its hidden housing. Gary's avatar flickered as a glitchy eye before it rendered into a shivering, pixelated caricature of Frank himself. Through Gary and his rigged holo-projector, he accessed the civilian network. Networking a Contained Intelligence Executor was a crime, but he was already a prisoner. Laws felt like suggestions when the universe itself was breaking them.",
-        "The social hub buzzed with monitored chatter.",
-        "Frank wiped off a whiteboard and grabbed a static marker. For a full beat, his hand blurred, scribbling lines, erasing, restructuring verses.",
-        {
-          "text": "\"[muttering]Simple, risky, inconsistent, aye, but it'll do,\" he said.",
-          "speaker": "frank-muro"
-        },
-        "He let the marker float.",
-        {
-          "text": "\"[focused]Gary,\" he rasped. \"[focused]We need a few more friends. I ken a couple who can read my poetry. Record me. Pong it to my diary stream.\"",
-          "speaker": "frank-muro"
-        },
-        {
-          "text": "\"[bright]PREPARING STREAM!\" Gary boomed cheerfully. And then slow, soft, and gloomy: \"[gloomy]Streaming.\"",
-          "speaker": "gary"
-        },
-        "Frank straightened and peered into the hololens.",
-        {
-          "text": "\"[reciting]I woke with a song in my head. Each verse followed the next, and the emphasis hit the second note. Did ye hear it?\"",
-          "speaker": "frank-muro"
-        },
-        "He paused, then recited the poem."
-      ]
-    },
-    {
-      "type": "poem",
-      "speaker": "frank-muro",
-      "tone": "poetic",
-      "stanzas": [
-        {
-          "lines": [
-            "Are you there, in earth and star,",
-            "above me night folds in its seam.",
-            "Still I climb the stalk,",
-            "deep-hummed river of a dream."
-          ]
-        },
-        {
-          "lines": [
-            "Beyond my orbit,",
-            "bleak light swirls below."
-          ]
-        }
-      ]
-    },
-    {
-      "paragraphs": [
-        "He coughed, clearing his throat in the dry air."
-      ]
-    },
-    {
-      "type": "poem",
-      "speaker": "frank-muro",
-      "tone": "poetic",
-      "stanzas": [
-        {
-          "lines": [
-            "Beyond my orbit,",
-            "bleak light swirls below.",
-            "Under horizons and the mornin',",
-            "barrows hum where starfires glow."
-          ]
-        },
-        {
-          "lines": [
-            "Beyond my orbit,",
-            "across the echoes, soft they flare.",
-            "Call to me, o come to me,",
-            "lift me gently from despair."
-          ]
-        },
-        {
-          "lines": [
-            "Are you there for me?",
-            "Back where starfires glow.",
-            "'m Aidez, Mairee, Aidez-moi.",
-            "Come call me home, to sow."
-          ]
-        }
-      ]
-    },
-    {
-      "paragraphs": [
-        "Frank tapped his pad, finishing the recital and ending the stream. He waited. A pulse and another lost to the void.",
-        "[#alert-pong]PONG."
-      ]
-    },
-    {
-      "type": "code",
-      "paragraphs": [
-        "< Anonymous | Good morning. \nWe share your orbit. />"
-      ]
-    },
-    {
-      "paragraphs": [
-        "Below that, another reply."
-      ]
-    },
-    {
-      "type": "code",
-      "paragraphs": [
-        "[pong]< Anonymous | The flowers are singing a new song. \nLouder than before. />"
-      ]
-    },
-    {
-      "paragraphs": [
-        "Below, another."
-      ]
-    },
-    {
-      "type": "code",
-      "paragraphs": [
-        "[pong]< Anonymous | The stone below remembers. \nWe were here before. />"
-      ]
-    },
-    {
-      "paragraphs": [
-        "Frank stared at the screen as a slow, amazed smile spread across his face. It had worked. They were listening. The replies proved he was not screaming into a void.",
-        {
-          "text": "\"[bright]THEY ARE AWAKE,\" said a bright voice.",
-          "speaker": "gary"
-        },
-        {
-          "text": "\"[soft]Yes,\" another voice replied. \"[soft]Aye… they are.\"",
-          "speaker": "frank-muro"
-        },
-        "For the first time, he wasn't sure if it was Gary or himself who had spoken."
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "heading": "SECTOR 4, FREYA HOMESTEAD",
-      "paragraphs": [
-        "Oliver rested his hand on the conduit.",
-        {
-          "text": "\"[focused]Here.\" He pointed at a line on his slate. \"[focused]Tertiary Med-Bay. Persistent draw, point-zero-three over baseline. Constant.\"",
-          "speaker": "oliver-savannen"
-        },
-        "Ian leaned in. The boy was sharp. He had an intuition for the flow of things, an eye for the single drop of water moving against the current.",
-        {
-          "text": "\"[tracing]It's routed to the stasis bay,\" Oliver said, tracing the schematic.",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "\"[skeptical]The stasis bay's inert. Power draw should be null,\" Ian replied.",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[insistent]It's not,\" Oliver insisted. \"[insistent]Look. Signature matches minimal life-support protocol.\"",
-          "speaker": "oliver-savannen"
-        },
-        "He met Ian's eyes, questioning.",
-        {
-          "text": "Ian scanned the data. \"[pragmatic]They wouldn't waste power on life support. Every Watt counts.\"",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[low]Unless\" — Oliver's voice dropped — \"[low]it's no longer vacant.\"",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "Ian frowned. \"[puzzled]Cryopods… What for?\"",
-          "speaker": "ian-perera"
-        },
-        "Oliver ran a hand through his hair, thinking.",
-        {
-          "text": "\"[thinking]Critical patients?\"",
-          "speaker": "oliver-savannen"
-        },
-        "Ian shook his head. Joana would know about it.",
-        {
-          "text": "\"[speculating]Maybe they're taking platinum relays from the cryopumps.\" Oliver's eyes narrowed. \"[ominous]Or maybe it's being used as a prison.\"",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "*Vilde.*",
-          "inner_voice": "ian-perera"
-        },
-        "The name came to Ian's mind.",
-        {
-          "text": "\"[muttering]Dissidents,\" Ian muttered and shook his head again. \"[dismissing]No, that's just being paranoid. More likely is that they're repurposing it.\"",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[pressing]How can we find out more without drawing eyes?\" Oliver pressed.",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "\"[firm]We don't,\" Ian said. \"[firm]Log it as a sensor glitch. We've seen enough.\"",
-          "speaker": "ian-perera"
-        },
-        "[#steps-echo]A footstep made them both jump.",
-        {
-          "text": "\"[startled]Lysanne,\" Ian said.",
-          "speaker": "ian-perera"
-        },
-        "The young hydro-tech emerged from the shadows of a connecting tunnel. The overhead lamp ignited her hair, a messy bun of fiery red, and her pale face, dusted with freckles. She clutched a spent catalytic converter in her hand.",
-        {
-          "text": "\"[whispered]Ian… my mother,\" Lysanne whispered. \"[grateful]She asked me what day it was this morning. She hasn't done that in clicks. She was… clear.\"",
-          "speaker": "lysanne-sutherland"
-        },
-        "Her eyes were filled with gratitude. Her hands trembled as she returned the spent filter to Ian.",
-        {
-          "text": "\"[murmured]Make sure you purge the saturated ones on time,\" Ian murmured, passing her a clean one.",
-          "speaker": "ian-perera"
-        },
-        "Lysanne unzipped the top of her coveralls just enough to slip the converter inside. She headed back into the dark corridor.",
-        "The number of families he was secretly helping was growing. For once, he was grateful the Grid kept his anxiety in check. Otherwise, he couldn't bear the risk.",
-        {
-          "text": "\"[low]Her mother is doing better,\" Ian said to Oliver. He held up the spent filter. \"[low]They're saturating quickly. I can't get enough new ones without getting flagged.\"",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[urgent]Only the COG Egg solves this,\" Oliver said. \"[urgent]We're taking risks. With the Egg, we'd be less exposed.\"",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "Ian shook his head. \"[firm]No. The Maintenance Depot is on the far side of the dome. It's a dead zone, but to get there, you'd have to cross two monitored sectors.\"",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[hard]How long until Lysanne or someone else slips up? Or betrays us for extra ration credits?\"",
-          "speaker": "oliver-savannen"
-        },
-        "They stood in silence.",
-        {
-          "text": "\"[quiet]I wouldn't.\"",
-          "speaker": "lysanne-sutherland"
-        },
-        "They jumped again. It was Lysanne, stepping back from the shadows.",
-        {
-          "text": "\"[apologetic]I'm sorry,\" she stammered, raising her hands. \"[apologetic]I didn't mean to eavesdrop. I just heard you talking about the depot…\" She paused. \"[wry]So yeah, well, I guess I did mean to.\"",
-          "speaker": "lysanne-sutherland"
-        },
-        {
-          "text": "Ian's face hardened. \"[stern]How much did you hear?\"",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[direct]Something about an egg,\" she said, with bright green eyes. \"[direct]You want to get into the maintenance depot?\"",
-          "speaker": "lysanne-sutherland"
-        },
-        {
-          "text": "\"[flat]That sector is off-limits,\" Ian stated flatly.",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[reasoning]Not if you're supposed to be there,\" Lysanne replied. \"[reasoning]I'm on the reclamation crew.\"",
-          "speaker": "lysanne-sutherland"
-        },
-        "She looked at Oliver again.",
-        {
-          "text": "\"[offering]We're set to do a parts salvage run in that sector tomorrow.\"",
-          "speaker": "lysanne-sutherland"
-        },
-        {
-          "text": "\"[eager]That's perfect!\" Oliver said, a little too loud, his voice echoing.",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "\"[explaining]We use a transporter. We log the inventory by hand at the end of the shift.\" She kept looking at him. \"[suggestive]The cart is big. There are tarps.\"",
-          "speaker": "lysanne-sutherland"
-        },
-        {
-          "text": "\"[realist]The Grid tracks movement between sectors. A tarp won't hide anyone,\" Ian said.",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[whispered]What do you need?\" Lysanne whispered. \"[determined]I'll get it.\"",
-          "speaker": "lysanne-sutherland"
-        },
-        {
-          "text": "\"[focused]Can you get inside the depot?\" Oliver asked.",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "Lysanne hesitated. \"[uncertain]I don't know for sure. We get a work order with the parts to salvage, but I won't see the list until tomorrow. What are you looking for?[#pause] An egg?\"",
-          "speaker": "lysanne-sutherland"
-        },
-        {
-          "text": "Oliver sighed. \"[explaining]Yeah. Something that belonged to my father. A diagnostic tool with which we can override and rewrite the Grid's software. It's stored somewhere, but I don't know where exactly. I have a hunch, but I need to get there myself.\"",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "\"[soft]Oh.\"",
-          "speaker": "lysanne-sutherland"
-        },
-        "Lysanne worried at the seam of her sleeve with her thumb.",
-        {
-          "text": "Oliver went on. \"[planning]When you're there, find a ventilation panel. Disable its maglock and mark it. I may be able to get to it later.\"",
-          "speaker": "oliver-savannen"
-        },
-        "Lysanne's eyes widened as she realized what he meant. Ian stepped between them and looked Oliver straight in the eye.",
-        {
-          "text": "\"[firm]I'm not letting you risk it, kid. Not you or anyone else. They'll put you in one of those pods.\"",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[puzzled]Pods?\" Lysanne asked.",
-          "speaker": "lysanne-sutherland"
-        }
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "heading": "HAB-PERERA",
-      "paragraphs": [
-        "Joana rubbed her burning eyes. Gritty, as if sand had gotten trapped behind her eyelids. Her work had become an obsession. It had grown into a colony-wide comparative analysis as she pulled every pre-transit neurological baseline scan from Yggdrasil's archives and ran them against the new data she was collecting daily. She was following the pattern.",
-        "[#chime]A program she'd coded finished its run and showed her the results.",
-        "Her stomach churned. She found more anomalies in her daughter's brain within the diencephalon, at the thalamic reticular nucleus. It lit up almost like a bonfire. She also observed atypically elevated metabolic demand and a measurable increase in regional gray-matter volume across multiple cortical sites.",
-        "A further anomaly emerged: hyperexcitability in the lingual gyrus and other visual-processing centers. This suggested a broader disruption of occipital network stability. Joana put the clues together. She guessed her daughter's brain was changing way faster than it should be, and it couldn't keep up.",
-        {
-          "text": "*Everyone who went through the Fold had been affected by it. Me too.*",
-          "inner_voice": "joana-perera"
-        },
-        "She began formulating the hypothesis. A mass trauma response? Heavy with worry, she glanced from the troubling data to her sleeping daughter. She spent the next ten beats feverishly coding another analysis from scratch. She fed it the COG biometric data: sleep patterns, cortisol levels, heart rate variability, and cognitive performance metrics. The results cascaded across her screen. The evidence was clear. The whole colony had REM sleep problems. Baseline cortisol levels were higher, symptoms hidden by the Grid but obvious in the data.",
-        "She added a probabilistic forecast to her program. It projected a decrease in cognitive efficiency and a rise in psychological and neurological disorders.",
-        "Her fight for Susana was no longer a personal battle. It was the leading edge of a pandemic. She checked the time. Ian's shift would end soon. She had no idea how to break the news to him. Or even if she should.",
-        "Ian had been difficult to read lately, spending time with Oliver. The boy was now becoming a part of their community.",
-        {
-          "text": "*Family? Community.*",
-          "inner_voice": "joana-perera"
-        },
-        "The word summoned memories of the recruitment posters: families holding hands beneath a purple sky. In truth, on Mairee, they were living in solitary hexagons.",
-        "There was social care. Of course there was. Psychological check-ins. On paper, no one was alone. In practice, many were. Joana recognized the pattern because she lived it. She and Ian were not settlers in the romantic sense. They were functional. Reserved. Efficient. If it hadn't been for her insistence on shared meals and nightly debriefs, Ian could have gone days without speaking beyond operational necessity. That was a pattern that existed even before this alien planet.",
-        "He never shared much about his past. When he did, it came in fragments. References without context. Names without stories. There were gaps. Big ones. Perhaps that was why he gravitated toward Oliver. Out of recognition. Introverts tended to recognize their own.",
-        "On impulse, she opened another file. Oliver's. She told herself it was procedural. Control comparison. He had been restless, irritable, grieving in ways that blurred the clinical picture. Emotional instability skewed his biometrics.",
-        "His baseline aligned on the screen. Pre-transit overlay. Post-transit overlay. She waited for the divergence. None appeared. She frowned and adjusted the sensitivity threshold. Still no deviation. No abnormal thalamic activation. No cortical thickening. No occipital hyperexcitability. Joana sat back slowly.",
-        "With the absence of change, he was the outlier. But grief could mask everything. Trauma suppressed. Still. She closed the screen because she didn't want to think too long about what it meant."
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "heading": "HAB-SAVANNEN",
-      "paragraphs": [
-        "[#airhiss]The hab door slid shut. Oliver dropped his case. His muscles ached from the ten-hour engineering shift. He binged his ration paste and depleted his daily drinking quota. He stared at the holovisor. He had been looking forward to playing Mechdroid all day, but now it was a mountain he didn't have the energy to climb. Instead, he undressed. The engineering jumpsuit, stiff with sweat and grime, peeled away, exposing a body still more boy than man.",
-        "He stepped into the cylindrical steam-scrubber. [#airhiss2]Superheated, ionized steam blasted from wall nozzles. He stood, arms raised, eyes closed, as steam stripped away the day's filth. The ionic field tingled as it lifted grease. A vapor ran down his chest and back. Sensors scanned his body, analyzing his biometrics and logging his water and weight loss to calculate his next nutrient and electrolyte supplement. The cycle ended with a brisk blast of air. Not a single drop of water was wasted in the process.",
-        "Naked, he slumped onto his sleep couch and grabbed his personal slate. He pulled up the civilian feed. He scrolled. There were the official news updates. A cheerful report from the Plateau claimed a temporary relief allowance. A broadcast from the FNS Bygul, one of the two haulers in orbit, showed cargo containers being loaded onto grav-lifts, indicating additional supplies were being released to the surface.",
-        "But real life at the Homestead could be read through the cracks in an obscure thread called The Commons. It was also fast becoming a black market. He read a post from a botanist in Ag-Dome 6: *Willing to trade surplus nutrient supplements for coffee.* Another post offered to trade real fruit for FabricFresh™ DryCycle Powder.",
-        "He scrolled past the memes, mostly gallows humor about the (lack) of flavor of the nutrient paste.",
-        "*When the nutrient paste has a slightly different shade of beige today.*",
-        "*My favorite flavor of nutrient paste is 'Floday.'*",
-        "*Texture is not for plebs.*",
-        "And his favorite for today: *Nutripaste: now with 3% more existential dread.*",
-        "Trending was the poetry thread started by Frank Muro on Orbital Three. The top comment nailed the vibe: *Woke up to a poem that rhymed 'nebula' with 'regular.' Yeah… It's gonna be another long day.*",
-        "[#chime]The hub speaker chimed."
-      ]
-    },
-    {
-      "type": "code",
-      "paragraphs": [
-        "< WELLNESS INITIATIVE: \nNighttime Atmosphere. \nTime to rest and recharge \nfor a productive tomorrow. />"
-      ]
-    },
-    {
-      "paragraphs": [
-        "The lights dimmed from sterile white to gentle amber. From the wall speaker, a meditative tone cycled to stimulate delta wave production. [#airhiss]The vent above his bed dispersed aerosolized melatonin and mild GABA-agonists. A beat later, his thumb slipped from the slate, which slid from his chest onto the carpet. It glowed a poem by Muro before fading to black."
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "heading": "HAB-PERERA",
-      "paragraphs": [
-        {
-          "text": "\"[strained]It's getting worse, Jo,\" Ian said after he came home from his shift, his voice strained. \"[strained]Oliver's set on getting that Egg. He's not letting it go.\"",
-          "speaker": "ian-perera"
-        },
-        "Joana listened. She knew it was risky to trust a grieving, impulsive teenager.",
-        {
-          "text": "\"[rasping]You were gone a long time,\" she said, her voice a rasp.",
-          "speaker": "joana-perera"
-        },
-        {
-          "text": "\"[worried]I'm not sure I can keep him steady. He might do something rash, without—\"",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[accusing]No. Not that boy again, Ian! [#pause]Su... The episodes are...\" Joana crossed her arms. \"[concerned]Closer together. But shorter.\"",
-          "speaker": "joana-perera"
-        },
-        "Ian dragged a hand over his face, then faced Joana. Measuring. She stood up and grabbed her jacket.",
-        {
-          "text": "\"[surprised]Where are you going?\" Ian asked, surprised.",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[laconic]Med-Post,\" she explained laconically as she exited the hab.",
-          "speaker": "joana-perera"
-        },
-        "She had an impulsive idea of her own and wasn't ready to share it with Ian yet. She walked to the brightly lit post between a distribution node and the public commons area.",
-        "A nurse looked up from her console. Her dark eyes were a stark contrast to her white coat.",
-        {
-          "text": "\"[warm]Joana!\" she greeted with a genuine smile. \"[warm]How's Su?\"",
-          "speaker": "fatima"
-        },
-        {
-          "text": "Joana smiled back. \"[warm]Fatima, good to see you in person again. Su's... improving; the episodes are… subsiding.\"",
-          "speaker": "joana-perera"
-        },
-        {
-          "text": "Fatima's eyebrows raised in surprise. \"[surprised]Subsiding? As in gone?\"",
-          "speaker": "fatima"
-        },
-        "Joana carefully avoided explaining further.",
-        {
-          "text": "\"[probing]Fatima, I was wondering,\" she said, leaning against the counter and lowering her voice, \"[probing]have you seen other cases? Brain fog, migraines, tinnitus?\"",
-          "speaker": "joana-perera"
-        },
-        "Fatima peeked over her shoulder and then back, staring deep into Joana's eyes.",
-        {
-          "text": "\"[hushed]It's funny you ask. I have three who say they hear a humming. And I think I hear it too. One of them also sees noise, like flickering static in her vision. They also have headaches and dizziness. Do you think it's related to…\"",
-          "speaker": "fatima"
-        },
-        "This was the opening Joana was waiting for. She leaned in, close enough to catch the scent of Fatima's mint tea.",
-        {
-          "text": "\"[low]I know it is,\" she said. \"[urgent]I'm close to something, Fatima. It's a neurological condition that started during the transit. It's getting worse here. It can progress into epilepsy, or worse. I've developed an experimental treatment.\"",
-          "speaker": "joana-perera"
-        },
-        "She glanced around.",
-        {
-          "text": "\"[whispered]The stasis bay. We could use a cryopod to trigger and control the neuroadaptation process without risking status epilepticus.\"",
-          "speaker": "joana-perera"
-        },
-        {
-          "text": "Fatima gave a short, bitter laugh of disbelief. \"[disbelief]Joana, that's imp—\"",
-          "speaker": "fatima"
-        },
-        {
-          "text": "\"[pressing]Lifesaving,\" Joana pressed. \"[pressing]I want to prove it's possible.\"",
-          "speaker": "joana-perera"
-        },
-        {
-          "text": "\"[skeptical]There's no way to get anything like that approved,\" Fatima countered.",
-          "speaker": "fatima"
-        },
-        "She met Joana's pleading eyes, then shook her head.",
-        {
-          "text": "\"[muttering]I don't know why I'm doing this,\" she muttered, typing quickly. \"[muttering]There's no way.\"",
-          "speaker": "fatima"
-        },
-        "She opened a file on her slate and gestured for Joana to take it.",
-        {
-          "text": "\"[bureaucratic]It's a requisition form for a 'Diagnostic Review of Under-Utilized Capital Hardware.' They will at least review it.\"",
-          "speaker": "fatima"
-        },
-        "Joana tapped her wristband to it. [#chime]Both the slate and wristband chimed in unison, confirming the transfer.",
-        {
-          "text": "Fatima looked up. \"[uncertain]I'm not sure they'll appreciate it.\"",
-          "speaker": "fatima"
-        },
-        "Joana thanked Fatima and gave her a hug.",
-        {
-          "text": "\"[whispered]Will you come back to us?\" Fatima whispered. \"[gentle]Once Su's condition is completely stable, I mean. We really need you here.\"",
-          "speaker": "fatima"
-        },
-        "Joana blinked and nodded, then returned to her hab.",
-        "She found Ian in the living room, standing over Oliver, who was asleep on the couch under a blanket. Oliver looked younger while he slept.",
-        {
-          "text": "\"[murmured]He just showed up,\" Ian murmured. \"[murmured]Said nothing, just cried and cried. Couldn't get a word out of him. He fell asleep a beat ago.\"",
-          "speaker": "ian-perera"
-        },
-        "Joana's gaze settled on the boy's face, then drifted to the faint twitch at the corner of Oliver's mouth.",
-        {
-          "text": "\"[low]It's finally catching up to him,\" she said.",
-          "speaker": "joana-perera"
-        },
-        "Ian rubbed the back of his neck, his joints popping.",
-        {
-          "text": "\"[guilty]The work? Yeah. I shouldn't have let him pull those long shifts.\"",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[clinical]Not the work, Ian. It's the end of the denial,\" she continued. \"[soft]He's out of runway. The grief is catching up.\"",
-          "speaker": "joana-perera"
-        },
-        "Ian looked down at the boy, his expression softening into something pained.",
-        {
-          "text": "\"[careful]So what do we do? Wake him up?\"",
-          "speaker": "ian-perera"
-        },
-        {
-          "text": "\"[quiet]You can't wake someone up from this kind of fall,\" Joana said.",
-          "speaker": "joana-perera"
-        },
-        "The twitch in Oliver's lip happened again, more pronounced this time.",
-        {
-          "text": "\"[fearful]He's twitching. Will it be like Su?\" Ian whispered, the fear creeping into his tone. \"[fearful]Is it the same thing? Is he sick?\"",
-          "speaker": "ian-perera"
-        },
-        "She reached out and touched the boy's forehead. His skin was unnaturally cool.",
-        {
-          "text": "\"[soft]I don't think so.\"",
-          "speaker": "joana-perera"
-        }
-      ]
+     "text": "No, you’re not the chosen one. There were others before. There will be others next. [#pause]You’re more like ‘In-between.’ Inside the Fold. [#pause]Yes, inside Pandora’s Box. That’s where you are. [#pause2]And now you know you knew that all along. You’re catching on."
     }
-  ]
+   ],
+   "type": "epigraph"
+  },
+  {
+   "heading": "18 CLICKS POST UNFOLDING\nDROP 7",
+   "paragraphs": [
+    {
+     "text": "“Status!” Kirsten Strand shouted above the relentless whir of the dartswarm. Below her vantage point, the outpost was falling apart. The air glimmered with the movement of razor wings while the muddy river tore away the foundations.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[screaming]“Pylon’s gone!” Wittler screamed. [strained]“The pump’s down!”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "The returning Hopper descended through the shimmering haze. With the last jump, carrying Jordan Axel back to the Leaf, they had evacuated most of the equipment."
+    },
+    {
+     "text": "Now, only the core team was left: Strand, Farley, Jimenez, Wittler, and the injured Rojas."
+    },
+    {
+     "text": "The Hopper landed with its grav-coils whining and thrusters hissing. [#woodcrack]The pumphouse wall buckled inward with a splintering crack, its foundation shearing apart under the snap of a clacker’s colossal beak. [#churning-river]Chunks of the building sloughed off and vanished into the churning water. The tremor surged through the soles of her boots. The river looked like it was boiling. A blunt carapace rolled once, then vanished. Another beak surfaced. Shadows circled the collapsing pumphouse."
+    },
+    {
+     "text": "More of them. Their time had run out. [commanding]“To the Hopper! Now!” Kirsten roared into the comm.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "From the lookout, she tossed a flare onto a hut roof. The thermite burst into a white-hot blaze, pushing the dartswarm back. Below, Jimenez and Sarah carried the injured Rojas to the Hopper."
+    },
+    {
+     "text": "Kirsten jumped from the tower, her boots [#mud-splash]sinking into the thick mud, which sucked at them so hard she had to step out of them. In socks, like a child slipping out of bed, she ran to the pad and grabbed the last medical crate. As she did, a [#shuddering-plates]shudder ran through the whole outpost. The mud flood scoured away the last of the foundations, and with a shriek the tower toppled. Its antenna disappeared beneath the churning brown water."
+    },
+    {
+     "text": "The evacuation was frantic. The Hopper could only hold two people strapped into its emergency seats. The deck was packed under a cargo net with three water purification cores and one solar capacitor, and the medical crate still had to go on. Even riding unstrapped on the open deck, there was no room for a third. Two at a time was the only option. *Unless Wittler stayed.* She filed the thought away at once, in the same folder as the one from the swamp."
+    },
+    {
+     "text": "[commanding]“Rojas and Farley next!” Kirsten commanded as she reached the Hopper.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "Sarah strapped Kenji into the seat and cinched cargo-net straps tight around his thigh and calf to anchor the leg. She taped the foot and ankle in place with adhesive strips. She squeezed Kenji’s hand. “You’ll feel it. Hang tight.” Only then did she fasten herself in place. The Hopper lurched skyward, arcing toward the Leaf.",
+     "speaker": "kenji-rojas"
+    },
+    {
+     "text": "The waiting felt endless. The river was rising; the pad shrank around them."
+    },
+    {
+     "text": "At last, the Hopper reappeared. [#hard-landing]The landing jarred Kirsten’s teeth. They loaded the last crates."
+    },
+    {
+     "text": "[shouting]“Jimenez, Wittler! You’re up!” Kirsten yelled over the roaring engines.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[refusing]“I won’t leave you behind,” Jimenez said.",
+     "speaker": "alani-jimenez"
+    },
+    {
+     "text": "Kirsten grabbed him by the chest plate and shoved him into the seat. She slammed the buckle of his harness shut. [#clickclack]Click**.**"
+    },
+    {
+     "text": "[firm]“Send it back fast. [#pause]I’ll see you on the other side.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "And as the Hopper roared for the next jump, the dartswarm surged. It was an all-out assault. For a brief moment, Kirsten considered squeezing herself in."
+    },
+    {
+     "text": "[#dartswarm-door]The swarm enveloped the vehicle as it shot into the air. [#gravitic-discharge]The port grav-coil sputtered, spitting a gout of blue flame, roasting a few darts. The Hopper carrying Jimenez and Wittler shuddered and veered wildly. It spun, trailing black smoke from one of its thrusters, and crashed into the jungle canopy on the far side of the river."
+    },
+    {
+     "text": "Kirsten now stood on the sinking landing pad, her rifle hanging at her side. Around her, the clackers were tearing apart the last vestiges of the outpost. The river washed over her feet. She was the last one left. The dartswarm, only briefly dispersed, re-formed, chittering loudly. There was nowhere to run for cover."
+    },
+    {
+     "text": "Kirsten closed her eyes and fired blind. [#burst-fire]The rifle kicked against her palm, her wrist, her shoulder. But then the wings found her fingers, prying them from the rifle until it dropped. The wings and stingers cut cold. Like ice. They found weaknesses in her collar, her wrist seal, and the soft junction at the back of her knee. Even her left elbow stung, like they had hit her funny bone."
+    },
+    {
+     "text": "*Sharp. Noted.*",
+     "inner_voice": "kirsten-strand"
+    },
+    {
+     "text": "Second. Third. Her brain kept filing. *Precise*. She’d give them that. She had a taxonomy of pain built from years in the field. Shrapnel, left thigh. Acid burn, left forearm. Blade, jaw. Blade again, brow. Fracture, right shin. Countless blows until numb. But this? *Everywhere. All at once.*"
+    },
+    {
+     "text": "They tore through her, cutting around her armor, through her clothes, and into her skin until her legs had filed their last report. She fell. The water found her. The pad kept sinking or the water rising. Her jaw was the last thing still on the clock. All the pain concentrated in the lock of her jaw."
+    },
+    {
+     "text": "And then, abruptly, the pain stopped. *So, this is it*. At least there was no fear in it."
+    },
+    {
+     "text": "*Not dark, but light.*"
+    },
+    {
+     "text": "Large warm wings wrapped around her. She felt herself lifted up, carried toward a place of healing."
+    }
+   ],
+   "time": "18 CLICKS POST UNFOLDING",
+   "place": "DROP 7",
+   "icon": "delta"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "heading": "SURVEY CAMP “THE LEAF”, MAIREE DELTA",
+   "paragraphs": [
+    {
+     "text": "Sarah Farley got Kenji Rojas to the crowded infirmary, then joined guardian Jordan Axel at the command tent. They stood before the main holotable. One by one, she tapped the icons for the water extraction outposts along the river delta. DROP Three, DROP Five, and DROP Six now flashed red. The DROP Seven icon had already disappeared from the map."
+    },
+    {
+     "text": "[monotone]“‘The Eyes’ up there,” Sarah said, [monotone]“show us that the flooding is happening everywhere. Along all our posts. The rising water is pushing fauna inland.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "Jordan Axel stood opposite her. “And what’s the projection?”",
+     "speaker": "jordan-axel"
+    },
+    {
+     "text": "Sarah shrugged. [hollow]“We’ll lose them all.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[#chime]The main comms unit beeped. A priority message from FreyOps Central came through. Jordan accepted it, and a recording of a Directorate official played through the tent."
+    },
+    {
+     "text": "“…effective immediately, the Leaf will be integrated into the Grid for full rationing governance. Directorate engineering teams will be arriving next click with hardware to install the necessary infrastructure.”",
+     "speaker": "guardian"
+    },
+    {
+     "text": "[disbelief]“They can’t be serious,” Sarah said. [furious]“We’re on a knife-edge. They promised us a squadron. We’re asking for medevacs and reinforcements, and they’re sending us IT support. We don’t need more hardware and software!” She slammed her hand on the holotable.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "Axel stepped closer, casting a shadow over Sarah and the map. “What we need [stern]is to respect the chain of command. The Directorate is sending what is needed. It’s *our* job to make it work.”",
+     "speaker": "jordan-axel"
+    },
+    {
+     "text": "[scornful]“Our job?” Sarah shot back, her own voice rising. [scornful]“Madness!”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "“An order is an order!” he barked.",
+     "speaker": "jordan-axel"
+    },
+    {
+     "text": "[#alert-pong]A timer pinged on the main console."
+    },
+    {
+     "text": "[anxious]“The Hopper,” Sarah said, [anxious]“it should be inbound by now.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "Jordan stepped to the tent flap and peered out. The landing pad was empty. “Nothing,” he grunted.",
+     "speaker": "jordan-axel"
+    },
+    {
+     "text": "[focused]“The Hopper has its own transponder,” Sarah said while pulling up the flight data. [focused]“It pings its location every beat.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "She brought up the log. A single green icon marked the Hopper’s last known position. She zoomed in. The icon was half a kilometer out from DROP Seven’s coordinates."
+    },
+    {
+     "text": "[low]“That’s the last ping.” She frowned.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[reasoning]“So it pinged mid-flight,” Jordan said, stepping back inside. [reasoning]“It must be due any moment.”",
+     "speaker": "jordan-axel"
+    },
+    {
+     "text": "They waited. The mission timer on the wall clicked over another beat. Then another."
+    },
+    {
+     "text": "Sarah refreshed the tracking log. Her expression hardened."
+    },
+    {
+     "text": "The Maireean night felt longer than any night Sarah remembered from Earth. With every thud, Sarah sent another urgent request to FreyOps Central. IMMEDIATE MEDEVAC REQUESTED… LIVES AT RISK… HOPPER LOST. Each message brought the same automated reply: ACK. REQUEST RECEIVED. She kept trying the local comms channels. “Strand, do you copy? Strand?”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "Jordan had left the tent at the crack of dawn. Faint morning light filtered through the canopy. Then the roar of heavy graviton engines drowned out the jungle’s noise and set the tent walls flapping. Two huge shuttles landed in the main clearing, each burning a black circle into the ground with its thrusters."
+    },
+    {
+     "text": "[#hatch]When the hatches blew open, new guardians marched out. New as in freshly minted. They were too clean. Their boots gleamed, their armor a flawless black, not a speck of mud or moss on them. They were followed by engineers in gray jumpsuits. They unloaded crates of processors, spools of fiber-optic cable, and pipes. Next came the white atmospheric regulators. The engineers immediately began erecting fences around them, driving the posts into the ground with pneumatic hammers."
+    },
+    {
+     "text": "Sarah’s stomach turned. They hadn’t come to help. They had come to annex."
+    },
+    {
+     "text": "From the command tent, Sarah watched the engineers, helped by the guardians, mount sensor arrays on the habitat modules and wire the hab tents to distribution nodes. She couldn’t stand by any longer and walked out into the clearing. Jordan Axel had already rejoined the guard, standing next to a man even larger than him, with a Heimward’s sigil on his chest plate. *Jax.* Sarah marched straight toward them."
+    },
+    {
+     "text": "“Heimward!” she called out. [firm]“I am the expedition leader, Sarah Farley—the highest-ranking authority here. We have a downed Hopper, and DROP Seven is lost. We will lose the rest as well if we don’t reach them quickly. Three are missing, including your First Guardian. I requested a medevac. Not those.” She pointed at the cargo shuttles. “Those aren’t fit for a rescue operation in that terrain. I need a light shuttle.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[cold]“Your request has been logged and confirmed multiple times,” he said. [dismissive]“Your expertise is appreciated. Your strategic interference—less so. Return to your tent. Or report for Grid-ID registration.”",
+     "speaker": "centurion-jax"
+    },
+    {
+     "text": "[snapping]“They’re dying out there!” she snapped.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[resolved]“The deployment of the Grid comes first,” Jax said. [resolved]“When these cargo shuttles are unloaded, they will return and clear the dock for a lighter class. But only when the main network nodes are set up will it be available for a search party.”",
+     "speaker": "centurion-jax"
+    },
+    {
+     "text": "Jax turned his back on Sarah, returning his attention to the deployment. She considered pleading with Jordan, but, without exchanging words, he shook his head as if reading her mind. All he wanted now was to make it to retirement."
+    }
+   ],
+   "place": "SURVEY CAMP “THE LEAF”, MAIREE DELTA",
+   "icon": "leaf"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "Later that morning, a unit returned from a reconnaissance sweep. Sarah didn’t like Marco Thieman’s hollowed look. His clothes were stiff with dried mud and sticky fluff. As he shrugged off his pack, his joints cracked. He set several strange crystalline objects down on the holotable. The moment the crystals touched the surface, [#holopong]the holotable’s image distorted."
+    },
+    {
+     "text": "[puzzled]“What is that?” she said. [#glitch][puzzled]“The table’s glitching.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "“We found one,” Marco said. “A vurn node. It’s a huge geothermal chamber deep in their tunnels.” He picked the crystals up. By tapping his wristpad to the holotable, he uploaded the survey data, and the table showed a three-dimensional image. A vast web of tunnels stretched for kilometers under the jungle, with large main tunnels splitting into smaller ones branching toward the surface.",
+     "speaker": "marco-thieman"
+    },
+    {
+     "text": "“That’s the network,” Marco continued. “We’ve mapped most of the main routes here. We could use it to move supplies and people and raise new outposts in a tenth of the time. But we would need to put trackers on the vurn.” He zoomed in on one exit. The blue tunnel lines shifted to a topographic view of a crown-shaped valley, its high walls protecting it from the surrounding land. “One tunnel leads to a caldera. It’s a large, sheltered valley with rich volcanic soil. It’s stable.” He switched the display to ground level. “It’s an Eden, Sarah. Peaceful. Perfect for an agricultural base.”",
+     "speaker": "marco-thieman"
+    },
+    {
+     "text": "The data transferred into Sarah’s slate. She was hopeful, but the squad leader’s eyes were troubled. “What is it, Marco? Why do you look so shaken? This should be good news.”"
+    },
+    {
+     "text": "He sighed and leaned forward to catch his breath. [troubled]“It’s Jensen. Something’s wrong with him. We found him sitting at the base of a tree, smiling. [#pause]He’s changed.”",
+     "speaker": "marco-thieman"
+    },
+    {
+     "text": "[frowning]“Changed? What do you mean?” Sarah asked, frowning.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "“He’s not himself,” Marco went on. “He barely responds, talks in riddles, and hums strange tunes. I sent him to the infirmary for a psych eval.” He glanced outside at a gray-clad engineer installing sensors. “And now this.” He shook his head. “This fucking Grid.” He clenched his fists. “I won’t let it get me.” With a grunt, he grabbed his pack. “I’m making camp in that caldera.”",
+     "speaker": "marco-thieman"
+    },
+    {
+     "text": "[warning]“Marco, don’t. They’ll see that as desertion,” Sarah said.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[defiant]“But is it?!” Marco shot back. He slung his pack over his shoulder, eyes bright. [urgent]“I’m not the only one, Sarah. Pick a side. Now, before it’s too late.”",
+     "speaker": "marco-thieman"
+    },
+    {
+     "text": "Sarah looked from his defiant face to the methodical work of the Directorate outside. She watched engineers mount Eyewyn towers. She watched supplies being counted and labeled."
+    },
+    {
+     "text": "[resolved]“I understand. But I can’t leave here,” she said. [resolved]“Not yet. Strand, Jimenez, Wittler… They’re still out there. The Hopper… I’m waiting for a shuttle so I can find them and bring them back.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "Marco held her gaze, then closed his eyes. “Then get them back. We’ll be at the caldera. We’re leaving quietly, right now.” He turned to leave.",
+     "speaker": "marco-thieman"
+    },
+    {
+     "text": "Sarah helped them. She used her authority as camp leader to sign out “decommissioned” supplies such as water purifiers, nutrient packs, and a portable geo-scanner, all under the guise of clearing inventory. Marco and his associates slipped out of the camp one by one, each with a share of the goods. Somewhere in her head, she set aside one more share. Her own.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "As dusk began to settle, [#landing]the lighter-class shuttle arrived. Sarah immediately strode toward the landing pad. Its pilot, a dark-skinned woman with a curly shag, was running her flight checks. She didn’t look up. “Welcome aboard the *Beetle*. I will not narrate the flight. I will tell you three things, and then I will fly. One: don’t puke. Two: I’m not your entertainment. Three…” Now she did look up. “Are you sure?”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[impatient]“Thank you. Let’s go,” Sarah said, throwing her pack aboard and climbing into the co-pilot’s seat. [impatient]“There’s not much light left.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "The harness pulled itself tight. A strap bit into Sarah’s shoulder."
+    },
+    {
+     "text": "“Self-calibrating,” the pilot said. “If it doesn’t fit, just bounce with it.” She tapped a medallion hanging from a cord above the console. “If you get dizzy, open it and sniff. You’ll be fine. For a bit.”"
+    },
+    {
+     "text": "[#thruster-burst]They lifted off. Sarah guided the pilot on the topographical map. “There.” She pointed.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "They approached the site of DROP Seven. The entire outpost, the landing pad, everything, was now submerged beneath the swollen brown river. There was no one to be seen."
+    },
+    {
+     "text": "[dread]“The Hopper,” she said. [dread]“On the far side of the river.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "They found the Hopper exactly where the transponder had last pinged. It was tangled, hanging upside down in the upper canopy."
+    },
+    {
+     "text": "[reporting]“Not picking up their life signs,” the pilot said.",
+     "speaker": "nabiha-al-fahim"
+    },
+    {
+     "text": "[insistent]“Lower,” Sarah said. [insistent]“They must have climbed down.”",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[firm]“This is as low as I can risk,” the pilot said.",
+     "speaker": "nabiha-al-fahim"
+    },
+    {
+     "text": "The shuttle’s searchlight scanned the dense canopy as they circled the area."
+    },
+    {
+     "text": "“There’s nothing we can do now. We have to go back,” the pilot said. “I’m not hanging around here a pulse longer than I have to.”"
+    },
+    {
+     "text": "[defiant]“I’m not going back. Just drop me as close as you can,” Sarah said.",
+     "speaker": "sarah-farley"
+    },
+    {
+     "text": "[firm]“That’s impossible. I have my orders to return you,” the pilot said.",
+     "speaker": "nabiha-al-fahim"
+    },
+    {
+     "text": "Sarah didn’t argue. She didn’t plead. She simply unclipped her harness and jabbed the pilot with a tranquilizer, knocking her instantly unconscious. Sarah grabbed the yoke before the *Beetle* could dip."
+    }
+   ]
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "heading": "HOPPER",
+   "paragraphs": [
+    {
+     "text": "The first thing he felt was a burning sensation in his ribs."
+    },
+    {
+     "text": "Alani opened his eyes. It took a moment to realize he was upside down. A giant tree had caught them, [#hull-groan]fifty meters above the jungle floor. The Hopper groaned."
+    },
+    {
+     "text": "[rasping]“Wittler,” he grunted in a painful rasp. [rasping]“You alive?”",
+     "speaker": "alani-jimenez"
+    },
+    {
+     "text": "A cough answered him. The engineer was slumped in the other seat. “Ribs,” Leon wheezed. “Busted.”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "Each time the wind blew, [#groan-long]the Hopper groaned and shifted a little through the branches."
+    },
+    {
+     "text": "Alani reached for his wristband to send a distress call, but the connection to his slate was gone. The slate itself must have fallen down. From the net next to him, he pulled out a coil of rappelling line and a magnetic clamp and a grapnel. His boots were still locked to the deck. He fastened the clamp to the Hopper’s frame and the grapnel around a thick branch higher up. He clipped himself in, unlocked his boots and released his harness."
+    },
+    {
+     "text": "“Okay, your turn.” He clipped the wheezing Wittler onto the rappelling line and unbuckled him. “Just… one branch at a time,” Alani panted.",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "The climb down was agony. The tree’s bark was layered with moss and sticky sap, making it hard to hold on, and Leon could only move in short shuffles. At a wider part of the lower canopy they were too exhausted to go any farther."
+    },
+    {
+     "text": "When Yra dipped, the fungi lit up the tree bark with a soft blue-green light. A six-legged creature, with skin that gleamed like an oil slick, scurried along a branch nearby. High above, a flock of wide-winged night birds took flight, moving like airborne manta rays."
+    },
+    {
+     "text": "[resigned]“It’s no good,” Leon rasped, reclining. [resigned]“We’re as good as dead.”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "[#insects]They huddled together for comfort, listening to the strange, and sometimes threatening, sounds of the night."
+    },
+    {
+     "text": "[wistful]“Beautiful ending, at least,” Leon murmured. [wistful]“My daughter… she would have loved this view.” He examined Alani. “You like botany, right? You see how we’re all connected.”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "Alani said nothing, unsure where Leon was going."
+    },
+    {
+     "text": "Leon closed his eyes. [soft]“We forget to… see that it’s all perfect. Even though we’re galaxies away from Earth, I feel I am a part of this place.”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "Now that the adrenaline had worn off, Alani felt sick. His ankle throbbed. He wasn’t sure if Leon was talking to him or himself."
+    },
+    {
+     "text": "[reflective]“As an engineer”—Leon winced—[reflective]“I mostly just tried to keep things from breaking down, to fight the entropy. But here we are. [#pause]Everything eventually falls to its natural place.”",
+     "speaker": "leon-wittler"
+    },
+    {
+     "text": "Alani closed his eyes. To him, there was nothing natural about this place. He thought about his old home back on Earth. As he drifted off, [#insects2][plant-melody2]the insects chittered a lullaby his mother used to sing. He was that boy again, safe in his own bed."
+    },
+    {
+     "text": "The ceiling opened and the night sky poured in, pooling on the floor. Nasr stood up to his ankles in it. Nasr smiled calmly and motioned for Alani to come closer. “It’s so peaceful here. It’s a paradise.”",
+     "speaker": "ahmed-nasr"
+    },
+    {
+     "text": "A single dart floated down and settled gently on Nasr’s open palm. Its wings glimmered like diamonds. It observed him with curiosity and moved its antennae. Alani knew it was intelligent. He tried to move closer, but his thick moss blanket held him down. A large hand grabbed his shoulder. He thought it was his mother’s. But it was First Guardian Strand’s. “It’s okay, princess,” she whispered kindly. “Stay here. Listen to the song around you.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[#jungle-jingle]He woke up to a jingle. Somewhere inside it, a single *click*, like a buckle snapping shut. He blinked. A swarm of moth-like insects drifted by like a million tiny pearls carried by a river. At last, daylight broke through. They were stiff and still hurting, yet they were alive despite all of it."
+    }
+   ],
+   "place": "HOPPER",
+   "icon": "beetle"
+  }
+ ]
 }

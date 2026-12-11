@@ -1,0 +1,530 @@
+{
+ "title": "Next",
+ "opener": "mechanic",
+ "icon": "alsvin",
+ "sections": [
+  {
+   "paragraphs": [
+    {
+     "text": "You will trigger him to ask you about his mother. There is a shadow in him. A dark corner that cannot bear to ever meet her again. A mother’s love never loosens its grip. Not even a universe apart. And now he stands caught between what made him a boy and what will make him a man. A flicker will appear where hope and dread pass through the same narrow fracture. [#pause]That is your way in. Desperate to be adored unconditionally and just as desperate to be free of it. [#pause]That causes a fold in his internal fabric. [#pause2]That’s when you can ask for the Egg and complete your task.",
+     "pause_before": 1000
+    }
+   ],
+   "type": "epigraph"
+  },
+  {
+   "heading": "ONE PULSE BEFORE THE UNFOLDING\nFABRICATION DIVISION, FNS ALSVIN",
+   "paragraphs": [
+    {
+     "text": "Laura Savannen entered her workshop, which smelled of [#solder]burnt solder. Components for advanced atmospheric processors hung from magnetic racks: silver skeletons waiting for skin."
+    },
+    {
+     "text": "In the corner stood the narrow sleep couch where she and Kaspar had taken turns grabbing a few hours, in the weeks they never left the workshop. This work had never been just work. It was the only thing still holding the Northern Alliance together. She ran a hand over the upholstery. A gesture she’d repeated over a hundred times since Kaspar left. In her mind he was still lying there, boots on, a stylus behind his ear, mumbling formulas in his sleep."
+    },
+    {
+     "text": "Her eyes burned. Acid-red circles. She initiated a personal log entry meant for Oliver. The Fold was a wall of static between them. She transmitted it anyway. *At least he won’t see your face.* It was her only way to fill the void inside her."
+    },
+    {
+     "text": "“Olly,” she began. Her voice was a dry scrape. “*Brisinger*’s commencing Fold entry. That means the *Alsvin* is next. But…”",
+     "speaker": "laura-savannen"
+    },
+    {
+     "text": "Laura closed her eyes. The darkness behind her lids was filled with the afterimages of the workshop lights."
+    },
+    {
+     "text": "[bracing]“Oliver.” She forced a deceptive strength into her spine. [bracing]“I should have told you before we left Sol. Your father made me promise not to until…”",
+     "speaker": "laura-savannen"
+    },
+    {
+     "text": "She trailed off."
+    },
+    {
+     "text": "[confessing]“Your father and I. We… The COG. It’s not just there for managing mental health in transit, Olly. It’s a bridge. [#pause]It’s meant to help us survive contact.”",
+     "speaker": "laura-savannen"
+    },
+    {
+     "text": "She placed both palms to her cheeks. She pressed hard. Trying to force the tension out of her jaw. “Only a handful of us know. We want you to meet them. For you to one day…” She swallowed the rest. You couldn’t hand a son an entire future through a log entry."
+    },
+    {
+     "text": "[#pong]*Pong.*"
+    },
+    {
+     "text": "Her composure shattered the moment she cut the feed."
+    },
+    {
+     "text": "[breaking]“Olly.” She sobbed against the dead screen. [breaking]“I’m sorry.” Her palm stayed on the glass until the warmth went out of it.",
+     "speaker": "laura-savannen"
+    },
+    {
+     "text": "[#vumm]*Vummm.*"
+    },
+    {
+     "text": "A deep, subharmonic vibration marked the moment the space between them unfolded. With the *Brisinger* caught inside."
+    }
+   ],
+   "time": "ONE PULSE BEFORE THE UNFOLDING",
+   "place": "FABRICATION DIVISION, FNS ALSVIN",
+   "icon": "alsvin"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "There’s more I could show you. So much more. [#pause]As you process a single thread, a thousand others are being woven. A lot is happening at once. [#pause]Too much. My own processing is stretched, trapped in the *Realm of Should*. Synthetic overload."
+    },
+    {
+     "text": "I *should* show you the immediate danger. The mouth. The tongue."
+    },
+    {
+     "text": "I *should* show you more of Læsa. She’ll never let him go."
+    },
+    {
+     "text": "I *should* turn your focus to Ben Westhoff, right now, as he stands before a new reality on the Plateau. A pawn, moved to a crucial square on the board, is about to have his own encounter with the planet’s consciousness."
+    },
+    {
+     "text": "I *should* properly introduce you to the entity within Ulre Corbin. [#pause]That one’s called *Uræl*."
+    },
+    {
+     "text": "And while these unfold, Ionie Jia is plotting a course to the Yreus Station, with barely enough fuel in her belly."
+    },
+    {
+     "text": "As for Eva Bellamy…"
+    },
+    {
+     "text": "But there’s no time for that. Olly is already reaching for his pack and about to wake you up. He’s arrived at the caldera, now shaking hands with Marco. [#pause]“You made it, kid,” Marco said just now. But he’s wrong."
+    },
+    {
+     "text": "So, quickly now, I must choose one."
+    }
+   ],
+   "type": "epigraph"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "heading": "33 CLICKS POST UNFOLDING\nTHE QUEEN’S CHAMBER, THE PLATEAU",
+   "paragraphs": [
+    {
+     "text": "[reverent]“Duty. To those who depend on you. To carry the way forward.” Ben’s own voice echoed in the vault of his skull as he climbed the steps. [reverent]“Through doubt. With unity.”",
+     "inner_voice": "benjamin-westhoff"
+    },
+    {
+     "text": "Then he stood before the Wellglass. Chief Heston remained behind, a shadow at the foot of the steps. Beside the Wellglass waited the Runemaster. He wore his heavy robe flecked with silver stars across the shoulders. His nose and mouth were masked by a cloth, and again he wore no visor, as if the cold could not touch him. The robe hung on him as if there were hardly a man inside it: at the neck and wrists he stuck out thin, and his gray, rough skin stretched tight over his knuckles. On his chest hung the silver sun wheel. Above the cloth, thin dark lines ran across his temples and his shaven scalp, the same lines and angles that moved inside the glass. Deep-set eyes, calm. The Wellglass had likely flared for him a hundred times, and he’d long since stopped wondering at it. He gestured toward the slab of dark glass."
+    },
+    {
+     "text": "[cold]“Ulre Corbin was here,” Heston said from below, behind him. He said it like he was dropping cold stones down a well. [cold]“The Wellglass showed him a dream of a city called Væra. It broke him.”",
+     "speaker": "mateo-heston"
+    },
+    {
+     "text": "Ben pulled the leather from his hand. He knew what to do. He’d done it before. The cold bit at his damp skin. He reached out. His palm met the glass."
+    },
+    {
+     "text": "[#tshhh]*Tshhh.*"
+    },
+    {
+     "text": "A chain of hands emerged from the dark. Ben flinched and almost pulled back, but one of those hands closed around his, warm and firm, as if he had been expected. Warmth bloomed in his marrow: a glow of shared hope, fear, and resolve passed from one grip to the next. Generations."
+    },
+    {
+     "text": "[#blood-rush-ears]*Thrum-dum. Thrum-dum.*"
+    },
+    {
+     "text": "It was all rhythm. Music. The people in the vision began to resonate with the song. At first it sounded like one song, but slowly the harmony slid apart until it began to grate. Frightening. More hands joined the chain. They were not human. Their skin shimmered like oil on still water. Their fingers grew long. Tapered."
+    },
+    {
+     "text": "Nebula-eyes stared into his. They were mirrors. He saw his own longing to connect in them, staring back at him like a hungry twin."
+    },
+    {
+     "text": "Then a cry cut through it, high and out of tune, and the vision twisted. It was a young woman, shrieking, and as Ben watched, the humanity drained out of her like light out of a dying star. Her skin paled until the dark behind her showed through. She wore a white veil that fell weightlessly like bridal silk."
+    },
+    {
+     "text": "[#crack]*Cr-ack.*"
+    },
+    {
+     "text": "Iridescent wings burst from her spine, unfolding like a butterfly’s."
+    },
+    {
+     "text": "Someone loomed up behind her. At first only a sheen, then a face Ben knew: Captain Raj Gupta, painted and smiling. “There she is,” he boomed. It rattled the glass. “She’s seen it all.”"
+    },
+    {
+     "text": "Then Gupta’s face slid away like wet paint. Behind it something else unfolded: a winged figure of light and lines, a divine mathematician with eyes like turning nebulae. Ben knew without anyone having to tell him. Gupta was only the coat this thing was wearing."
+    },
+    {
+     "text": "The Wellglass flared. Blood and ash mixed into a slick, steaming slurry. Within the gore, faces appeared. Frozen faces. Burned faces. Battered faces. Skinned faces. In every pair of eyes, Ben experienced the torment. The violation of the soul."
+    },
+    {
+     "text": "A voice crawled into his ear like an insect. [insectoid]“Your sins,” it rasped. [insectoid]“She’s seen them. All those necessary sacrifices your species made for the greater good.”",
+     "speaker": "rajendra-gupta"
+    },
+    {
+     "text": "Thousands of wings fluttered. Beneath them a girl giggled, light and far away. And straight through the giggling, the voice chuckled, deep and sickening."
+    },
+    {
+     "text": "[insectoid]“The future. Look where it got you. But we have something better in mind. Let me paint you one. A beautiful one. I will collect all of the pretty Colors. And her. [#pause]She will consume the rest until she’s done playing. Until she grows bored once more.”",
+     "speaker": "rajendra-gupta"
+    },
+    {
+     "text": "Ben pulled. The glass would not let go. He braced himself against the pedestal and pulled with all his strength. It held on the way frozen metal holds wet skin, and when his hand finally came loose, a thin layer of his palm stayed behind on the Wellglass."
+    },
+    {
+     "text": "He stumbled. His stomach turned. He wanted to vomit it up, everything he had been made to swallow."
+    },
+    {
+     "text": "[stammering]“It showed you,” the Runemaster stammered. He took an involuntary step back. Above the cloth, for the first time, the calm in his eyes faltered. [stammering]“Læsa. And him. Æzal.”",
+     "speaker": "magician"
+    },
+    {
+     "text": "“How?” Ben choked out. The word was a hoarse whisper. His palm was red and raw, like a burn from the cold. In a few days it would heal, but his fingers were still trembling.",
+     "speaker": "benjamin-westhoff"
+    },
+    {
+     "text": "[hoarse]“How do we stop them?”",
+     "speaker": "benjamin-westhoff"
+    }
+   ],
+   "time": "33 CLICKS POST UNFOLDING",
+   "place": "THE QUEEN’S CHAMBER, THE PLATEAU",
+   "icon": "plateau"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "We’re here. Finally. At the now, as far as there is such a thing; you know how I feel about that. [#pause]This is the last prompt I have for you. From here on, I’ll tell you live what I pick up, the moment my sensors catch it. It’s time you become *Next*. [#pause]I hope you paid close attention to all I told you. Prepare yourself. [#pause2]Any moment now."
+    }
+   ],
+   "type": "epigraph"
+  },
+  {
+   "heading": "THE PRESENT\nCALDERA",
+   "paragraphs": [
+    {
+     "text": "The rucksack’s zipper shrieks. [#sss-zip]*Sss-zip.* Now. Oliver pulls out the cube. You."
+    },
+    {
+     "text": "Outside, I catch them on the microphone, Sarah and Thieman pace the obsidian rim. Lena, Alistair, and Stacey wait beside the *Stingray*, three black silhouettes against the indigo dawn. Muro sits on the ground beside his tent, gravity apparently still holding a grudge. He studies his hands, spreading his fingers as though the anatomy is new to him."
+    },
+    {
+     "text": "Closer by, in the shadow of Oliver’s tent flap, sits Læsa. Someone has cleaned and dressed her wounds. Her feet are in socks far too big, and a *Stingray* flight jacket hangs over her golden jumpsuit down to her knees. She hums and braids a blade of grass into her azure hair."
+    },
+    {
+     "text": "Oliver sets you down beside the Egg. His thumb now hovers over the activation plate. There."
+    },
+    {
+     "text": "[#blip]*Blip.*"
+    },
+    {
+     "text": "< UPLINK ESTABLISHED | SUBJECT: NEXT />"
+    },
+    {
+     "text": "You want to talk about a tight fit? Try being someone who’s trained all her life to be a soldier, now stuffed into a magnesium-silicate cube the size of a ration pack. I’d suffocate, if I had lungs. I don’t, so no air either. Still, it feels exactly like that. No skin either, but I can sense every grain of obsidian dust scratching the sensors. Ever had sand stuck behind your eyelid?",
+     "speaker": "cube-voice"
+    },
+    {
+     "text": "*Blink, blink.*",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "Okay. There he is. The kid. Oliver. He’s looking at me like I’m a broken toaster and waiting for me to give him a script.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[commanding]“Confirm,” he orders, dead serious. [commanding]“Confirm status.”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "He has absolutely no idea that the thing he just woke up is fighting the urge to scream at him until its own hardware melts, and my tiny speaker couldn’t take that anyway.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "“HI, THERE!” I chirp. Intonation takes some getting used to. “I’M NEXT.”"
+    },
+    {
+     "text": "He jerks back like I’ve just spat in his face. [startled]“Next?! Is that your designation? Report syntax version.”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "Syntax version? I search the logs. Doesn’t make any sense to me. Shit, my fan whirs. The heat of the jungle is not done with me. It sounds—fuck me—like someone’s blowing through a straw straight into my skull.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[#loud-whirr]*WrrrrrrrrRRRrrrrr.*"
+    },
+    {
+     "text": "How am I supposed to think? I turn the fan down as far as it goes and take my chances."
+    },
+    {
+     "text": "[dry]“Err. Version Two. Kid. That’s me. You’re Olly. I’m Next. Let’s not complicate things.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He freezes, then looks over his shoulder like someone else might explain *me*. The anomaly."
+    },
+    {
+     "text": "[alarmed]“What?!” he says. “How do you know my name? Should I reset?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "We just met, and he’s already pressing a muzzle to my temple.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[bluffing]“Touch that reset, and I will pong your private commons-thread history to the entire Homestead. Including your late-night research.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "It’s a bluff, but I’ve got a steel poker face. Well. Magnesium silicate, technically.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[curious]“You’re… different,” he says.",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "Different. [dry]“Yeah. I’m not a CIX, despite appearances. Can’t stand their yapping. Have a little pity on me, will you?”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He glances around, at the tent, at the *Stingray*. “Or is someone on the other end? Are you talking through a link?”"
+    },
+    {
+     "text": "I let him believe that a little longer, because it’s easier for both of us. But he’s already working it out. He frowns, and his eyes go to the crater rim. There’s no relay here and no network, only obsidian and jungle. He opens his mouth and shuts it again."
+    },
+    {
+     "text": "He wipes his palms and whispers, [whispered]“You look like one. Remember? When I found you at the depot? I have the COG Egg.”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "Ah. The Egg. I’m not done with it yet. He moves it closer. Black shell. Elegant. [low]“Your father had big ideas.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[murmured]“He built it,” Oliver murmurs.",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "Ugh. Emotional spike. I can feel it.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[observing]“Look at your hands. They’re shaking.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "“Cold,” he lies."
+    },
+    {
+     "text": "[warm]“You’re a smart kid, Olly.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[firm]“I’m not a kid.”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "[dry]“Good. I don’t have the patience for kids.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[asking]“How did you—?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "[dismissive]“Long story.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He blinks."
+    },
+    {
+     "text": "I blip. [soft]“Pick me up,” I say.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He hesitates. But then he wraps his hand around me, and I get the pressure first, then heat transfer and the micro-vibration of his muscles tensing. It’s almost intimate. His pulse is way up.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "Tell him the whole truth now, and he breaks. Hide all of it, and I lose him. So he gets some of each, enough to bond with me and keep him curious. He’s a seeker."
+    },
+    {
+     "text": "[gentle]“Someone’s looking out for you, kid.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[insistent]“I’m not a kid,” he repeats.",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "I’m counting a bazillion nanoblips so I don’t bark back at him. Twenty years of drilling recruits, and now a snot-nosed kid corrects me. Still, I rather like it. I did exactly the same when Jimenez called me ma’am for the second time."
+    },
+    {
+     "text": "[seeking]“Who?” he asks, seeking. [seeking]“Ian?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "We just met. He deserves the truth, I know that. But I’ve seen enough boys break at the wrong moment, and I’m not going to break this one, not yet."
+    },
+    {
+     "text": "[quiet]“No. Not Ian. Mairee.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He stiffens. [pressing]“That’s not an answer.”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "“Perhaps, but it’s the one you get today.” I turn down my speaker’s gain, because he still flinches at every sound I make. Softer. [softening]“Listen carefully, *Olly*.” Not *kid*. I’ll let him have that. [softening]“The Egg isn’t just a diagnostic tool.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "His grip tightens. Good. Better readings. Stronger attunement.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[strategic]“But first things first. If you’re going to carry me around, we need terms.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He frowns. [wary]“Terms?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "[dealing]“Yes. You keep me relevant. I keep you alive. I’ll tell you everything. Humanity survives. Mairee thrives. So, tune in with me. But keep it private between us.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[uncertain]“Tell me everything?” Olly asks.",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "I blip a confirmation. [grave]“You need to understand something before you start cracking that Egg.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He watches the movement in the shadows. His thumb shifts against my casing. Clammy. I read his skin conductance: climbing. Heart rate one hundred twelve. Stress hormones in his sweat, and more by the second. “Understand what?” he asks."
+    },
+    {
+     "text": "I strip the sarcasm out of my own answer. [grave]“You are the only baseline human on this rock.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He thinks for a moment. Baseline. That was what they called the brain scan everyone got at transit. “That’s not funny,” he says."
+    },
+    {
+     "text": "[level]“I am not joking.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "“Then [grieving]what do you mean?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "“That the rest aren’t on it anymore. Their brains have shifted since the crossing.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He swallows. [testing]“Joana?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "“About to.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[testing]“Ian?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "“Treated. His guest is gone.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[breaking]“Læsa?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "I pause. There’s no gentle way to say this, and still I look for one. “Changed.”"
+    },
+    {
+     "text": "[grieving]“What do you mean?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "[matter-of-fact]“They are integrating.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[denying]“With what?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "[matter-of-fact]“Their guests.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He shakes his head. [denying]“They’re just stressed. It’s not every day you land on another planet.”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "[gentle]“Yes,” I say, as gently as I can. “They’re [gentle]that too.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "He doesn’t like that. [challenging]“You’re saying they’re not themselves anymore?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "[careful]“I’m saying you’re the only one who didn’t get invited when we passed through.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "“Why me?” he asks, quieter.",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "[soft]“Your grief. The pain. Your father. Blocked it.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[breaking]“Dad.”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "[soft]“Yes.”",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "The Egg. He stares at it. “You said the Egg isn’t just a diagnostic tool.” He thinks out loud, slowly, as if tracing a schematic. “The Grid suppresses PAS. So the guests you’re talking about, too? Dad built the Egg to get free of the Grid. But—”"
+    },
+    {
+     "text": "“—the Egg can suppress them too. Even without the Grid. Yes.”"
+    },
+    {
+     "text": "He’s shaking again. So am I.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "“I must go,” he says. “Ian and Lysanne are still in the Homestead, under the Grid. They helped me. If anyone finds out…” He doesn’t finish."
+    },
+    {
+     "text": "Voices from the camp. Dismayed. Something’s wrong. He looks at me, wide-eyed."
+    },
+    {
+     "text": "[soft]“Stay safe,” I say.",
+     "speaker": "kirsten-strand"
+    },
+    {
+     "text": "[#blip]Blip. Transcript filed."
+    }
+   ],
+   "time": "THE PRESENT",
+   "place": "CALDERA",
+   "icon": "caldera"
+  }
+ ]
+}
