@@ -22,3 +22,6 @@ uploads/
 assets/mp3/
 editorial/
 tools/
+
+# Build output (deployed by GitHub Actions)
+_site/
