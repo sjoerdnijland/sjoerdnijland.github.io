@@ -40,7 +40,7 @@
 .mr-title em { color: var(--rose); font-style: italic; }
 .mr-lede {
   font-family: var(--serif);
-  font-style: italic;
+  font-style: normal;
   color: var(--ivory-2);
   font-size: 1.28rem;
   line-height: 1.55;

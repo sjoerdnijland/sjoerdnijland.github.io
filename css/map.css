@@ -58,7 +58,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9998;pointer-events:none;o
 .sb-hdr{padding:14px 18px 11px;border-bottom:1px solid var(--line);flex-shrink:0;}
 .ut{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--rose);display:flex;align-items:center;gap:6px;margin-bottom:6px;}
 .ut::before{content:'';width:16px;height:1px;background:var(--rose);}
-.ui{font-family:var(--serif);font-size:17px;font-style:italic;color:var(--ivory-2);line-height:1.5;}
+.ui{font-family:var(--serif);font-size:17px;font-style: normal;color:var(--ivory-2);line-height:1.5;}
 
 /* Toggles */
 .toggles{padding:10px 18px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px;flex-shrink:0;}
@@ -84,7 +84,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9998;pointer-events:none;o
 .sec-sub{font-family:var(--serif);font-size:16px;font-style:italic;color:var(--muted);margin-top:2px;}
 .sec-tog{color:var(--teal-b);font-size:13px;}
 .sec-body{padding:0 18px 10px;}
-.sec-copy{font-family:var(--serif);font-size:17px;font-style:italic;color:var(--ivory-2);line-height:1.55;padding:6px 0 9px;border-bottom:1px dashed var(--line);margin-bottom:2px;}
+.sec-copy{font-family:var(--serif);font-size:17px;font-style: normal;color:var(--ivory-2);line-height:1.55;padding:6px 0 9px;border-bottom:1px dashed var(--line);margin-bottom:2px;}
 
 /* Asset entries */
 .ae{
@@ -106,7 +106,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9998;pointer-events:none;o
 .ae-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;}
 .ae-name{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ivory);font-weight:500;}
 .ae-role{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-left:15px;margin-bottom:3px;}
-.ae-desc{font-family:var(--serif);font-size:17px;font-style:italic;color:var(--ivory-2);line-height:1.55;padding-left:15px;display:none;margin-top:5px;}
+.ae-desc{font-family:var(--serif);font-size:17px;font-style: normal;color:var(--ivory-2);line-height:1.55;padding-left:15px;display:none;margin-top:5px;}
 .ae-wiki{display:inline-block;margin-top:7px;margin-left:15px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-b);text-decoration:none;border-bottom:1px solid rgba(110,207,222,.3);transition:color .2s;}
 .ae-wiki:hover{color:var(--ivory);}
 /* straggler / hauler children */
@@ -116,7 +116,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9998;pointer-events:none;o
 .ae-child.on{background:rgba(227,154,203,.07);}
 .ae-cn{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;display:flex;align-items:center;gap:5px;}
 .ae-cn::before{content:'└';opacity:.35;font-size:.8em;}
-.ae-cd{font-family:var(--serif);font-size:17px;font-style:italic;color:var(--ivory-2);line-height:1.45;margin-top:3px;}
+.ae-cd{font-family:var(--serif);font-size:17px;font-style: normal;color:var(--ivory-2);line-height:1.45;margin-top:3px;}
 
 /* Legend */
 .leg-wrap{padding:10px 18px;border-top:1px solid var(--line);background:rgba(13,11,28,.5);flex-shrink:0;display:flex;flex-wrap:wrap;gap:7px 14px;}

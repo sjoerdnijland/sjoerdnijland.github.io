@@ -416,7 +416,7 @@ body.fg-open { overflow: hidden; }
 }
 .fg-lock-body {
   font-family: 'EB Garamond', Georgia, serif;
-  font-style: italic;
+  font-style: normal;
   color: #ece8f6;
   font-size: 1.25rem;
   line-height: 1.6;

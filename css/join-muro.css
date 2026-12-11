@@ -136,7 +136,7 @@ body.join-muro-page::before {
 }
 .jm-story p.jm-story-lede {
   font-size: 1.24rem;
-  font-style: italic;
+  font-style: normal;
   color: var(--jm-ink);
 }
 .jm-story em { font-style: italic; }
