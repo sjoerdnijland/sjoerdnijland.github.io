@@ -1,0 +1,66 @@
+/* The Unfolding — component styles. Tokens come from tokens.css. Mirrors the design system artifact (components/bundle.css). */
+.tu-upper{text-transform:uppercase}
+:where(.tu-btn,.tu-link,a):focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+
+/* Button */
+.tu-btn{display:inline-flex;align-items:center;gap:var(--space-2);min-height:44px;padding:var(--space-3) var(--space-6);border-radius:var(--radius-sm);border:1px solid transparent;font-family:var(--font-display);font-size:15px;font-weight:500;letter-spacing:.06em;line-height:1.2;cursor:pointer;text-decoration:none;transition:box-shadow .2s ease,background-color .2s ease}
+.tu-btn--bloom{background:var(--bloom);color:var(--on-bloom)}
+.tu-btn--bloom:hover{box-shadow:var(--glow-bloom)}
+.tu-btn--ice{background:transparent;color:var(--ice);border-color:var(--line)}
+.tu-btn--ice:hover{background:var(--surface-raised);border-color:var(--ice)}
+.tu-btn--quiet{background:transparent;color:var(--ink);padding-inline:var(--space-2);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px}
+/* Neon call to action: pink that shifts through violet to blue as the light moves (--sheen 0–100, set by pointer or scroll) */
+.tu-btn--glow{background:linear-gradient(115deg,var(--glow) 0%,var(--glow) 35%,var(--iris) 62%,var(--ice) 100%);background-size:260% 100%;background-position:calc((var(--sheen,20) + var(--sheen-lift,0)) * 1%) 50%;color:var(--on-glow);font-weight:600;box-shadow:var(--glow-neon);transition:background-position .6s ease,box-shadow .3s ease}
+.tu-btn--glow:hover{--sheen-lift:30}
+/* Iridescent sheen for display type and line art: the same pink → violet → blue drift, subtle */
+.tu-sheen{background:linear-gradient(115deg,var(--bloom) 0%,var(--bloom) 30%,var(--iris) 60%,var(--ice) 100%);background-size:260% 100%;background-position:calc((var(--sheen,20) + var(--sheen-lift,0)) * 1%) 50%;-webkit-background-clip:text;background-clip:text;color:transparent;transition:background-position .8s ease}
+@media (prefers-reduced-motion:reduce){.tu-btn--glow,.tu-sheen{transition:none}}
+.tu-btn[disabled]{opacity:.45;cursor:not-allowed;box-shadow:none}
+
+/* Icon: single-ink line art tinted by background-color */
+.tu-icon{display:inline-block;width:64px;height:64px;background-color:var(--ice);-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat}
+.tu-icon--organic{background-color:var(--bloom)}
+.tu-icon--sm{width:28px;height:28px}
+.tu-icon--lg{width:96px;height:96px}
+.tu-icon[data-icon="alsvin"]{-webkit-mask-image:url(/assets/ui/icons/alsvin.svg);mask-image:url(/assets/ui/icons/alsvin.svg)}
+.tu-icon[data-icon="beetle"]{-webkit-mask-image:url(/assets/ui/icons/beetle.svg);mask-image:url(/assets/ui/icons/beetle.svg)}
+.tu-icon[data-icon="brisinger"]{-webkit-mask-image:url(/assets/ui/icons/brisinger.svg);mask-image:url(/assets/ui/icons/brisinger.svg)}
+.tu-icon[data-icon="caldera"]{-webkit-mask-image:url(/assets/ui/icons/caldera.svg);mask-image:url(/assets/ui/icons/caldera.svg)}
+.tu-icon[data-icon="dainn"]{-webkit-mask-image:url(/assets/ui/icons/dainn.svg);mask-image:url(/assets/ui/icons/dainn.svg)}
+.tu-icon[data-icon="delta"]{-webkit-mask-image:url(/assets/ui/icons/delta.svg);mask-image:url(/assets/ui/icons/delta.svg)}
+.tu-icon[data-icon="depeche"]{-webkit-mask-image:url(/assets/ui/icons/depeche.svg);mask-image:url(/assets/ui/icons/depeche.svg)}
+.tu-icon[data-icon="freyops"]{-webkit-mask-image:url(/assets/ui/icons/freyops.svg);mask-image:url(/assets/ui/icons/freyops.svg)}
+.tu-icon[data-icon="holm"]{-webkit-mask-image:url(/assets/ui/icons/holm.svg);mask-image:url(/assets/ui/icons/holm.svg)}
+.tu-icon[data-icon="homestead"]{-webkit-mask-image:url(/assets/ui/icons/homestead.svg);mask-image:url(/assets/ui/icons/homestead.svg)}
+.tu-icon[data-icon="leaf"]{-webkit-mask-image:url(/assets/ui/icons/leaf.svg);mask-image:url(/assets/ui/icons/leaf.svg)}
+.tu-icon[data-icon="o3"]{-webkit-mask-image:url(/assets/ui/icons/o3.svg);mask-image:url(/assets/ui/icons/o3.svg)}
+.tu-icon[data-icon="orbital-command"]{-webkit-mask-image:url(/assets/ui/icons/orbital-command.svg);mask-image:url(/assets/ui/icons/orbital-command.svg)}
+.tu-icon[data-icon="plateau"]{-webkit-mask-image:url(/assets/ui/icons/plateau.svg);mask-image:url(/assets/ui/icons/plateau.svg)}
+.tu-icon[data-icon="solbay"]{-webkit-mask-image:url(/assets/ui/icons/solbay.svg);mask-image:url(/assets/ui/icons/solbay.svg)}
+.tu-icon[data-icon="stingray"]{-webkit-mask-image:url(/assets/ui/icons/stingray.svg);mask-image:url(/assets/ui/icons/stingray.svg)}
+.tu-icon[data-icon="undergrowth"]{-webkit-mask-image:url(/assets/ui/icons/undergrowth.svg);mask-image:url(/assets/ui/icons/undergrowth.svg)}
+
+/* Scene header */
+.tu-scene{display:grid;justify-items:center;gap:var(--space-2);text-align:center;padding-block:var(--space-8)}
+.tu-scene .tu-icon{margin-bottom:var(--space-3)}
+.tu-scene__time{font-family:var(--font-display);font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-muted)}
+.tu-scene__place{font-family:var(--font-display);font-size:16px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ink)}
+
+/* Chapter opener */
+.tu-opener{position:relative;display:grid;place-items:center;aspect-ratio:2/3;max-width:420px;padding:22% 18%;text-align:center;isolation:isolate}
+.tu-opener::before{content:"";position:absolute;inset:0;z-index:-1;background-color:var(--bloom);-webkit-mask:url(/assets/ui/frames/frame-organic.webp) center/100% 100% no-repeat;mask:url(/assets/ui/frames/frame-organic.webp) center/100% 100% no-repeat}
+.tu-opener--mechanic::before{background-color:var(--ice);-webkit-mask-image:url(/assets/ui/frames/frame-mechanic.webp);mask-image:url(/assets/ui/frames/frame-mechanic.webp)}
+.tu-opener--combined::before{background-color:var(--ice);-webkit-mask-image:url(/assets/ui/frames/frame-mechanic.webp);mask-image:url(/assets/ui/frames/frame-mechanic.webp)}
+.tu-opener--combined::after{content:"";position:absolute;inset:0;z-index:-1;background-color:var(--bloom);opacity:.9;-webkit-mask:url(/assets/ui/frames/frame-organic.webp) center/100% 100% no-repeat;mask:url(/assets/ui/frames/frame-organic.webp) center/100% 100% no-repeat}
+.tu-opener__label{font-family:var(--font-display);font-size:13px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--ink-muted);margin:0 0 var(--space-3)}
+.tu-opener__title{font-family:var(--font-display);font-size:clamp(18px,4.5vw,26px);font-weight:600;letter-spacing:.14em;line-height:1.25;text-transform:uppercase;color:var(--ink);margin:0}
+
+/* Divider (scene break) */
+.tu-divider{display:block;width:120px;height:34px;margin:var(--space-8) auto;background-color:var(--ink-muted);-webkit-mask:url(/assets/ui/frames/divider.webp) center/contain no-repeat;mask:url(/assets/ui/frames/divider.webp) center/contain no-repeat}
+
+/* Rule note: FreyOps rule with Lysanne's scribble */
+.tu-rules{list-style:none;margin:0;padding:0;display:grid;gap:var(--space-6);counter-reset:rule}
+.tu-rule{counter-increment:rule;display:grid;grid-template-columns:auto 1fr;column-gap:var(--space-4);padding-bottom:var(--space-4);border-bottom:1px solid var(--rule)}
+.tu-rule::before{content:counter(rule,decimal-leading-zero);font-family:var(--font-display);font-size:13px;letter-spacing:.2em;color:var(--ice);padding-top:4px}
+.tu-rule__text{font-family:var(--font-display);font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin:0}
+.tu-rule__scribble{grid-column:2;font-family:var(--font-hand);font-size:30px;line-height:1.15;color:var(--bloom);margin:var(--space-1) 0 0;transform:rotate(-1.5deg);transform-origin:left}

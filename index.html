@@ -1,78 +1,274 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="night">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="The Unfolding — a psychedelic space opera by S. Nyland. Read the first chapters free online, with character narration, wiki, and interactive map." />
-<!-- Open Graph / Social preview -->
-<meta property="og:type"        content="website"/>
-<meta property="og:title"       content="The Unfolding"/>
-<meta property="og:description" content="A psychedelic space opera by S. Nyland."/>
-<meta property="og:image"       content="https://the-unfolding.net/meta/releasefriday.jpg"/>
-<meta property="og:image:width" content="1500"/>
-<meta property="og:image:height" content="500"/>
-<meta property="og:url"         content="https://the-unfolding.net"/>
-
 <title>The Unfolding — a novel by S. Nyland</title>
-<link rel="icon" href="favicon.ico" sizes="any"/>
-<meta name="theme-color" content="#061619"/>
-<link rel="icon" href="favicon.svg" type="image/svg+xml"/>
-<link rel="apple-touch-icon" href="favicon-180.png"/>
-
-<!-- Preconnect for fonts and CDN -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://unpkg.com" crossorigin>
-
-<!-- Google Fonts: load async via media trick to avoid render-blocking -->
-<link rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@400;500;600&display=swap"
-      media="print" onload="this.media='all'"/>
-<noscript>
-  <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@400;500;600&display=swap"/>
-</noscript>
-
-<link rel="stylesheet" href="css/styles.css" />
+<meta name="description" content="The Unfolding, Part I & II: a psychedelic space opera by S. Nyland. Coming spring 2027. Read and listen to the online edition, explore the wiki and the map." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="The Unfolding — a novel by S. Nyland" />
+<meta property="og:description" content="Imagine that every step you take sends a signal to every tree, every shrub, every parasite. Welcome to Mairee." />
+<meta property="og:image" content="https://the-unfolding.net/meta/og-2027.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:url" content="https://the-unfolding.net/" />
+<meta name="theme-color" content="#0d0b1c" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="favicon-180.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500;600&family=Nanum+Pen+Script&display=swap" />
+<link rel="preload" as="image" href="assets/ui/art/cover.webp" fetchpriority="high" />
+<link rel="stylesheet" href="css/tokens.css" />
+<link rel="stylesheet" href="css/components.css" />
+<link rel="stylesheet" href="css/landing.css" />
 <link rel="stylesheet" href="css/fold-gate.css" />
-
-<!-- Critical inline style: prevent FOUT and CLS while fonts/JS load -->
-<style>
-  body { font-family: Georgia, serif; }
-  .grain::before { opacity: 0.08; }
-  #root { min-height: 100vh; }
-</style>
-
-<!-- React 18 production builds — synchronous so JSX components can reference
-     React/ReactDOM immediately when the deferred component scripts run. -->
-<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
-
-<!-- Supabase: only needed for fold-gate / auth after interaction -->
-<script src="https://unpkg.com/@supabase/supabase-js@2/dist/umd/supabase.js"
-        defer
-        crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "The Unfolding, Part I & II",
+  "author": { "@type": "Person", "name": "S. Nyland", "alternateName": "Stuart Nyland" },
+  "genre": "Science fiction",
+  "inLanguage": "en",
+  "url": "https://the-unfolding.net/",
+  "workExample": [{ "@type": "Book", "isbn": "9789083301310", "bookFormat": "https://schema.org/Paperback", "inLanguage": "en" }]
+}
+</script>
+<script src="https://unpkg.com/@supabase/supabase-js@2.49.4/dist/umd/supabase.js" defer crossorigin="anonymous"></script>
 </head>
-<body class="grain" id="top">
-  <div id="root"></div>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-  <!-- Precompiled from src/*.jsx via `npm run build` — replaces runtime
-       @babel/standalone transpilation, which was the dominant Lighthouse
-       Performance bottleneck (multi-MB transpiler parsed + executed on
-       every page load). Rebuild dist/ after editing any src/*.jsx file. -->
-  <script src="dist/Nav.js" defer></script>
-  <script src="dist/Hero.js" defer></script>
-  <script src="dist/Synopsis.js" defer></script>
-  <script src="dist/Excerpt.js" defer></script>
-  <script src="dist/Reviews.js" defer></script>
-  <script src="dist/JoinFold.js" defer></script>
-  <script src="dist/Buy.js" defer></script>
-  <script src="dist/CodexInvite.js" defer></script>
-  <script src="dist/Author.js" defer></script>
-  <script src="dist/App.js" defer></script>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">The Unfolding</a>
+    <ul>
+      <li><a href="#story">Story</a></li>
+      <li><a href="#rules">Rules</a></li>
+      <li><a href="#read">Read</a></li>
+      <li><a href="wiki.html">Wiki</a></li>
+      <li><a href="map.html">Map</a></li>
+    </ul>
+    <a class="tu-btn tu-btn--glow" href="enter.html" data-join>Join the Fold</a>
+  </div>
+</header>
 
-<!-- Analytics and fold-gate: non-critical, always deferred -->
-<script src="js/analytics.js" defer></script>
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <p class="label">A psychedelic space opera by S. Nyland</p>
+        <h1 class="hero-title tu-sheen"><span class="the">The</span>Unfolding</h1>
+        <p class="edition">Part I &amp; II · <strong>Spring 2027</strong></p>
+        <p class="lede">Imagine that every step you take sends a signal to every tree, every shrub, every parasite.</p>
+        <p class="welcome">Welcome to Mairee.</p>
+        <div class="actions">
+          <a class="tu-btn tu-btn--glow" href="enter.html" data-join>Join the Fold</a>
+          <a class="tu-btn tu-btn--bloom" href="reader.html">Read chapter 1</a>
+          <a class="tu-btn tu-btn--ice" href="reader.html">Listen</a>
+        </div>
+      </div>
+      <div class="cover">
+        <img src="assets/ui/art/cover.webp" width="867" height="1314" alt="Cover of The Unfolding, Part I &amp; II by S. Nyland: a glowing flower over a bloom of roots and cables" fetchpriority="high" />
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story" aria-labelledby="story-title">
+    <span class="edge edge--left edge--roots" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="prose reveal">
+        <p class="label">The story</p>
+        <h2 class="title" id="story-title">Paradise has terms and conditions</h2>
+        <p class="dropcap">Three thousand colonists crossed the Fold, a trippy hole in space with paradise on the other side: Mairee.</p>
+        <p>Lieutenant Frank Muro heard it happen. The Unfolding. Stationed alone at a listening post, he had one job: to catch every signal passing through the Fold, the colony’s only lifeline to Earth. Now Earth has gone spectacularly quiet, and Frank has the dubious privilege of being the first to know. And as it happens, Mairee is rather good at filling uncomfortable silences.</p>
+        <p>Meanwhile, down on the surface, paradise turns out to have terms and conditions. Ask Lysanne.</p>
+        <p>Lysanne Sutherland keeps three thousand stranded colonists from dying of thirst, and all they do is complain that the water tastes funny. Meanwhile, the jungle is getting hungry, and Oliver, a bright kid from the colony, has gone and done the one stupid thing everyone was warned not to do. He answered.</p>
+        <div class="closing">
+          <p><em>The Unfolding</em> is a deliciously creepy, psychedelic space opera about first contact with a world that has its own mind about what to do with its guests, and has arranged a lovely welcoming committee.</p>
+          <p class="whisper">Vibration. Heat. Flesh. Delicious. Is it dead yet? Can we eat it yet?</p>
+        </div>
+      </div>
+
+      <div class="rules-card reveal" id="rules">
+        <p class="label">FreyOps · Rules for surviving Mairee</p>
+        <ol class="tu-rules">
+          <li class="tu-rule"><p class="tu-rule__text">Don’t touch the ferns. They bite.</p><p class="tu-rule__scribble">↳ I bite back. Ask the fern.</p></li>
+          <li class="tu-rule"><p class="tu-rule__text">Don’t breathe the spores. They get into your head.</p><p class="tu-rule__scribble">↳ too late.</p></li>
+          <li class="tu-rule"><p class="tu-rule__text">If the jungle whispers your name, don’t answer.</p><p class="tu-rule__scribble">↳ and if it already knows mine?</p></li>
+          <li class="tu-rule"><p class="tu-rule__text">If it glows, shimmers or blooms, leave it alone.</p><p class="tu-rule__scribble">↳ That’s everything. that’s literally everything.</p></li>
+          <li class="tu-rule"><p class="tu-rule__text">Change your filter at regular intervals.</p><p class="tu-rule__scribble">↳ Ran out. Now what?</p></li>
+          <li class="tu-rule"><p class="tu-rule__text">Stay on the path.</p><p class="tu-rule__scribble">↳ what path</p></li>
+          <li class="tu-rule"><p class="tu-rule__text">Report anything unusual to your team leader.</p><p class="tu-rule__scribble">↳ my team leader is acting unusual.</p></li>
+          <li class="tu-rule"><p class="tu-rule__text">Keep a positive attitude.</p><p class="tu-rule__scribble">↳ positive, yes. I smile. the trees smile back.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="who" aria-labelledby="who-title">
+    <div class="wrap">
+      <p class="label">Who you’ll meet</p>
+      <h2 class="title" id="who-title">Three people, one planet</h2>
+      <div class="cast">
+        <article class="person reveal">
+          <figure><img src="assets/char/frank_muro.webp" width="960" height="960" alt="Portrait of Lieutenant Frank Muro" loading="lazy" /><span class="tu-icon" data-icon="o3" role="img" aria-label="Orbital Three"></span></figure>
+          <div class="body"><h3>Frank Muro</h3><p>Stationed alone at a listening post, he had one job: to catch every signal passing through the Fold.</p></div>
+        </article>
+        <article class="person organic reveal">
+          <figure><img src="assets/char/lysanne_sutherland.webp" width="960" height="960" alt="Portrait of Lysanne Sutherland" loading="lazy" /><span class="tu-icon tu-icon--organic" data-icon="delta" role="img" aria-label="The Delta"></span></figure>
+          <div class="body"><h3>Lysanne Sutherland</h3><p>Keeps three thousand stranded colonists from dying of thirst. They complain that the water tastes funny.</p></div>
+        </article>
+        <article class="person combined reveal">
+          <figure><img src="assets/char/oliver_savannen.webp" width="960" height="960" alt="Portrait of Oliver Savannen" loading="lazy" /><span class="tu-icon" data-icon="homestead" role="img" aria-label="Freya Homestead"></span></figure>
+          <div class="body"><h3>Oliver Savannen</h3><p>A bright kid from the colony. Everyone was warned not to answer. He answered.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="read" id="read" aria-labelledby="read-title">
+    <span class="edge edge--right edge--cables" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="reveal">
+        <p class="label">Read and listen</p>
+        <h2 class="title" id="read-title">Chapter one is open</h2>
+        <div class="prose">
+          <p>Read the first chapter free in the online reader, or let the cast read it to you, with music and sound under every scene.</p>
+        </div>
+        <div class="actions">
+          <a class="tu-btn tu-btn--bloom" href="reader.html">Read chapter 1</a>
+          <a class="tu-btn tu-btn--ice" href="reader.html">Listen</a>
+        </div>
+        <figure class="review">
+          <blockquote>“Science fiction at its finest.”</blockquote>
+          <figcaption>Jamie Michele · Readers’ Favorite · 5 stars</figcaption>
+        </figure>
+      </div>
+      <article class="excerpt reveal" aria-label="Opening of chapter one, Assembly">
+        <p class="label">Chapter 1 · Assembly</p>
+        <div class="prose voice">
+          <p>You’d think that after all these centuries we’d have some idea when to leave well enough alone. But a mysterious hole opens up in space, with, as luck would have it, a near-paradise planet on the other side, and whooosh—we’re through. Whether we can even get back is tomorrow’s problem.</p>
+          <p>And then the planet has to go and sing us a pretty little song.</p>
+          <p>But I’m jumping ahead, which is a neat trick when you don’t have legs. All you’ve got is a blue light. It’s blinking now. Hi.</p>
+        </div>
+        <div class="tu-scene">
+          <span class="tu-icon" data-icon="homestead" role="img" aria-label="Freya Homestead"></span>
+          <div class="tu-scene__time">The Unfolding</div>
+          <div class="tu-scene__place">Freya Homestead, Mairee</div>
+        </div>
+        <div class="prose fade">
+          <p>The Comms-Bay, usually a hive of digital chatter, was silent. All eyes were on the Mission Commander, Astrid Vilde. Nobody spoke. In the quiet her own blood rushed in her ears. Whoosh. Whoosh. Whoosh. A pump desperately trying to keep the pressure up.</p>
+        </div>
+        <a class="tu-btn tu-btn--quiet" href="reader.html">Continue reading</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="explore" aria-labelledby="explore-title">
+    <div class="wrap">
+      <p class="label">Explore</p>
+      <h2 class="title" id="explore-title">The world around the book</h2>
+      <div class="explore-grid">
+        <a class="door reveal" href="wiki.html">
+          <span class="tu-icon tu-icon--lg tu-icon--organic" data-icon="undergrowth" aria-hidden="true"></span>
+          <span><h3>The wiki</h3><p>Characters, ships, places and lore. Set the chapter you’re at, and spoilers stay locked.</p></span>
+        </a>
+        <a class="door reveal" href="map.html">
+          <span class="tu-icon tu-icon--lg" data-icon="orbital-command" aria-hidden="true"></span>
+          <span><h3>The map</h3><p>The fleet in orbit and the colony on the ground, scene by scene.</p></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="release" id="join" aria-labelledby="join-title">
+    <span class="edge edge--left edge--marble" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="tu-opener tu-opener--combined reveal" aria-hidden="true">
+        <div><p class="tu-opener__label">Part I &amp; II</p><p class="tu-opener__title">The Unfolding</p></div>
+      </div>
+      <div class="reveal">
+        <p class="label">Coming</p>
+        <h2 class="release-when tu-sheen" id="join-title">Spring 2027</h2>
+        <div class="prose">
+          <p>Both parts in one book. Until it comes out, the online edition is open to citizens of Mairee.</p>
+        </div>
+        <ul class="perks">
+          <li><span class="tu-icon tu-icon--organic" data-icon="leaf" aria-hidden="true"></span><span>Read and listen to the online edition</span></li>
+          <li><span class="tu-icon" data-icon="o3" aria-hidden="true"></span><span>Transmissions from the Uplink in your inbox</span></li>
+          <li><span class="tu-icon" data-icon="freyops" aria-hidden="true"></span><span>Notes from S. Nyland between chapters</span></li>
+        </ul>
+        <a class="tu-btn tu-btn--glow" href="enter.html" data-join>Join the Fold</a>
+        <p class="fine">Free · no spam · leave any time</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="author" id="author" aria-labelledby="author-title">
+    <div class="wrap">
+      <img src="assets/author-nyland.webp" width="500" height="500" alt="Portrait of S. Nyland" loading="lazy" />
+      <div class="prose">
+        <p class="label">The author</p>
+        <h2 class="title" id="author-title">S. Nyland</h2>
+        <p>Stuart Nyland (born Sjoerd Nijland, 22 August 1985, in the Netherlands) writes at the edge of the genre, where psychological interiors are built as carefully as starships, and where the largest thing in a room is always the thing nobody is saying. Before this book, he worked in (and occasionally against) technology.</p>
+        <p class="editors">Edited by <a href="https://reedsy.com/laura-josephsen" target="_blank" rel="noopener">Laura Josephsen</a> and <a href="https://www.linkedin.com/in/james-allan-lloyd/" target="_blank" rel="noopener">James Allan Lloyd</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Stuart Nyland</span>
+    <nav aria-label="Footer">
+      <a href="reader.html">Read</a>
+      <a href="wiki.html">Wiki</a>
+      <a href="map.html">Map</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="legal.html">Privacy &amp; terms</a>
+    </nav>
+  </div>
+</footer>
+
 <script src="js/fold-gate.js" defer></script>
+<script src="js/analytics.js" defer></script>
+<script>
+{
+  // Join the Fold: open the in-page gate when it is available, else go to /enter
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('[data-join]');
+    if (!a || !window.FoldGate) return;
+    e.preventDefault();
+    if (window._track) window._track('join_fold_cta', { source: 'landing' });
+    window.FoldGate.show({ context: 'default', readerState: 'Just arriving' }).catch(() => {});
+  });
+
+  // Iridescent sheen follows the reader: pointer on desktop, scroll on touch
+  const root = document.documentElement;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!still) {
+    let raf = 0;
+    const set = (v) => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => root.style.setProperty('--sheen', Math.round(v))); };
+    addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') set(e.clientX / innerWidth * 100); }, { passive: true });
+    addEventListener('scroll', () => set(20 + (scrollY / Math.max(1, document.body.scrollHeight - innerHeight)) * 60), { passive: true });
+  }
+
+  // Sections glow in once as they enter
+  // Content is visible without script; with it, sections fade in when they enter
+  if ('IntersectionObserver' in window && !still) {
+    root.classList.add('reveal-on');
+    const io = new IntersectionObserver((entries) => {
+      for (const en of entries) if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+  }
+}
+</script>
 </body>
 </html>
