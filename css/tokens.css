@@ -1,0 +1,72 @@
+/* The Unfolding — design tokens. Generated from the design system's tokens.json; do not edit by hand. */
+:root, [data-theme="night"] {
+  color-scheme: dark;
+  --ground: #0d0b1c;
+  --ground-deep: #07060f;
+  --surface: #171331;
+  --surface-raised: #221b45;
+  --ink: #ece8f6;
+  --ink-muted: #a9a3c6;
+  --rule: #3a3263;
+  --line: #7d70ab;
+  --bloom: #e39acb;
+  --bloom-deep: #954c8b;
+  --petal: #f1e0eb;
+  --ice: #9cc5e8;
+  --ice-deep: #53739f;
+  --dusk: #4b406e;
+  --on-bloom: #1a0f24;
+  --on-ice: #0d1a2a;
+  --focus: #b7d2e7;
+  --glow: #ff5cc8;
+  --iris: #b39cff;
+  --on-glow: #1f0418;
+  --glow-bloom: 0 0 28px rgba(227, 154, 203, 0.35);
+  --glow-ice: 0 0 28px rgba(156, 197, 232, 0.30);
+  --glow-neon: 0 0 14px rgba(255, 92, 200, 0.55), 0 0 44px rgba(179, 156, 255, 0.30);
+}
+[data-theme="paper"] {
+  color-scheme: light;
+  --ground: #fbf9f6;
+  --ground-deep: #f1eee9;
+  --surface: #ffffff;
+  --surface-raised: #f3f0f8;
+  --ink: #17142a;
+  --ink-muted: #57526e;
+  --rule: #d9d4e4;
+  --line: #8a84a3;
+  --bloom: #94397a;
+  --bloom-deep: #c76cad;
+  --petal: #f6e7f0;
+  --ice: #2f5f8f;
+  --ice-deep: #8fb6d9;
+  --dusk: #d5cfe6;
+  --on-bloom: #ffffff;
+  --on-ice: #ffffff;
+  --focus: #2f5f8f;
+  --glow: #b0157f;
+  --iris: #5b45c2;
+  --on-glow: #ffffff;
+  --glow-bloom: none;
+  --glow-ice: none;
+  --glow-neon: none;
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --radius-0: 0px;
+  --radius-sm: 2px;
+  --radius-pill: 999px;
+  --content-max: 1240px;
+  --measure: 34em;
+  --font-display: "Jost", "Futura", "Century Gothic", system-ui, sans-serif;
+  --font-serif: "EB Garamond", Garamond, Georgia, serif;
+  --font-hand: "Nanum Pen Script", "Segoe Print", cursive;
+}
