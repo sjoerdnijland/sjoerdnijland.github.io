@@ -492,11 +492,11 @@
     "narration": "I started writing it when we left Sol. And just now I wrote an ending. It's a good one. I think."
   },
   {
-    "name": "Iren",
+    "name": "Iren Vanger",
     "tag": "char",
     "role": "Nutritionist",
     "affil": "FNS Dáinn / Hydroponics",
-    "aliases": "Iren",
+    "aliases": "Iren, Vanger",
     "appearance": "A woman of quiet, dogged composure. She rarely smiles, but when she does it creases the corners of her eyes — a small, unmistakable warmth she doesn't waste on strangers.",
     "desc": "A nutritionist from Hydroponics on the FNS Dáinn. Iren helped develop the ship's soy-based mycoprotein that sears like real chicken — the centerpiece of Chef Omar's Galley Draw stir-fry. In her downtime she solves Beltrán's Tesseracta puzzles, including the rotating-hypercube one that took her three clicks before it clicked. Quietly proud.",
     "chapter": 5,
@@ -554,7 +554,7 @@
     "affil": "FNS Freya",
     "aliases": "Kaspar, Dad",
     "appearance": "Kaspar wore the Fleet flagship uniform with the *FNS Freya*'s Valkyrie emblem.",
-    "desc": "Oliver Savannen's father and the architect of the colony's Cognitive Matrix (the Compassionate Oversight Grid). After Ulre Corbin seized the Directorate, the system Kaspar built was repurposed as social control and Planetary Acclimatization Syndrome (PAS) suppression. Kaspar also engineered the COG Egg, a black mussel-shell-shaped device that can rewrite personal data on the Grid network and render its holder untraceable.",
+    "desc": "Oliver Savannen's father and the architect of the colony's Cognitive Matrix (the Cognitive Oversight Grid). After Ulre Corbin seized the Directorate, the system Kaspar built was repurposed as social control and Planetary Acclimatization Syndrome (PAS) suppression. Kaspar also engineered the COG Egg, a black mussel-shell-shaped device that can rewrite personal data on the Grid network and render its holder untraceable.",
     "chapter": 7,
     "image": "/assets/char/kaspar_savannen.png",
     "id": "kaspar-savannen",
@@ -646,7 +646,7 @@
     "narration": "Rattle on your tail here. Let's keep it friendly between us."
   },
   {
-    "name": "Samantha",
+    "name": "Samantha Hall",
     "tag": "char",
     "role": "Guardian Officer",
     "affil": "The Directorate Guard",
