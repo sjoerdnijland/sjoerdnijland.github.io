@@ -249,35 +249,43 @@ section { padding-block: clamp(var(--space-12), 9vw, var(--space-24)); position:
 .quote-card figcaption { font-family: var(--font-display); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-muted); }
 
 
-/* ── Cast portraits: a veil over the photos (experiment) ──────────
-   Tinted toward the night palette + a fine pattern, so the faces read as
-   transmissions rather than photographs. The veil thins on hover.
-   Variants on .cast: --halftone (default), --scan, --etch. */
-.person figure img { filter: grayscale(.7) contrast(1.12) brightness(1.04); }
+/* ── Cast portraits: darkened, with the cover's line art growing in ──
+   Mechanic cables (Frank), organic thorns (Lysanne), both (Oliver), drawn in
+   the cover's pink → violet → blue and glowing like the print. The art
+   draws back on hover. */
+.person figure { background: var(--ground-deep); }
+.person figure img { filter: grayscale(.45) contrast(1.08) brightness(.78) saturate(.9); }
 .person figure::before,
-.person figure::after { content: ""; position: absolute; inset: 0; pointer-events: none; transition: opacity .6s ease; }
-/* tint: the chapter colour washed through the photo */
-.person figure::before { background: linear-gradient(160deg, var(--ice), var(--iris) 60%, var(--ice-deep)); mix-blend-mode: color; opacity: .55; }
-.person.organic figure::before { background: linear-gradient(160deg, var(--bloom), var(--iris) 70%); opacity: .4; }
-.person.combined figure::before { background: linear-gradient(160deg, var(--bloom), var(--iris) 50%, var(--ice)); }
-/* pattern + soft vignette */
-.cast--halftone .person figure::after {
+.person figure::after { content: ""; position: absolute; inset: 0; pointer-events: none; transition: opacity .6s ease, transform .8s ease; }
+/* night wash + vignette so the line art reads over the photo */
+.person figure::before {
   background:
-    radial-gradient(circle at 50% 50%, rgba(13,11,28,.55) 0 30%, transparent 32%) 0 0 / 4px 4px,
-    radial-gradient(ellipse at 50% 32%, transparent 45%, rgba(7,6,15,.6) 100%);
+    radial-gradient(ellipse 70% 60% at 50% 36%, transparent 40%, rgba(7,6,15,.78) 100%),
+    linear-gradient(180deg, rgba(23,19,49,.25), rgba(13,11,28,.55));
 }
-.cast--scan .person figure::after {
-  background:
-    repeating-linear-gradient(0deg, rgba(7,6,15,.5) 0 1px, transparent 1px 3px),
-    radial-gradient(ellipse at 50% 32%, transparent 45%, rgba(7,6,15,.6) 100%);
+/* line art, tinted with the sheen and masked by the design-system frames */
+.person figure::after {
+  background: linear-gradient(160deg, var(--ice) 0%, var(--iris) 55%, var(--bloom) 100%);
+  -webkit-mask: url(/assets/ui/frames/frame-mechanic.webp) center / 100% 100% no-repeat;
+          mask: url(/assets/ui/frames/frame-mechanic.webp) center / 100% 100% no-repeat;
+  filter: drop-shadow(0 0 4px color-mix(in srgb, var(--iris) 70%, transparent));
+  opacity: .95;
 }
-.cast--etch .person figure::after {
-  background:
-    repeating-linear-gradient(115deg, rgba(7,6,15,.5) 0 1px, transparent 1px 4px),
-    radial-gradient(ellipse at 50% 32%, transparent 45%, rgba(7,6,15,.6) 100%);
+.person.organic figure::after {
+  background: linear-gradient(160deg, var(--bloom) 0%, var(--glow) 40%, var(--iris) 100%);
+  -webkit-mask-image: url(/assets/ui/frames/frame-organic.webp);
+          mask-image: url(/assets/ui/frames/frame-organic.webp);
+  filter: drop-shadow(0 0 4px color-mix(in srgb, var(--glow) 60%, transparent));
+}
+.person.combined figure::after {
+  background: linear-gradient(160deg, var(--bloom) 0%, var(--iris) 50%, var(--ice) 100%);
+  -webkit-mask-image: url(/assets/ui/frames/frame-mechanic.webp), url(/assets/ui/frames/frame-organic.webp);
+          mask-image: url(/assets/ui/frames/frame-mechanic.webp), url(/assets/ui/frames/frame-organic.webp);
+  -webkit-mask-size: 100% 100%, 100% 100%; mask-size: 100% 100%, 100% 100%;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
 }
 .person figure .tu-icon { z-index: 1; }
-.person:hover figure::after { opacity: .35; }
-.person:hover figure::before { opacity: .25; }
-.person:hover figure img { filter: grayscale(.3) contrast(1.08) brightness(1.04); }
+.person:hover figure img { filter: grayscale(.2) contrast(1.05) brightness(.95); }
+.person:hover figure::after { opacity: .55; transform: scale(1.04); }
+.person:hover figure::before { opacity: .6; }
 @media (prefers-reduced-motion: reduce) { .person figure::before, .person figure::after { transition: none; } }
