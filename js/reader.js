@@ -191,6 +191,15 @@ function updateNarrationStage(pid, scene, index) {
   }
 }
 
+// Name shown for a voice during narration: the current line's speaker when it uses that voice
+// (so a borrowed voice never names the character it belongs to), else the first entry with that voice.
+function voiceLabelEntry(voiceId) {
+  const pid = narrationParaIds[narrationIndex];
+  const spk = wikiById[document.getElementById(pid)?.dataset.speaker || ''];
+  if (spk && spk.voice_id === voiceId) return spk;
+  return Object.values(wikiById).find(e => e.voice_id === voiceId);
+}
+
 function getSceneForPara(pid) {
   const el = document.getElementById(pid);
   if (!el) return 1;
@@ -1381,7 +1390,7 @@ async function narrationGoTo(index) {
           else               el.className = 'nw '+(w.fmt||'')            +(isCh?' char-voice':'');
         });
         const cv = getCharVoiceForWord(ci);
-        if (cv) { const e2 = Object.values(wikiById).find(e => e.voice_id===cv); if(e2){charLabel.textContent='\u25cf '+e2.name.split(' ')[0];charLabel.style.opacity='1';} }
+        if (cv) { const e2 = voiceLabelEntry(cv); if(e2){charLabel.textContent='\u25cf '+e2.name.split(' ')[0];charLabel.style.opacity='1';} }
         else charLabel.style.opacity = '0';
         for (const tr of sfxTriggers) { const k=tr.afterWordIdx+':'+tr.tag; if(!sfxFired.has(k)&&ci>tr.afterWordIdx){sfxFired.add(k);sfxPlay(tr.tag);} }
       }
@@ -1512,7 +1521,7 @@ async function narrationGoTo(index) {
 
       // Update character label
       if (activeCharVoice) {
-        const entry = Object.values(wikiById).find(e => e.voice_id === activeCharVoice);
+        const entry = voiceLabelEntry(activeCharVoice);
         if (entry) {
           charLabel.textContent = '◉ ' + entry.name.split(' ')[0];
           charLabel.style.opacity = '1';
@@ -1555,7 +1564,7 @@ async function narrationGoTo(index) {
       // If it's a character voice, show label + char-voice colour throughout.
       const singleVoice = segments.length === 1 ? segments[0].voiceId : null;
       if (singleVoice) {
-        const entry = Object.values(wikiById).find(e => e.voice_id === singleVoice);
+        const entry = voiceLabelEntry(singleVoice);
         if (entry) {
           charLabel.textContent = '◉ ' + entry.name.split(' ')[0];
           charLabel.style.opacity = '1';
