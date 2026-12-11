@@ -368,6 +368,7 @@ function renderLore(container, items) {
       <div class="lore-block${item.narration ? ' lore-clickable' : ''}"${item.narration ? ` onclick="openModal(${safeItem})"` : ''}>
         <h3>${item.title}${playBtn}</h3>
         <p>${item.content}</p>
+        ${updatesHtml(item)}
         ${item.link ? `<a href="${item.link}" class="lore-link-btn" target="_blank" rel="noopener" onclick="event.stopPropagation()">${item.linkLabel || 'Open →'}</a>` : ''}
       </div>`;
   }).join('');

@@ -9,7 +9,13 @@
     "chapter": 2,
     "image": "/assets/char/ulre_corbin.webp",
     "id": "the-directorate",
-    "narration": "The emergency government. Controls food. Water. Medicine. Shelter. The air. Your neurochemistry. That's right. Tells you that everything is going to be okay, and waits for you to believe it."
+    "narration": "The emergency government. Controls food. Water. Medicine. Shelter. The air. Your neurochemistry. That's right. Tells you that everything is going to be okay, and waits for you to believe it.",
+    "updates": [
+      {
+        "chapter": 34,
+        "text": "Its emergency governance ends when the Quorum takes executive authority."
+      }
+    ]
   },
   {
     "name": "The Seiðr",
@@ -21,7 +27,21 @@
     "chapter": 9,
     "image": "/assets/char/raj_gupta.webp",
     "id": "the-seiðr",
-    "narration": "The visitors is what we called them. And it is what they called us. They wear our crew like clothes. They are not united. Neither are we. Æzal wants to spread. Gabræl wants to preserve. They disagree on us politely."
+    "narration": "The visitors is what we called them. And it is what they called us. They wear our crew like clothes. They are not united. Neither are we. Æzal wants to spread. Gabræl wants to preserve. They disagree on us politely.",
+    "updates": [
+      {
+        "chapter": 31,
+        "text": "Uræl, Æzal's brother, wears Ulre Corbin."
+      },
+      {
+        "chapter": 43,
+        "text": "Next tells their legend: Æzal, cast into the void, and Gabræl, keeper of the Wellspring."
+      },
+      {
+        "chapter": 54,
+        "text": "Læsa is Gabræl's niece."
+      }
+    ]
   },
   {
     "name": "The Smiths & the Runemasters",
@@ -40,12 +60,26 @@
     "tag": "org",
     "role": "Resistance network",
     "affil": "Unknown",
-    "aliases": "Sovereign Mind Initiative, SMILE",
-    "desc": "Sovereign Mind Initiative. A humanist organization dedicated to keeping humans human — resisting Seiðr integration. Founded at the Westhoff Institute. Opposes both Corbin's totalitarianism and Seiðr takeover.",
-    "chapter": 10,
+    "aliases": "Sovereign Mind Initiative, Sovereign Mind, Liberty Exodus",
+    "desc": "A network whose sign is a smiley etched into a carbon-fiber shim: two dots and a curve. Malewicz dies with one hidden in his cuff, and his last words name it: \"Smile… Sovereign. Mind… Liberty Exodus.\" The shim holds brain profiles threaded with a second, golden network. Quartermaster Gail: \"We've been infiltrated. Question is how deep.\"",
+    "chapter": 29,
     "image": "/assets/factions/SMILE.webp",
     "id": "smile",
-    "narration": "Sovereign Mind Initiative. A network of humanists trying to keep humans human. They oppose Corbin's chemistry and the Seiðr's tide in the same breath. They smile because the alternative is to scream."
+    "narration": "Two dots and a curve. Somebody's idea of a joke. Somebody died with it up his sleeve.",
+    "updates": [
+      {
+        "chapter": 33,
+        "text": "Ian Perera: Sovereign Mind started on Earth before the mission, tearing people loose from failing networks of artificial governance. Liberty Exodus is about keeping people sovereign from outside interference, \"artificial, chemical, or otherwise. Turns out to be mainly 'otherwise.'\""
+      },
+      {
+        "chapter": 38,
+        "text": "Ben Westhoff fought with Sovereign Mind."
+      },
+      {
+        "chapter": 40,
+        "text": "Omar and Martel are members. It reached the fleet through the Westhoff Institute, and Ben initiated them. Membership is a crime."
+      }
+    ]
   },
   {
     "name": "The Caldera Resistance",
@@ -82,5 +116,39 @@
     "image": "/assets/factions/fleet-logistics-command.webp",
     "id": "fleet-logistics-command",
     "narration": "The Northern Alliance Logistics Guard, they called it. Orban commmand controlled both the assets and the ones protecting it. Operational Excellence. The Guard was supposed to control the goods, not the people. Until, well, the operation went, not so excellent."
+  },
+  {
+    "name": "The Quorum",
+    "tag": "org",
+    "role": "Governing assembly",
+    "affil": "Freya Fleet / Mairee Colony",
+    "aliases": "Quorum Assembly",
+    "desc": "Called by Commander Vilde at dawn of the 36th click since the Unfolding in the Freydome, and declared formal and binding: the governing body of the Freya Fleet and the Mairee Colony, taking executive authority from the Directorate's emergency governance. The seated captains and chiefs vote: Bellamy for Orbital Command, Laris of the Bygul, Chezin of the Trjegul, Westhoff as proxy for Jia and Heston, Thieman for Delta Operations and the Leaf, Heimward Samantha Hall, and Carlson for the Brisinger. Vilde has two votes and a suspensive veto. Corbin's empty chair forfeits his directorship. Banners hang from the struts: the Freya's Valkyrie, the Guard's shield, Ivaldi's anvil and stars, Yggdrasil's silver tree, the Dáinn's chain and cog, the Brisinger's comet, and an ox head each for Bygul and Trjegul.",
+    "chapter": 34,
+    "image": "",
+    "id": "the-quorum",
+    "narration": "Nine votes, a veto, and a man reading clauses like his own autopsy. Democracy, at last. Hold the applause. They didn't."
+  },
+  {
+    "name": "The Sorsces",
+    "tag": "org",
+    "role": "Builders",
+    "affil": "Unknown",
+    "aliases": "Sorsces",
+    "desc": "The ones who got to Mairee first. In the jungle and under the caldera they left ruins, stairs for feet unlike ours, barbed scripts, and machines grown as much as built. Their dead are found sealed in resin or sitting inside their machines, with skulls split along one seam like a bean.",
+    "chapter": 39,
+    "image": "",
+    "id": "the-sorsces",
+    "narration": "Someone was here before us. They dug. They took something. Then they stopped.",
+    "updates": [
+      {
+        "chapter": 50,
+        "text": "Adrian Farley names them: the Sorsces, after their scripts, which the mission knew before it ever left. They may have built a gravity well, \"maybe tuned with what they stole from the choir.\""
+      },
+      {
+        "chapter": 52,
+        "text": "Adrian: \"The Sorsces who drilled here took it.\" The stone in the choir's empty place was one of the not-bats."
+      }
+    ]
   }
 ]

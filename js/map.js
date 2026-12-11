@@ -187,7 +187,7 @@ const WIKI_IDS = {
   fold:              'the-zaytsev-aperture-fold',
   solbay:            'solbay',
   kepler:            'kepler-array',
-  'yreus-array':     'yreus-array',
+  'yreus-array':     'yreus-station-the-holm',
   'orbital-command': 'orbital-command',
   'orbit-one':       'orbit-one-the-eyes',
   'orbit-two':       'orbit-two-the-lungs',
