@@ -207,14 +207,34 @@ function SiteFooter() {
     rel: "noopener"
   }, "Discord"))), /*#__PURE__*/React.createElement("div", {
     className: "footer-bottom"
-  }, /*#__PURE__*/React.createElement("span", null, "\xA9 2026 STUART NYLAND \xB7 ALL RIGHTS, QUIETLY, RESERVED."), /*#__PURE__*/React.createElement("span", null, "DESIGN BY ", /*#__PURE__*/React.createElement("a", {
+  }, /*#__PURE__*/React.createElement("span", null, "\xA9 2026 STUART NYLAND \xB7 ALL RIGHTS, QUIETLY, RESERVED."), /*#__PURE__*/React.createElement("span", {
+    style: {
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 6
+    }
+  }, /*#__PURE__*/React.createElement("span", null, "EDITED BY ", /*#__PURE__*/React.createElement("a", {
+    href: "https://reedsy.com/laura-josephsen",
+    target: "_blank",
+    rel: "noopener",
+    style: {
+      color: 'inherit'
+    }
+  }, "LAURA JOSEPHSEN"), " AND ", /*#__PURE__*/React.createElement("a", {
+    href: "https://www.linkedin.com/in/james-allan-lloyd/",
+    target: "_blank",
+    rel: "noopener",
+    style: {
+      color: 'inherit'
+    }
+  }, "JAMES ALLAN LLOYD")), /*#__PURE__*/React.createElement("span", null, "DESIGN BY ", /*#__PURE__*/React.createElement("a", {
     href: "https://rubreart.com/",
     target: "_blank",
     rel: "noopener",
     style: {
       color: 'inherit'
     }
-  }, "RUBRE ART")), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("a", {
+  }, "MARISKA MAAS (RUBRE ART)"))), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("a", {
     href: "legal.html",
     style: {
       color: 'var(--muted)',
