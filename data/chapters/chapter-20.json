@@ -103,7 +103,8 @@
      "speaker": "benjamin-westhoff"
     },
     {
-     "text": "Gupta’s smile faded, but his eyes stayed the same: two golden supernovas, long past human, that needed no expression. Luminous sludge was caked in his wild black beard. It pulsed softly, out of step with his breathing. “You might call us Seiðr,” he said, in a hissing whisper, wet and rustling, like wind going through a kelp forest. Ben heard more than one word in it and couldn’t pull them apart, *Seeder* and *See-er* and *Seeper*. To him it sounded like an invitation, and like a threat as well."
+     "text": "Gupta’s smile faded, but his eyes stayed the same: two golden supernovas, long past human, that needed no expression. Luminous sludge was caked in his wild black beard. It pulsed softly, out of step with his breathing. “You might call us Seiðr,” he said, in a hissing whisper, wet and rustling, like wind going through a kelp forest. Ben heard more than one word in it and couldn’t pull them apart, *Seeder* and *See-er* and *Seeper*. To him it sounded like an invitation, and like a threat as well.",
+     "speaker": "rajendra-gupta"
     },
     {
      "text": "[pleading]“Raj, this is our last call for now. I trust we’ll meet again. But promise me that the crew, our people… [#pause]You’ll treat them as well as I would.”",
@@ -147,17 +148,20 @@
      "text": "Her steady composure broke, and her eyes went wide."
     },
     {
-     "text": "He flipped the heavy plaque, showing the engraved ship’s motto: PORTAMUS FUTURUM. “We carry the future. I had this made before we left Sol,” he said quietly. “I wanted to give it to you after we arrived, with a proper ceremony.” He handed it to her. “It also holds our past. Our memories. Everything we’ve left behind. This burden is an honor, Captain.”"
+     "text": "He flipped the heavy plaque, showing the engraved ship’s motto: PORTAMUS FUTURUM. “We carry the future. I had this made before we left Sol,” he said quietly. “I wanted to give it to you after we arrived, with a proper ceremony.” He handed it to her. “It also holds our past. Our memories. Everything we’ve left behind. This burden is an honor, Captain.”",
+     "speaker": "benjamin-westhoff"
     },
     {
      "text": "Jia’s eyes welled up. [shaken]“Sir, Corbin… [#pause]He’ll just… [#pause]he’ll replace me.”",
      "speaker": "ionie-jia"
     },
     {
-     "text": "“The ship needs someone who truly knows her. No one knows her better than you, Ionie. Not even Corbin can replace that kind of experience.” He winked."
+     "text": "“The ship needs someone who truly knows her. No one knows her better than you, Ionie. Not even Corbin can replace that kind of experience.” He winked.",
+     "speaker": "benjamin-westhoff"
     },
     {
-     "text": "She quickly brushed at her eyes with the back of her hand. “Yes, Captain.” She smiled."
+     "text": "She quickly brushed at her eyes with the back of her hand. “Yes, Captain.” She smiled.",
+     "speaker": "ionie-jia"
     },
     {
      "text": "“Good.” Ben picked up a slate with a wooden cover. “This is the captain’s log. It holds an unedited report of our mission so far: the *Bris*, Dr. Martel’s analysis, and the Emergency Suppression Protocol.” He paused, unsure how to go on. “There’s more going on than I can tell you now. It’s all in here. You’ll read what our real mission is. It may shock you, but remember: we’re leading humanity to its future.”",
@@ -168,7 +172,8 @@
      "speaker": "ionie-jia"
     },
     {
-     "text": "He stood up from his chair, one hand resting on the table a little too long, and looked at her one more time. “I will address the whole crew in four beats.” Another lonely tear ran down his cheek. “This is your ship now.” On his way to the door, he stopped beside her and put a hand on her shoulder. “Just be you. You’ll do fine.”"
+     "text": "He stood up from his chair, one hand resting on the table a little too long, and looked at her one more time. “I will address the whole crew in four beats.” Another lonely tear ran down his cheek. “This is your ship now.” On his way to the door, he stopped beside her and put a hand on her shoulder. “Just be you. You’ll do fine.”",
+     "speaker": "benjamin-westhoff"
     },
     {
      "text": "And with the photo frame tucked under his arm, [#doorhiss]he left the captain’s ready room."
@@ -329,7 +334,8 @@
      "speaker": "dominic-beltrán"
     },
     {
-     "text": "“And you’ve hidden something in it.”"
+     "text": "“And you’ve hidden something in it.”",
+     "speaker": "steven-gail"
     },
     {
      "text": "“Switched it on and taught it a new trick,” said Dominic, his grin widening. “The grav-cycler doesn’t just make gravity. It can sing a little, too. A subsonic hum.”",
@@ -351,7 +357,8 @@
     },
     {
      "text": "“*…never trust an atom… never trust an atom…*”",
-     "inner_voice": "whisper"
+     "inner_voice": "whisper",
+     "speaker": "whisper"
     },
     {
      "text": "Steven jerked his head from the glass. Dominic grinned ear to ear."
@@ -476,7 +483,8 @@
      "text": "The ship remained a ghost, moving silently toward him. He was certain she would glide into her designated slot on her own. Her trajectory was predictable, so there was no reason to risk another vessel on a complicated interception. All he had to do was wait for her."
     },
     {
-     "text": "His fingers drummed on the edge of the console all the same, and after a while he decided a variable that size should not be left unmanaged. He opened the channel. “Heimward Jax, my office.”"
+     "text": "His fingers drummed on the edge of the console all the same, and after a while he decided a variable that size should not be left unmanaged. He opened the channel. “Heimward Jax, my office.”",
+     "speaker": "ulre-corbin"
     },
     {
      "text": "The door hissed open, and the Heimward entered. [deep]“Di-rec-tor,” Jax said, thudding each syllable.",

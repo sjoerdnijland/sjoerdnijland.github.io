@@ -19,7 +19,8 @@
      "text": "Alistair had come around after a few pulses. She had shone a penlight in his eyes until he blinked."
     },
     {
-     "text": "“Look,” she said. “Look!” Stacey gazed out in awe."
+     "text": "“Look,” she said. “Look!” Stacey gazed out in awe.",
+     "speaker": "stacey-kiran"
     },
     {
      "text": "For a thud they circled the *Brisinger*. They hailed her on every frequency, flashed their running lights and searched the hull for an open dock. No answer came."
@@ -225,7 +226,8 @@
      "speaker": "stacey-kiran"
     },
     {
-     "text": "After a short delay, Westhoff’s voice, relayed from the *Dáinn* by tightbeam through the *Stingray*, rumbled reassuringly from her speaker. “I’m here. The bridge is listening.”"
+     "text": "After a short delay, Westhoff’s voice, relayed from the *Dáinn* by tightbeam through the *Stingray*, rumbled reassuringly from her speaker. “I’m here. The bridge is listening.”",
+     "speaker": "benjamin-westhoff"
     },
     {
      "text": "Their escort took a deep breath. [weary]“Glad to hear ya, Ben. Carlson here. We’re with Medical Officer Lena Hague and Fleet Science Chief Adrian Farley. I reckon we’re the only ones left with our wits. The others… well, we’re just tryin’ to keep out of their way.”",
@@ -270,7 +272,8 @@
      "speaker": "stacey-kiran"
     },
     {
-     "text": "A young crewman drifted out of the dance toward them, smiling happy and empty, a lump of glowing blue fungus held out on his palm. “The song is sweet today. Won’t you have a taste?”"
+     "text": "A young crewman drifted out of the dance toward them, smiling happy and empty, a lump of glowing blue fungus held out on his palm. “The song is sweet today. Won’t you have a taste?”",
+     "speaker": "bris-crew"
     },
     {
      "text": "[wry]“Sorry, pal,” Alistair said. “Doctor’s orders. No more glowing space shrooms.”",
@@ -303,20 +306,23 @@
      "speaker": "adrian-farley"
     },
     {
-     "text": "The answer came from every still figure under the dome at once, out of all those mouths in a single deep voice: “I cannot see it.”"
+     "text": "The answer came from every still figure under the dome at once, out of all those mouths in a single deep voice: “I cannot see it.”",
+     "speaker": "bris-crew"
     },
     {
      "text": "Both of them jumped."
     },
     {
-     "text": "Every calm face in the room frowned at the same moment. “Because of this ‘Now’… I can’t see the painting anymore.” Across the glass the murals pulsed and their glowing spirals shimmered."
+     "text": "Every calm face in the room frowned at the same moment. “Because of this ‘Now’… I can’t see the painting anymore.” Across the glass the murals pulsed and their glowing spirals shimmered.",
+     "speaker": "bris-crew"
     },
     {
      "text": "[explaining]“It’s about perspective,” Farley told them. [explaining]“You’re inside the brushstroke now, and from inside it you can’t see the whole painting.”",
      "speaker": "adrian-farley"
     },
     {
-     "text": "“Yes!” they gasped, and Stacey watched the understanding travel from face to face across the room until it had reached all of them, and then they sighed together and every mouth turned down at the corners. “This is a brushstroke.”"
+     "text": "“Yes!” they gasped, and Stacey watched the understanding travel from face to face across the room until it had reached all of them, and then they sighed together and every mouth turned down at the corners. “This is a brushstroke.”",
+     "speaker": "bris-crew"
     },
     {
      "text": "[whispered]“Are they sharing one mind?” Alistair whispered, and Stacey saw that his hand was on his pistol.",
@@ -334,7 +340,8 @@
      "text": "All at once, every head in the room turned toward them. Alistair gasped."
     },
     {
-     "text": "A young woman raised her hand and touched her cheek as if with deep realization. “To be a single point. To feel… *this*.” The others exchanged worried looks, and their unity crumbled."
+     "text": "A young woman raised her hand and touched her cheek as if with deep realization. “To be a single point. To feel… *this*.” The others exchanged worried looks, and their unity crumbled.",
+     "speaker": "bris-crew"
     },
     {
      "text": "A crewman spoke from across the room. [searching]“We were the Beholder. Now, the paint. Just a drop. A single thought, a single stroke.” His eyes landed on Farley. [searching]“Other I… what is that voice? You call it Thought. Who is Thought? Are we Thought?”",
@@ -365,7 +372,8 @@
      "speaker": "marcus-carlson"
     },
     {
-     "text": "One of the surgeons was a young woman with a cool glow in her hair. She had the patient’s heart in her cupped hands, still beating, and she tilted it this way and that like a kid looking at a seashell. “We’re just taking a quick look under the hood,” she said. “The driver’s still here. He’s watching along.”"
+     "text": "One of the surgeons was a young woman with a cool glow in her hair. She had the patient’s heart in her cupped hands, still beating, and she tilted it this way and that like a kid looking at a seashell. “We’re just taking a quick look under the hood,” she said. “The driver’s still here. He’s watching along.”",
+     "speaker": "læsa"
     },
     {
      "text": "The patient on the table gave Stacey a bloody smile. *He looks happier than I’ve been in years.* Stacey left that one out of the log."
@@ -386,7 +394,8 @@
      "speaker": "lena-hague"
     },
     {
-     "text": "The young surgeon put the heart down on a tray and turned to them with her head tilted. Her pupils were wide. “Can we meet the designer?”"
+     "text": "The young surgeon put the heart down on a tray and turned to them with her head tilted. Her pupils were wide. “Can we meet the designer?”",
+     "speaker": "læsa"
     },
     {
      "text": "Stacey flinched, and beside her Alistair backed against the wall. Only Lena leaned forward, transfixed."
@@ -427,7 +436,8 @@
      "speaker": "alistair-hale"
     },
     {
-     "text": "He glared at Carlson and Farley, eyes burning. A roar rose in his chest, and he clenched his fists. “FUCKING FREAKSHOW!” He reached for his pistol."
+     "text": "He glared at Carlson and Farley, eyes burning. A roar rose in his chest, and he clenched his fists. “FUCKING FREAKSHOW!” He reached for his pistol.",
+     "speaker": "alistair-hale"
     },
     {
      "text": "Carlson and Farley grabbed his arms right away. “Hale, no!” Carlson said through gritted teeth.",
@@ -511,7 +521,8 @@
      "speaker": "adrian-farley"
     },
     {
-     "text": "The captain pushed his whole hand into a bucket of paste and smeared it across his chest. “This vessel scooped me up.” He looked at his hands, then at Adrian’s, and clapped again, and drops of glowing paste flew off like shrapnel. Then the gravity doubled."
+     "text": "The captain pushed his whole hand into a bucket of paste and smeared it across his chest. “This vessel scooped me up.” He looked at his hands, then at Adrian’s, and clapped again, and drops of glowing paste flew off like shrapnel. Then the gravity doubled.",
+     "speaker": "rajendra-gupta"
     },
     {
      "text": "Adrian couldn’t hold up his own arms and legs, and he dropped to his knees. Behind him, Carlson smashed into the condiment station. Squeeze packs and canisters clattered across the deck."

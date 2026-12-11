@@ -28,7 +28,8 @@
      "text": "Then the noise started at the back of his skull, a gritty whisper like sand, and it made his teeth ache."
     },
     {
-     "text": "*I don’t want to wake up,* it hissed. Then it spiked into a distorted, cheerful roar. “I CANNAE CLOSE MY EYES WITHOUT WAKIN’ UP!”"
+     "text": "*I don’t want to wake up,* it hissed. Then it spiked into a distorted, cheerful roar. “I CANNAE CLOSE MY EYES WITHOUT WAKIN’ UP!”",
+     "speaker": "gary"
     },
     {
      "text": "He moved to his bunk and pulled the rigged holo-projector from its hidden housing. Gary’s avatar came up first as a glitchy eye, flickering, and then turned into a pixelated caricature of Frank himself that wouldn’t stop shivering. With Gary and the rigged projector he could get into the civilian network. Networking a Contained Intelligence Executor was a crime, but he was already a prisoner. And if the universe could break its own laws, he didn’t see why he shouldn’t."
@@ -467,13 +468,15 @@
      "speaker": "ian-perera"
     },
     {
-     "text": "“Med-Post,” she explained laconically as she exited the hab. She had an impulsive idea of her own and wasn’t ready to share it with Ian yet."
+     "text": "“Med-Post,” she explained laconically as she exited the hab. She had an impulsive idea of her own and wasn’t ready to share it with Ian yet.",
+     "speaker": "joana-perera"
     },
     {
      "text": "She walked to the brightly lit post between a distribution node and the public commons area."
     },
     {
-     "text": "A nurse with dark eyes and a white coat looked up from her console. “Joana!” She smiled warmly. “How’s Su?”"
+     "text": "A nurse with dark eyes and a white coat looked up from her console. “Joana!” She smiled warmly. “How’s Su?”",
+     "speaker": "fatima"
     },
     {
      "text": "Joana smiled back. [warm]“Fatima, good to see you in person again. Su’s improving; the episodes are… subsiding.”",
@@ -547,7 +550,8 @@
      "speaker": "joana-perera"
     },
     {
-     "text": "Ian’s face grew pained as he looked at the boy. “Should I wake him?”"
+     "text": "Ian’s face grew pained as he looked at the boy. “Should I wake him?”",
+     "speaker": "ian-perera"
     },
     {
      "text": "[quiet]“You can’t wake someone up from this kind of fall,” Joana said.",
@@ -561,7 +565,8 @@
      "speaker": "ian-perera"
     },
     {
-     "text": "She reached out and touched the boy’s forehead. “I don’t think so.” His skin felt cool."
+     "text": "She reached out and touched the boy’s forehead. “I don’t think so.” His skin felt cool.",
+     "speaker": "joana-perera"
     }
    ],
    "place": "HAB-PERERA",
