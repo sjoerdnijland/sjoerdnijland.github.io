@@ -60,6 +60,7 @@ section { padding-block: clamp(var(--space-12), 9vw, var(--space-24)); position:
 }
 .nav .wrap { display: flex; align-items: center; gap: var(--space-6); min-height: 64px; }
 .brand {
+  display: inline-flex; align-items: center; gap: var(--space-3);
   font-family: var(--font-display); font-weight: 600; font-size: 15px;
   letter-spacing: .28em; text-transform: uppercase; color: var(--ink); text-decoration: none;
   white-space: nowrap;
@@ -112,12 +113,12 @@ section { padding-block: clamp(var(--space-12), 9vw, var(--space-24)); position:
 }
 
 /* Strip band: the book's sprayed edge as a section edge */
-.edge { position: absolute; top: 0; bottom: 0; width: 40px; background: center top / 100% auto repeat-y; opacity: .9; pointer-events: none; }
+.edge { position: absolute; top: 0; bottom: 0; width: 48px; background: center / 100% 100% no-repeat; opacity: .9; pointer-events: none; }
 .edge--right { right: 0; }
 .edge--left { left: 0; }
-.edge--roots { background-image: url(/assets/ui/art/strip-roots.webp); }
-.edge--cables { background-image: url(/assets/ui/art/strip-cables.webp); }
-.edge--marble { background-image: url(/assets/ui/art/strip-marble.webp); }
+.edge--roots { background-image: url(/assets/ui/art/edge-roots.webp); }
+.edge--cables { background-image: url(/assets/ui/art/edge-cables.webp); }
+.edge--marble { background-image: url(/assets/ui/art/edge-marble.webp); }
 @media (max-width: 1180px) { .edge { display: none; } }
 
 /* ── Story ───────────────────────────────────────── */
@@ -204,3 +205,22 @@ section { padding-block: clamp(var(--space-12), 9vw, var(--space-24)); position:
   .reveal-on .reveal:not(.in) { opacity: 0; transform: translateY(12px); }
   .reveal-on .reveal { transition: opacity 1.2s ease, transform 1.2s ease; }
 }
+
+/* ── Logo: the shrieker, a gramophone bloom that unfolds and sings ── */
+.mark { width: 28px; height: 28px; overflow: visible; flex: none; filter: drop-shadow(0 0 5px color-mix(in srgb, var(--glow) 55%, transparent)); }
+.mark .mk-bloom { transform-origin: 16px 21px; }
+@media (prefers-reduced-motion: no-preference) {
+  .mark path, .mark ellipse { stroke-dasharray: 1; stroke-dashoffset: 1; animation: mk-draw 1.4s ease forwards; }
+  .mark .mk-stem, .mark .mk-curl { animation-delay: 0s; }
+  .mark .mk-rib { animation-delay: .25s; }
+  .mark .mk-rim, .mark .mk-throat { animation-delay: .45s; }
+  .mark .mk-bloom { animation: mk-unfold 1.3s cubic-bezier(.34, 1.4, .64, 1) .3s both; }
+  .mark .mk-wave { opacity: 0; animation: mk-draw 1s ease 1.4s forwards, mk-in .6s ease 1.4s forwards; }
+  .mark .mk-wave2 { animation-delay: 1.7s; }
+  .brand:hover .mark .mk-wave { animation: mk-sing 1.2s ease-out both; stroke-dashoffset: 0; }
+  .brand:hover .mark .mk-wave2 { animation-delay: .25s; }
+}
+@keyframes mk-draw { to { stroke-dashoffset: 0; } }
+@keyframes mk-in { to { opacity: 1; } }
+@keyframes mk-unfold { from { transform: scale(.35) rotate(-8deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes mk-sing { 0% { opacity: 0; transform: translateY(3px); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(-5px); } }
