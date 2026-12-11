@@ -43,7 +43,8 @@
      "speaker": "laura-savannen"
     },
     {
-     "text": "She placed both palms to her cheeks. She pressed hard. Trying to force the tension out of her jaw. “Only a handful of us know. We want you to meet them. For you to one day…” She swallowed the rest. You couldn’t hand a son an entire future through a log entry."
+     "text": "She placed both palms to her cheeks. She pressed hard. Trying to force the tension out of her jaw. “Only a handful of us know. We want you to meet them. For you to one day…” She swallowed the rest. You couldn’t hand a son an entire future through a log entry.",
+     "speaker": "laura-savannen"
     },
     {
      "text": "[#pong]*Pong.*"
@@ -109,7 +110,8 @@
    "paragraphs": [
     {
      "text": "[reverent]“Duty. To those who depend on you. To carry the way forward.” Ben’s own voice echoed in the vault of his skull as he climbed the steps. [reverent]“Through doubt. With unity.”",
-     "inner_voice": "benjamin-westhoff"
+     "inner_voice": "benjamin-westhoff",
+     "speaker": "benjamin-westhoff"
     },
     {
      "text": "Then he stood before the Wellglass. Chief Heston remained behind, a shadow at the foot of the steps. Beside the Wellglass waited the Runemaster. He wore his heavy robe flecked with silver stars across the shoulders. His nose and mouth were masked by a cloth, and again he wore no visor, as if the cold could not touch him. The robe hung on him as if there were hardly a man inside it: at the neck and wrists he stuck out thin, and his gray, rough skin stretched tight over his knuckles. On his chest hung the silver sun wheel. Above the cloth, thin dark lines ran across his temples and his shaven scalp, the same lines and angles that moved inside the glass. Deep-set eyes, calm. The Wellglass had likely flared for him a hundred times, and he’d long since stopped wondering at it. He gestured toward the slab of dark glass."
@@ -146,7 +148,8 @@
      "text": "Iridescent wings burst from her spine, unfolding like a butterfly’s."
     },
     {
-     "text": "Someone loomed up behind her. At first only a sheen, then a face Ben knew: Captain Raj Gupta, painted and smiling. “There she is,” he boomed. It rattled the glass. “She’s seen it all.”"
+     "text": "Someone loomed up behind her. At first only a sheen, then a face Ben knew: Captain Raj Gupta, painted and smiling. “There she is,” he boomed. It rattled the glass. “She’s seen it all.”",
+     "speaker": "rajendra-gupta"
     },
     {
      "text": "Then Gupta’s face slid away like wet paint. Behind it something else unfolded: a winged figure of light and lines, a divine mathematician with eyes like turning nebulae. Ben knew without anyone having to tell him. Gupta was only the coat this thing was wearing."
@@ -225,31 +228,28 @@
      "speaker": "cube-voice"
     },
     {
-     "text": "*Blink, blink.*",
-     "speaker": "kirsten-strand"
+     "text": "*Blink, blink.*"
     },
     {
-     "text": "Okay. There he is. The kid. Oliver. He’s looking at me like I’m a broken toaster and waiting for me to give him a script.",
-     "speaker": "kirsten-strand"
+     "text": "Okay. There he is. The kid. Oliver. He’s looking at me like I’m a broken toaster and waiting for me to give him a script."
     },
     {
      "text": "[commanding]“Confirm,” he orders, dead serious. [commanding]“Confirm status.”",
      "speaker": "oliver-savannen"
     },
     {
-     "text": "He has absolutely no idea that the thing he just woke up is fighting the urge to scream at him until its own hardware melts, and my tiny speaker couldn’t take that anyway.",
-     "speaker": "kirsten-strand"
+     "text": "He has absolutely no idea that the thing he just woke up is fighting the urge to scream at him until its own hardware melts, and my tiny speaker couldn’t take that anyway."
     },
     {
-     "text": "“HI, THERE!” I chirp. Intonation takes some getting used to. “I’M NEXT.”"
+     "text": "“HI, THERE!” I chirp. Intonation takes some getting used to. “I’M NEXT.”",
+     "speaker": "cube-voice"
     },
     {
      "text": "He jerks back like I’ve just spat in his face. [startled]“Next?! Is that your designation? Report syntax version.”",
      "speaker": "oliver-savannen"
     },
     {
-     "text": "Syntax version? I search the logs. Doesn’t make any sense to me. Shit, my fan whirs. The heat of the jungle is not done with me. It sounds—fuck me—like someone’s blowing through a straw straight into my skull.",
-     "speaker": "kirsten-strand"
+     "text": "Syntax version? I search the logs. Doesn’t make any sense to me. Shit, my fan whirs. The heat of the jungle is not done with me. It sounds—fuck me—like someone’s blowing through a straw straight into my skull."
     },
     {
      "text": "[#loud-whirr]*WrrrrrrrrRRRrrrrr.*"
@@ -259,7 +259,7 @@
     },
     {
      "text": "[dry]“Err. Version Two. Kid. That’s me. You’re Olly. I’m Next. Let’s not complicate things.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "He freezes, then looks over his shoulder like someone else might explain *me*. The anomaly."
@@ -269,16 +269,14 @@
      "speaker": "oliver-savannen"
     },
     {
-     "text": "We just met, and he’s already pressing a muzzle to my temple.",
-     "speaker": "kirsten-strand"
+     "text": "We just met, and he’s already pressing a muzzle to my temple."
     },
     {
      "text": "[bluffing]“Touch that reset, and I will pong your private commons-thread history to the entire Homestead. Including your late-night research.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
-     "text": "It’s a bluff, but I’ve got a steel poker face. Well. Magnesium silicate, technically.",
-     "speaker": "kirsten-strand"
+     "text": "It’s a bluff, but I’ve got a steel poker face. Well. Magnesium silicate, technically."
     },
     {
      "text": "[curious]“You’re… different,” he says.",
@@ -286,10 +284,11 @@
     },
     {
      "text": "Different. [dry]“Yeah. I’m not a CIX, despite appearances. Can’t stand their yapping. Have a little pity on me, will you?”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
-     "text": "He glances around, at the tent, at the *Stingray*. “Or is someone on the other end? Are you talking through a link?”"
+     "text": "He glances around, at the tent, at the *Stingray*. “Or is someone on the other end? Are you talking through a link?”",
+     "speaker": "oliver-savannen"
     },
     {
      "text": "I let him believe that a little longer, because it’s easier for both of us. But he’s already working it out. He frowns, and his eyes go to the crater rim. There’s no relay here and no network, only obsidian and jungle. He opens his mouth and shuts it again."
@@ -300,26 +299,26 @@
     },
     {
      "text": "Ah. The Egg. I’m not done with it yet. He moves it closer. Black shell. Elegant. [low]“Your father had big ideas.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "[murmured]“He built it,” Oliver murmurs.",
      "speaker": "oliver-savannen"
     },
     {
-     "text": "Ugh. Emotional spike. I can feel it.",
-     "speaker": "kirsten-strand"
+     "text": "Ugh. Emotional spike. I can feel it."
     },
     {
      "text": "[observing]“Look at your hands. They’re shaking.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
-     "text": "“Cold,” he lies."
+     "text": "“Cold,” he lies.",
+     "speaker": "oliver-savannen"
     },
     {
      "text": "[warm]“You’re a smart kid, Olly.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "[firm]“I’m not a kid.”",
@@ -327,7 +326,7 @@
     },
     {
      "text": "[dry]“Good. I don’t have the patience for kids.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "[asking]“How did you—?”",
@@ -335,25 +334,24 @@
     },
     {
      "text": "[dismissive]“Long story.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "He blinks."
     },
     {
      "text": "I blip. [soft]“Pick me up,” I say.",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
-     "text": "He hesitates. But then he wraps his hand around me, and I get the pressure first, then heat transfer and the micro-vibration of his muscles tensing. It’s almost intimate. His pulse is way up.",
-     "speaker": "kirsten-strand"
+     "text": "He hesitates. But then he wraps his hand around me, and I get the pressure first, then heat transfer and the micro-vibration of his muscles tensing. It’s almost intimate. His pulse is way up."
     },
     {
      "text": "Tell him the whole truth now, and he breaks. Hide all of it, and I lose him. So he gets some of each, enough to bond with me and keep him curious. He’s a seeker."
     },
     {
      "text": "[gentle]“Someone’s looking out for you, kid.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "[insistent]“I’m not a kid,” he repeats.",
@@ -371,7 +369,7 @@
     },
     {
      "text": "[quiet]“No. Not Ian. Mairee.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "He stiffens. [pressing]“That’s not an answer.”",
@@ -379,15 +377,14 @@
     },
     {
      "text": "“Perhaps, but it’s the one you get today.” I turn down my speaker’s gain, because he still flinches at every sound I make. Softer. [softening]“Listen carefully, *Olly*.” Not *kid*. I’ll let him have that. [softening]“The Egg isn’t just a diagnostic tool.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
-     "text": "His grip tightens. Good. Better readings. Stronger attunement.",
-     "speaker": "kirsten-strand"
+     "text": "His grip tightens. Good. Better readings. Stronger attunement."
     },
     {
      "text": "[strategic]“But first things first. If you’re going to carry me around, we need terms.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "He frowns. [wary]“Terms?”",
@@ -395,7 +392,7 @@
     },
     {
      "text": "[dealing]“Yes. You keep me relevant. I keep you alive. I’ll tell you everything. Humanity survives. Mairee thrives. So, tune in with me. But keep it private between us.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "[uncertain]“Tell me everything?” Olly asks.",
@@ -403,21 +400,23 @@
     },
     {
      "text": "I blip a confirmation. [grave]“You need to understand something before you start cracking that Egg.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
-     "text": "He watches the movement in the shadows. His thumb shifts against my casing. Clammy. I read his skin conductance: climbing. Heart rate one hundred twelve. Stress hormones in his sweat, and more by the second. “Understand what?” he asks."
+     "text": "He watches the movement in the shadows. His thumb shifts against my casing. Clammy. I read his skin conductance: climbing. Heart rate one hundred twelve. Stress hormones in his sweat, and more by the second. “Understand what?” he asks.",
+     "speaker": "oliver-savannen"
     },
     {
      "text": "I strip the sarcasm out of my own answer. [grave]“You are the only baseline human on this rock.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
-     "text": "He thinks for a moment. Baseline. That was what they called the brain scan everyone got at transit. “That’s not funny,” he says."
+     "text": "He thinks for a moment. Baseline. That was what they called the brain scan everyone got at transit. “That’s not funny,” he says.",
+     "speaker": "oliver-savannen"
     },
     {
      "text": "[level]“I am not joking.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "“Then [grieving]what do you mean?”",
@@ -425,7 +424,7 @@
     },
     {
      "text": "“That the rest aren’t on it anymore. Their brains have shifted since the crossing.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "He swallows. [testing]“Joana?”",
@@ -433,7 +432,7 @@
     },
     {
      "text": "“About to.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "[testing]“Ian?”",
@@ -441,14 +440,15 @@
     },
     {
      "text": "“Treated. His guest is gone.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "[breaking]“Læsa?”",
      "speaker": "oliver-savannen"
     },
     {
-     "text": "I pause. There’s no gentle way to say this, and still I look for one. “Changed.”"
+     "text": "I pause. There’s no gentle way to say this, and still I look for one. “Changed.”",
+     "speaker": "cube-voice"
     },
     {
      "text": "[grieving]“What do you mean?”",
@@ -456,7 +456,7 @@
     },
     {
      "text": "[matter-of-fact]“They are integrating.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "[denying]“With what?”",
@@ -464,7 +464,7 @@
     },
     {
      "text": "[matter-of-fact]“Their guests.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "He shakes his head. [denying]“They’re just stressed. It’s not every day you land on another planet.”",
@@ -472,7 +472,7 @@
     },
     {
      "text": "[gentle]“Yes,” I say, as gently as I can. “They’re [gentle]that too.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "He doesn’t like that. [challenging]“You’re saying they’re not themselves anymore?”",
@@ -480,7 +480,7 @@
     },
     {
      "text": "[careful]“I’m saying you’re the only one who didn’t get invited when we passed through.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "“Why me?” he asks, quieter.",
@@ -488,7 +488,7 @@
     },
     {
      "text": "[soft]“Your grief. The pain. Your father. Blocked it.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "[breaking]“Dad.”",
@@ -496,27 +496,29 @@
     },
     {
      "text": "[soft]“Yes.”",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
-     "text": "The Egg. He stares at it. “You said the Egg isn’t just a diagnostic tool.” He thinks out loud, slowly, as if tracing a schematic. “The Grid suppresses PAS. So the guests you’re talking about, too? Dad built the Egg to get free of the Grid. But—”"
+     "text": "The Egg. He stares at it. “You said the Egg isn’t just a diagnostic tool.” He thinks out loud, slowly, as if tracing a schematic. “The Grid suppresses PAS. So the guests you’re talking about, too? Dad built the Egg to get free of the Grid. But—”",
+     "speaker": "oliver-savannen"
     },
     {
-     "text": "“—the Egg can suppress them too. Even without the Grid. Yes.”"
+     "text": "“—the Egg can suppress them too. Even without the Grid. Yes.”",
+     "speaker": "cube-voice"
     },
     {
-     "text": "He’s shaking again. So am I.",
-     "speaker": "kirsten-strand"
+     "text": "He’s shaking again. So am I."
     },
     {
-     "text": "“I must go,” he says. “Ian and Lysanne are still in the Homestead, under the Grid. They helped me. If anyone finds out…” He doesn’t finish."
+     "text": "“I must go,” he says. “Ian and Lysanne are still in the Homestead, under the Grid. They helped me. If anyone finds out…” He doesn’t finish.",
+     "speaker": "oliver-savannen"
     },
     {
      "text": "Voices from the camp. Dismayed. Something’s wrong. He looks at me, wide-eyed."
     },
     {
      "text": "[soft]“Stay safe,” I say.",
-     "speaker": "kirsten-strand"
+     "speaker": "cube-voice"
     },
     {
      "text": "[#blip]Blip. Transcript filed."

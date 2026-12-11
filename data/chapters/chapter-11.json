@@ -132,7 +132,8 @@
      "text": "Sarah pushed herself upright, straightened her jacket, and, with stiff shoulders and slow steps, made her way into the camp. The morning light crept sluggishly between the tents. The humid air was filled with the pungent smell of scorched vines. Each day, teams with plasma cutters fought back the creeping green, because the Leaf was a scar the forest kept trying to close. The water purifiers at the river delta were always in need of repairs, and the crew was already stretched too thin. Help from above wasn’t coming: the Directorate was holding back the supplies still circling Mairee in orbit."
     },
     {
-     "text": "She stepped into the command tent as [#alert-pong]a priority alert chimed from the main comms console. The message came from a water outpost by the river. “This is DROP Seven; we have an injury.”"
+     "text": "She stepped into the command tent as [#alert-pong]a priority alert chimed from the main comms console. The message came from a water outpost by the river. “This is DROP Seven; we have an injury.”",
+     "speaker": "leon-wittler"
     },
     {
      "text": "[focused]“Copy, DROP Seven, this is the Leaf,” Sarah responded. [focused]“Sitrep, please.”",
@@ -164,7 +165,8 @@
      "speaker": "leon-wittler"
     },
     {
-     "text": "Kirsten’s eyes went to the pulsing red icon on the mission board that showed the river outpost. “I’m ready.”"
+     "text": "Kirsten’s eyes went to the pulsing red icon on the mission board that showed the river outpost. “I’m ready.”",
+     "speaker": "kirsten-strand"
     },
     {
      "text": "[decisive]“We’ll hop over,” Sarah decided.",
@@ -400,7 +402,8 @@
      "text": "Kirsten eased Wittler down. He lowered his hands from where they had been clamped over his ears, then looked at them as if checking for blood. Sarah had stabilized Kenji Rojas and was now moving over to Wittler."
     },
     {
-     "text": "“Lie still,” she said, pressing a diagnostic scanner to a cut. The device [#scanner]whined as it analyzed the darts’ venom proteins. Analysis complete, she leaned into a medical crate and filled a syringe with a yellow antidote."
+     "text": "“Lie still,” she said, pressing a diagnostic scanner to a cut. The device [#scanner]whined as it analyzed the darts’ venom proteins. Analysis complete, she leaned into a medical crate and filled a syringe with a yellow antidote.",
+     "speaker": "sarah-farley"
     },
     {
      "text": "Wittler drew back at the sight of the needle. His shoulders tensed. Fingers curled protectively around his arm."

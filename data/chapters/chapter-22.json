@@ -49,7 +49,8 @@
      "speaker": "oliver-savannen"
     },
     {
-     "text": "“You think I can rewrite the work roster?” *Naive boy.* “We go where the Grid tells us to go.” She paused. “And what major event?”"
+     "text": "“You think I can rewrite the work roster?” *Naive boy.* “We go where the Grid tells us to go.” She paused. “And what major event?”",
+     "speaker": "lysanne-sutherland"
     },
     {
      "text": "[whispered]“The *Brisinger*,” he whispered. [whispered]“That’s when she’ll descend. While everyone is looking up, I’ll go to the depot, get the Egg, and use it to disappear from the Grid. Permanently.”",
@@ -72,7 +73,8 @@
      "speaker": "oliver-savannen"
     },
     {
-     "text": "“The Delta?!” The disbelief in her voice was absolute and entirely genuine. “How in the void?”"
+     "text": "“The Delta?!” The disbelief in her voice was absolute and entirely genuine. “How in the void?”",
+     "speaker": "lysanne-sutherland"
     },
     {
      "text": "Oliver glanced at Ian, then back at her. “Someone reached me,” he said, keeping his voice down. “Through the civilian network. They know about the Egg.” He waited a second. “They’re going to extract me during the *Brisinger*’s approach window.”",
@@ -90,7 +92,8 @@
      "speaker": "lysanne-sutherland"
     },
     {
-     "text": "“They won’t care about some blip by a scrapyard when they’ve got a giant falling on their doorstep.” It came out too loud and echoed, so he said the next part more quietly. “If you can get me there, I can do the rest.”"
+     "text": "“They won’t care about some blip by a scrapyard when they’ve got a giant falling on their doorstep.” It came out too loud and echoed, so he said the next part more quietly. “If you can get me there, I can do the rest.”",
+     "speaker": "oliver-savannen"
     },
     {
      "text": "*Can you, though?* She looked at him and sighed. [resigned]“Fine. I’ll get you there. You remember which vent I left unlocked?”",
@@ -110,7 +113,7 @@
     },
     {
      "text": "“I found Commander Vilde,” Oliver said. “In the Grid’s records. She’s being held in the stasis bay.”",
-     "speaker": "joana-perera"
+     "speaker": "oliver-savannen"
     },
     {
      "text": "Lysanne looked from Oliver to Joana and back. “And I’m only hearing this now?”",
@@ -135,14 +138,15 @@
     },
     {
      "text": "He read the incoming directive. His eyebrows shot up to his close-cropped hairline, and for a moment Joana saw not a guardian but an unshaven man at the end of a night shift. “Emergency. I’ve been called to the docks, and I can’t leave you here. You need to go.”",
-     "speaker": "joana-perera"
+     "speaker": "guardian"
     },
     {
      "text": "[concerned]“But the boy,” Joana began, feigning professional concern. [concerned]“The boy can’t be left unattended. I’m in the middle of a treatment!”",
      "speaker": "joana-perera"
     },
     {
-     "text": "The guardian stopped with his hand halfway to the door panel. He weighed the summons against his orders to guard her. His slate [#alert-pong]beeped again, faster. He looked from Joana, who stared straight back, to the boy in the cryo-gel. “Your work is restricted to this bay,” he said. “Don’t touch anything or go anywhere till I get back.”"
+     "text": "The guardian stopped with his hand halfway to the door panel. He weighed the summons against his orders to guard her. His slate [#alert-pong]beeped again, faster. He looked from Joana, who stared straight back, to the boy in the cryo-gel. “Your work is restricted to this bay,” he said. “Don’t touch anything or go anywhere till I get back.”",
+     "speaker": "guardian"
     },
     {
      "text": "Joana nodded. He tapped the door panel with his wristband. The heavy door closed. She was alone. This was her chance."

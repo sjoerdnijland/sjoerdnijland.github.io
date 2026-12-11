@@ -32,7 +32,8 @@
      "text": "She opened a hatch and threw the Scitter through it, though she knew it probably couldn’t fly back up that high on its own."
     },
     {
-     "text": "“SEARCHING FOR FRIENDLIES,” the Scitter chirped over the comms. [#scitter-whirr]The drone dropped and steadied itself above the canopy. It darted down, weaving its way through the branches."
+     "text": "“SEARCHING FOR FRIENDLIES,” the Scitter chirped over the comms. [#scitter-whirr]The drone dropped and steadied itself above the canopy. It darted down, weaving its way through the branches.",
+     "speaker": "scitter"
     },
     {
      "text": "On the main screen, Sarah’s eyes tried unsuccessfully to follow the Scitter’s dizzying descent. Then the drone’s camera feed steadied to show a huge mossy branch twenty meters below the upper canopy."
@@ -266,7 +267,7 @@
     },
     {
      "text": "Beside Sarah, the pilot groaned softly. She put a hand to her head and opened her eyes. “What… what happened?” she mumbled. She blinked. “What are you doing in my seat?”",
-     "speaker": "sarah-farley"
+     "speaker": "nabiha-al-fahim"
     },
     {
      "text": "“Flying,” Sarah replied. *Would she remember the jab?*",
@@ -274,7 +275,8 @@
      "speaker": "sarah-farley"
     },
     {
-     "text": "The pilot sat up. “I must have passed out.” But she touched her neck and shoulder."
+     "text": "The pilot sat up. “I must have passed out.” But she touched her neck and shoulder.",
+     "speaker": "nabiha-al-fahim"
     },
     {
      "text": "Sarah stayed silent. [#chime]Her screen chimed an urgent hail from the Leaf."
@@ -344,7 +346,8 @@
      "speaker": "sarah-farley"
     },
     {
-     "text": "The corners of Nabiha’s mouth sank. She blinked and clenched her jaw. Then she burst out. “They shot us down!” She raised her fist at the console. The medallion hanging above it was still swinging and tapped against her knuckles. She didn’t strike. Her fingers loosened, and she stroked the dark screens gently, like the back of a wounded animal."
+     "text": "The corners of Nabiha’s mouth sank. She blinked and clenched her jaw. Then she burst out. “They shot us down!” She raised her fist at the console. The medallion hanging above it was still swinging and tapped against her knuckles. She didn’t strike. Her fingers loosened, and she stroked the dark screens gently, like the back of a wounded animal.",
+     "speaker": "nabiha-al-fahim"
     },
     {
      "text": "[#beetle-crashed]Outside the cracked window, the spore-filled winds shimmered and howled. Sarah ignored her pain and unstrapped herself, moving to the back of the small cabin."
