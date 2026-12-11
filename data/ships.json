@@ -91,7 +91,7 @@
     "aliases": "Mimir",
     "desc": "One of the 'Stragglers' caught on the Sol side when the Fold collapsed.",
     "chapter": 4,
-    "image": "",
+    "image": "/assets/fleet/mimir.webp",
     "id": "fns-mimir",
     "narration": "FNS Mimir. Sol side. We sing for her in the dark. She does not hear us. Frank's son is aboard. He still writes."
   },
@@ -103,7 +103,7 @@
     "aliases": "Alsvin",
     "desc": "The fabrication vessel assigned to orbital components. One of the 'Stragglers' caught on the Sol side when the Fold collapsed. Laura Savannen (Oliver's mother) is stationed here, and so is Frank Muro's son Mo.",
     "chapter": 4,
-    "image": "",
+    "image": "/assets/fleet/alsvin.webp",
     "id": "fns-alsvin",
     "narration": "FNS Alsvin. The fabrication ship. Oliver's mother boarded her for the next transit. There was no next transit. She is still aboard. Probably."
   },
