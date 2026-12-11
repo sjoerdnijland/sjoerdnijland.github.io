@@ -6,7 +6,7 @@ const WIKI = [
     img: 'assets/still-kirsten.png',
     tease: "She reminded her staff that fear and courage walk the same corridor.",
     body: `Commander of the Freya Homestead and the three thousand souls who live inside it. Career officer. Her voice, honed by years of command, reaches the farthest corners of the Hearth dome. She carries a promise she made to a grieving boy in a freezing hangar — that no life given to the void would be forgotten by those who arrived.` },
-  { cat: 'Character', id: 'oliver', name: 'Oliver Savannen', sub: '15 · male · engineer',
+  { cat: 'Character', id: 'oliver', name: 'Oliver Savannen', sub: 'male · engineer',
     img: 'assets/still-oliver.png',
     tease: "Mourning his father. Seeking the COG Egg. Ignoring the Grid.",
     body: `Lean. Curly black hair. Blue eyes. Wears an oversized jumpsuit that isn't quite his. Introverted, intelligent, talented at mechanics and electronics. His father died on the other side of the Fold; his mother stayed behind. He is trying, quietly, to disconnect himself from the totalitarian Grid.` },

@@ -15,7 +15,7 @@ const WIKI = [{
   cat: 'Character',
   id: 'oliver',
   name: 'Oliver Savannen',
-  sub: '15 · male · engineer',
+  sub: 'male · engineer',
   img: 'assets/still-oliver.png',
   tease: "Mourning his father. Seeking the COG Egg. Ignoring the Grid.",
   body: `Lean. Curly black hair. Blue eyes. Wears an oversized jumpsuit that isn't quite his. Introverted, intelligent, talented at mechanics and electronics. His father died on the other side of the Fold; his mother stayed behind. He is trying, quietly, to disconnect himself from the totalitarian Grid.`
