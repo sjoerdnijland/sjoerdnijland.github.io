@@ -1,0 +1,306 @@
+{
+ "title": "Prologue",
+ "opener": "mechanic",
+ "icon": "o3",
+ "sections": [
+  {
+   "heading": "ORBITAL THREE “THE EARS”",
+   "paragraphs": [
+    {
+     "text": "Eleven clicks past the end of his second rotation, Frank Muro floated sideways in his capsule inside Orbital Three, knees drawn up, one bare foot hooked beneath a restraint, the other drifting free."
+    },
+    {
+     "text": "“Gary. Lad. Talk to me.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "Frank’s only company blinked from a shallow recess beside the console. A glitchy little box, wired into a holo-projector Frank had tweaked far beyond specification."
+    },
+    {
+     "text": "The projection washed over the opposite bulkhead and lit up the cables and handwritten notes there, and the old photograph Frank had tucked behind a conduit last cycle."
+    },
+    {
+     "text": "“HANDSHAKE HOLDING!” Gary boomed through the speakers. The station’s Contained Intelligence Executor always spoke either too quietly or too loudly. “Aperture integrity is a solid ninety-nine-point-nine. The *FNS Brisinger* is threading the needle, Frank, and might I say, beautifully.”",
+     "speaker": "gary"
+    },
+    {
+     "text": "A drop of water leaked from Frank’s drink pouch and drifted past his nose. Frank could make out his eyes in the droplet, small and red-rimmed. He flicked it toward the bulkhead, and it wobbled away, shedding a smaller bead that followed close behind. “Send the query anyway. I want confirmation off Yreus.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "Gary’s small projection brightened next to the console. Under the display sat a black CIX box about the size of Frank’s fist, and above it lines shifted. An orange status light blipped. It had no real face, but Frank read expressions in the shapes."
+    },
+    {
+     "text": "“QUERY SENT!” Gary said. His fractal avatar flared. “Six million kilometers out, six million back, for an ACK. Estimated round trip: forty-one seconds. Forty for light, one for courtesy. Countdown? I have been practicing.”",
+     "speaker": "gary"
+    },
+    {
+     "text": "Forty-one seconds. That was how long it had taken, at least, when the *FNS Dáinn* crossed."
+    },
+    {
+     "text": "Frank caught a handhold and drew himself to the console. “I would not.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "The fractal knot drew tight with disappointment."
+    },
+    {
+     "text": "[#pong]*PONG.*",
+     "pause_before": 800
+    },
+    {
+     "text": "Gary’s fractal burst outward, escaping the projector’s configured limits. “TRANSIT!”",
+     "speaker": "gary"
+    },
+    {
+     "text": "The Yreus-side relay sent the confirmation pong. *Brisinger* had emerged."
+    },
+    {
+     "text": "Frank grinned. He moved to the display and grabbed the console’s padded edge with one hand."
+    },
+    {
+     "text": "He started tapping his thumbnail against the rim."
+    },
+    {
+     "text": "George had always hated that."
+    },
+    {
+     "text": "*You’ll wear a bloody hole through it, Frankie.*"
+    },
+    {
+     "text": "Gary’s little CIX box blinked one of its status lights in perfect time with him."
+    },
+    {
+     "text": "[#tap]*Tap.*"
+    },
+    {
+     "text": "*Blink.*"
+    },
+    {
+     "text": "[#tap]*Tap.*"
+    },
+    {
+     "text": "*Blink.*"
+    },
+    {
+     "text": "[#high-pitched-whine]*Eeeeeeeee—*",
+     "pause_before": 600
+    },
+    {
+     "text": "A high note shrieked through the capsule."
+    },
+    {
+     "text": "Frank jerked. His bare foot slid from the restraint, sending him slowly backward until one hand caught a bundle of cables."
+    },
+    {
+     "text": "“Fuck me, the void—”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "[#static]Noise filled the speakers."
+    },
+    {
+     "text": "The carrier signal between Orbital Three, the Yreus Relay, and the *Brisinger* held steady. All green, and nothing on it but static. Still, the hairs on his arms rose."
+    },
+    {
+     "text": "“Gary. Boost gain. Narrow the band and integrate.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "“BOOSTING!” Gary’s fractal narrowed into a spindle as the light on his CIX box blipped rapidly. “Carrier isolated. Filtering local interference. Compensating for residuals.”",
+     "speaker": "gary"
+    },
+    {
+     "text": "Frank hooked his foot beneath the restraint again. “And?”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "The static thinned."
+    },
+    {
+     "text": "“Frank.” Gary’s voice had dropped several registers from its usual broadcast enthusiasm. “The channel is open.”",
+     "speaker": "gary"
+    },
+    {
+     "text": "Frank frowned at the display. “I can see that.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "“Well, Frank.” The fractal contracted around its central point. “The channel is open, and there is nobody transmitting anything.”",
+     "speaker": "gary"
+    },
+    {
+     "text": "Frank’s jaw shifted."
+    },
+    {
+     "text": "He increased the gain himself."
+    },
+    {
+     "text": "[#static2]*Hiss*."
+    },
+    {
+     "text": "“*Brisinger*.” Frank pulled the microphone closer. “*Brisinger*, I have your carrier. Give me anything. Voice or telemetry, or just fucking cough at me. Over.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "He let go of the key."
+    },
+    {
+     "text": "Nothing came back."
+    },
+    {
+     "text": "Frank rubbed his palm over the sandy stubble on his jaw. “Keep the channel open and keep us muted. Pong Orbital Command, transit confirmed, signal degraded. And tell Bellamy I’m listening, aye, but the *Bris* isnae answering.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "“PONGING,” Gary replied.",
+     "speaker": "gary"
+    },
+    {
+     "text": "Frank hunched. The droplet he’d flicked away earlier was stuck to the bulkhead now, quivering, and tiny rings puckered its surface, one inside the other. “Thruster correction?”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "“Negative.”",
+     "speaker": "gary"
+    },
+    {
+     "text": "“Hm.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "Gary’s fractal expanded a little. “For what it’s worth, Frank, she made it through. Perhaps she’s just shy.”",
+     "speaker": "gary"
+    },
+    {
+     "text": "Another ship for the settlement. Frank gazed out the little porthole. The planet Mairee filled half the dark. Her swirling clouds turned beneath Orbital Three."
+    },
+    {
+     "text": "Frank opened his personal channel."
+    }
+   ],
+   "place": "ORBITAL THREE “THE EARS”",
+   "icon": "o3"
+  },
+  {
+   "type": "code",
+   "paragraphs": [
+    {
+     "text": "< TO: FNS ALSVIN -- M. MURO\n\"Mo. It's yer da. Bris just crossed. You'll be up soon. Don't fash if I'm a bit quiet the next wee while. Proud of you, son. Wearin' that uniform. Better than mine. Get yer rest. And call yer old man back for a bloody change.\"\n/>",
+     "speaker": "frank-muro"
+    }
+   ]
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "[#pong]*PONG*. \nGary knew what came next. His projection dimmed without being asked."
+    },
+    {
+     "text": "Frank selected the other channel. He looked at the photograph. George was laughing in it, out in the garden of their old place with his head back in the sun and one hand on his knee and the other up at the camera. He’d been a big man, with a black beard and a broad chest. Either he was shading his eyes or telling Frank to fuck off. Frank knew which."
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "paragraphs": [
+    {
+     "text": "< TO: [UNROUTABLE]\n\"George. Ye'd have loved this one. Clean as a whistle until it wasn't. Story of us, eh?\"\n/>",
+     "speaker": "frank-muro"
+    }
+   ]
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "[#pong]*PONG*."
+    },
+    {
+     "text": "Frank looked at his little box. “Good lad.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "[#deep-humming]The fractal pulsed.",
+     "pause_before": 800
+    },
+    {
+     "text": "Then a low hum trembled through the deck under Frank’s foot."
+    },
+    {
+     "text": "“Gary?”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "Gary didn’t answer, and there it was again."
+    },
+    {
+     "text": "Frank unhooked his bare foot and pressed the sole flat to the plating."
+    },
+    {
+     "text": "He tongued a molar and worked his jaw till his ears popped. Gone. “Did ye get that?”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "Gary went flat, a plain audio waveform. “Get what, Frank?”",
+     "speaker": "gary"
+    },
+    {
+     "text": "“That humming.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "The waveform bobbed. “No acoustic event in the capsule. I would have mentioned it.”",
+     "speaker": "gary"
+    },
+    {
+     "text": "“Didnae say acoustic.” Frank slapped a palm on the bulkhead and held it there, and aye, it was in the metal yet, fainter, down in the small bones of his hand. “Check the power grid, will ye.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "“CHECKING.” Gary’s diagnostics shot out across the bulkhead over the cables and Frank’s scrawled notes.",
+     "speaker": "gary"
+    },
+    {
+     "text": "Branches off the branches."
+    },
+    {
+     "text": "“Power distribution nominal. Life support nominal. Relay systems normal.” Gary rattled them off quicker as he went. “Frank, I have no corresponding source for what you are describing.”",
+     "speaker": "gary"
+    },
+    {
+     "text": "Frank took his hand back and rubbed the fingertips together, and they kept on fizzing."
+    },
+    {
+     "text": "Gary cinched himself into a knot. “That’s twice tonight.”",
+     "speaker": "gary"
+    },
+    {
+     "text": "“Twice what?”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "“You sensing something that isn’t there.”",
+     "speaker": "gary"
+    },
+    {
+     "text": "[#crackle]Crackle from the speakers."
+    },
+    {
+     "text": "Gary’s holographic projection went awry. The neat fractal broke jaggedly, spilling past the edges of the projector’s default window. It folded outward, through itself, and around the capsule in a toroidal vortex, light streaming past Frank on every side before feeding endlessly back into itself."
+    },
+    {
+     "text": "“F-Frank, I’m—” Gary stuttered.",
+     "speaker": "gary"
+    },
+    {
+     "text": "Frank picked up the box and shook it."
+    },
+    {
+     "text": "“Gary?”",
+     "speaker": "frank-muro"
+    }
+   ]
+  }
+ ],
+ "label": "Prologue"
+}

@@ -745,7 +745,7 @@ async function narrationGoTo(index) {
 
   // Strip v3 emotion tags from display text (e.g. [sigh], [whispers], [excited])
   // These are processed by ElevenLabs v3 but should not appear to the reader.
-  rawText = rawText.replace(/\[(?!#)[a-zA-Z][a-zA-Z0-9 _-]*\]/gi, '').trim();
+  rawText = rawText.replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g, '').trim();
 
   // Convert [#pause] tags: strip from rawText (display), convert in text (TTS).
   // rawText drives karaoke display — pause tags must be removed, not replaced.
@@ -1718,7 +1718,7 @@ async function prefetchNext(index) {
 
   // Strip v3 emotion tags from display text (e.g. [sigh], [whispers], [excited])
   // These are processed by ElevenLabs v3 but should not appear to the reader.
-  rawText = rawText.replace(/\[(?!#)[a-zA-Z][a-zA-Z0-9 _-]*\]/gi, '').trim();
+  rawText = rawText.replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g, '').trim();
 
   // Convert [#pause] tags: strip from rawText (display), convert in text (TTS).
   // rawText drives karaoke display — pause tags must be removed, not replaced.
@@ -1744,7 +1744,7 @@ async function prefetchNext(index) {
       .replace(/,\s/g,   ',   ');
   }
     // Strip v3 emotion tags from display (rawText) — keep in TTS text for v3 voices
-  rawText = rawText.replace(/\[(?!#)[a-zA-Z][a-zA-Z0-9 _-]*\]/gi, '').trim();
+  rawText = rawText.replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g, '').trim();
 
   // Convert [#pause] tags: comma sequences in TTS text (silence), stripped from rawText
   text = text
@@ -1753,8 +1753,8 @@ async function prefetchNext(index) {
     .replace(/\[#pause2\]/g, ',, ')
     .replace(/\[#pause\]/g,  ', ');
   // Strip all SFX tags
-  text    = text.replace(/\[#[a-z0-9_-]+\]/g, '').replace(/\[(?!#)[a-zA-Z][a-zA-Z0-9 _-]*\]/gi, '').trim();
-  rawText = rawText.replace(/\[#[a-z0-9_-]+\]/g, '').replace(/\[(?!#)[a-zA-Z][a-zA-Z0-9 _-]*\]/gi, '').trim();
+  text    = text.replace(/\[#[a-z0-9_-]+\]/g, '').replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g, '').trim();
+  rawText = rawText.replace(/\[#[a-z0-9_-]+\]/g, '').replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g, '').trim();
   // Strip ALL-CAPS SPEAKER: prefix (same as narrationGoTo) for cache key match
   const _prefixRe = /^[A-Z][A-Z0-9 ]+:\s+/;
   const _pm = text.match(_prefixRe);
@@ -1993,9 +1993,10 @@ const PART_CONFIGS = {
   1: {
     bookTitle: 'Mairee',
     chapterCount: 24,
+    firstChapter: 0,           // 0 = Prologue
     chapterDir: 'data/chapters',
     freeLimit: 8,
-    names: { 1:'Assembly', 2:'The Startend', 3:'Doubt and Certainty', 4:'The Grid', 5:'Two Courses', 6:'Levers of Command', 7:'Scrapper vs. Juggernaut', 8:'Through the Vurnshaft', 9:'The Bris', 10:'Rebound', 11:'A New Science', 12:'The Walls have Ears', 13:'Ex Nihilo', 14:'The Jester', 15:'Wings', 16:'Undercurrents', 17:'It’s Raining Below', 18:'Song that Silence Mothers', 19:'Portamus Futurum', 20:'At the Edge of Everything', 21:'Full Reverse', 22:'The Bridge', 23:'The Endstart', 24:'Next' },
+    names: { 0:'Prologue', 1:'Assembly', 2:'The Startend', 3:'Doubt and Certainty', 4:'The Grid', 5:'Two Courses', 6:'Levers of Command', 7:'Scrapper vs. Juggernaut', 8:'Through the Vurnshaft', 9:'The Bris', 10:'Rebound', 11:'A New Science', 12:'The Walls have Ears', 13:'Ex Nihilo', 14:'The Jester', 15:'Wings', 16:'Undercurrents', 17:'It’s Raining Below', 18:'Song that Silence Mothers', 19:'Portamus Futurum', 20:'At the Edge of Everything', 21:'Full Reverse', 22:'The Bridge', 23:'The Endstart', 24:'Next' },
   },
   2: {
     bookTitle: 'Undergrowth',
@@ -2013,6 +2014,16 @@ const _partCfg      = PART_CONFIGS[CURRENT_PART];
 let CHAPTER_COUNT     = _partCfg.chapterCount;
 let CHAPTER_FILE_DIR  = _partCfg.chapterDir;
 let chapterNames      = _partCfg.names;
+const FIRST_CHAPTER   = _partCfg.firstChapter ?? 1;
+
+// "Prologue" for chapter 0, "Chapter n" otherwise
+function chapterLabel(n) { return n === 0 ? 'Prologue' : `Chapter ${n}`; }
+
+// Speaking characters with a portrait (from the wiki index), for the cast row and dialogue markers
+function speakerEntry(id) {
+  const e = id && wikiById[id];
+  return e && e.image ? e : null;
+}
 
 // Email gate — Part 1 chapters 4+ require a subscribed citizen.
 // (Part 2 is the secret preview; the URL itself is the gate.)
@@ -2136,7 +2147,7 @@ async function injectReaderEndCard(n, chapterTitle) {
   card.className = 'chapter-end-card visible';
   card.style.cssText = 'margin: 80px auto 40px; text-align:center;';
   card.innerHTML = `
-    <div class="cec-label">Chapter ${n} complete</div>
+    <div class="cec-label">${chapterLabel(n)} complete</div>
     <div class="cec-title">${chapterTitle || ''}</div>
     <div class="cec-actions">
       ${primaryActionsHtml}
@@ -2147,13 +2158,13 @@ async function injectReaderEndCard(n, chapterTitle) {
 
 function renderChapterPills() {
   const el = document.getElementById('chapter-pills');
-  const numbers = Array.from({ length: CHAPTER_COUNT }, (_, i) => i + 1);
+  const numbers = Array.from({ length: CHAPTER_COUNT - FIRST_CHAPTER + 1 }, (_, i) => i + FIRST_CHAPTER);
   const pillsHtml = numbers.map(n => `
     <button class="cp-btn ${n === currentChapter ? 'active' : ''}" onclick="loadChapter(${n})">
-      Ch. ${n}
+      ${n === 0 ? 'Prologue' : `Ch. ${n}`}
     </button>`).join('');
   const optsHtml = numbers.map(n => {
-    const label = chapterNames[n] ? `Chapter ${n} · ${chapterNames[n]}` : `Chapter ${n}`;
+    const label = n === 0 ? 'Prologue' : (chapterNames[n] ? `Chapter ${n} · ${chapterNames[n]}` : `Chapter ${n}`);
     return `<option value="${n}" ${n === currentChapter ? 'selected' : ''}>${label}</option>`;
   }).join('');
   // Render both — CSS shows pills on desktop, select on mobile.
@@ -2628,7 +2639,7 @@ function renderEmailGateChapter(n) {
   if (window._track) window._track('email_gate_shown', { source: 'reader_chapter', chapter: n });
   el.innerHTML = `
     <div class="ch-hero">
-      <div class="ch-eyebrow">Chapter ${n}</div>
+      <div class="ch-eyebrow">${chapterLabel(n)}</div>
       <h1 class="ch-title" style="opacity:0.35">${title}</h1>
     </div>
     <div class="fg-lock">
@@ -2694,7 +2705,7 @@ function renderLockedChapter(n) {
   if (window._track) window._track('paywall_shown', { variant: currentUser ? 'locked_chapter_signed_in' : 'locked_chapter_anonymous', chapter: n });
   el.innerHTML = `
     <div class="ch-hero">
-      <div class="ch-eyebrow">Chapter ${n}</div>
+      <div class="ch-eyebrow">${chapterLabel(n)}</div>
       <h1 class="ch-title" style="opacity:0.35">${title}</h1>
     </div>
     <div class="chapter-end-card visible" style="margin: 80px auto 40px; text-align:center;">
@@ -2733,11 +2744,35 @@ function renderChapter(ch) {
     ? `<div class="ch-preview-note">Free preview up to chapter ${FREE_CHAPTERS_LIMIT}</div>`
     : '';
 
+  // Cast: speaking characters in order of first line, with a portrait
+  const castIds = [];
+  ch.sections.forEach(sec => (sec.paragraphs || []).forEach(p => {
+    const id = typeof p === 'object' ? p.speaker : null;
+    if (id && !castIds.includes(id) && speakerEntry(id)) castIds.push(id);
+  }));
+  const castHtml = castIds.length ? `
+      <div class="ch-cast" aria-label="Speaking in this chapter">
+        <span class="ch-cast-label">In this chapter</span>
+        <div class="ch-cast-list">${castIds.map(id => {
+          const e = speakerEntry(id);
+          return `<a class="ch-cast-item" href="wiki.html?entry=${encodeURIComponent(id)}" target="_blank" rel="noopener" title="${escAttr(e.name)}">
+            <img src="${escAttr(e.image)}" alt="" loading="lazy"/><span>${e.name.split(' ')[0]}</span></a>`;
+        }).join('')}</div>
+      </div>` : '';
+  const openerKind = ch.opener || 'mechanic';
+  const iconHtml = ch.icon
+    ? `<span class="tu-icon${openerKind === 'organic' ? ' tu-icon--organic' : ''} ch-opener-icon" data-icon="${escAttr(ch.icon)}" aria-hidden="true"></span>` : '';
+
   let html = `
-    <div class="ch-hero">
-      <div class="ch-eyebrow">Chapter ${currentChapter}</div>
+    <div class="ch-hero ds">
+      <div class="tu-opener tu-opener--${escAttr(openerKind)} ch-opener">
+        <div>
+          ${iconHtml}
+          ${(ch.label || chapterLabel(currentChapter)) !== ch.title ? `<p class="tu-opener__label ch-eyebrow">${ch.label || chapterLabel(currentChapter)}</p>` : ''}
+          <h1 class="tu-opener__title ch-title">${ch.title}</h1>
+        </div>
+      </div>
       ${previewNoteHtml}
-      <h1 class="ch-title">${ch.title}</h1>
       <div class="ch-narrate-wrap">
         <button class="ch-narrate-btn ch-narrate-btn--icon" onclick="startNarration()" id="ch-narrate-btn" aria-label="Start narration">
           <span class="ch-narrate-ring"></span>
@@ -2746,6 +2781,7 @@ function renderChapter(ch) {
         </button>
         <p class="ch-narrate-hint">Immersive · Full cast</p>
       </div>
+      ${castHtml}
     </div>`;
 
   ch.sections.forEach((sec) => {
@@ -2786,7 +2822,7 @@ function renderChapter(ch) {
         const narratorModel = typeof paraItem === 'object' ? (paraItem.narrator || sec.narrator || null) : (sec.narrator || null);
         const pid   = `ch${currentChapter}-p${paraIndex}`;
         const count = commentCounts[pid] || 0;
-        const displayText = text.replace(/\[#[a-z0-9_-]+\]/g, '').replace(/\[(?!#)[a-zA-Z][a-zA-Z0-9 _-]*\]/gi, '').trim();
+        const displayText = text.replace(/\[#[a-z0-9_-]+\]/g, '').replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g, '').trim();
         const linked = autoLink(parseMarkup(displayText));
         paraIndex++;
 
@@ -2864,7 +2900,7 @@ function renderChapter(ch) {
         const narratorModel = typeof paraItem === 'object' ? (paraItem.narrator || sec.narrator || null) : (sec.narrator || null);
         const pid   = `ch${currentChapter}-p${paraIndex}`;
         const count = commentCounts[pid] || 0;
-        const displayText = text.replace(/\[#[a-z0-9_-]+\]/g, '').replace(/\[(?!#)[a-zA-Z][a-zA-Z0-9 _-]*\]/gi, '').trim();
+        const displayText = text.replace(/\[#[a-z0-9_-]+\]/g, '').replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g, '').trim();
         const linked = autoLink(parseMarkup(displayText));
         paraIndex++;
         return `
@@ -2918,7 +2954,7 @@ function renderChapter(ch) {
               <button class="pt-btn" onclick="event.stopPropagation();openThread('${pid}')">💬 Thread${count > 0 ? ` (${count})` : ''}</button>
               <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">▶ Narrate</button>
             </span>
-            ${autoLink(parseMarkup(text.replace(/\[#[a-z0-9_-]+\]/g,'').replace(/\[(?!#)[a-zA-Z][a-zA-Z0-9 _-]*\]/gi,'').replace(/</g,'&lt;').replace(/>/g,'&gt;')))}
+            ${autoLink(parseMarkup(text.replace(/\[#[a-z0-9_-]+\]/g,'').replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g,'').replace(/</g,'&lt;').replace(/>/g,'&gt;')))}
           </p>`;
       }).join('');
       html += `<div class="code-block">${parasHtml}</div>`;
@@ -2941,7 +2977,7 @@ function renderChapter(ch) {
         // For narration: tone-tag prefixed, lines joined into a single TTS block (preserves prosody).
         // In-line tone hints (e.g. [deep breath]) are kept for ElevenLabs but stripped from display.
         const rawForNarration = toneTag + lines.join(' ');
-        const stripTone = (s) => s.replace(/\[(?!#)[a-zA-Z][a-zA-Z0-9 _-]*\]/gi, '').replace(/\[#[a-z0-9_-]+\]/g, '').trim();
+        const stripTone = (s) => s.replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g, '').replace(/\[#[a-z0-9_-]+\]/g, '').trim();
         const linesHtml = lines.map(l => `<span class="poem-line">${parseMarkup(stripTone(l))}</span>`).join('');
 
         return `
@@ -2978,7 +3014,13 @@ function renderChapter(ch) {
       const hpid = `ch${currentChapter}-p${paraIndex}`;
       const isLocation = sec.heading.includes('·') || /[A-Z]{2,}/.test(sec.heading);
       const hClass = isLocation ? 'ch-location-head' : 'ch-section-head';
-      html += `<p class="para heading-para ${hClass}"
+      const sceneHtml = (sec.place || sec.icon) ? `
+        <span class="tu-scene ch-scene">
+          ${sec.icon ? `<span class="tu-icon tu-icon--sm${ch.opener === 'organic' ? ' tu-icon--organic' : ''}" data-icon="${escAttr(sec.icon)}" aria-hidden="true"></span>` : ''}
+          ${sec.time ? `<span class="tu-scene__time">${sec.time}</span>` : ''}
+          <span class="tu-scene__place">${sec.place || sec.heading}</span>
+        </span>` : null;
+      html += `<p class="para heading-para ${hClass}${sceneHtml ? ' ds ch-scene-para' : ''}"
          id="${hpid}"
          data-para-id="${hpid}"
          data-scene="${sceneIndex}"
@@ -2989,7 +3031,7 @@ function renderChapter(ch) {
         <span class="para-toolbar">
           <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${hpid}')">▶ Narrate</button>
         </span>
-        ${sec.heading.replace(/\n/g, '<br>')}
+        ${sceneHtml || sec.heading.replace(/\n/g, '<br>')}
       </p>`;
       paraIndex++;
     }
@@ -3001,11 +3043,13 @@ function renderChapter(ch) {
       const pid   = `ch${currentChapter}-p${paraIndex}`;
       const count = commentCounts[pid] || 0;
       const isFirst = paraIndex === 0;
-      const displayText = text.replace(/\[#[a-z0-9_-]+\]/g, '').replace(/\[(?!#)[a-zA-Z][a-zA-Z0-9 _-]*\]/gi, '').trim();
+      const displayText = text.replace(/\[#[a-z0-9_-]+\]/g, '').replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g, '').trim();
       const linked  = autoLink(parseMarkup(displayText));
+      const spk = speakerEntry(speakerTag);
+      const markHtml = spk ? `<span class="spk-mark" aria-hidden="true" title="${escAttr(spk.name)}"><img src="${escAttr(spk.image)}" alt="" loading="lazy"/></span>` : '';
       paraIndex++;
       html += `
-        <p class="para${isFirst ? ' drop-cap' : ''}${count > 0 ? ' has-comments' : ''}"
+        <p class="para${isFirst ? ' drop-cap' : ''}${count > 0 ? ' has-comments' : ''}${spk ? ' has-speaker' : ''}"
            id="${pid}"
            data-para-id="${pid}"
            data-comment-count="${count}"
@@ -3019,7 +3063,7 @@ function renderChapter(ch) {
             <button class="pt-btn" onclick="event.stopPropagation();openThread('${pid}')">💬 Thread${count > 0 ? ` (${count})` : ''}</button>
               <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">▶ Narrate</button>
           </span>
-          ${linked}
+          ${markHtml}${linked}
         </p>`;
     });
   });
@@ -3477,7 +3521,7 @@ function showNarrationChapterEnd() {
   const card = document.createElement('div');
   card.className = 'chapter-end-card visible';
   card.innerHTML = `
-    <div class="cec-label">Chapter ${n} complete</div>
+    <div class="cec-label">${chapterLabel(n)} complete</div>
     <div class="cec-title">${chapterNames[n] || ''}</div>
     <div class="cec-actions">
       ${hasNext
@@ -3580,7 +3624,7 @@ async function init() {
   applyWikiHints();
   await Promise.all([buildWikiIndex(), initAuth()]);
   await handlePaymentSuccessRedirect();
-  await loadChapter(1);
+  await loadChapter(FIRST_CHAPTER);
   handleReviewIntent();
 }
 

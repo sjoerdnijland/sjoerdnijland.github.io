@@ -1704,3 +1704,36 @@ body.wiki-hints-on .para.active .wiki-link {
   .narrate-hero-btn span:not(.narrate-hero-icon) { display: none; }
   .narrate-hero-btn { padding: 6px 10px; }
 }
+
+/* ── New-edition chapter opener, scene headers, cast (design system, scoped by .ds) ── */
+.ch-hero.ds { padding: 40px 0 56px; }
+.ch-opener { width: min(300px, 70vw); margin: 0 auto 28px; padding: 24% 16%; }
+.ch-opener .ch-opener-icon { display: block; width: 56px; height: 56px; margin: 0 auto 18px; }
+.ch-opener .ch-eyebrow { font-family: var(--font-display); font-size: 12px; letter-spacing: .32em; color: var(--ink-muted); margin: 0 0 10px; }
+.ch-opener .ch-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(17px, 3vw, 21px); letter-spacing: .14em; line-height: 1.25; text-transform: uppercase; color: var(--ink); margin: 0; }
+
+.ch-cast { margin-top: 36px; display: grid; justify-items: center; gap: 12px; }
+.ch-cast-label { font-family: var(--font-display); font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: var(--ink-muted); }
+.ch-cast-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.ch-cast-item { display: grid; justify-items: center; gap: 6px; text-decoration: none; color: var(--ink-muted); font-family: var(--font-display); font-size: 12px; letter-spacing: .08em; }
+.ch-cast-item img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: center 25%;
+  border: 2px solid transparent; background: linear-gradient(var(--ground), var(--ground)) padding-box, linear-gradient(135deg, var(--glow), var(--iris) 55%, var(--ice)) border-box; transition: transform .2s; }
+.ch-cast-item:hover { color: var(--ink); }
+.ch-cast-item:hover img { transform: scale(1.06); }
+
+/* Scene header with location icon (replaces the old pink rule for new-edition chapters) */
+.heading-para.ch-scene-para { border: 0 !important; opacity: 1; margin: 56px 0 28px !important; padding: 0 !important; color: var(--ink) !important; letter-spacing: normal !important; font-size: inherit !important; }
+.heading-para.ch-scene-para::before, .ch-location-head.ch-scene-para::before { display: none; }
+.ch-scene { padding-block: 8px; }
+.ch-scene .tu-icon { width: 40px; height: 40px; margin-bottom: 6px; }
+.ch-scene .tu-scene__time { font-size: 12px; }
+.ch-scene .tu-scene__place { font-size: 14px; }
+
+/* Dialogue marker: the speaker's portrait in the margin */
+.spk-mark { position: absolute; left: -46px; top: 12px; width: 30px; height: 30px; border-radius: 50%; overflow: hidden; opacity: .55;
+  box-shadow: 0 0 0 1.5px rgba(179,156,255,0.55); transition: opacity .2s; pointer-events: none; }
+.spk-mark img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; display: block; }
+.para.has-speaker:hover .spk-mark, .para.has-speaker.active .spk-mark, .para.has-speaker.narrating .spk-mark { opacity: 1; }
+@media (max-width: 900px) {
+  .spk-mark { position: static; float: left; width: 22px; height: 22px; margin: 6px 10px 0 0; opacity: .8; }
+}
