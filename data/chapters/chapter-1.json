@@ -1,169 +1,275 @@
 {
-  "title": "Assembly",
-  "sections": [
+ "title": "Assembly",
+ "opener": "mechanic",
+ "icon": "homestead",
+ "sections": [
+  {
+   "paragraphs": [
     {
-      "type": "epigraph",
-
-      "paragraphs": [
-        { "text": "There is a song in the stone. And if you listen, you can hear the math starting to fail. [#pause2]To unfold.", "pause_before": 1000 },
-        { "text": "You weren't there. But you're next. I'm uplinking this to you because if I don't, only the stone will remember.[#pause] It just sits there, waiting for you, before it can get back to being a rock.", "pause_before": 1000 },
-        { "text": "And if you were going to look away, don't.[#pause] If you turn your head now, you'll miss the moment it decides to notice you.", "pause_before": 1000 },
-        { "text": "My name doesn't matter. Where we start does.[#pause] Not Earth.[#pause] Not Paradise.[#pause] You're on the planet Mairee,[#pause] the moment the hum of the station changed.", "pause_before": 1000 }
-      ]
+     "text": "You’d think that after all these centuries we’d have some idea when to leave well enough alone. But a mysterious hole opens up in space, with, as luck would have it, a near-paradise planet on the other side, and *whooosh*—we’re through. Whether we can even get back is tomorrow’s problem.",
+     "pause_before": 1000
     },
     {
-      "heading": "THE UNFOLDING \nFREYA HOMESTEAD · MAIREE",
-      "paragraphs": [
-
-        { "text": "The Comms-Bay, usually a hive of digital chatter, was silent. All eyes were on the Mission Commander, Astrid Vilde. And that silence was the loudest scream she had ever heard. Blood rushed in her ears. [#blood-rush-ears] *Whoosh. Whoosh. Whoosh*. A pump desperately trying to keep the pressure up.",
-         "pause_before": 2000 },
-        "She brought her hand to her quivering lip, and pressed until it stilled. She rested her open palm on the edge of the comms console, which normally felt warm. Now it was as though she were touching a corpse. She'd often reminded her staff that fear and courage walked the same corridor. Now she reminded herself, hoping it would help her steady herself.",
-        {
-          "text": "\"Muro, what do you hear?\" she finally said. She crossed to the holoscreen. It rendered the lieutenant, floating weightless in Orbital Three. His thinning sandy hair was sweaty, clinging to his forehead.",
-          "speaker": "astrid-vilde"
-        },
-        {
-          "text": "Muro scratched his temple. \"[nervous]Nothing, Commander. Total blackout.\" In his nervousness, Muro's brogue accent took over. \"It's like the Fold got flushed. Gone. But the *Brisinger*… she's still there. Sort of.\"",
-          "speaker": "frank-muro"
-        },
-        {
-          "text": "\"What is it?\" Astrid cut in.",
-          "speaker": "astrid-vilde"
-        },
-        {
-          "text": "Muro twitched before he answered. \"The carrier wave from the *Bris*. It's corrupted, right enough. On an' off since her crossover. It's all garbled.\"",
-          "speaker": "frank-muro"
-        },
-        {
-          "text": "Astrid leaned closer to the holoscreen. \"What's their last coherent message?\"",
-          "speaker": "astrid-vilde"
-        },
-        {
-          "text": "\"It's… well, listen.\"",
-          "speaker": "frank-muro"
-        },
-        "A jagged waveform appeared in the air. \"We are b-being… The [#high-pitched-whine]c-crew—\" The sound cut off in a high-pitched whine like a dental drill biting straight into nerve. In the bay, everyone stopped breathing as if collectively deciding to save oxygen. An ensign froze above the keys. Across the room, a technician lowered his slate. An officer stopped mid-step.",
-        {
-          "text": "Astrid gripped the console. She pushed down until the tremor in her hands ceased. She forced a breath deep into her lungs, holding it to slow her hammering heart. She turned to her staff, exhaling deeply. \"Breathe, dammit,\" she said. \"We'll figure this out. Keep listening.\"",
-          "speaker": "astrid-vilde"
-        },
-        "And with that, the bay remembered to breathe again."
-      ]
+     "text": "And then the planet has to go and sing us a pretty little song."
     },
     {
-      "type": "scene-break"
+     "text": "But I’m jumping ahead, which is a neat trick when you don’t have legs. All you’ve got is a blue light. It’s blinking now. *Hi*."
     },
     {
-      "paragraphs": [
-        "Two beats passed. [#doorhiss]The composite door hissed open. Ulre Corbin, Head of Logistics, stepped inside the doorway. His eyes lingered on a console that was still drawing power. His black uniform blended into the dim light. He pulled his gloves tighter, finger by finger. [#leather-gloves] The sound of leather against leather was crisp and methodical, [#leather-gloves] as if he were preparing to take the situation into a choke hold.",
-        {
-          "text": "\"Orbital Command agrees,\" Ulre relayed. \"We initiate the ESP.\"",
-          "speaker": "ulre-corbin"
-        },
-        {
-          "text": "He was too quick to bring up the *Emergency Suppression Protocol*, Astrid thought, even though contact with Earth and the fleet beyond the Fold was indeed lost. \"A carrier wave from *Brisinger* still persists,\" Astrid declared. \"They have the key to what happened. If we can restore comms—\"",
-          "speaker": "astrid-vilde"
-        },
-        {
-          "text": "\"Irrelevant,\" Ulre scoffed, finally stepping inside. His polished boots creaked. [#double-squeek] *Crr-eak. Crr-eak.* \"We have to move now, Commander. Thousands of lives. Limited resources. Every beat we wait…\" He stood firm, letting the silence speak for him. \"The protocol, Commander. Only your word is left. The situation calls for it.\"",
-          "speaker": "ulre-corbin"
-        },
-        {
-          "text": "Astrid's fingernails left marks in her palm. \"Get the rationing ready, but keep the stores open. Wait for *my* order.\"",
-          "speaker": "astrid-vilde"
-        },
-        {
-          "text": "She caught the defiance in his eyes. She wanted to reach the man behind the uniform. \"Ulre,\" she said, meeting his cold stare. \"You mistake my contemplation for inaction. My judgment accounts for the trust among the settlers, which keeps three thousand souls together across the void.\"",
-          "speaker": "astrid-vilde"
-        },
-        {
-          "text": "Astrid turned her eyes to her staff, then back to Corbin. The tension in his frame hadn't loosened by a millimeter. His gaze didn't drop in deference. It slid past her and fixed on the dead consoles. She leaned close enough that only he could hear. \"[whispering]This debate is over. Are we clear?\"",
-          "speaker": "astrid-vilde"
-        },
-        {
-          "text": "\"Clear,\" Ulre bit out. He turned and left, the squeal of his pivoting boots lingering in her ears.",
-          "speaker": "ulre-corbin"
-        },
-        {
-          "text": "She gave a short nod to her comms chief. \"Call an assembly. Homestead Dome.\"",
-          "speaker": "astrid-vilde"
-        }
-      ]
-    },
-    {
-      "type": "uplink",
-      "heading": "UPLINK · TEMPORAL ORIENTATION",
-      "paragraphs": [
-        "Forget looking at your watch. Time aboard the fleet is something you feel. Here, the crew acclimates to the rhythms of a ship's gravity cyclers, tuned to Mairee-time.",
-        "[#pulse] **Pulse** — 120 seconds. A hitch in the hum.",
-        "[#beat] **Beat** — 6 pulses · 12 minutes. A skipped heartbeat of the ship. Long enough to make you wonder if the engines died.",
-        "[#thud] **Thud** — 6 beats · 72 minutes. The entire ship shudders. A deep vibration that pulls through the deck plates.",
-        "[#click] **Click** — 18 thuds · 21.6 hours. The sound of a bolt slamming home in a prison door. Inner cycler changeover.",
-        "[#cycle] **Cycle** — 60 clicks · 54 Earth days. Shipwide zero-g cycle turnover. Make sure you're strapped in.",
-        "**Maya** (Mairee Year) — 6 cycles · 324 Earth days.",
-        "**Emwic** (Mairee Week) — 6 clicks · 5.4 Earth days.",
-        "**Maryon** (Maireean Month) — ½ cycle (30 clicks) · 27 Earth days."
-      ]
-    },
-    {
-      "heading": "FREYA HOMESTEAD · MAIREE",
-      "paragraphs": [
-        "Next thud, Commander Astrid Vilde walked the central corridor to the Hearth of the Homestead. [#murmurs] As she entered the dome, anxious voices carried to her. At least three hundred bodies packed under polymer and rebar. She marched past the speaker stand, stopping at the edge of the platform. Below her, a sea of faces upturned. Tiny Eyewyn orbs drifted around her head like mosquitoes, their lenses dilating and contracting, beaming her face to every soul on the planet. She raised a hand, and the murmuring ceased.",
-        {
-          "text": "\"Our connection with Sol is severed,\"[#pause2] she stated. She didn't shout. The dome's acoustics carried her words. Her voice, honed by years of command, reached the farthest corners of the dome.[#pause2]\"[resonant]The Fold is silent.[#pause] We've lost contact with Mimir, Alsvin, Muninn, and Hugin.[#pause] The *Brisinger* breached the Fold, but we're struggling to re-establish communication with her.[#pause] [commanding]We do not yet know why or for how long.[#pause2] We only know this:[#pause] for now, Mairee is a secluded island.\"",
-          "speaker": "astrid-vilde",
-          "pause_before": 2000
-        },
-        "The truth settled. She reminded them of the years in transit, moving from dry, recycled air to the first inhale of Maireean atmosphere. She spoke of the work that made them one people. Her gaze trawled the crowd and snagged on a boy near the front. He was the son of a man for whom she had delivered a eulogy shortly after the first transit cycle. She remembered being in the freezing hangar where the boy's father's body had lain in state. Colder still had been the look in the young man's clear gray eyes. Her hand had rested on the boy's shoulder while his father rested in a closed cryo-bag behind glass. She remembered the promise she had made him then. It sat in her gut like a stone: that no life given to the void would be forgotten by those who arrived.",
-        "[#pause2]The void cannot claim what the heart holds.",
-        {
-          "text": "\"[resonant]Our journey is not over,\" she continued, forcing the stone in her gut to become fuel for a clarion call.[#pause2] \"[clarion]It has begun.[#pause] We are prepared.[#pause] [resonant]Your slates will receive rationing protocols. Read them. Respect them. [clarion]And look at the people next to you.[#pause] They are not your competitors.[#pause] They are your survival.[#pause] Our strength is not in our stockpiles. It is in these hands.\"[#pause] She held hers up.[#pause] \"Our hands and our hearts are what makes us strong.[#pause] [resonant]As a first step, share your water with those who have less, and check on your neighbors to ensure no one is without essentials.\"",
-          "speaker": "astrid-vilde",
-          "pause_before": 2000
-        },
-        {
-          "text": "When she met the boy's eyes again, that same icy draft brushed along her spine. His gaze hooked into her flesh. She knew her next words would land differently with him.[#pause2] \"[resonant]Many of you landed here a cycle ago. But now is the moment when we truly come together.[#pause] And the rest of the fleet will follow soon.[#pause2] I promise.\"",
-          "speaker": "astrid-vilde",
-          "pause_before": 2000
-        },
-        "She lingered on her promise. A lie? False hope? It didn't matter. It was necessary.",
-        {
-          "text": "\"[clarion]We arrived. They will come.[#pause] And we will thrive here.[#pause2] [intense]Together!\"",
-          "speaker": "astrid-vilde",
-          "pause_before": 2000
-        },
-        "A single voice from the back called out, cracking with hesitation. \"Together.\"",
-        "Another voice joined. Then ten. Then a hundred. The sound swelled into a wave that vibrated through the floorboards.",
-        "She raised her fist. The chanting stopped at once as the dome went black. The Eyewyns fell to the floor. [#gravitic-discharge] A momentary flicker of ruby light slashed across the dome, the telltale discharge of a heavy-grade gravitic suppressor. The field locked in, making the air thick. An invisible pressure pinned Astrid. Her muscles and throat constricted. Her vision blurred with black and red from the suppressor's flash. Boot-shapes bled through the haze, advancing in silent rhythm.",
-        "[#pause2]Guardians."
-      ]
-    },
-    {
-      "type": "uplink",
-      "heading": "UPLINK · MISSION ASSETS",
-      "paragraphs": [
-        "**SOL SYSTEM**",
-        "**Solbay & Solac** — The harbor and the school. Where they taught you to dream of the stars before kicking you into the void. *Irrelevant.*",
-        "**Kepler & Sol-Cetus Arrays** — The phone lines home. *Severed. Dead.*",
-        "**The Stragglers** (Mimir, Alsvin, Muninn, Hugin) — Freighters and labs on the wrong side of the Fold when it closed. *Useless. But not forgotten.*",
-        "**YREUS SYSTEM**",
-        "**Yreus Array** — Can't connect us to Sol anymore. A piece of space junk. *Decorative.*",
-        "**MAIREE**",
-        "Our second home. The promise. The lie. From space, it looks like a jewel. Too bad we are the infection. *And she knows it.*",
-        "**En Route to Mairee**",
-        "**FNS Brisinger** — The problem child. The last ship to breach the Fold. Dragging itself quietly forward. *Do not board it.*",
-        "**FNS Dáinn** — Our machines. Reactors. Ore processors. Without her, we return to the Stone Age.",
-        "**In Orbit**",
-        "**FNS Bygul & FNS Trjegul** — Beasts of burden. Two million tons each, circling Mairee, waiting to be sucked dry.",
-        "**FNS Yggdrasil · Orbital Command** — Split apart to prop up the ceiling. The brain. Here, they decide what moves where via the Corridor.",
-        "**Orbital One 'The Eyes'** — The Peeping Tom. Watches the weather and alerts us to the spore storms.",
-        "**Orbital Two 'The Lungs'** — Skims Mairee's upper air and strips what's usable, low enough that she has to burn just to stay there. We need her for life support up here.",
-        "**Orbital Three 'The Ears'** — Muro's man cave. Mostly listens to static now.",
-        "**The Landed**",
-        "**FNS Freya** — The flagship. Now a village containing the Homestead and the Harbor. Three thousand people call it home. *Nobody chose it.*",
-        "**FNS Ivaldi** — A dropped brick, anchored into the rocks of the Plateau. Smelters, fabricators, repair bays.",
-        "**The Delta Camps** — A churning petri dish. The perfect place to plant a garden — *if you like crops that bite back.*"
-      ]
+     "text": "Right, Mairee. Lovely planet, beautiful song. Let me take you there, to a dead-quiet room full of people who just got a hefty reality check. Or really, more of a brutal sobering-up. What goes around…"
     }
-  ]
+   ],
+   "type": "epigraph"
+  },
+  {
+   "heading": "THE UNFOLDING\nFREYA HOMESTEAD, MAIREE",
+   "paragraphs": [
+    {
+     "text": "The Comms-Bay, usually a hive of digital chatter, was silent. All eyes were on the Mission Commander, Astrid Vilde. Nobody spoke. In the quiet her own blood rushed in her ears. [#blood-rush-ears]*Whoosh. Whoosh. Whoosh.* A pump desperately trying to keep the pressure up.",
+     "pause_before": 2000
+    },
+    {
+     "text": "She pressed a knuckle against her quivering lip and kept the words behind it. She rested her open palm on the edge of the comms console, which normally felt warm. Now it was as though she were touching a corpse. She’d often reminded her staff that fear and courage walked the same corridor. Now she reminded herself, hoping it would help her steady her hand."
+    },
+    {
+     "text": "“Muro, what do you hear?” she finally said. She crossed to the holoscreen. It rendered the lieutenant, floating weightless in Orbital Three. His thinning sandy hair was sweaty, clinging to his forehead.",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "Muro scratched his temple. [nervous]“Nothing, Commander. Total blackout.” In his nervousness, Muro’s burr took over. “It’s like the Fold’s polarity flipped. Then—gone. But the *Brisinger*… she’s still there. Sort of.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "“What is it?” Astrid pressed.",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "Something twitched in Muro’s face before he answered. “The carrier wave from the *Bris*. It’s corrupted, right enough. On an’ off since her crossover. It’s all garbled.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "Astrid leaned closer to the holoscreen. “What’s their last coherent message?”",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "“It’s… well, listen.”",
+     "speaker": "frank-muro"
+    },
+    {
+     "text": "A jagged waveform appeared in the air. “We are b-being… The [#high-pitched-whine]c-crew—” The sound cut off in a high-pitched whine like a dental drill biting straight into the nerve."
+    },
+    {
+     "text": "In the bay, everyone stopped breathing, as if they had all agreed to save oxygen. An ensign froze over the keys. Across the room a technician lowered his slate and an officer stopped mid-step. *Three hundred souls on that ship, and I don’t have three hundred eulogies left in me.*"
+    },
+    {
+     "text": "Astrid gripped the console and pushed down on it until her hands stopped shaking. Then she breathed in deep and held it until her pulse quit kicking at her throat, and turned to her staff and let it out slowly. “Steady, dammit,” she said. “We’ll figure this out. Keep listening.”",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "The ensign let his breath out, and the bay remembered to breathe again."
+    },
+    {
+     "text": "Two beats later, [#doorhiss]the composite door hissed open. Ulre Corbin, Head of Logistics, paused in the doorway, his black uniform blending into the dim light. His gaze went straight to a dead console still drawing power. He was already tallying the waste. He pulled his gloves tighter, finger by finger. [#leather-gloves]The sound of leather against leather was crisp and methodical, [#leather-gloves]as if he were preparing to take the situation into a chokehold."
+    },
+    {
+     "text": "“Orbital Command agrees,” Ulre relayed. “We initiate the *ESP*.”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "Contact with Earth and the fleet beyond the Fold was lost, true. But he was awfully quick to bring up the Emergency Suppression Protocol. “A carrier wave from the *Brisinger* is still there,” Astrid said. “They have the key to what happened. If we can restore comms—”",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "“Irrelevant,” Ulre scoffed, finally stepping inside. His polished boots creaked. [#double-squeek]*Crr-eak. Crr-eak.* “We have to move now, Commander. Thousands of lives. Limited resources. Every beat we wait…” He let the sentence hang. “The protocol, Commander. Only your word is left. The situation calls for it.”",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "Astrid’s fingernails left marks in her palm. “Get the rationing ready, but keep the stores open. Wait for *my* order.”",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "He didn’t blink. She wanted to reach the man behind the uniform. “Ulre,” she said, and held his gaze. “You mistake my contemplation for inaction. What I’m weighing is the settlers’ trust, because that trust is what holds three thousand souls together across the void.”",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "Astrid glanced at her staff and then back at Ulre. He hadn’t loosened up by a millimeter, and he didn’t lower his eyes to her either. He never had. They went past her to the dead console again, and he was still tallying. This wasn’t over. But if she kept arguing with him in front of the crew, it would only drain her authority. So she whispered to him, “This debate is over. Are we clear?”",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "“Clear,” Ulre bit out. He turned and left, the squeal of his pivoting boots lingering in her ears.",
+     "speaker": "ulre-corbin"
+    },
+    {
+     "text": "She gave a short nod to her comms chief. “Call an assembly.”",
+     "speaker": "astrid-vilde"
+    }
+   ],
+   "time": "THE UNFOLDING",
+   "place": "FREYA HOMESTEAD, MAIREE",
+   "icon": "homestead"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "type": "uplink",
+   "heading": "UPLINK · TEMPORAL ORIENTATION",
+   "paragraphs": [
+    {
+     "text": "Forget looking at your watch. Time aboard the fleet is something you *feel*. Here, the crew acclimates to the rhythms of a ship’s gravity cyclers, tuned to Mairee-time."
+    },
+    {
+     "text": "[#pulse]**Pulse** \n120 seconds (2 minutes) \nA hitch in the hum."
+    },
+    {
+     "text": "[#beat]**Beat** \n6 pulses | 12 minutes \nA skipped heartbeat of the ship. Long enough to make you wonder if the engines died."
+    },
+    {
+     "text": "[#thud]**Thud** \n6 beats | 72 minutes (1.2 hours) \nThe entire ship shudders. A deep vibration that pulls through the deck plates. The kind of bassline that makes your teeth chatter."
+    },
+    {
+     "text": "[#click]**Click** \n18 thuds | 21.6 hours \nThe sound of a bolt slamming home in a prison door. Inner cycler changeover."
+    },
+    {
+     "text": "[#cycle]**Cycle** \n60 clicks | 54 Earth days \nShipwide zero-g cycle turnover. Make sure you’re strapped in. Everything floats. Especially the acid rising at the back of your throat. Anything not secured becomes a projectile."
+    },
+    {
+     "text": "**Maya (Mairee Year)** \n6 cycles | 324 Earth days"
+    },
+    {
+     "text": "**Emwic (Mairee Week)** \n6 clicks | 5.4 Earth days"
+    },
+    {
+     "text": "**Maryon (Mairee Month)** \n½ cycle (30 clicks) | 27 Earth days"
+    }
+   ]
+  },
+  {
+   "heading": "FREYA HOMESTEAD, MAIREE",
+   "paragraphs": [
+    {
+     "text": "Next thud, Commander Astrid Vilde walked the central corridor to the Hearth of the Homestead. [#murmurs]As she entered the dome, anxious voices carried to her. She marched past the speaker stand and stopped at the edge of the platform. Below her, a sea of faces upturned. Tiny Eyewyn orbs drifted around her head like mosquitoes, their lenses dilating and contracting, beaming her face to every soul on the planet, weather permitting. *My sleeves. Still shoved up past the elbows.* Whatever she said next, they would remember a commander who hadn’t even found the time to dress properly for the end of the world. If she rolled them down now, with every lens on her, they’d all know for sure. So she left them and pushed the pin in her braid back into place. Then she raised a hand, and the murmuring stopped."
+    },
+    {
+     "text": "“Our connection with Sol is severed,” [#pause2]she said. She didn’t need to shout. Years of command had trained her voice, and the dome carried it to the farthest corners. [#pause2][resonant]“The Fold has turned its back on us. [#pause]We’ve lost contact with the stragglers *Mimir*, *Alsvin*, *Muninn*, and *Hugin*. [#pause]The *Brisinger* breached the Fold, but we’re struggling to re-establish communication with her. [#pause][commanding]We do not yet know why or for how long. [#pause2]We only know this: [#pause]for now, Mairee is a secluded island, cut off.”",
+     "speaker": "astrid-vilde",
+     "pause_before": 2000
+    },
+    {
+     "text": "The truth settled. She reminded them of the months in transit, moving from dry, recycled air to the first inhale of Maireean atmosphere. She spoke of the work that made them one people."
+    },
+    {
+     "text": "Her gaze trawled the crowd and snagged on a boy near the front. He was the son of a man for whom she had delivered a eulogy shortly after the first transit cycle. She was back in the freezing hangar where his father had lain in state, in a closed cryo-bag behind glass. Colder still had been the look in the boy’s clear gray eyes. With her hand on his shoulder, she had promised him that no life given to the void would be forgotten by those who arrived. That promise still sat in her gut like a stone."
+    },
+    {
+     "text": "[#pause2]*The void cannot claim what the heart holds.*"
+    },
+    {
+     "text": "[resonant]“Our journey is not over,” she continued, turning the stone in her gut into fuel for a clarion call. [#pause2][clarion]“It has begun. [#pause]We are prepared. [#pause][resonant]Your slates will receive rationing protocols. Read them. Respect them. [clarion]And look at the people next to you. [#pause]They are not your competitors. [#pause]They are your survival. [#pause]Our strength is not in our stockpiles. It is in these hands.” [#pause]She held hers up. [#pause]“*Our* hands, *our* minds, and *our* hearts are what make us strong. [#pause][RESONANT]As a first step, share your water with those who have less, and check that your neighbors have what they need.”",
+     "speaker": "astrid-vilde",
+     "pause_before": 2000
+    },
+    {
+     "text": "When she met the boy’s eyes again, the hangar’s cold came back into her fingers. His gaze hooked into her flesh. She knew her next words would land differently with him. [#pause2][RESONANT]“Many of you landed here a cycle ago. But now is the moment when we truly come together. [#pause]And the rest of the fleet will follow soon. [#pause2]I promise.”",
+     "speaker": "astrid-vilde",
+     "pause_before": 2000
+    },
+    {
+     "text": "She lingered on her promise. *A lie? False hope?* It didn’t matter. It was necessary."
+    },
+    {
+     "text": "[clarion]“We arrived. They will come. [#pause]And we will thrive here. [#pause2][intense]Together.”",
+     "speaker": "astrid-vilde",
+     "pause_before": 2000
+    },
+    {
+     "text": "From the back, a single voice called out, hesitant, and it cracked. “Together.”"
+    },
+    {
+     "text": "[#murmurs]Another voice. Then ten more, then the whole dome, loud enough to buzz in the deck plates. Under them the stone took up the note."
+    },
+    {
+     "text": "She raised her fist. The dome went black and the chanting cut off mid-word. The Eyewyns dropped where they hung. [#gravitic-discharge]Ruby light flickered in the dark, and she knew that discharge: a heavy-grade gravitic suppressor. The field locked. The air turned to syrup, and something she couldn’t see held Astrid in place until her muscles seized and her throat shut. Black and red blotches from the flash swam over everything. Heavy boots came on in step, without a sound."
+    },
+    {
+     "text": "[#pause2]*Guardians.*"
+    }
+   ],
+   "place": "FREYA HOMESTEAD, MAIREE",
+   "icon": "homestead"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "type": "uplink",
+   "heading": "UPLINK · MISSION ASSETS",
+   "paragraphs": [
+    {
+     "text": "**SOL SYSTEM** \nThis is where we started. Everything we had. Lost."
+    },
+    {
+     "text": "**SOLBAY & SOLAC:** The harbor and the school. Where they taught you to dream of the stars before kicking you into the void. *Irrelevant.*"
+    },
+    {
+     "text": "**KEPLER & SOL-CETUS RELAYS:** The phone lines home. Severed. *Dead.*"
+    },
+    {
+     "text": "**THE STRAGGLERS (*Mimir, Alsvin, Muninn, Hugin*):** Freighters and labs on the wrong side. *Useless.*"
+    },
+    {
+     "text": "**YREUS SYSTEM**\nThis is where we are. Where we will die. But also what keeps us alive. For now. Memorize it, because nothing else is coming."
+    },
+    {
+     "text": "**MAIREE:** Our second home. The promise. The lie. From space, it looks like a jewel. Too bad we are the infection. And she knows it."
+    },
+    {
+     "text": "**YREUS RELAY:** Can’t connect us to Sol anymore. A piece of space junk."
+    },
+    {
+     "text": "**These ships are en route to Mairee:**"
+    },
+    {
+     "text": "**FNS BRISINGER:** The problem child. The last ship to breach the Fold. Dragging herself quietly forward."
+    },
+    {
+     "text": "**FNS DÁINN:** Our machines. Without her, we return to the Stone Age."
+    },
+    {
+     "text": "**These are in orbit:**"
+    },
+    {
+     "text": "**FNS BYGUL & FNS TRJEGUL:** Beasts of burden. Circling Mairee, waiting to be sucked dry."
+    },
+    {
+     "text": "**FNS YGGDRASIL:** Split apart to prop up the ceiling, to form the Orbital network."
+    },
+    {
+     "text": "**ORBITAL COMMAND:** The brain. Here, they decide what moves where via the Corridor."
+    },
+    {
+     "text": "**ORBITAL ONE “The Eyes”:** Or rather, the Peeping Tom. Watches the weather and alerts us to the psychedelic spore storms. Watches you too."
+    },
+    {
+     "text": "**ORBITAL TWO “The Lungs”:** Strips usable particles from the atmosphere: oxygen, nitrogen, and other special stardust. We need it for life support. Whatever else is in there, we breathe in too."
+    },
+    {
+     "text": "**ORBITAL THREE “The Ears”:** Muro’s man cave. Mostly listens to static now. Enough to drive anyone mad."
+    },
+    {
+     "text": "**THE “LANDED”:** Ships that don’t fly anymore. Settled on Mairee. Repurposed. Carcasses we survive in."
+    },
+    {
+     "text": "**FNS FREYA:** The flagship. Now a village containing the Homestead and the Harbor."
+    },
+    {
+     "text": "**FNS IVALDI:** A dropped brick, anchored into the rocks of the Plateau. Our industry."
+    },
+    {
+     "text": "**THE DELTA:** The camps. A churning petri dish. The perfect place to plant a garden—if you like crops that bite back. Here we slurp from the rivers, filter out the parasites, and call it “somewhat drinkable.”"
+    }
+   ],
+   "subtype": "assets"
+  }
+ ]
 }
