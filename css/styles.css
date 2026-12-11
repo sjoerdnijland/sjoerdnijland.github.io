@@ -212,6 +212,8 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 2rem); line-height: 1.15; }
 .footer-grid a:hover { color: var(--rose); opacity: 1; }
 .footer-bottom {
   display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
   justify-content: space-between;
   padding-top: 20px;
   border-top: 1px solid var(--line);
