@@ -34,45 +34,65 @@
     "name": "Mason",
     "voice_id": "jCQ8uWWBzw3HoBe23v4N",
     "_note": "Voice-only entry for Ivaldi/Plateau guardians (Order of Magicians enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
-  },{
-  "id": "magician",
-  "name": "The Magician",
-  "voice_id": "ljo9gAlSqKOvF6D8sOsX",
-  "_note": "Voice-only entry for Ivaldi/Plateau guardians (Order of Magicians enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
-  },{
-  "id": "queen",
-  "name": "Queen Bee",
-  "voice_id": "GSq0NPB1I3yKJdQ0rvzP",
-  "_note": "Voice-only entry for Ivaldi/Plateau guardians (Order of Magicians enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
-  },{
-  "id": "song",
-  "name": "The Song",
-  "voice_id": "zkun1BJsBXbRTLj3sJAM",
-  "_note": "Voice-only entry for the melodic 'beautiful voice' that emerges through Gary the CIX when the alien signal first translates into chant (Chapter 18 — 'Song that Silence Mothers'). A clear, resonant, low melodic voice — 'as if emerging from the ocean's depths.' Distinct from Gary's regular CIX voice; this is what Mairee sings *through* the CIX. Fill in an ElevenLabs voice tuned for singing/chant, ideally with multilingual_v2 stability low for melodic delivery."
-  },{
-  "id": "samantha",
-  "name": "Samantha (Sam)",
-  "voice_id": "6u6JbqKdaQy89ENzLSju",
-  "_note": "Voice-only entry for Samantha — a guardian officer working under Centurion Jax. Short curls; calls herself Sam in the field. First speaks in Chapter 18 ('Song that Silence Mothers'), reporting Zoë's complaint to Jax and then standing outside the nursery office while Jax assaults Zoë — the chapter's bystander arc. Inner-voice italicised thoughts ('Go in. Stop him.' / 'If you don't move now…') also tagged to this speaker."
-  },{
-  "id": "whisper",
-  "name": "Hull Whisper",
-  "voice_id": "NNlPuk2Pv2RnraA6G8yp",
-  "_note": "Voice-only entry for the subsonic whisper Dominic Beltrán transmits through the FNS Dáinn's grav-cycler resonance into the hull (Chapter 19 — 'Portamus Futurum'). Heard only when an ear is pressed against the bulkhead through a drinking glass. ElevenLabs voice should be tuned for soft, intimate, near-inaudible whisper delivery — low stability, low style, minimal projection. Distinct from Beltrán's regular voice. Reused for any subsequent covert hull-vibration whispers the resistance sends along the same channel."
-  },{
-  "id": "older-guardian",
-  "name": "Older Guardian",
-  "voice_id": "oR4uRy4fHDUGGISL0Rev",
-  "_note": "Voice-only entry for the older, predatory perimeter guardian who intercepts Lysanne and Oliver at the industrial loading gate in Chapter 21 ('Full Reverse'). A canyon of cynical wrinkles, leering, quoting the Centurion's 'every able body is a colony asset' doctrine. Lower, rougher, slower delivery than the standard 'guardian' voice — the menace of long service, casual cruelty earned from rank. Distinct from the cryo-bay guardian (kept on the default 'guardian' voice)."
-  },{
-  "id": "urael",
-  "name": "Uræl",
-  "voice_id": "ruirxsoakN0GWmGNIo04",
-  "_note": "Voice-only entry for Uræl — the extradimensional 'visitor' who seeps into Ulre Corbin during his ego death in Part Two, Chapter 1 ('Revoked'). Æzal's older sibling, of the same seiðr collective as Æzal and Gabræl (see factions.json → the-seiðr). Distinct from the 'ulre-corbin' character voice: ulre-corbin renders anything spoken through Ulre's physical vocal cords (post-possession dialogue like 'Stupid,' 'Sorry, little Colorsss,' 'Right, let's see' still uses ulre-corbin — the throat hasn't changed). This urael voice is reserved for interior/mental content clearly attributable to the guest — the thought-replies from inside the well ('*Stuff,* the thought replied. *From the wreck. Now shut up.*'), '*Fine.*', '*Æzal. Very impressive. Very — you.*', '*Uræl. Yes. That's right. That's me. A long time ago.*' — and for the spoken-in-mental-space dialogue with the entity in the well ('You've been here before,' 'Like you were wearing mine.'). Distinct from any Æzal voice; see the azal entry."
-  },{
-  "id": "azal",
-  "name": "Æzal",
-  "voice_id": "NwTfmofvvKEZRJsUayUt",
-  "_note": "Voice-only entry for Æzal — extradimensional visitor of the seiðr collective (see factions.json → the-seiðr), the colonizer twin to Gabræl. Reuses Rajendra Gupta's voice_id (see characters.json → rajendra-gupta) because Gupta is Æzal's host in-flesh — the two are audibly the same throat by the time of the Bris arc. First appears as a distinct tagged voice in Part Two, Chapter 1 ('Revoked'), on the cross-mind broadcast '*Uræl. Little brother. Is that you?*' — the entity reaching for its sibling now inhabiting Ulre Corbin. Keep this id in sync with rajendra-gupta.voice_id if that character's voice ever changes."
-}
+  },
+  {
+    "id": "magician",
+    "name": "The Magician",
+    "voice_id": "ljo9gAlSqKOvF6D8sOsX",
+    "_note": "Voice-only entry for Ivaldi/Plateau guardians (Order of Magicians enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
+  },
+  {
+    "id": "queen",
+    "name": "Queen Bee",
+    "voice_id": "GSq0NPB1I3yKJdQ0rvzP",
+    "_note": "Voice-only entry for Ivaldi/Plateau guardians (Order of Magicians enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
+  },
+  {
+    "id": "song",
+    "name": "The Song",
+    "voice_id": "zkun1BJsBXbRTLj3sJAM",
+    "_note": "Voice-only entry for the melodic 'beautiful voice' that emerges through Gary the CIX when the alien signal first translates into chant (Chapter 18 — 'Song that Silence Mothers'). A clear, resonant, low melodic voice — 'as if emerging from the ocean's depths.' Distinct from Gary's regular CIX voice; this is what Mairee sings *through* the CIX. Fill in an ElevenLabs voice tuned for singing/chant, ideally with multilingual_v2 stability low for melodic delivery."
+  },
+  {
+    "id": "samantha",
+    "name": "Samantha (Sam)",
+    "voice_id": "6u6JbqKdaQy89ENzLSju",
+    "_note": "Voice-only entry for Samantha — a guardian officer working under Centurion Jax. Short curls; calls herself Sam in the field. First speaks in Chapter 18 ('Song that Silence Mothers'), reporting Zoë's complaint to Jax and then standing outside the nursery office while Jax assaults Zoë — the chapter's bystander arc. Inner-voice italicised thoughts ('Go in. Stop him.' / 'If you don't move now…') also tagged to this speaker."
+  },
+  {
+    "id": "whisper",
+    "name": "Hull Whisper",
+    "voice_id": "NNlPuk2Pv2RnraA6G8yp",
+    "_note": "Voice-only entry for the subsonic whisper Dominic Beltrán transmits through the FNS Dáinn's grav-cycler resonance into the hull (Chapter 19 — 'Portamus Futurum'). Heard only when an ear is pressed against the bulkhead through a drinking glass. ElevenLabs voice should be tuned for soft, intimate, near-inaudible whisper delivery — low stability, low style, minimal projection. Distinct from Beltrán's regular voice. Reused for any subsequent covert hull-vibration whispers the resistance sends along the same channel."
+  },
+  {
+    "id": "older-guardian",
+    "name": "Older Guardian",
+    "voice_id": "oR4uRy4fHDUGGISL0Rev",
+    "_note": "Voice-only entry for the older, predatory perimeter guardian who intercepts Lysanne and Oliver at the industrial loading gate in Chapter 21 ('Full Reverse'). A canyon of cynical wrinkles, leering, quoting the Centurion's 'every able body is a colony asset' doctrine. Lower, rougher, slower delivery than the standard 'guardian' voice — the menace of long service, casual cruelty earned from rank. Distinct from the cryo-bay guardian (kept on the default 'guardian' voice)."
+  },
+  {
+    "id": "urael",
+    "name": "Uræl",
+    "voice_id": "ruirxsoakN0GWmGNIo04",
+    "_note": "Voice-only entry for Uræl — the extradimensional 'visitor' who seeps into Ulre Corbin during his ego death in Part Two, Chapter 1 ('Revoked'). Æzal's older sibling, of the same seiðr collective as Æzal and Gabræl (see factions.json → the-seiðr). Distinct from the 'ulre-corbin' character voice: ulre-corbin renders anything spoken through Ulre's physical vocal cords (post-possession dialogue like 'Stupid,' 'Sorry, little Colorsss,' 'Right, let's see' still uses ulre-corbin — the throat hasn't changed). This urael voice is reserved for interior/mental content clearly attributable to the guest — the thought-replies from inside the well ('*Stuff,* the thought replied. *From the wreck. Now shut up.*'), '*Fine.*', '*Æzal. Very impressive. Very — you.*', '*Uræl. Yes. That's right. That's me. A long time ago.*' — and for the spoken-in-mental-space dialogue with the entity in the well ('You've been here before,' 'Like you were wearing mine.'). Distinct from any Æzal voice; see the azal entry."
+  },
+  {
+    "id": "azal",
+    "name": "Æzal",
+    "voice_id": "NwTfmofvvKEZRJsUayUt",
+    "_note": "Voice-only entry for Æzal — extradimensional visitor of the seiðr collective (see factions.json → the-seiðr), the colonizer twin to Gabræl. Reuses Rajendra Gupta's voice_id (see characters.json → rajendra-gupta) because Gupta is Æzal's host in-flesh — the two are audibly the same throat by the time of the Bris arc. First appears as a distinct tagged voice in Part Two, Chapter 1 ('Revoked'), on the cross-mind broadcast '*Uræl. Little brother. Is that you?*' — the entity reaching for its sibling now inhabiting Ulre Corbin. Keep this id in sync with rajendra-gupta.voice_id if that character's voice ever changes."
+  },
+  {
+    "id": "weaver",
+    "name": "Weaver",
+    "voice_id": "keLVje3aBMuRpxuu0bqO",
+    "_note": "CIX Weaver, the mission-review AI in the Chapter 2 transcript. Not Gary: it borrows Gary's CIX voice but is a separate system. No portrait, so it never shows in the cast."
+  },
+  {
+    "id": "cube-voice",
+    "name": "Synthetic voice",
+    "voice_id": "wa4sQVgbDDzUDEzJwch3",
+    "_note": "The voice from the cube in the depot (Chapter 2). Who it is stays hidden from the reader: no portrait, and the narration label reads 'Synthetic'."
+  }
 ]

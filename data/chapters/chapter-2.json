@@ -1,299 +1,379 @@
 {
-  "title": "The Startend",
-  "sections": [
+ "title": "The Startend",
+ "opener": "mechanic",
+ "icon": "homestead",
+ "sections": [
+  {
+   "paragraphs": [
     {
-      "type": "epigraph",
-      "paragraphs": [
-        "Time is usually experienced as a straight line. But gravity bends time, and right now, the gravity of this moment is heavy enough to crush bone. Let's jump to the end. Which is just another beginning. This might make you a little spin sick."
-      ]
-    },
-    {
-      "heading": "33 CLICKS POST UNFOLDING \n MAINTAINANCE DEPOT. FREYA HOMESTEAD · MAIREE",
-      "paragraphs": [
-        "Oliver pressed a palm flat against the bulkhead, waiting. [#wind]A faint wind drifted through the pines. Then he finally felt it. [#seismic-rumble]A seismic thrum so deep it rang right through his shinbones. The *Brisinger*, the last ship to breach the Fold, was coming down. He lifted his gaze to the deep indigo sky, streaked with rivers of phosphor. Against the green glow, he spotted its Brutalist shape.",
-        "[#seismic-rumble]The thrum grew louder. Oliver grabbed a rusted conduit. His boots struggled to find a grip on the smooth plating. He attached a magnetic knob and [#panelslide]slid the panel open. With a [#grunt-haul]grunt, he hauled himself upward toward a dark panel above. He hooked his fingers on the ledge, pulled himself through, and landed with a quiet [#soft-thud-land]thud in the darkness within.",
-        "The depot was a dead zone. Still, Oliver was not cleared to be here, in this junkyard. Since the Emergency Directive, everyone was tied to the Grid. It tracked, listened, and watched. It controlled all rations. Without the Grid, the water valves didn't open. The food dispensers didn't dispense. Your hab door stayed locked.",
-        "He rolled up his sleeves and dove deeper into the depot. [#scuff] His boots scuffed the floor. *Scritch-scratch*. Each time he passed one of the coils, the statically charged air raised the fine hairs on his arms. As his boots scuffed against the floor, a memory intertwined with his steps. He remembered his late father leaning over a schematic with pride in his eyes. The Compassionate Oversight Grid. Every step Oliver took recalled his father's vision of a real-time health matrix designed to detect signs of systemic fatigue, microbial infection, and psychological distress. By Corbin's edict, the COG was becoming a system for total population control.",
-        "The depot was a high hall; its roof rose in a sequence of great arcs, pulled upward like ribs of a whale. [#steps-echo]Oliver's boots scraped the mesh floor, echoing as he moved past the storage gantries. He was there for one thing: the COG Egg: a testing device his father had engineered, capable of rewriting personal data — creating a ghost copy in the system and rendering someone as *null*, effectively making them untraceable.",
-        "He located his father's old workstation, which had been relocated there after the *FNS Freya* was repurposed as the Homestead. His memory of the desk was so vivid that he could smell his father's sandalwood cologne. He ran his [#fingerslide]fingers along the underside of the desk, searching for a familiar seam. He found it. A thin carbon-fiber shim held in place by [softsnap]micro-magnets. He pocketed it and crossed to a decommissioned grav-lift generator that gave him the shivers. Beside it, Oliver reached out to a diagnostic coupling port masked by a common access panel, indistinguishable from a dozen others. He knelt. The panel was sealed. The wrong shim would alert the Grid, but he knew no one was watching this place this night. All eyes were on the *Brisinger*, except his.",
-        "He [#slotslide]slid the shim into the slot. There was a [#soft-click]soft click , [#soft-click]then another, and a [#soft-hiss]quiet hiss. The panel opened. Inside, clamped to a conduit, was a black device, curved like a mussel shell. As the Egg settled into his hand, he released a breath he hadn't realized he was holding. A faint warmth throbbed through his palm, as if the device had a heartbeat of its own. Then he disconnected the Egg from the port. The Egg was as smooth as a polished stone and heavier than its compact size suggested. He [#soft-slide-shut]slid the access panel shut again.",
-        "The growing thrum of the descending *Brisinger* was like a countdown. Just one more pulse. One last goodbye. Oliver ran his [#handslide]hand over the uniform draped over the chair, similar to his father's. With the *Brisinger*'s rumble, he imagined hearing the hum his father used to make while working.",
-        "Suddenly, Oliver heard [#distorted-voices]distorted voices, a steady tapping, and a chime flowing down the hall. Instinctively, Oliver dropped, landing behind a stack of insulated hydro-pipes.",
-        {
-          "text": "*Stupid. Too long. Careless.* ",
-          "inner_voice": "oliver-savannen"
-        },
-        "His panting fogged a pipe. He held still, heart pounding. The voice sounded warped and uneven, like a doorbell with a dying battery. The chimes repeated the same pattern. *It must be a device, not a patrol!*",
-        {
-          "text": "Relief washed through him. *Get it together, Olly.*",
-          "inner_voice": "oliver-savannen"
-        },
-        "Oliver traced the strange sounds and found a round pad and cube behind some dusty cargo netting. The pad spat out geometric shapes and warped voices. He knew what it was: a holographic projector with a CIX attached.",
-        {
-          "text": "A Contained Intelligence Executor was a sandboxed AI. Smart, but lobotomized by regulation. Its programming was strictly contained, unable to reach external networks. Regulations prohibited it from managing systems in ways that promoted human dependency. The CIX could adjust its persona to mirror user preferences and work habits. Each cycle required a full memory wipe and diagnostic reset of the CIX's buffers to guard against \"syntactic decay.\" That was the technical term for going crazy."
-        },
-        "This one was stuck in a diagnostic loop, chattering like a bird with a broken wing, making Olly uneasy.",
-        {
-          "text": "\"Shush!\" Oliver hissed, annoyed. The sputtering ended. The holographic light steadied, flickered, then went out. He fixed on the cube, surprised that it had responded to his vocal signature. \"Report diagnostic runtime.\"",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "A synthetic female voice emanated from the cube. \"Diagnostic runtime: thirty-three clicks. One thud. Two beats. Four pulses.\"",
-          "speaker": "kirsten-strand"
-        },
-        {
-          "text": "Oliver froze. *Thirty-three.*",
-          "inner_voice": "oliver-savannen"
-        },
-        "The *Brisinger*'s loud humming stopped, replaced by a series of [#clamps]distant clunks. It was docking. Oliver wrapped the COG Egg, disconnected the CIX cube from the projector, and buried them both deep in his pack, well aware that if he lost them, he'd lose everything.",
-        {
-          "text": "*I got it. Get out. Get out now!*",
-          "inner_voice": "oliver-savannen"
-        },
-        "A distant chorus of panicked shouts and a shriek of[#hull-groan3] tortured metal rang through the depot's walls and windows. The docks were in turmoil.",
-        {
-          "text": "*What is happening?*",
-          "inner_voice": "oliver-savannen"
-        },
-        "He strapped on his pack and scrambled through the depot's open panel. Outside, a bruised purple dawn spilled over the horizon. [#distant-alarm]Distant alarm klaxons and cries emerged from the docks. He spotted the docking towers embracing the *Brisinger*. The towers recoiled as the *Brisinger *tore itself free and lurched upward. A [#bris-attack]turret fired a lance of white-hot energy, scarring the ship's belly. The Bris shuddered but kept rising.",
-        {
-          "text": "\"Come on,\" he whispered, not fully sure why he wanted the ship containing their future to break away now that it had finally arrived. Another blast hit,[#blast] and a shock wave rippled around the ship's drive. The engine sputtered, and the ship veered like a leviathan rolling in its death throes. It plunged toward him. Time seemed to slow as its shadow swallowed the sky like a falling moon. A child's cry escaped his lungs. \"Dad… Mom… Help!\"",
-          "speaker": "oliver-savannen"
-        },
-        "In the middle of his terror, he heard them. Two voices become one, sharp and urgent: *OLLY, MOVE!*",
-        "He reacted without thinking. He dove and scrambled behind the depot's concrete foundation. [#ship-roar]The *Brisinger *roared overhead, casting him in total darkness. The ground shook, throwing him against the wall, ramming the breath from his lungs. Burning dust and shrapnel rained down. He crawled to his hands and knees and spat a dark red drop in the dust. In front of him, the *Brisinger'*s smoking wreckage redrew the horizon."
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "type": "epigraph",
-      "paragraphs": [
-        "Before the wreck, there was the blueprint. So I'm uplinking you an archival transcript. Back to start. 54 cycles before the Unfolding. Yeah, that's right, about 8 Earth years ago."
-      ]
-    },
-    {
-      "type": "uplink",
-      "heading": "[#pong]UPLINK · ARCHIVAL TRANSCRIPT",
-      "paragraphs": [
-        "TRANSCRIPT: MAIREE PROSPECTS, FINAL REVIEW · REFERENCE: M1-FRC-15.10",
-        "PARTICIPANTS:\n**Commander Astrid Vilde** — Mission Command\n**General Dennis Reed** — Mission Strategist\n**Professor Adrian Farley** — Chief Exo-Planetologist\n**CIX: Weaver**",
-        {
-          "text": "PROFESSOR FARLEY: So, now let's conclude this review. Long-term defensibility, resource vectors, and geological stability. Based on these parameters, the analysts have narrowed it down to two candidates: the Delta and the Plateau.",
-          "speaker": "adrian-farley",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: Vocal analysis indicates General Reed is eager to reach a conclusion. Body language: open posture. The raising of his eyebrows and shift in tone when referencing \"the Plateau\" hints at a preference over \"the Delta.\"",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "GENERAL REED: Professor, Mairee appeared to be a paradise. How is it that we are left choosing between a treacherous diva and a cold brute?",
-          "speaker": "dennis-reed",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: General Reed employs metaphorical language, anthropomorphizing the two locations. This suggests a worldview that perceives the locations as conscious, potentially hostile entities.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "PROFESSOR FARLEY: The Delta is a paradise, sure. Water, biomass, and a fairly stable climate. Open-field agriculture could supersede hydroponics within a decade.",
-          "speaker": "adrian-farley",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: Paradise. High biomass and abundant liquid H2O. However, the projection of \"within a decade\" is optimistic by a factor of three. Risk analysis reveals multiple high-threat variables: Competitive Pollination — at least 1,200 species of flora with hyper-aggressive airborne pollen analogs, predicting 97% contamination of Earth-native crops. Mimic Predation — fauna exhibiting chameleonic properties, including a predatory organism designated \"Shimmercat.\" Symbiotic Host Dependence — most abundant flora are obligate symbionts with the Myco-Rhizomic System; removal triggers neurotoxin release. Conclusion: The Delta is not a paradise. It is a complex and lethally integrated ecosystem.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "PROFESSOR FARLEY: Yes, it is also a metabolic trap, biochemical war on a microscopic level. The soil is a planetwide symbiotic matrix that constantly breaks down and rebuilds matter with terrifying efficiency. The water is clogged with complex prions that are difficult to filter out. To settle in the Delta is to build our home atop an enzymatic bonfire. It will welcome us, then it will devour us.",
-          "speaker": "adrian-farley",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: Confirmed. M.R.S. dominates Mairee's biology. Standard filtration is 61.3% effective. Professor Farley's statement is accurate, while poetic.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "COMMANDER VILDE: And the Plateau, Adrian?",
-          "speaker": "astrid-vilde",
-          "transcript": true
-        },
-        {
-          "text": "PROFESSOR FARLEY: The Plateau is geologically ancient. Stable. The air is thinner; the weather is colder. The native life is sparse. The challenges there are wind, cold, and radiation. We can shield against those, but it'll never be a resort — even with Köldur. We can extract heat from volcanic sources. Mining will be brutal.",
-          "speaker": "adrian-farley",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: Confirmed. Beta 2 geology is primarily basaltic shield, over 3.2 billion years old. Atmospheric pressure eight percent lower than Alpha 7. Temperatures range between minus 60 and minus 18 degrees Celcius. Life-forms are predominantly lithophilic, psychrophilic, and radiotrophic.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "COMMANDER VILDE: The Plateau offers a brutal existence. And we cannot eat rocks, Professor.",
-          "speaker": "astrid-vilde",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: Significant emotional inflection detected. Commander Vilde is shifting the debate from abstract risk to the lived experience. She is weighing the possibility of psychological collapse.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "PROFESSOR FARLEY: With respect, Commander, a brutal existence is the only one Mairee offers. The planet looks like a bounty, but it's indeed deceptive. I prefer choosing the honesty of the Plateau's brutality over the treachery of the Delta. It is frozen rock or poison. Or no mission.",
-          "speaker": "adrian-farley",
-          "transcript": true
-        },
-        {
-          "text": "GENERAL REED: Perhaps we are thinking about the foothold too statically. What if we don't build a single settlement, but a networked one?",
-          "speaker": "dennis-reed",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: A decentralized networked settlement. Instead of a single point of failure, it creates adaptive, interdependent nodes.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "GENERAL REED: We base our main mining and industrial operations on the Plateau. But our homestead… There is a location on the leeward side of this sickled mountain range. Shielded from the worst of the spore-winds. We'd still need to farm and forage the jungles and delta for biomass and water.",
-          "speaker": "dennis-reed",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: General Reed refers to Site Prospect Gamma-3 (Geo-Hash M-1.g3.m45), a geologically stable basin shielded by a semi-circular mountain range.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "PROFESSOR FARLEY: The Sickle as a homestead. It'll have a phenomenal panorama. The atmospheric models suggest it would be tenable, but only for a limited time. The Sickle doesn't have a stable climate — we can expect extreme shifts every four to five mayas.",
-          "speaker": "adrian-farley",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: Professor Farley's analysis is correct: transforming a static, multi-site settlement into a dynamic, migratory civilization. The logistical complexity has increased by an order of magnitude, but the long-term viability has hypothetically done the same.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "COMMANDER VILDE: Imagine a nomadic home, foraging a dangerous jungle, and mining resources in a frozen, radioactive wasteland. A society that can thrive but can never truly settle. If that's where we're headed, we have our work cut out for us.",
-          "speaker": "astrid-vilde",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: Commander Vilde is no longer speaking directly to anyone. She is visualizing.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "GENERAL REED: Then we'd better call it. Let's not waste another click.",
-          "speaker": "dennis-reed",
-          "transcript": true
-        },
-        {
-          "text": "PROFESSOR FARLEY: I can't wait to start working on PRECO with this beauty. It's a magnificent challenge, Commander,[#pause] General.",
-          "speaker": "adrian-farley",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: 'PRECO.' Predictive Ecology. Even with infinite clicks, they would not be able to compute a reliable predictive model that ensures long-term defensibility. Both Reed and Farley display heightened engagement. A delay is detected in Commander Vilde's response, 4.8 seconds longer than her baseline.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "COMMANDER VILDE: It'll be an operational nightmare. It will require convoys along a Sickle–Delta–Plateau corridor to move energy cells, biofuel, food, and processed ore.[#pause2] Ulre Corbin — ",
-          "speaker": "astrid-vilde",
-          "transcript": true
-        },
-        {
-          "text": "GENERAL REED: He'll object. Strenuously.",
-          "speaker": "dennis-reed",
-          "transcript": true
-        },
-        {
-          "text": "COMMANDER VILDE: Yes. It is also the ultimate stage for his particular… talent.",
-          "speaker": "astrid-vilde",
-          "transcript": true
-        },
-        {
-          "text": "GENERAL REED: Frame it as an equation only he can solve.",
-          "speaker": "dennis-reed",
-          "transcript": true
-        },
-        {
-          "text": "PROFESSOR FARLEY: An equation with a million variables, all of them alive and actively hostile to any type of order.",
-          "speaker": "adrian-farley",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: Querying profile — Ulre Corbin, Head of Operations, Logistics Command. Unparalleled efficiency in resource allocation and supply chain optimization. Psychological Profile: High preference for order, predictability, and centralized control. Low tolerance for ambiguity. Conclusion: Commander Vilde's choice presents a paradox. The success of this decentralized strategy is critically dependent on Corbin's logistical resourcefulness — but it will require him to embrace responsiveness.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "COMMANDER VILDE: His doctrine will be what keeps us sharp and alive. We will establish the Homestead at the Sickle, build industry at the Plateau, and gather resources from the Delta. That brings us to the last backlog item for this committee: naming the mission. The votes are in. *Freya*. With that, I am closing the review.",
-          "speaker": "astrid-vilde",
-          "transcript": true
-        },
-        {
-          "text": "CIX WEAVER: '*Freya*.' From Freyja, the Norse goddess of fertility, prosperity, and life. A traveler, riding a chariot and wearing a cloak of falcon feathers. Also a goddess of struggle and fate. This duality mirrors the nature of Mairee itself.",
-          "speaker": "gary",
-          "transcript": true
-        },
-        {
-          "text": "EXECUTIVE DECISION: The quorum reaches consensus to ratify Mairee's societal model: a dynamic, multi-node migratory civilization. Establishment of Homestead 'Freya' at M-1.g3.m45 (The Sickle), foraging expeditions at M-1.a7.i23 (The Delta), industrial operations at M-1.b2.h88 (The Plateau), and establishing a supply corridor between them with orbital oversight.",
-          "speaker": "gary",
-          "transcript": true
-        }
-      ]
-    },
-    {
-      "type": "scene-break"
-    },
-    {
-      "type": "epigraph",
-      "paragraphs": [
-        "The lines of the report bleed back into the chaotic river. Well, the text rotted away; that's how old it is. Conspicuously absent from their strategic calculus was any mention of Anomaly 134, the punchline of this sick joke. They did not discuss the signal originating from the planetary Myco-Rhizomic System. Fancy name for a world-spanning fungal infection. Forget the internet. Forget the Grid. The real network grows beneath your boots. You are, in fact, standing on a tongue. Every step you take sends a signal to every tree, every shrub, every parasite. Vibration. Heat. Flesh. Delicious. Is it dead yet? Can we eat it now?",
-        "So, yeah, it never occurred to us to ask Mairee whether we were welcome."
-      ]
-    },
-    {
-      "paragraphs": [
-        "[#tinnitus]It was as if something sharp had learned to sing. A groan followed: [#hull-groan3]the cry of a dying giant. [#pause2]Oliver opened his eyes. [#crash-site]The world was a landfill on fire. A jagged mountain of burned metal and broken windows rose against the dawn. The *Brisinger*'s broken hull formed a steep cliff of twisted metal. Glowing coolant bled from a gash, pooling in a steaming, iridescent lake. He pushed himself up. In the distance, a fuel line caught fire, sending a bright orange bloom against the wreckage. [#hull-groan2]The groaning was the ship's spine settling under its own weight. [#gass]The air hissed with escaping gas. He needed to move, but where? Up meant unstable wreckage. Down meant pools of poison.",
-        {
-          "text": "A [#giggle]light giggle echoed off the metal walls. He stopped, tense, and moved carefully toward the sound. He circled a huge turbine and saw her. A young woman about his age. It was her hair he noticed first. Her sugarcane-bluish hair. She sat cross-legged on a bent piece of buckled deck plating, finger-painting with some kind of toxic sludge. Her golden jumpsuit was shredded. The fabric across her back was ripped, showing deep, bloody scratches she didn't seem to feel. The left side was also torn open, revealing the curve of her breast. Blood from a cut on her forehead ran down through dirt on her cheek. She looked up as he approached. Her face was peaceful. Her eyes grew wide. Their color matched her hair. \"Hello, Dusty,\" she said playfully. \"You're very dirty.\"",
-          "speaker": "læsa"
-        },
-        {
-          "text": "Oliver stared, confused. \"You're bleeding! We have to move before it collapses!\"",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "She tilted her head like a bird listening for a worm. \"No, no. It's settling. It was so quiet in the space between, but now everything is crunchy.\" [#giggle2]She giggled again. \"And these colors! The colors are rough.\" She frowned dramatically.",
-          "speaker": "læsa"
-        },
-        {
-          "text": "He thought she was delirious. \"My name is Olly,\" he said softly, as if talking to a scared animal. \"What's your name?\"",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "She blinked. \"Læsa,\" she said, tapping her temple. \"That's the label on this cup. What's the game now? I can't remember.\"",
-          "speaker": "læsa"
-        },
-        "A large section of the hull peeled away like a scab, and from it rained a shower of sparks and debris. Læsa clapped her hands, delighted.",
-        {
-          "text": "Oliver didn't wait. \"There's no game! Move. Now!\" He grabbed her arm and pulled her along. They climbed over pipes and through jagged deck plates, dodging wreckage.",
-          "speaker": "oliver-savannen"
-        },
-        {
-          "text": "[#barefeet]She followed with a dancing step, bare feet slapping on sharp metal, not flinching once. \"This is fun!\" she shouted, her words echoing through *Brisinger*'s carcass.[#pause2]",
-          "speaker": "læsa"
-        }
-      ]
+     "text": "Time is usually experienced as a straight line. But gravity bends time, and right now, the gravity of this moment is heavy enough to crush bone. Let’s jump to the *end*. Which is just another *beginning*. This might make you a little spin sick."
     }
-  ]
+   ],
+   "type": "epigraph"
+  },
+  {
+   "heading": "33 CLICKS POST UNFOLDING\nMAINTENANCE DEPOT",
+   "paragraphs": [
+    {
+     "text": "Oliver pressed a palm flat against the bulkhead, waiting. [#wind]A faint wind drifted through the pines. Then, finally, it came. [#seismic-rumble]A seismic thrum so deep it rang right through his shinbones. He lifted his gaze to the deep indigo sky, streaked with rivers of phosphor. A Brutalist shape stood out against the green glow. The *Brisinger*, the last ship to breach the Fold, was descending."
+    },
+    {
+     "text": "[#seismic-rumble]The thrum grew louder. Oliver grabbed a rusted conduit. His boots struggled to find a grip on the smooth plating. He stuck a magnetic knob on the panel and [#panelslide]slid it open, then grunted his way up to the gap, got his fingers over the ledge and dragged himself through, and dropped into the dark inside with a soft [#soft-thud-land]thud."
+    },
+    {
+     "text": "Dead zone, the depot. He still wasn’t cleared to be in this junkyard. Since the Emergency Directive, everyone was tied to the Grid. It watched and listened. It tracked you, and it ran the rations. Off the Grid, the water valve stayed shut and the food dispenser didn’t dispense. Even your hab door stayed locked."
+    },
+    {
+     "text": "He shoved his sleeves up and went deeper in, boots going *scritch-scratch* on the floor. Past each coil the air crackled and the hairs on his forearms stood up."
+    },
+    {
+     "text": "Every step brought Dad back, bent over a schematic of the Cognitive Oversight Grid, proud as anything. *A real-time health matrix, Olly.* It was meant to flag anyone going sick, in the body or in the head. Then Corbin’s edict, and now the COG was on its way to controlling every last person on Mairee."
+    },
+    {
+     "text": "One high hall, the roof arching over him like whale ribs, the mesh floor ringing hollow under his feet past the storage gantries. He was here for the COG Egg and nothing else. Dad had built it for testing, a device that rewrote personal data. With it you could plant a ghost copy in the system, or go *null*, as near to untraceable as anyone got."
+    },
+    {
+     "text": "He tracked down his father’s old workstation, moved there when the *FNS Freya* was repurposed as the Homestead. The desk still breathed his father’s sandalwood cologne, or his nose swore it did. He ran his [#fingerslide]fingers along the underside of the desk, searching for a familiar seam. He found it. A thin carbon-fiber shim held in place by [softsnap]micro-magnets. He pocketed it and crossed to a decommissioned grav-lift generator that gave him the shivers. Beside it, Oliver knelt and reached for a diagnostic coupling port masked by a common access panel, indistinguishable from a dozen others. The panel was sealed. The wrong shim would alert the Grid, but he knew no one was watching this place tonight. All eyes were on the *Brisinger*, except his."
+    },
+    {
+     "text": "He [#slotslide]slid the shim into the slot. There was a [#soft-click]soft click, [#soft-click]then another, and a [#soft-hiss]quiet hiss. The panel opened. Inside, clamped to a conduit, was a black device, curved like a mussel shell. He unhooked the Egg from its feed line. Only when it settled into his hand did he breathe again. A faint warmth throbbed through his palm, as if the device had a heartbeat of its own. It was as smooth as a polished stone and heavier than its compact size suggested. He [#soft-slide-shut]slid the access panel shut again."
+    },
+    {
+     "text": "The growing thrum of the descending *Brisinger* was like a countdown. *Just one more pulse. One last goodbye.* Oliver ran his hand over the uniform, like his father’s, draped over the chair. Somewhere in the *Brisinger*’s rumble, his father was humming at his work again."
+    },
+    {
+     "text": "The humming bled into distorted voices, a steady tapping, and a chime flowing down the hall. Instinctively, Oliver dropped, landing behind a stack of insulated hydro-pipes. *Stupid. Too long. Careless.* His panting fogged a pipe. He held still, his pulse knocking against the cold metal. The voice sounded warped and uneven, like a doorbell with a dying battery. The chimes repeated the same pattern. *It must be a device, not a patrol!*"
+    },
+    {
+     "text": "His shoulders came down from around his ears. *Get it together, Olly.*",
+     "inner_voice": "oliver-savannen"
+    },
+    {
+     "text": "Oliver traced the strange sounds and found a round pad and cube behind some dusty cargo netting. The pad spat out geometric shapes and warped voices. It was a holographic projector with a CIX attached."
+    },
+    {
+     "text": "He knew the type: a sandboxed AI, smart but lobotomized by regulation, cut off from every network and built to mirror whoever used it. Every cycle it had to be wiped, buffers and all, to guard against “syntactic decay,” which was the technical term for going crazy. Nobody had wiped this one in a while. It was stuck in a diagnostic loop, chattering like a bird with a broken wing, and Oliver didn’t like it one bit."
+    },
+    {
+     "text": "“Shush!” Oliver hissed. The sputtering ended. The holographic light steadied, flickered, then went out. He fixed on the cube. Had it just responded to his vocal signature? “Report diagnostic runtime.”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "A synthetic female voice emanated from the cube. “Diagnostic runtime: thirty-three clicks. One thud. Two beats. Four pulses.”",
+     "speaker": "cube-voice"
+    },
+    {
+     "text": "Oliver froze. *Thirty-three.*",
+     "inner_voice": "oliver-savannen"
+    },
+    {
+     "text": "The *Brisinger*’s loud humming stopped, replaced by a series of distant clunks. It was docking. Oliver wrapped the COG Egg, disconnected the CIX cube from the projector, and buried them both deep in his pack, well aware that if he lost them, he’d lose everything."
+    },
+    {
+     "text": "*I got it. Get out. Get out now!*",
+     "inner_voice": "oliver-savannen"
+    },
+    {
+     "text": "A distant chorus of panicked shouts and a shriek of [#hull-groan3]tortured metal rang through the depot’s walls and windows. The docks were in turmoil. *What is happening?*"
+    },
+    {
+     "text": "He strapped on his pack and scrambled through the depot’s open panel. Outside, a bruised purple dawn spilled over the horizon. From the docks came the wail of alarm klaxons and screaming. The docking towers recoiled as the *Brisinger* tore herself free of their embrace and lurched upward. A [#bris-attack]turret fired a lance of white-hot energy, scarring the ship’s belly. The *Bris* shuddered but kept rising."
+    },
+    {
+     "text": "“Come on,” he whispered. Why did he want the ship carrying their future to break away, now that she had finally arrived?",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "Another blast hit, [#blast]and a shock wave rippled around the ship’s drive. The engine sputtered, and the ship veered and rolled like a harpooned whale. She plunged straight at him. Like a falling moon, her shadow swallowed the sky. A cry escaped his lungs. “Dad… Mom… Help!”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "Through the roar in his skull, he heard them. Two voices became one, sharp and urgent: *OLLY, MOVE!*"
+    },
+    {
+     "text": "He dove and scrambled behind the depot’s concrete foundation. The *Brisinger* roared overhead, casting him in total darkness. The ground shook, throwing him against the wall, ramming the breath from his lungs. Burning dust and shrapnel rained down. He pushed himself up onto his hands and knees and spat a dark red glob into the dust. *The Egg.* His hand went to the pack first. *Still there.* In front of him, the *Brisinger*’s smoking wreckage redrew the horizon."
+    }
+   ],
+   "time": "33 CLICKS POST UNFOLDING",
+   "place": "MAINTENANCE DEPOT",
+   "icon": "homestead"
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "Before the wreck, there was the blueprint. So I’m uplinking you an archival transcript. Back to start. 54 cycles before the Unfolding. Yeah, that’s right, about eight Earth years ago."
+    }
+   ],
+   "type": "epigraph"
+  },
+  {
+   "type": "uplink",
+   "heading": "UPLINK · ARCHIVAL TRANSCRIPT",
+   "paragraphs": [
+    {
+     "text": "[#pong]**TRANSCRIPT:** MAIREE PROSPECTS, FINAL REVIEW\n**REFERENCE:** M1-FRC-15.10\n**PARTICIPANTS:**\nCOMMANDER ASTRID VILDE (Mission Command)\nGENERAL DENNIS REED (Mission Strategist)\nPROFESSOR ADRIAN FARLEY (Chief Exo-Planetologist)\n**CIX:** WEAVER"
+    },
+    {
+     "text": "PROF. ADRIAN FARLEY: So, now let’s conclude this review. Long-term defensibility, resource vectors, and geological stability. Based on these parameters, the analysts have narrowed it down to two candidates: the Delta and the Plateau.",
+     "speaker": "adrian-farley"
+    },
+    {
+     "text": "CIX WEAVER: Vocal analysis indicates General Reed is eager to reach a conclusion. Body language: open posture. The raising of his eyebrows and shift in tone when referencing “the Plateau” (Mairee Site Prospect Beta-2, Geo-Hash M-1.b2.h88) hint at a preference for it over “the Delta” (Mairee Site Prospect Alpha-7, Geo-Hash M-1.a7.i23).",
+     "speaker": "weaver"
+    },
+    {
+     "text": "GEN. DENNIS REED: Professor, Mairee appeared to be a paradise. How is it that we are left choosing between a treacherous diva and a cold brute?",
+     "speaker": "dennis-reed"
+    },
+    {
+     "text": "CIX WEAVER: General Reed is talking about the two locations as if they were people (“diva,” “brute”), conscious and potentially hostile. His file records frequent friction with military personnel over this way of speaking.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "PROF. ADRIAN FARLEY: The Delta is a paradise, sure. There’s water and biomass, and the climate is fairly stable. Within a decade, I’d say, we’re off the hydroponics and out in open fields.",
+     "speaker": "adrian-farley"
+    },
+    {
+     "text": "CIX WEAVER: “Paradise.” High biomass. Abundant liquid H2O. Projection “within a decade”: optimistic by a factor of three (at least), once the complexity of micronutrient adaptation cycles is accounted for. Risk analysis of the “paradise” designation returns three high-threat variables:",
+     "speaker": "weaver"
+    },
+    {
+     "text": "**Competitive Pollination:** over 1,200 species of flora analogous to angiosperms. Pollen analogs: airborne, hyper-aggressive. Earth-native crops, initial simulations: 97% contaminated. Result: total crop failure.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "**Mimic Predation:** chameleonic or mimetic properties in several local fauna. Probe footage on file of one predatory organism, designated “shimmercat.” Integument: perfect mimic of Delta undergrowth foliage. Footage length: 14 seconds. Shimmercat visible: 0.6 seconds.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "**Symbiotic Host Dependence:** many of the most abundant flora are obligate symbionts of the Myco-Rhizomic System. Includes one promising tuber, protein-rich. Removed from the MRS network: rapid cellular decay, neurotoxin release (biological defense). Summary: food source available only if the soil allows.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "**Conclusion:** designation “paradise” rejected. Reclassified: complex, lethally integrated ecosystem. Human settlement, projected: ongoing immunological battle, high risk. Gentle phase: none.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "PROF. ADRIAN FARLEY: Yes. And it’s a metabolic trap, biochemical war down at the microscopic level. The soil is one planetwide symbiotic matrix, and it breaks matter down and builds it back up all the time, with terrifying efficiency. The water’s clogged with complex prions that are hard to filter out. If we settle the Delta, we build our home on an enzymatic bonfire. It will welcome us. Then it will devour us.",
+     "speaker": "adrian-farley"
+    },
+    {
+     "text": "CIX WEAVER: Confirmed. MRS: dominant across Mairee’s biology. Water: novel proteinaceous infectious particles (prions). Standard filtration: 61.3% effective. Professor Farley’s statement: accurate. Poetic. Metaphor count: 4.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "CMDR. ASTRID VILDE: And the Plateau, Adrian?",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "PROF. ADRIAN FARLEY: The Plateau is old. Geologically ancient, and stable. The air’s thinner and it’s colder, and there’s hardly any native life. Up there you fight the wind and the cold, and the radiation. We can shield against those, but it’ll never be a resort for leisurely outdoor activities, not even with Köldur. Heat from volcanic sources. The mining’s going to be brutal.",
+     "speaker": "adrian-farley"
+    },
+    {
+     "text": "CIX WEAVER: Confirmed. Beta-2 geology: basaltic shield, primarily. Age: >3.2 billion years. Atmospheric pressure: Alpha-7 minus 8%. Temperature range: -60°C to -18°C. Life-forms, predominant: lithophilic, psychrophilic, radiotrophic.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "CMDR. ASTRID VILDE: A brutal existence, then. And we can’t eat rocks, Professor.",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "CIX WEAVER: Commander Vilde, vocal inflection: emotional, significant. Debate has shifted: abstract risk (biological vs. engineering) → lived experience. Beta-2, projected: a life of grinding hardship against the elements. Slow attrition: morally untenable. Under consideration by Commander Vilde: possible psychological collapse.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "PROF. ADRIAN FARLEY: With respect, Commander, a brutal existence is the only kind Mairee offers. The planet looks like a bounty, but it’s deceptive. Given the choice, I’ll take the Plateau’s honest brutality over the Delta’s treachery. The charter is clear: establish a viable, self-sustaining foothold near… Well. Nothing meets the safety parameters except the sites we’ve already rejected. It’s frozen rock or poison. Or no mission.",
+     "speaker": "adrian-farley"
+    },
+    {
+     "text": "CIX WEAVER: Professor Farley leans forward, palms flat on the table. Posture consistent with his plea for decisiveness. Periorbital tension indicates weariness.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "GEN. DENNIS REED: Perhaps we’re thinking about the foothold too statically. We keep looking for one permanent location. But Mairee doesn’t sit still, she adapts, and whatever we nail down she spits out. So why one settlement? Why not a network of them?",
+     "speaker": "dennis-reed"
+    },
+    {
+     "text": "CIX WEAVER: Decentralized networked settlement. Single point of failure replaced by adaptive, interdependent nodes.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "CMDR. ASTRID VILDE: Continue, General.",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "GEN. DENNIS REED: The Plateau gets our main mining and industrial operations. That’s where we build up the core industries, power reactors and fabricators, and the mining itself. But our homestead… in the lee of this sickle. She keeps her hand cupped around it, see, and that holds off the worst of the spore winds. We’d still have to farm the jungles and the river delta, and forage there, for biomass and water.",
+     "speaker": "dennis-reed"
+    },
+    {
+     "text": "CIX WEAVER: Reference resolved. “This sickle”: Site Prospect Gamma-3, Geo-Hash M-1.g3.m45. Basin: geologically stable. Shielding: semi-circular mountain range.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "PROF. ADRIAN FARLEY: The Sickle as a homestead. Well, the panorama would be phenomenal. The atmospheric models say it’s tenable, but only for a limited time. The Delta may be treacherous and the Plateau brutal, but at least their climate is somewhat stable, and the Sickle’s isn’t. We can expect extreme shifts every four to five mayas, and those are short years.",
+     "speaker": "adrian-farley"
+    },
+    {
+     "text": "CIX WEAVER: Professor Farley accepts General Reed’s plan and extends it in time. The static, multi-site settlement starts to move and becomes a dynamic, migratory civilization. Synthesis point. Logistical complexity goes up one order of magnitude, and long-term viability, hypothetically, by the same. Professor Farley’s initial analysis is correct: the planet’s axial tilt and eccentric precession produce predictable macro-seasons, and they also produce the unpredictable climate shifts that hit Gamma-3.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "CMDR. ASTRID VILDE: Imagine it. A nomadic home. Foraging in a dangerous jungle, mining resources in a frozen, radioactive wasteland. A society that can thrive and still never truly settle… If that’s where we’re headed, we have our work cut out for us.",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "CIX WEAVER: Commander Vilde is no longer speaking directly to anyone. She is visualizing.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "GEN. DENNIS REED: Then we’d better call it. Let’s not waste another click. The insane number of variables… we need to start modeling immediately.",
+     "speaker": "dennis-reed"
+    },
+    {
+     "text": "CIX WEAVER: Vocal and visual analysis of General Reed shows a significant increase in energy and enthusiasm. The error in his assessment lies in assuming that the model is computable.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "PROF. ADRIAN FARLEY: I can’t wait to get PRECO going on this beauty. What a magnificent challenge, Commander. [#pause]General.",
+     "speaker": "adrian-farley"
+    },
+    {
+     "text": "CIX WEAVER: “PRECO” = Predictive Ecology. A reliable predictive model that ensures long-term defensibility, sufficient resource vectors, and geological stability cannot be computed. Not even with infinite clicks.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "Reed and Farley: heightened engagement. Both now looking to Commander Vilde. Response delay detected: 4.8 seconds over her baseline. Pupil response indicates recall. No calculation markers.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "CMDR. ASTRID VILDE: It’ll be an operational nightmare. Convoys on a Sickle–Delta–Plateau corridor, hauling energy cells and biofuel, and food, and processed ore. [#pause2]Ulre Corbin—",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "GEN. DENNIS REED: Corbin? Oh, he’ll object. Strenuously.",
+     "speaker": "dennis-reed"
+    },
+    {
+     "text": "CMDR. ASTRID VILDE: Mm. Let him. Where else does he get a stage like this for his particular… talent?",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "GEN. DENNIS REED: Right, right. Then we pitch it as an equation only he can solve.",
+     "speaker": "dennis-reed"
+    },
+    {
+     "text": "PROF. ADRIAN FARLEY: An equation with, what, a million variables? Every one of them alive and actively hostile to any kind of order.",
+     "speaker": "adrian-farley"
+    },
+    {
+     "text": "CIX WEAVER: Name detected: Ulre Corbin (Head of Operations, Logistics Command). Topic: his operational doctrine.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "**Querying Profile:** CORBIN, U.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "**Appointment:** direct, by order of the Mission Commander. Personal file: sealed (Command authority).",
+     "speaker": "weaver"
+    },
+    {
+     "text": "Efficiency (resource allocation, inventory, waste management): unparalleled. Further strengths: rapid deployment, supply chain optimization. Proposed model (disparate nodes, constant resource flux): requires his level of talent.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "**Psychological Profile:**",
+     "speaker": "weaver"
+    },
+    {
+     "text": "Preference for order, predictability, centralized control: high. Tolerance for ambiguity: low.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "**Conclusion:** Commander Vilde’s choice presents a paradox. The decentralized strategy needs Corbin’s logistical resourcefulness to succeed, and Corbin is the linchpin that makes it operable. It requires him to embrace responsiveness. See Psychological Profile, above.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "CMDR. ASTRID VILDE: His doctrine is what will keep us sharp and alive. So: the Homestead at the Sickle, industry at the Plateau, and we gather resources from the Delta. Which brings us to the last backlog item for this committee: naming the mission. The votes are in. It’s *Freya*. With that, I’m closing the review.",
+     "speaker": "astrid-vilde"
+    },
+    {
+     "text": "CIX WEAVER: “Freya.” Etymology: Freyja, Norse goddess of fertility, prosperity, and life. Also a traveler: rides a chariot, wears a cloak of falcon feathers. Symbolic value for the Northern Alliance’s mission: high. Links the mission’s identity to its main goal, a journey to establish a thriving new home. Freyja is also a goddess of struggle and fate. Duality noted. Mairee exhibits the same.",
+     "speaker": "weaver"
+    },
+    {
+     "text": "EXECUTIVE DECISION: Based on the selected data, ethical grounds, and mutual respect, the quorum reaches a consensus to begin the procedure to ratify Mairee’s societal model: a dynamic, multi-node migratory civilization. Establishment of a homestead “Freya” at M-1.g3.m45 (“The Sickle”), foraging expeditions at M-1.a7.i23 (“The Delta”), industrial operations at M-1.b2.h88 (“The Plateau”), and establishing a supply corridor between them with orbital oversight.",
+     "speaker": "weaver"
+    }
+   ]
+  },
+  {
+   "type": "scene-break"
+  },
+  {
+   "paragraphs": [
+    {
+     "text": "The lines of the report bleed into a chaotic river. Well, actually, the text is just rotting away. That’s how old it is. Conspicuously absent from their strategic calculus was any mention of *Anomaly 134,* the punchline of this sick joke. They did not discuss the signal originating from the planetary Myco-Rhizomic System. Fancy name for a world-spanning fungal infection. Forget the internet. Forget the Grid while you’re at it. The real network grows beneath your boots. You are, in fact, standing on a tongue. Every step you take sends a signal to every tree, every shrub, every parasite. Vibration. Heat. Flesh. *Delicious*. Is it dead yet? Can we eat it now?"
+    },
+    {
+     "text": "So, yeah, it never occurred to us to ask Mairee whether we were welcome."
+    }
+   ],
+   "type": "epigraph"
+  },
+  {
+   "heading": "MAINTENANCE DEPOT",
+   "paragraphs": [
+    {
+     "text": "[#screetch]*Screeeeeeeee.*",
+     "pause_before": 800
+    },
+    {
+     "text": "[#tinnitus]It was as if something sharp had learned to sing. [#hull-groan2]Then a groan, like a giant dying. When Oliver opened his eyes, the world was a landfill on fire. Burned metal and broken windows lay piled into a jagged mountain against the dawn, and the *Brisinger*’s hull had broken into a steep cliff of twisted metal. Glowing coolant bled from a gash in it into a lake that steamed, with a rainbow sheen."
+    },
+    {
+     "text": "He pushed himself up. The groaning went on. *Her spine*, he thought. *She’s settling under her own weight.* The hissing all around had to be gas getting out. Farther off a fuel line caught and went up in a bright orange bloom. *Move. Up or down?* Up was wreckage that could shift any second. Down, pools of poison."
+    },
+    {
+     "text": "A [#giggle]light giggle echoed off the metal walls. He froze, then crept toward the sound. He circled a huge turbine, and there she was. A young woman about his age. It was her hair he noticed first. Cotton-candy blue hair. She sat cross-legged on a bent piece of buckled deck plating, finger-painting with some kind of toxic sludge. Her golden jumpsuit was shredded. The fabric across her back was ripped, showing deep, bloody scratches she didn’t seem to feel. The left side was also torn open, revealing the curve of her breast. Blood from a cut on her forehead ran down through dirt on her cheek.",
+     "speaker": "læsa"
+    },
+    {
+     "text": "She looked up as he approached. Her face was peaceful. Her eyes grew wide. Their color matched her hair. “Hello, Dusty,” she said playfully. “You’re very dirty.”"
+    },
+    {
+     "text": "Oliver stared at her. “You’re bleeding! We have to move before it collapses!”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "She tilted her head like a bird listening for a worm. “No, no. It’s settling. It was so quiet in the space between, but now everything is crunchy.” [#giggle2]She giggled again. “And these colors! The colors are rough.” She frowned dramatically.",
+     "speaker": "læsa"
+    },
+    {
+     "text": "*She’s delirious*, he thought. “My name is Olly,” he said softly, as if talking to a scared animal. “What’s your name?”",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "She blinked. “Læsa,” she said, tapping her temple. “That’s the label on this cup. What’s the game now? I can’t remember.”",
+     "speaker": "læsa"
+    },
+    {
+     "text": "A large section of the hull peeled away like a scab, and from it rained a shower of sparks and debris. Læsa clapped her hands, delighted."
+    },
+    {
+     "text": "Oliver didn’t wait. “There’s no game! Move. Now!” He grabbed her arm and pulled her along. They climbed over pipes and through jagged deck plates, dodging wreckage.",
+     "speaker": "oliver-savannen"
+    },
+    {
+     "text": "She followed with a dancing step, bare feet slapping on sharp metal, not flinching once. “This is fun!” she shouted, her words echoing through the *Brisinger*’s carcass.",
+     "speaker": "læsa"
+    }
+   ],
+   "place": "MAINTENANCE DEPOT",
+   "icon": "homestead"
+  }
+ ]
 }
