@@ -706,6 +706,9 @@ body.wiki-hints-on .para.active .wiki-link {
    these rules only override the visual treatment */
 .epigraph-block .para {
   font-style: italic;
+  font-weight: 500;              /* the thin 400 italic is hard to read on screen */
+  letter-spacing: 0.012em;
+  word-spacing: 0.05em;
   color: var(--ivory-2);
   margin-bottom: 0.8em;
 }

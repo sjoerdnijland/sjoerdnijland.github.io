@@ -102,7 +102,7 @@ async function init() {
     }
     if (found) {
       switchTab(foundSection.tab);
-      setTimeout(() => openModal(found), 100);
+      setTimeout(() => openModal(found, { direct: true }), 100);
     }
   }
 }
@@ -415,7 +415,7 @@ function emptyState() {
 }
 
 // ── Modal ─────────────────────────────────────────────────
-function renderEmailGateModal(item) {
+function renderEmailGateModal(item, opts = {}) {
   const content = document.getElementById('modal-content');
   if (!content) return;
   const label = item.name ?? item.title ?? 'this entry';
@@ -445,19 +445,20 @@ function renderEmailGateModal(item) {
       window.FoldGate.show({
         context: 'wiki',
         readerState: 'Currently reading',
-        onSuccess: () => openModal(item),
+        onSuccess: () => openModal(item, opts),
       }).catch(() => {});
     });
   }
 }
 
-function openModal(item) {
-  if (isSpoiler(item)) return;
+function openModal(item, opts = {}) {
+  // A direct link (wiki.html?entry=…) names the entry on purpose, so it opens past the spoiler bar.
+  if (isSpoiler(item) && !opts.direct) return;
 
   // Email gate — render the citizen-credentials prompt inside the modal
   // for entries the visitor isn't yet entitled to read.
   if (isLockedForEmail(item)) {
-    renderEmailGateModal(item);
+    renderEmailGateModal(item, opts);
     return;
   }
 
