@@ -424,7 +424,7 @@
 
   <div class="rv-top-cta">
     <a href="reader.html?review=open" class="rv-cta-btn">✍ Share your review</a>
-    <span class="rv-top-cta-note">Get 50% off the shop · helps other readers find the book · support the author.</span>
+    <span class="rv-top-cta-note" data-shop-text="Get 50% off the shop · helps other readers find the book · support the author.">Helps other readers find the book · supports the author.</span>
   </div>
 
   <!-- Critical / editorial reviews — prioritized above reader voices -->
@@ -446,13 +446,15 @@
 
   <div class="rv-cta">
     <div class="rv-cta-title">Share your review.</div>
-    <div class="rv-cta-sub">Get 50% off the shop · helps other readers find the book · support the author.</div>
+    <div class="rv-cta-sub" data-shop-text="Get 50% off the shop · helps other readers find the book · support the author.">Helps other readers find the book · supports the author.</div>
     <a href="reader.html?review=open" class="rv-cta-btn">✍ Leave a review</a>
   </div>
 </div>
 
 <div id="site-footer"></div>
+<script src="js/features.js"></script>
 <script src="js/footer.js"></script>
+<script>if (window.TU_FEATURES && window.TU_FEATURES.shop) document.querySelectorAll("[data-shop-text]").forEach(e => { e.textContent = e.dataset.shopText; });</script>
 
 <script>
 // ── Critical reviews (editorial — loaded from data/critical-reviews.json) ──
