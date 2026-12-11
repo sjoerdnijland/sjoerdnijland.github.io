@@ -63,38 +63,35 @@
       .nc-btn .nc-icon { font-size: 1rem; }
     }
 
-    /* Heading in narration overlay */
+    /* Heading in narration overlay: neon, between two sheen rules */
     .narration-heading {
-      font-family: 'Jost', monospace;
+      font-family: 'Jost', sans-serif;
       font-size: 1.1rem;
+      font-weight: 500;
       letter-spacing: 0.22em;
       text-transform: uppercase;
       text-align: center;
-      color: #ff5cc8;
-      opacity: 0.85;
-      padding: 8px 0;
-      border-top: 1px solid rgba(232,67,147,0.25);
-      border-bottom: 1px solid rgba(232,67,147,0.25);
-      text-shadow: 0 0 14px rgba(232,67,147,0.4);
+      padding: 12px 0;
       margin-bottom: 8px;
+      border: 0;
+      background:
+        linear-gradient(90deg, transparent, rgba(255,92,200,.7), rgba(179,156,255,.7), rgba(156,197,232,.7), transparent) top / 100% 1px no-repeat,
+        linear-gradient(90deg, transparent, rgba(156,197,232,.7), rgba(179,156,255,.7), rgba(255,92,200,.7), transparent) bottom / 100% 1px no-repeat;
     }
     .narration-heading .nw {
-      /* Future words: very dim */
-      color: #ff5cc8;
-      opacity: 0.25;
+      /* Future words: dim */
+      color: rgba(236,232,246,0.28);
       text-shadow: none;
     }
     .narration-heading .nw.current {
-      /* Active word: bright white with pink glow */
+      /* Active word: white-hot neon */
       color: #fff !important;
-      opacity: 1 !important;
-      text-shadow: 0 0 24px rgba(232,67,147,1), 0 0 10px rgba(232,67,147,0.7) !important;
+      text-shadow: 0 0 6px #ff5cc8, 0 0 18px rgba(255,92,200,.9), 0 0 38px rgba(179,156,255,.7) !important;
     }
     .narration-heading .nw.spoken {
-      /* Spoken words: soft pink, dimmer than current */
-      color: #ff5cc8;
-      opacity: 0.45;
-      text-shadow: none;
+      /* Spoken words: neon pink, still glowing */
+      color: #ff7ad3;
+      text-shadow: 0 0 10px rgba(255,92,200,.55), 0 0 26px rgba(179,156,255,.3);
     }
   </style>
 </head>
