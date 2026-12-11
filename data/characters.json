@@ -1264,7 +1264,7 @@
     "tag": "char",
     "role": "CIX in a cube",
     "affil": "Oliver Savannen",
-    "aliases": "The cube, the CIX",
+    "aliases": "",
     "appearance": "A small CIX cube with a lens, a rattling cooling fan and a speaker that crackles. Blinks instead of nodding.",
     "desc": "A CIX unit Oliver wakes at the caldera after the Brisinger comes down. It calls itself Next, insists it is not a CIX despite appearances, and cannot stand their yapping. It bluffs, deals and offers terms: Oliver keeps it relevant, it keeps him alive. It tells him what the Fold did to everyone who came through it, and that he is the only baseline human left on Mairee.",
     "chapter": 25,
@@ -1309,7 +1309,8 @@
         "chapter": 54,
         "text": "Gabræl gives back someone who stayed loyal to Mairee and to the humans: Kirsten Strand, in a new body made in his fire. \"Took you long enough.\""
       }
-    ]
+    ],
+    "nolink": true
   },
   {
     "name": "Envee",
@@ -1378,7 +1379,7 @@
     "tag": "char",
     "role": "Keeper of the Wellspring",
     "affil": "The Seiðr",
-    "aliases": "Uncle",
+    "aliases": "Gabe",
     "appearance": "A being of fire. Wings that branch and fold back into themselves like great wheels of flame, an athlete-god's torso, a face of embers that won't hold still. In each eye three dark rings turn inside one another. Thin white scars on his chest, an old tear in one large ear.",
     "desc": "The guardian of the Wellspring. He knows Æzal is coming, riding the Brisinger like a lightning rod, and he takes issue with it. He has a guard, and he carries those he chooses through the ground itself.",
     "chapter": 23,
