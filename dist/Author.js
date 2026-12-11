@@ -207,7 +207,14 @@ function SiteFooter() {
     rel: "noopener"
   }, "Discord"))), /*#__PURE__*/React.createElement("div", {
     className: "footer-bottom"
-  }, /*#__PURE__*/React.createElement("span", null, "\xA9 2026 STUART NYLAND \xB7 ALL RIGHTS, QUIETLY, RESERVED."), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("a", {
+  }, /*#__PURE__*/React.createElement("span", null, "\xA9 2026 STUART NYLAND \xB7 ALL RIGHTS, QUIETLY, RESERVED."), /*#__PURE__*/React.createElement("span", null, "DESIGN BY ", /*#__PURE__*/React.createElement("a", {
+    href: "https://rubreart.com/",
+    target: "_blank",
+    rel: "noopener",
+    style: {
+      color: 'inherit'
+    }
+  }, "RUBRE ART")), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("a", {
     href: "legal.html",
     style: {
       color: 'var(--muted)',
