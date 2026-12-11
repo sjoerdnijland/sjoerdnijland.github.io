@@ -1986,6 +1986,9 @@ let commentCounts    = {};   // paragraphId → count
 // as they ship by extending PART_CONFIGS below.
 window.V3_WORD_MODE = 'estimate'; // default: word-by-word for v3 voices
 
+// Shop switch (js/features.js). Off until release: no paywall, no shop rewards.
+const SHOP_ENABLED = !!(window.TU_FEATURES && window.TU_FEATURES.shop);
+
 const PART_CONFIGS = {
   1: {
     bookTitle: 'Mairee',
@@ -2013,11 +2016,23 @@ let chapterNames      = _partCfg.names;
 
 // Email gate — Part 1 chapters 4+ require a subscribed citizen.
 // (Part 2 is the secret preview; the URL itself is the gate.)
-const EMAIL_GATE_LIMIT = (CURRENT_PART === 1) ? 3 : Infinity;
+// Without the shop, chapter 1 is open to everyone and joining the Fold opens the rest.
+const EMAIL_GATE_LIMIT = (CURRENT_PART === 1) ? (SHOP_ENABLED ? 3 : 1) : Infinity;
 
 // Reflect the part in the document title without rewriting the rest of the page.
 if (CURRENT_PART !== 1) {
   document.title = `Read — The Unfolding: ${_partCfg.bookTitle}`;
+}
+
+// End-card button at the citizen gate: open the Fold, then carry on reading.
+function joinFoldToContinue(next) {
+  if (window._track) window._track('email_gate_open', { source: 'end_card', chapter: next });
+  if (!window.FoldGate) { continueToNextChapter(next); return; }
+  window.FoldGate.show({
+    context: 'reader',
+    readerState: 'Currently reading',
+    onSuccess: () => continueToNextChapter(next),
+  }).catch(() => { /* dismissed */ });
 }
 
 async function loadChapter(n) {
@@ -2077,7 +2092,8 @@ async function injectReaderEndCard(n, chapterTitle) {
   // Remove any existing end card first (narration may have added one already)
   el.querySelectorAll('.chapter-end-card').forEach(c => c.remove());
   const hasNext = n < CHAPTER_COUNT;
-  const reachedPaywall = hasNext && n >= FREE_CHAPTERS_LIMIT;
+  const reachedPaywall = SHOP_ENABLED && hasNext && n >= FREE_CHAPTERS_LIMIT;
+  const reachedGate = hasNext && n >= EMAIL_GATE_LIMIT && window.FoldGate && !window.FoldGate.isSubscribed();
 
   const paid = currentUser ? await hasPaid() : false;
 
@@ -2106,6 +2122,12 @@ async function injectReaderEndCard(n, chapterTitle) {
         </div>`;
       if (window._track) window._track('paywall_shown', { variant: 'end_card_anonymous', chapter: n });
     }
+  } else if (reachedGate) {
+    primaryActionsHtml = `<button class="cec-btn continue" onclick="joinFoldToContinue(${n + 1})">Join the Fold to keep reading →</button>`;
+    paywallNote = `
+        <div class="cec-paywall-note">
+          Chapter ${n + 1} onward is open to citizens of the Fold. Joining is free: leave a comm channel and the rest of the book unlocks, in text and audio.
+        </div>`;
   } else {
     primaryActionsHtml = `<button class="cec-btn primary" onclick="continueToNextChapter(${n + 1})">Continue to Chapter ${n + 1} →</button>`;
   }
@@ -2244,7 +2266,7 @@ function renderAuthArea() {
     const epubHtml = paidCache === true
       ? `<button class="auth-btn auth-epub" onclick="downloadEpub(event)" title="Download EPUB" aria-label="Download EPUB"><span class="auth-epub-icon">📖</span><span class="auth-epub-label">EPUB</span></button>`
       : '';
-    const giftHtml = `<button class="auth-btn auth-gift" onclick="openGiftModal()" title="Your shop reward" aria-label="Your shop reward"><span class="auth-gift-icon">🎁</span></button>`;
+    const giftHtml = SHOP_ENABLED ? `<button class="auth-btn auth-gift" onclick="openGiftModal()" title="Your shop reward" aria-label="Your shop reward"><span class="auth-gift-icon">🎁</span></button>` : '';
     el.innerHTML = `
       ${giftHtml}
       ${epubHtml}
@@ -2281,7 +2303,7 @@ async function signOut() {
 
 // ── Paywall ──────────────────────────────────────────────
 // Per-part. Part 1 = 8 free chapters; Part 2 preview = all (1) free.
-const FREE_CHAPTERS_LIMIT = _partCfg.freeLimit;
+const FREE_CHAPTERS_LIMIT = SHOP_ENABLED ? _partCfg.freeLimit : _partCfg.chapterCount;
 const STRIPE_PAYMENT_LINK = 'https://buy.stripe.com/3cIdRagb87TygHedtP4ko0B';
 let paidCache = null;
 
@@ -2434,7 +2456,7 @@ function openReviewModal() {
       <button class="gift-close" onclick="this.closest('.gift-modal-overlay').remove()" aria-label="Close">×</button>
       <div class="gift-header">
         <div class="gift-header-title">Leave a review</div>
-        <div class="gift-header-sub">Bumps your shop reward to 50% off — and helps other readers find the book.</div>
+        <div class="gift-header-sub">${SHOP_ENABLED ? 'Bumps your shop reward to 50% off — and helps other readers find the book.' : 'A few lines help other readers find the book.'}</div>
       </div>
 
       <div class="review-pane review-pane--write" data-pane="write">
@@ -2445,7 +2467,7 @@ function openReviewModal() {
         <label class="review-label">Your review</label>
         <textarea id="review-body" class="review-textarea" rows="6" maxlength="2000" placeholder="What did The Unfolding do to you?"></textarea>
         <div class="review-counter"><span id="review-counter">0</span> / 2000</div>
-        <button class="gift-cta-primary" onclick="submitReview('write')">Submit review · earn 50% off</button>
+        <button class="gift-cta-primary" onclick="submitReview('write')">${SHOP_ENABLED ? 'Submit review · earn 50% off' : 'Submit review'}</button>
       </div>
 
       <div id="review-status" class="review-status"></div>
@@ -2513,6 +2535,17 @@ function showReviewThanksPane(rating) {
   const modal = document.querySelector('.gift-modal.review-modal');
   if (!modal) return;
   const stars = '★'.repeat(rating) + '<span style="color:rgba(255,255,255,0.15)">' + '★'.repeat(5 - rating) + '</span>';
+  if (!SHOP_ENABLED) {
+    modal.innerHTML = `
+    <button class="gift-close" onclick="document.querySelectorAll('.gift-modal-overlay').forEach(o=>o.remove())" aria-label="Close">×</button>
+    <div class="gift-header">
+      <div class="gift-header-icon">🌿</div>
+      <div class="gift-header-title">Thank you.</div>
+      <div class="gift-header-sub">Your review is filed.</div>
+    </div>
+    <div class="review-thanks-rating">${stars}</div>`;
+    return;
+  }
   modal.innerHTML = `
     <button class="gift-close" onclick="document.querySelectorAll('.gift-modal-overlay').forEach(o=>o.remove()); openGiftModal();" aria-label="Close">×</button>
     <div class="gift-header">
@@ -2602,7 +2635,9 @@ function renderEmailGateChapter(n) {
       <div class="fg-lock-eyebrow">◈ Citizen credentials required</div>
       <h2 class="fg-lock-heading">The colony only transmits past chapter ${EMAIL_GATE_LIMIT} to citizens.</h2>
       <p class="fg-lock-body">
-        Sign in your designation and the rest of the cycle continues — chapters ${EMAIL_GATE_LIMIT + 1} through ${FREE_CHAPTERS_LIMIT} unlock immediately. The full archive (${FREE_CHAPTERS_LIMIT + 1}–${CHAPTER_COUNT}) follows on purchase.
+        ${SHOP_ENABLED
+          ? `Sign in your designation and the rest of the cycle continues — chapters ${EMAIL_GATE_LIMIT + 1} through ${FREE_CHAPTERS_LIMIT} unlock immediately. The full archive (${FREE_CHAPTERS_LIMIT + 1}–${CHAPTER_COUNT}) follows on purchase.`
+          : `Sign in your designation and the rest of the cycle continues: every chapter, in text and audio.`}
       </p>
       <button type="button" class="fg-lock-cta" id="fg-lock-open-${n}">
         Sign in my designation <span aria-hidden="true">→</span>
@@ -2694,7 +2729,7 @@ function renderChapter(ch) {
   let paraIndex = 0;
   let sceneIndex = 1;
   let prevSecType = null; // track previous section type for scene transitions
-  const previewNoteHtml = (currentChapter <= FREE_CHAPTERS_LIMIT)
+  const previewNoteHtml = (SHOP_ENABLED && currentChapter <= FREE_CHAPTERS_LIMIT)
     ? `<div class="ch-preview-note">Free preview up to chapter ${FREE_CHAPTERS_LIMIT}</div>`
     : '';
 

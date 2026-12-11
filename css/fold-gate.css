@@ -133,7 +133,7 @@ body.fg-open { overflow: hidden; }
 .fg-or::before { left: 0; }
 .fg-or::after  { right: 0; }
 .fg-or span { background: transparent; padding: 0 6px; }
-@media (prefers-color-scheme: dark) {
+@media all { /* the site is night-only: always use the night card */
   .fg-or::before, .fg-or::after { background: rgba(236,232,246,0.16); }
 }
 
@@ -229,7 +229,7 @@ body.fg-open { overflow: hidden; }
   outline: 2px solid #94397a;
   outline-offset: 3px;
 }
-@media (prefers-color-scheme: dark) {
+@media all { /* the site is night-only: always use the night card */
   .fg-pill {
     background: #07060f;
     border-color: rgba(236,232,246,0.22);
@@ -430,9 +430,10 @@ body.fg-open { overflow: hidden; }
   align-items: center;
   gap: 10px;
   padding: 13px 24px;
-  background: #e39acb;
-  border: 1px solid #e39acb;
-  color: #2a0814;
+  background: #ff5cc8;
+  border: 1px solid #ff5cc8;
+  color: #1f0418;
+  box-shadow: 0 0 14px rgba(255, 92, 200, 0.55), 0 0 44px rgba(179, 156, 255, 0.30);
   font-family: 'Jost', ui-monospace, monospace;
   font-size: 0.72rem;
   letter-spacing: 0.18em;
@@ -443,7 +444,7 @@ body.fg-open { overflow: hidden; }
   text-decoration: none;
   transition: background 0.15s, border-color 0.15s;
 }
-.fg-lock-cta:hover { background: #954c8b; border-color: #954c8b; }
+.fg-lock-cta:hover { background: #ff7ad3; border-color: #ff7ad3; }
 
 @media (max-width: 520px) {
   .fg-card { padding: 28px 22px 22px; }
@@ -452,7 +453,7 @@ body.fg-open { overflow: hidden; }
 }
 
 /* Dark scheme support for the paper card (matches the email template) */
-@media (prefers-color-scheme: dark) {
+@media all { /* the site is night-only: always use the night card */
   .fg-card {
     background:
       radial-gradient(ellipse at 50% 0%, rgba(227,154,203,0.10), transparent 60%),
@@ -468,8 +469,13 @@ body.fg-open { overflow: hidden; }
   .fg-input   { background: #07060f; border-color: rgba(236,232,246,0.18); color: #ece8f6; }
   .fg-input::placeholder { color: rgba(169,163,198,0.6); }
   .fg-input:focus { background: #0d0b1c; }
-  .fg-submit { background: #e39acb; border-color: #e39acb; color: #171331; }
-  .fg-submit:hover { background: #b0157f; border-color: #b0157f; }
+  .fg-submit { background: #ff5cc8; border-color: #ff5cc8; color: #1f0418; font-weight: 600;
+    box-shadow: 0 0 14px rgba(255, 92, 200, 0.55), 0 0 44px rgba(179, 156, 255, 0.30); }
+  .fg-submit:hover { background: #ff7ad3; border-color: #ff7ad3; }
+  .fg-submit[disabled] { background: rgba(255,92,200,0.35); border-color: transparent; box-shadow: none; }
+  .fg-card { border-top-color: #ff5cc8; border-bottom-color: #9cc5e8; box-shadow: 0 24px 60px rgba(0,0,0,0.55), 0 0 60px rgba(179,156,255,0.12); }
+  .fg-input:focus { border-color: #e39acb; box-shadow: 0 0 0 3px rgba(227,154,203,0.15); }
+  .fg-label .req { color: #e39acb; }
   .fg-id-card { background: #0d0b1c; }
   .fg-id-label, .fg-dismiss, .fg-frequency { color: #a9a3c6; }
   .fg-dismiss:hover { color: #f1eee9; }
