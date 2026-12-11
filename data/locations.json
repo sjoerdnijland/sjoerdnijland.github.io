@@ -284,7 +284,7 @@
     "aliases": "O1, The Eyes, Peeping Tom",
     "desc": "The surveillance and weather monitoring station in close orbit around Mairee. Originally part of the FNS Yggdrasil network. Tracks atmospheric events, spore storm formation, and surface movement. Data feeds directly to Orbital Command and FreyOps Central. Also known, less charitably, as the Peeping Tom. Nobody asks who else it watches.",
     "chapter": 2,
-    "image": "",
+    "image": "/assets/locations/orbit-one-the-eyes.webp",
     "narration": "Watches the weather. Tells us when the spore storms are coming. Also watches us. Less charitable name: the Peeping Tom. Nobody asks who else she watches."
   },
   {
@@ -296,7 +296,7 @@
     "aliases": "O2, The Lungs",
     "desc": "Atmospheric processing station in close orbit. Strips usable particles from the upper atmosphere — oxygen, nitrogen, trace compounds — and compresses them for life support distribution across the orbital network and surface facilities. Without it, the stations stop breathing. It does not stop working.",
     "chapter": 2,
-    "image": "",
+    "image": "/assets/locations/orbit-two-the-lungs.webp",
     "narration": "Strips usable particles from the upper atmosphere and pipes them to life support. The stations breathe because she breathes. She does not stop."
   },
   {
