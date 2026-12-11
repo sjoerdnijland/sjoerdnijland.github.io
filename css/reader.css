@@ -1707,7 +1707,7 @@ body.wiki-hints-on .para.active .wiki-link {
 
 /* ── New-edition chapter opener, scene headers, cast (design system, scoped by .ds) ── */
 .ch-hero.ds { padding: 40px 0 56px; }
-.ch-opener { width: min(300px, 70vw); margin: 0 auto 28px; padding: 24% 16%; }
+.ch-opener { width: min(300px, 70vw); margin: 0 auto 28px; padding: 0 36px; } /* px: % padding would resolve against the hero, not the frame */
 .ch-opener .ch-opener-icon { display: block; width: 56px; height: 56px; margin: 0 auto 18px; }
 .ch-opener .ch-eyebrow { font-family: var(--font-display); font-size: 12px; letter-spacing: .32em; color: var(--ink-muted); margin: 0 0 10px; }
 .ch-opener .ch-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(17px, 3vw, 21px); letter-spacing: .14em; line-height: 1.25; text-transform: uppercase; color: var(--ink); margin: 0; }
@@ -1737,3 +1737,6 @@ body.wiki-hints-on .para.active .wiki-link {
 @media (max-width: 900px) {
   .spk-mark { position: static; float: left; width: 22px; height: 22px; margin: 6px 10px 0 0; opacity: .8; }
 }
+/* letter-spacing adds space after the last letter; balance it so caps sit dead centre */
+.ch-opener .ch-title { padding-left: .14em; }
+.ch-opener .ch-eyebrow { padding-left: .32em; }
