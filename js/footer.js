@@ -31,6 +31,7 @@
         </div>
         <div class="footer-bottom">
           <span>&copy; 2026 STUART NYLAND &middot; ALL RIGHTS, QUIETLY, RESERVED.</span>
+          <span>DESIGN BY <a href="https://rubreart.com/" target="_blank" rel="noopener" style="color:inherit">RUBRE ART</a></span>
           <span>
             <a href="legal.html" style="color:var(--muted);text-decoration:none;margin-right:14px">Privacy &amp; Terms</a>
             <a href="https://the-unfolding.net/legal.html#contact" style="color:var(--muted);text-decoration:none;margin-right:14px">Contact</a>
