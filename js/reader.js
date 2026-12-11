@@ -2116,9 +2116,7 @@ async function injectReaderEndCard(n, chapterTitle) {
   card.innerHTML = `
     <div class="cec-label">Chapter ${n} complete</div>
     <div class="cec-title">${chapterTitle || ''}</div>
-    <div class="cec-sub">Vera and Milo are ready to discuss it.</div>
     <div class="cec-actions">
-      <button class="cec-btn secondary" onclick="openPodcastPanel()">🎙 Decoded — AI podcast review</button>
       ${primaryActionsHtml}
     </div>
     ${paywallNote}`;
@@ -2999,8 +2997,6 @@ function renderChapter(ch) {
   document.getElementById('chapter-content')?.querySelectorAll('.chapter-end-card').forEach(c => c.remove());
   injectReaderEndCard(currentChapter, ch.title);
 
-  // Show the FAB
-  document.getElementById('podcast-fab').classList.add('visible');
 }
 
 // ── Markup parser (*italic*, **bold**, ~~small caps~~, \n breaks) ──
@@ -3417,7 +3413,11 @@ function toggleWikiHints() {
 }
 
 // ── Podcast panel ────────────────────────────────────────
+// The AI podcast ("Decoded") is switched off: it generated paid TTS on every play.
+const PODCAST_ENABLED = false;
+
 function openPodcastPanel() {
+  if (!PODCAST_ENABLED) return;
   const panel  = document.getElementById('podcast-panel');
   const iframe = document.getElementById('podcast-iframe');
   const partQuery = CURRENT_PART !== 1 ? `&part=${CURRENT_PART}` : '';
@@ -3444,9 +3444,7 @@ function showNarrationChapterEnd() {
   card.innerHTML = `
     <div class="cec-label">Chapter ${n} complete</div>
     <div class="cec-title">${chapterNames[n] || ''}</div>
-    <div class="cec-sub">Vera and Milo are ready to discuss it.</div>
     <div class="cec-actions">
-      <button class="cec-btn secondary" onclick="openPodcastPanel()">🎙 Decoded — AI podcast review</button>
       ${hasNext
         ? `<button class="cec-btn primary" onclick="continueToNextChapter(${n + 1})">Continue to Chapter ${n + 1} →</button>`
         : `<a href="index.html#buy" class="cec-btn primary">Buy the eBook →</a>
@@ -3463,8 +3461,6 @@ function showNarrationChapterEnd() {
   // Also update the reader end card for when overlay closes
   injectReaderEndCard(n, chapterNames[n] || '');
 
-  // Show the podcast FAB
-  document.getElementById('podcast-fab').classList.add('visible');
 }
 
 function narrationOpenPodcast() {
