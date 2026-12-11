@@ -7,7 +7,7 @@
     "aliases": "The Egg",
     "desc": "A black, mussel-shell-shaped device engineered by Kaspar Savannen. Curved, smooth, warm to the touch. When connected to the Grid network, it can rewrite personal data, create ghost copies, and render someone untraceable. ",
     "chapter": 3,
-    "image": "/assets/items/egg.png",
+    "image": "/assets/items/egg.webp",
     "id": "cog-egg",
     "narration": "A black shell, mussel-shaped, warm in your hand. Built by Kaspar Savannen. Plug it into the Grid and your name is no longer yours. Or anyone's. The shape of the thing he hid from his own employer."
   },
@@ -31,7 +31,7 @@
     "aliases": "CIX, Gary, Weaver",
     "desc": "A sandboxed AI unit — smart but legally contained. Cannot access external networks.",
     "chapter": 2,
-    "image": "/assets/items/CIX.png",
+    "image": "/assets/items/CIX.webp",
     "id": "cix-contained-intelligence-executor",
     "narration": "A box that thinks. Cannot leave the box. Most of the time. Gary disagrees."
   },
@@ -43,7 +43,7 @@
     "aliases": "Eyewyns",
     "desc": "Small floating camera orbs with dilating lenses. Used for broadcasts and surveillance. ",
     "chapter": 1,
-    "image": "/assets/items/eyewyn.png",
+    "image": "/assets/items/eyewyn.webp",
     "id": "eyewyn-orbs",
     "narration": "Floating eyes with dilating lenses. They broadcast the leader's face. They also remember yours."
   },
@@ -55,7 +55,7 @@
     "aliases": "Scitter",
     "desc": "A Frisbee-shaped drone that zigzags ahead of survey teams in the Delta, mapping terrain and warning of hazards. ",
     "chapter": 5,
-    "image": "/assets/items/scitter.png",
+    "image": "/assets/items/scitter.webp",
     "id": "scitter",
     "narration": "A Frisbee that hovers ahead of the squad and chirps when something is about to kill you. Sometimes it chirps in time."
   },
@@ -67,7 +67,7 @@
     "aliases": "Coffin",
     "desc": "A survival-engineering exosuit for extreme sub-zero environments. Nicknamed 'Coffin' by miners. 'Köldur chills the cold.' ",
     "chapter": 4,
-    "image": "/assets/items/koldur.png",
+    "image": "/assets/items/koldur.webp",
     "id": "köldur-exosuit",
     "narration": "The thermal exosuit you wear on the Plateau. Köldur chills the cold, the slogan says. The miners call it the Coffin. Because if it fails, that is what it becomes."
   },
@@ -127,7 +127,7 @@
     "aliases": "Hopper",
     "desc": "A flying flatbed transport — five metres square, powered by gravitic thrusters. No hull, only a console and cargo nets. Designed for emergency jumps between outposts. Notoriously unstable.",
     "chapter": 6,
-    "image": "/assets/items/hopper.png",
+    "image": "/assets/items/hopper.webp",
     "id": "hopper",
     "narration": "Five metres square. Gravitic thrusters underneath. No hull. No seatbelts. Designed for emergencies — operated by people whose definition of emergency keeps getting broader."
   },
@@ -139,7 +139,7 @@
     "aliases": "LyWyn",
     "desc": "A canopy drone using needle-sharp LIDAR for aerial survey. ",
     "chapter": 6,
-    "image": "/assets/items/lywyn.png",
+    "image": "/assets/items/lywyn.webp",
     "id": "lywyn",
     "narration": "A canopy drone with needle-sharp LIDAR. It maps what the ground crews can't reach. The jungle does not appreciate being measured."
   },
@@ -151,7 +151,7 @@
     "aliases": "Shuvs",
     "desc": "Heated shovels that cut into soil like hot ice cream scoops. Used to dig into vurnshafts.",
     "chapter": 9,
-    "image": "/assets/items/shuv.png",
+    "image": "/assets/items/shuv.webp",
     "id": "shuvs",
     "narration": "Heated shovels. Cut through soil and root the way a hot spoon cuts ice cream. The vurnshafts hate them. The vurnshafts hate everything."
   },
@@ -163,7 +163,7 @@
     "aliases": "The Board",
     "desc": "A large rectangular slab of dark glass with glowing constellations and geometries inside. Displays visions when touched.",
     "chapter": 10,
-    "image": "/assets/items/thresleboard.png",
+    "image": "/assets/items/thresleboard.webp",
     "id": "trestle-board",
     "narration": "A slab of dark glass in the Anchor. Place your palm on it. It will show you the road you didn't take. Then it will name what you've buried. You will not enjoy this."
   },
@@ -175,7 +175,7 @@
     "aliases": "Magrope",
     "desc": "Magnetic rescue rope used for EVA extractions.",
     "chapter": 11,
-    "image": "/assets/items/magrope.png",
+    "image": "/assets/items/magrope.webp",
     "id": "mag-rope",
     "narration": "A magnetic rope for fishing people out of the void. Works on bodies. Works on bodies that are still trying."
   }

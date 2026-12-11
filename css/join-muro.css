@@ -72,8 +72,8 @@ body.join-muro-page::before {
   padding: 300px 28px 34px;
   border-bottom: 1px dashed var(--jm-line-dashed);
   border-radius: 2px;
-  /* frank_muro.png hero, referenced directly per lead's steer. */
-  background-image: url("../assets/char/frank_muro.png");
+  /* frank_muro.webp hero, referenced directly per lead's steer. */
+  background-image: url("../assets/char/frank_muro.webp");
   background-size: cover;
   background-position: center 22%;
   background-repeat: no-repeat;

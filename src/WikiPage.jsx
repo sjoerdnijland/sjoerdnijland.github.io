@@ -45,7 +45,7 @@ const WIKI = [
     tease: "Pulses in the periphery of anyone still plugged in.",
     body: `The successor-structure to terrestrial governance. Distributed, ambient, constant. Pulses three times and asks to be obeyed. The COG Egg is, among other things, a way to stop being plugged in.` },
   { cat: 'Place', id: 'mairee', name: 'Mairee', sub: 'Yreus System · second home',
-    img: 'assets/still-mairee.png',
+    img: 'assets/still-mairee.webp',
     tease: "From space, it looks like a jewel. Too bad we are the infection. And she knows it.",
     body: `Second planet of the Yreus System. Cataloged as habitable. Described in colonial brochures as "a soft green latitude." Was waiting for them. The jungle is called the Delta. The sky is pink for reasons no one has agreed on yet.` },
   { cat: 'Place', id: 'freya', name: 'FNS Freya / Homestead', sub: 'Flagship · Landed',

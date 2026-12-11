@@ -7,7 +7,7 @@
     "aliases": "The Homestead",
     "desc": "Named for the Norse goddess of fertility and struggle. The mission flagship, now deployed on Mairee, repurposed as the Freya Homestead. Contains FreyOps Central (FOX), Comms-Bay, Homestead Dome (assembly hall), Stasis Bay, storage locations, GRID operations, medical facilities, sports and entertainment, schools and daycare, mess halls, and residential hexagonal hab blocks. ",
     "chapter": 1,
-    "image": "/assets/fleet/freya.png",
+    "image": "/assets/fleet/freya.webp",
     "id": "fns-freya",
     "narration": "FNS Freya. The flagship. Named for the Norse goddess of fertility and struggle. Settled down on Mairee. Surrounded by a mountain range called the Sickle. Repurposed as a village. The Homestead."
   },
@@ -19,7 +19,7 @@
     "aliases": "Bris",
     "desc": "The last ship to breach the Fold before its collapse. Connection lost. Status: unknown.",
     "chapter": 2,
-    "image": "/assets/fleet/brisinger.png",
+    "image": "/assets/fleet/brisinger.webp",
     "id": "fns-brisinger",
     "narration": "FNS Brisinger. The last ship through the door before it slammed shut. Came out the other side wearing flowers. Do not ask. Do not board."
   },
@@ -31,7 +31,7 @@
     "aliases": "Dáinn",
     "desc": "Carries critical industrial machinery including ore processors and reactor parts for the Plateau. Contains the Stingray shuttle, the Orrery lab, Mess Halls, and the Tank therapy space.",
     "chapter": 1,
-    "image": "/assets/fleet/dainn.png",
+    "image": "/assets/fleet/dainn.webp",
     "id": "fns-dáinn",
     "narration": "FNS Dáinn. The toolbox. Reactors. Ore processors. The engines of the next century. Without her, it's back to Stone Age."
   },
@@ -43,7 +43,7 @@
     "aliases": "The Tree, Yggdrasil",
     "desc": "Arrived first to establish the Mairee bridgehead. Dismantled into the orbital network: Root rings at the Homestead, Leaf became the Delta camp, Trunk became Orbital Command.",
     "chapter": 2,
-    "image": "/assets/fleet/yggdrasil.png",
+    "image": "/assets/fleet/yggdrasil.webp",
     "id": "fns-yggdrasil",
     "narration": "FNS Yggdrasil. The Tree. Cut into pieces to prop up the ceiling. Her roots became the Homestead. Her leaf became the Delta camp. Her trunk became Orbital Command. Whoever named her was an optimist."
   },
@@ -55,7 +55,7 @@
     "aliases": "The Anvil, The Plateau",
     "desc": "The industrial ship, landed and deployed onto the Plateau to form the Ivaldi Operations Base. Houses the Maw ore processor, the Masonic order's secret chambers including the Star Chamber and the Anchor.",
     "chapter": 3,
-    "image": "/assets/fleet/ivaldi.png",
+    "image": "/assets/fleet/ivaldi.webp",
     "id": "fns-ivaldi",
     "narration": "FNS Ivaldi. The Anvil. Dropped onto the Plateau and told to stay there. The Masons live in her belly now. They built a temple in the basement. Of course they did."
   },
@@ -67,7 +67,7 @@
     "aliases": "Bygul",
     "desc": "One of two two-million-ton cargo haulers tethered to Orbital Command. Carries botanical ecosystem cargo for the Delta.",
     "chapter": 5,
-    "image": "/assets/fleet/bygul-trjegul.png",
+    "image": "/assets/fleet/bygul-trjegul.webp",
     "id": "fns-bygul",
     "narration": "FNS Bygul. Two million tons of cargo, tethered in orbit, waiting patiently to be unloaded. Patiently is generous. Her captain is not."
   },
@@ -79,7 +79,7 @@
     "aliases": "Trjegul",
     "desc": "One of two two-million-ton cargo haulers tethered to Orbital Command, commanded by the sharp-tongued Captain Mei Chezin. ",
     "chapter": 5,
-    "image": "/assets/fleet/bygul-trjegul.png",
+    "image": "/assets/fleet/bygul-trjegul.webp",
     "id": "fns-trjegul",
     "narration": "FNS Trjegul. Bygul's twin. Same cargo. Different captain — the one who reads the Fleet Charter at the Directorate on an open channel. Patience ran out about a click ago."
   },
@@ -139,7 +139,7 @@
     "aliases": "",
     "desc": "A sleek black composite shuttle home to theFNS Dáinn, broad-winged, built to absorb light and radar. Used to probe the Brisinger. Piloted by Alistair Hale.",
     "chapter": 6,
-    "image": "/assets/fleet/stingray.png",
+    "image": "/assets/fleet/stingray.webp",
     "id": "stingray",
     "narration": "Stingray. Built to absorb light and questions. When somebody needs to look at something nobody is supposed to look at, this is what they take out."
   },
@@ -151,7 +151,7 @@
     "aliases": "",
     "desc": "Corbin's personal executive shuttle capable of crossing the Corridor.",
     "chapter": 6,
-    "image": "/assets/fleet/depeche.png",
+    "image": "/assets/fleet/depeche.webp",
     "id": "depeche",
     "narration": "Depeche. Corbin's ride. Black. Quiet. Punctual. Her arrival is never good news."
   },
@@ -163,7 +163,7 @@
     "aliases": "",
     "desc": "Light-class shuttle piloted by Nabiha Al-Fahim. Capable of scouting terrain.",
     "chapter": 7,
-    "image": "/assets/fleet/beetle.png",
+    "image": "/assets/fleet/beetle.webp",
     "id": "beetle",
     "narration": "Beetle. Nabiha's shuttle. Small. Ugly. Indestructible. Pilots love her. Engineers do not."
   },
@@ -175,7 +175,7 @@
     "aliases": "",
     "desc": "Escort-class shuttle stationed on Orbital Command.",
     "chapter": 7,
-    "image": "/assets/fleet/vanguard.png",
+    "image": "/assets/fleet/vanguard.webp",
     "id": "vanguard",
     "narration": "Vanguard. Bellamy's gun. A small escort with teeth, parked on Orbital Command. Brought out when the Directorate has run out of polite words."
   }

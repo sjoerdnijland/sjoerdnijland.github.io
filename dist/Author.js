@@ -12,7 +12,7 @@ function Author() {
   }, /*#__PURE__*/React.createElement("div", {
     className: "portrait-frame"
   }, /*#__PURE__*/React.createElement("img", {
-    src: "assets/author-nyland.png",
+    src: "assets/author-nyland.webp",
     alt: "Stuart Nyland",
     className: "portrait-img",
     width: "500",

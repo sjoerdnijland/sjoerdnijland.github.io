@@ -315,7 +315,7 @@ function FeedPage() {
     className: "btn btn-ghost"
   }, "Load the next 20 \u2192"))))), /*#__PURE__*/React.createElement("style", null, `
         .feed-page { padding-top: 100px; }
-        .fp-header { padding: 80px 0 60px; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, rgba(6,22,25,0.85), rgba(6,22,25,1)), url("assets/still-floating.png") center/cover; }
+        .fp-header { padding: 80px 0 60px; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, rgba(6,22,25,0.85), rgba(6,22,25,1)), url("assets/still-floating.webp") center/cover; }
         .fp-title { font-size: clamp(3rem, 6vw, 5rem); margin: 14px 0 16px; }
         .fp-title em { color: var(--rose); font-style: italic; }
         .fp-sub { font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.14em; color: var(--muted); text-transform: uppercase; }
