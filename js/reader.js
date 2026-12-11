@@ -2222,6 +2222,8 @@ async function buildWikiIndex() {
       wikiIndex[n.toLowerCase()] = entry;
     });
     if (entry.id) wikiById[entry.id] = entry;
+    const bare = (entry.name || '').replace(/^FNS\s+/, '');
+    if (entry.tag === 'ship' && bare !== entry.name && bare.length >= 4) wikiIndex[bare.toLowerCase()] ??= entry;
   });
 }
 
@@ -2764,6 +2766,9 @@ function preloadChapterSfx(ch) {
   if (tags.size) console.log('[SFX] Preloading ' + tags.size + ' effect(s):', [...tags].join(', '));
 }
 
+// Location / ship icons available in the design system (css/components.css)
+const DS_ICONS = new Set(['alsvin','beetle','brisinger','caldera','dainn','delta','depeche','freyops','holm','homestead','leaf','o3','orbital-command','plateau','solbay','stingray','undergrowth']);
+
 // Chapter data and per-scene place/icon, for the narration stage
 let currentChapterData = null;
 let sceneMeta = {};
@@ -2795,6 +2800,37 @@ function renderChapter(ch) {
             <img src="${escAttr(e.image)}" alt="" loading="lazy"/><span>${e.name.split(' ')[0]}</span></button>`;
         }).join('')}</div>
       </div>` : '';
+  // Ships named in this chapter (by name, bare name or alias), in order of first mention
+  const chText = ch.sections.flatMap(sec => [
+    ...(sec.paragraphs || []).map(p => typeof p === 'string' ? p : p.text),
+    ...((sec.stanzas || []).flatMap(st => Array.isArray(st) ? st : (st.lines || []))),
+  ]).join(' \n ').replace(/\*|\[[^\]]*\]/g, '');
+  const shipHits = [];
+  Object.values(wikiById).filter(e => e.tag === 'ship').forEach(e => {
+    const names = [e.name, (e.name || '').replace(/^FNS\s+/, ''), ...String(e.aliases || '').split(',')]
+      .map(n => n && n.trim()).filter(n => n && n.length >= 4);
+    let first = Infinity;
+    names.forEach(n => {
+      const m = new RegExp(`(?<![\\p{L}\\d-])${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\d-])`, 'iu').exec(chText);
+      if (m && m.index < first) first = m.index;
+    });
+    if (first < Infinity) shipHits.push([first, e]);
+  });
+  shipHits.sort((a, b) => a[0] - b[0]);
+  const shipsHtml = shipHits.length ? `
+      <div class="ch-cast ch-ships" aria-label="Ships in this chapter">
+        <span class="ch-cast-label">Ships</span>
+        <div class="ch-cast-list">${shipHits.map(([, e]) => {
+          const icon = (e.id || '').replace(/^fns-/, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+          const thumb = e.image
+            ? `<img src="${escAttr(e.image)}" alt="" loading="lazy"/>`
+            : DS_ICONS.has(icon)
+              ? `<span class="ch-ship-icon"><span class="tu-icon" data-icon="${escAttr(icon)}"></span></span>`
+              : `<span class="ch-ship-icon"><span class="ch-ship-initial">${escAttr((e.name || '?').replace(/^FNS\s+/, '').charAt(0))}</span></span>`;
+          return `<button type="button" class="ch-cast-item ch-ship" onclick="openWikiPopupById('${escAttr(e.id)}')" title="${escAttr(e.name)}">
+            ${thumb}<span>${(e.name || '').replace(/^FNS\s+/, '')}</span></button>`;
+        }).join('')}</div>
+      </div>` : '';
   const openerKind = ch.opener || 'mechanic';
   const iconHtml = ch.icon
     ? `<span class="tu-icon${openerKind === 'organic' ? ' tu-icon--organic' : ''} ch-opener-icon" data-icon="${escAttr(ch.icon)}" aria-hidden="true"></span>` : '';
@@ -2818,6 +2854,7 @@ function renderChapter(ch) {
         <p class="ch-narrate-hint">Immersive · Full cast</p>
       </div>
       ${castHtml}
+      ${shipsHtml}
     </div>`;
 
   ch.sections.forEach((sec) => {
@@ -3328,6 +3365,7 @@ function openWikiPopup(encodedName, direct) {
   const TAG_LABELS = { char:'Character', ship:'Ship', loc:'Location', item:'Item / Tech', ai:'AI', org:'Faction / Org', biology:'Biology', lore:'Lore' };
   const popup = document.getElementById('wiki-popup');
   popup.classList.toggle('wp-has-img', !!entry.image);
+  popup.dataset.tag = entry.tag || '';
   popup.innerHTML = `
     ${entry.image ? `<div class="wp-img" style="background-image:url('${escAttr(entry.image)}')"></div>` : ''}
     <div class="wp-head">
