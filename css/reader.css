@@ -1749,8 +1749,8 @@ button.ch-cast-item { background: none; border: 0; padding: 0; cursor: pointer; 
 button.spk-mark { padding: 0; border: 0; background: none; cursor: pointer; pointer-events: auto; }
 button.spk-mark:hover { opacity: 1; }
 /* ── Narration stage: cover line art, scene icon + place, speaking character ── */
-.narration-overlay { isolation: isolate; overflow: hidden; }
-.narration-art { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .22;
+.narration-overlay { isolation: isolate; }
+.narration-art { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .22;
   background: linear-gradient(160deg, var(--ice) 0%, var(--iris) 55%, var(--bloom) 100%);
   -webkit-mask: url(/assets/ui/frames/frame-mechanic.webp) center / 100% 100% no-repeat;
           mask: url(/assets/ui/frames/frame-mechanic.webp) center / 100% 100% no-repeat;
@@ -1774,10 +1774,22 @@ button.spk-mark:hover { opacity: 1; }
   box-shadow: 0 0 22px rgba(156,197,232,.25), 0 0 50px rgba(179,156,255,.15); border: 1px solid rgba(156,197,232,.35); }
 .narration-ships .nsh-btn .ch-ship-icon .tu-icon { width: 56px; height: 56px; }
 .narration-ships .nsh-btn:hover { color: var(--ink); }
+/* Speaker and ships: above the text on desktop; on small screens one row under the text */
+.narration-figures { display: contents; }
 @media (max-width: 1100px) {
-  .narration-ships { position: static; transform: none; display: flex; justify-content: center; height: 0; overflow: visible; }
-  .narration-ships.on { transform: none; height: auto; margin-bottom: 18px; }
-  .narration-ships .nsh-btn img, .narration-ships .nsh-btn .ch-ship-icon { width: 96px; height: 56px; }
+  .narration-figures { display: flex; order: 3; flex-shrink: 0; justify-content: center; align-items: flex-start; gap: 18px; margin: 10px 0 0; min-height: 0; }
+  .narration-figures:has(.on) { margin-bottom: 92px; } /* clear the fixed player controls */
+  .narration-text { order: 2; }
+  .narration-speaker { height: auto; margin: 0; transform: none; }
+  .narration-speaker:not(.on) { display: none; }
+  .narration-speaker.on { margin: 0; }
+  .narration-speaker img { width: 52px !important; height: 52px !important; }
+  .narration-speaker .nsp-name, .narration-ships .nsh-btn { font-size: 10px; letter-spacing: .2em; }
+  .narration-ships { position: static; transform: none; display: flex; gap: 14px; }
+  .narration-ships:not(.on) { display: none; }
+  .narration-ships.on { transform: none; }
+  .narration-ships .nsh-btn img, .narration-ships .nsh-btn .ch-ship-icon { width: 84px; height: 52px; }
+  .narration-ships .nsh-btn .ch-ship-icon .tu-icon { width: 34px; height: 34px; }
 }
 
 .narration-counter.ds { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 28px; font-family: var(--font-display); text-transform: uppercase; }
