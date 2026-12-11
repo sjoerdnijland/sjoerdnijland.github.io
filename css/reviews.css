@@ -1,0 +1,87 @@
+/* Reviews page — The Unfolding. Built on tokens.css + components.css + landing.css (base, nav, footer). */
+
+.nav ul a[aria-current="page"] { color: var(--ink); }
+
+/* ── Hero: the lead quote ───────────────────────── */
+.rv-hero { padding-block: clamp(var(--space-12), 8vw, var(--space-24)) var(--space-12); background:
+  radial-gradient(ellipse 60% 80% at 80% 0%, color-mix(in srgb, var(--iris) 14%, transparent), transparent 70%),
+  radial-gradient(ellipse 50% 70% at 0% 100%, color-mix(in srgb, var(--glow) 10%, transparent), transparent 70%),
+  var(--ground); }
+.rv-h1 {
+  font-family: var(--font-display); font-weight: 600; text-transform: uppercase;
+  font-size: clamp(40px, 7vw, 84px); letter-spacing: .16em; line-height: 1; margin: 0 0 var(--space-12);
+}
+.rv-lead { display: flex; align-items: center; gap: clamp(var(--space-6), 4vw, var(--space-12)); margin: 0; max-width: 980px; }
+.rv-lead img { width: clamp(96px, 12vw, 150px); height: auto; flex: none; filter: drop-shadow(0 0 22px color-mix(in srgb, var(--glow) 30%, transparent)); }
+.rv-lead blockquote { margin: 0 0 var(--space-4); font-family: var(--font-serif); font-weight: 500; font-size: clamp(30px, 4.6vw, 58px); line-height: 1.12; }
+.rv-lead figcaption { font-family: var(--font-display); font-size: 13px; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-muted); }
+
+/* ── Stars ──────────────────────────────────────── */
+.rv-stars { color: var(--glow); letter-spacing: .18em; font-size: 15px; white-space: nowrap;
+  text-shadow: 0 0 10px color-mix(in srgb, var(--glow) 55%, transparent); }
+.rv-stars .off { color: var(--rule); text-shadow: none; }
+
+/* ── Critics ────────────────────────────────────── */
+.rv-critics { background: var(--ground-deep); }
+.rv-critic-list { display: grid; gap: var(--space-6); max-width: 880px; }
+.rv-critic { background: var(--surface); padding: clamp(var(--space-6), 3vw, var(--space-8)); border-top: 2px solid var(--bloom); }
+.rv-critic--iris { border-top-color: var(--iris); }
+.rv-critic--ice  { border-top-color: var(--ice); }
+.rv-critic header { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); margin-bottom: var(--space-4); }
+.rv-source { margin: 0; font-family: var(--font-display); font-size: 12px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-muted); }
+.rv-source a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); }
+.rv-source a:hover { color: var(--ink); border-color: var(--ink-muted); }
+.rv-headline { margin: 0 0 var(--space-3); font-family: var(--font-serif); font-weight: 500; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.3; }
+.rv-by { margin: 0; font-family: var(--font-display); font-size: 14px; letter-spacing: .08em; color: var(--ink-muted); }
+
+.rv-more { margin-top: var(--space-6); border-top: 1px solid var(--rule); }
+.rv-more summary {
+  list-style: none; cursor: pointer; padding-top: var(--space-4);
+  font-family: var(--font-display); font-size: 13px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--bloom);
+}
+.rv-more summary::-webkit-details-marker { display: none; }
+.rv-more summary::after { content: " ↓"; }
+.rv-more[open] summary::after { content: " ↑"; }
+.rv-more .close, .rv-more[open] .open { display: none; }
+.rv-more[open] .close { display: inline; }
+.rv-more summary:hover { color: var(--ink); }
+.rv-more summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+.rv-body { margin-top: var(--space-6); font-size: 18px; line-height: 1.7; }
+.rv-body p { margin: 0 0 1em; }
+.rv-body mark { background: none; color: var(--bloom); }
+
+.rv-scores { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 520px; gap: 1px; margin: var(--space-6) 0 0; background: var(--rule); border: 1px solid var(--rule); }
+.rv-scores div { background: var(--surface-raised); padding: var(--space-2) var(--space-2) var(--space-3); text-align: center; }
+.rv-scores dt { font-family: var(--font-display); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-muted); }
+.rv-scores dd { margin: var(--space-1) 0 0; font-family: var(--font-display); font-size: 17px; font-weight: 500; }
+.rv-scores .total dd { color: var(--glow); }
+
+/* ── Readers ────────────────────────────────────── */
+.rv-reader-grid { columns: 3 300px; column-gap: var(--space-6); }
+.rv-reader { break-inside: avoid; margin: 0 0 var(--space-6); padding: var(--space-6); background: var(--surface); border-left: 2px solid var(--bloom); }
+.rv-reader--iris { border-left-color: var(--iris); }
+.rv-reader--ice  { border-left-color: var(--ice); }
+.rv-reader header { display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4); }
+.rv-avatar {
+  width: 40px; height: 40px; border-radius: 50%; flex: none; display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--glow), var(--iris) 55%, var(--ice)); color: var(--on-glow);
+  font-family: var(--font-display); font-weight: 600; font-size: 16px;
+}
+.rv-who { display: flex; flex-direction: column; line-height: 1.3; margin-right: auto; }
+.rv-who strong { font-family: var(--font-display); font-weight: 500; font-size: 15px; letter-spacing: .04em; }
+.rv-who span { font-family: var(--font-display); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-muted); }
+.rv-reader > .rv-stars { display: block; margin-bottom: var(--space-3); }
+.rv-reader blockquote { margin: 0 0 var(--space-4); font-size: 18px; line-height: 1.6; }
+.rv-link { font-family: var(--font-display); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; color: var(--bloom); }
+.rv-link:hover { color: var(--ink); }
+.rv-empty { color: var(--ink-muted); font-style: italic; }
+
+/* ── Share ──────────────────────────────────────── */
+.rv-share { background: var(--ground-deep); text-align: center; }
+.rv-share .title { margin-bottom: var(--space-4); }
+.rv-share-note { margin: 0 auto var(--space-8); color: var(--ink-muted); max-width: var(--measure); }
+
+@media (max-width: 640px) {
+  .rv-lead { flex-direction: column; align-items: flex-start; }
+  .rv-critic header { flex-direction: column; gap: var(--space-2); }
+}

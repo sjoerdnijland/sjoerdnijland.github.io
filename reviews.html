@@ -1,401 +1,29 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="night">
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Reviews — The Unfolding</title>
-<meta name="description" content="What readers are saying about The Unfolding, a novel by S. Nyland."/>
+<meta name="description" content="What critics and readers say about The Unfolding, a psychedelic space opera by S. Nyland."/>
 <link rel="icon" href="favicon.ico" sizes="any"/>
 <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
 <link rel="apple-touch-icon" href="favicon-180.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Zeyada&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@400;500;600&family=Zeyada&display=swap" />
+<link rel="stylesheet" href="css/tokens.css" />
+<link rel="stylesheet" href="css/components.css" />
+<link rel="stylesheet" href="css/landing.css" />
+<link rel="stylesheet" href="css/reviews.css" />
+<link rel="stylesheet" href="css/fold-gate.css" />
 <link rel="stylesheet" href="css/mark.css" />
-<style>
-  .rv-wrap {
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 80px 28px 120px;
-    color: var(--ivory);
-  }
-  .rv-back {
-    display: inline-flex; gap: 8px; align-items: center;
-    font-family: var(--mono); font-size: 0.66rem;
-    letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--muted); text-decoration: none;
-    margin-bottom: 40px;
-    transition: color 0.2s;
-  }
-  .rv-back:hover { color: var(--ivory); }
-  .rv-eyebrow {
-    font-family: var(--mono);
-    font-size: 0.62rem;
-    letter-spacing: 0.28em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 16px;
-  }
-  .rv-title {
-    font-family: var(--serif);
-    font-weight: 300;
-    font-size: clamp(2rem, 4vw, 2.8rem);
-    line-height: 1.05;
-    color: var(--ivory);
-    margin: 0 0 10px;
-  }
-  .rv-title em { color: var(--rose); font-style: italic; }
-  .rv-subtitle {
-    font-family: var(--serif);
-    font-style: italic;
-    color: var(--muted);
-    font-size: 1.05rem;
-    margin: 0 0 56px;
-  }
-
-  .rv-loading {
-    text-align: center;
-    padding: 60px 0;
-    font-family: var(--serif);
-    font-style: italic;
-    color: var(--muted);
-  }
-  .rv-empty {
-    text-align: center;
-    padding: 60px 24px;
-    font-family: var(--serif);
-    font-size: 1.1rem;
-    color: var(--muted);
-    line-height: 1.6;
-    border: 1px dashed var(--line);
-    border-radius: 4px;
-  }
-  .rv-empty em { color: var(--ivory-2, var(--ivory)); font-style: italic; }
-
-  .rv-list { display: flex; flex-direction: column; gap: 28px; }
-
-  .rv-card {
-    border: 1px solid var(--line);
-    border-radius: 4px;
-    padding: 28px 26px;
-    background: rgba(13,11,28,0.5);
-    transition: border-color 0.2s;
-  }
-  .rv-card:hover { border-color: rgba(255,255,255,0.14); }
-
-  .rv-card-head {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    margin-bottom: 14px;
-  }
-  .rv-avatar {
-    width: 40px; height: 40px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 1px solid var(--line-strong);
-    background: rgba(255,255,255,0.04);
-    flex-shrink: 0;
-  }
-  .rv-avatar--placeholder {
-    display: flex; align-items: center; justify-content: center;
-    font-family: var(--serif);
-    font-size: 1.1rem;
-    color: var(--muted);
-  }
-  .rv-meta { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
-  .rv-name {
-    font-family: var(--serif);
-    font-size: 1.1rem;
-    font-weight: 500;
-    color: var(--ivory);
-  }
-  .rv-sub {
-    font-family: var(--mono);
-    font-size: 0.6rem;
-    letter-spacing: 0.14em;
-    color: var(--muted);
-    text-transform: uppercase;
-    display: flex;
-    gap: 12px;
-    align-items: center;
-    flex-wrap: wrap;
-  }
-  .rv-source {
-    border: 1px solid var(--line);
-    padding: 1px 8px;
-    border-radius: 2px;
-    font-size: 0.55rem;
-    letter-spacing: 0.16em;
-  }
-  .rv-source--goodreads { color: #d6b87a; border-color: rgba(214,184,122,0.35); }
-  .rv-source--curated   { color: var(--muted); }
-  .rv-source--site      { color: #ff5cc8;  border-color: rgba(255,92,200,0.35); }
-  .rv-source--rf        { color: #e8a47c;  border-color: rgba(232,164,124,0.45); }
-  .rv-source--amazon    { color: #ff9f43;  border-color: rgba(255,159,67,0.4); }
-
-  /* Section dividers between critical and reader reviews */
-  .rv-section-heading {
-    font-family: var(--mono);
-    font-size: 0.66rem;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin: 12px 0 22px;
-    display: flex; align-items: center; gap: 14px;
-  }
-  .rv-section-heading::before,
-  .rv-section-heading::after {
-    content: ''; flex: 1; height: 1px; background: var(--line);
-  }
-  .rv-section-heading + .rv-list { margin-bottom: 48px; }
-
-  /* Critical (editorial) review card */
-  .rv-card--critical {
-    border-color: rgba(232,164,124,0.35);
-    background: rgba(232,164,124,0.04);
-  }
-  .rv-card--critical:hover { border-color: rgba(232,164,124,0.55); }
-  .rv-card--critical .rv-avatar--placeholder {
-    color: #e8a47c;
-    border-color: rgba(232,164,124,0.45);
-  }
-  .rv-card--critical .rv-body { margin-bottom: 14px; }
-  .rv-card--critical .rv-body:last-of-type { margin-bottom: 0; }
-  .rv-card--critical .rv-body mark {
-    background: transparent;
-    color: #e8a47c;
-    font-style: italic;
-    padding: 0;
-  }
-
-  /* Per-segment score grid for critical reviews */
-  .rv-scores {
-    display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 0;
-    margin: 4px 0 22px;
-    border: 1px solid rgba(232,164,124,0.18);
-    border-radius: 3px;
-    overflow: hidden;
-    background: rgba(232,164,124,0.025);
-  }
-  .rv-score-cell {
-    padding: 10px 8px;
-    text-align: center;
-    border-right: 1px solid rgba(232,164,124,0.12);
-    display: flex; flex-direction: column; gap: 4px;
-    align-items: center; justify-content: center;
-  }
-  .rv-score-cell:last-child { border-right: none; }
-  .rv-score-label {
-    font-family: var(--mono);
-    font-size: 0.5rem;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--muted);
-    line-height: 1.2;
-  }
-  .rv-score-value {
-    font-family: var(--serif);
-    font-size: 1.05rem;
-    color: var(--ivory);
-    font-weight: 400;
-    line-height: 1;
-    font-variant-numeric: tabular-nums;
-  }
-  .rv-score-cell--total {
-    background: rgba(232,164,124,0.07);
-  }
-  .rv-score-cell--total .rv-score-label { color: #e8a47c; letter-spacing: 0.2em; }
-  .rv-score-cell--total .rv-score-value { color: #e8a47c; font-weight: 500; }
-
-  @media (max-width: 620px) {
-    .rv-scores { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .rv-score-cell:nth-child(3n) { border-right: none; }
-    .rv-score-cell { border-bottom: 1px solid rgba(232,164,124,0.12); }
-    .rv-score-cell:nth-last-child(-n+3) { border-bottom: none; }
-  }
-
-  .rv-stars { font-size: 1rem; letter-spacing: 1px; color: #f4ce74; line-height: 1; }
-  .rv-stars .empty { color: rgba(255,255,255,0.15); }
-
-  .rv-body {
-    font-family: var(--serif);
-    font-size: 1.12rem;
-    line-height: 1.6;
-    color: var(--ivory);
-    margin: 0;
-    white-space: pre-line;
-  }
-  .rv-body--quote::before { content: '“'; opacity: 0.5; }
-  .rv-body--quote::after  { content: '”'; opacity: 0.5; }
-
-  .rv-link {
-    display: inline-flex; align-items: center; gap: 6px;
-    margin-top: 14px;
-    font-family: var(--mono);
-    font-size: 0.62rem;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--rose);
-    text-decoration: none;
-    transition: opacity 0.2s;
-  }
-  .rv-link:hover { opacity: 0.75; }
-
-  /* Instagram link card — used when instagram_url is set but no embed */
-  .rv-ig-link {
-    display: inline-flex; align-items: center; gap: 8px;
-    margin-top: 14px;
-    margin-right: 14px;
-    padding: 7px 12px;
-    font-family: var(--mono);
-    font-size: 0.6rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: #e1306c;
-    text-decoration: none;
-    border: 1px solid rgba(225,48,108,0.35);
-    border-radius: 2px;
-    background: rgba(225,48,108,0.04);
-    transition: background 0.15s, border-color 0.15s;
-  }
-  .rv-ig-link:hover {
-    background: rgba(225,48,108,0.1);
-    border-color: rgba(225,48,108,0.55);
-  }
-  .rv-ig-icon {
-    width: 14px; height: 14px;
-    display: inline-block;
-    background: linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);
-    border-radius: 3px;
-    position: relative;
-    flex-shrink: 0;
-  }
-  .rv-ig-icon::after {
-    content: '';
-    position: absolute;
-    inset: 3px;
-    border: 1.5px solid white;
-    border-radius: 50%;
-  }
-
-  /* Instagram iframe embed — opt-in via instagram_embed: true.
-     Sized roughly 9:16 portrait to match the typical Instagram post layout. */
-  .rv-ig-embed {
-    margin: 16px auto 0;
-    border: 1px solid var(--line);
-    border-radius: 4px;
-    overflow: hidden;
-    background: rgba(255,255,255,0.02);
-    width: 100%;
-    max-width: 420px;
-  }
-  .rv-ig-embed iframe {
-    display: block;
-    width: 100%;
-    height: 720px;
-    border: 0;
-    background: transparent;
-  }
-  @media (max-width: 480px) {
-    .rv-ig-embed iframe { height: 640px; }
-  }
-
-  .rv-cta {
-    margin-top: 64px;
-    padding: 32px 26px;
-    border: 1px solid var(--line);
-    border-radius: 4px;
-    text-align: center;
-    background: rgba(255,92,200,0.04);
-  }
-  .rv-cta-title {
-    font-family: var(--serif);
-    font-size: 1.4rem;
-    font-weight: 300;
-    color: var(--ivory);
-    margin: 0 0 8px;
-  }
-  .rv-cta-sub {
-    font-family: var(--serif);
-    font-style: italic;
-    color: var(--muted);
-    font-size: 1rem;
-    margin: 0 0 18px;
-    line-height: 1.5;
-  }
-  .rv-cta-btn {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 12px 22px;
-    background: #ff5cc8; border: 1px solid #ff5cc8; color: #1f0418;
-    font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.16em;
-    text-transform: uppercase; text-decoration: none; border-radius: 2px;
-    transition: background 0.15s, border-color 0.15s, transform 0.15s;
-  }
-  .rv-cta-btn:hover { background: #ff7ad3; border-color: #ff7ad3; }
-
-  /* Top CTA — sits between subtitle and the reviews list */
-  .rv-top-cta {
-    display: flex; align-items: center; gap: 16px;
-    margin: 0 0 48px;
-    padding: 18px 22px;
-    border: 1px solid rgba(255,92,200,0.25);
-    background: rgba(255,92,200,0.04);
-    border-radius: 4px;
-    flex-wrap: wrap;
-  }
-  .rv-top-cta-note {
-    font-family: var(--mono); font-size: 0.6rem;
-    letter-spacing: 0.14em; color: var(--muted);
-    text-transform: uppercase;
-    flex: 1; min-width: 200px;
-  }
-
-  /* Sticky floating button — visible after scrolling past the top CTA */
-  .rv-sticky {
-    position: fixed;
-    right: 24px;
-    bottom: 24px;
-    display: inline-flex; align-items: center; gap: 10px;
-    padding: 14px 22px;
-    background: #ff5cc8; border: 1px solid #ff5cc8; color: #1f0418;
-    font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.16em;
-    text-transform: uppercase; text-decoration: none; border-radius: 30px;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.4);
-    z-index: 1000;
-    opacity: 0;
-    pointer-events: none;
-    transform: translateY(16px);
-    transition: opacity 0.25s ease, transform 0.25s ease, background 0.15s, border-color 0.15s;
-  }
-  .rv-sticky.rv-sticky--visible {
-    opacity: 1;
-    pointer-events: auto;
-    transform: translateY(0);
-  }
-  .rv-sticky:hover { background: #ff7ad3; border-color: #ff7ad3; }
-  .rv-sticky-icon { font-size: 1rem; line-height: 1; }
-
-  @media (max-width: 520px) {
-    .rv-wrap { padding: 60px 16px 80px; }
-    .rv-card { padding: 22px 18px; }
-    .rv-body { font-size: 1.04rem; }
-    .rv-top-cta { flex-direction: column; align-items: stretch; text-align: center; }
-    .rv-top-cta-note { text-align: center; }
-    .rv-sticky { right: 16px; bottom: 16px; padding: 12px 16px; font-size: 0.62rem; border-radius: 26px; }
-    .rv-sticky-label { display: none; } /* icon-only on small screens */
-    .rv-sticky-icon { font-size: 1.2rem; }
-  }
-</style>
 </head>
-<body class="grain">
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav class="nav" id="nav">
-  <a href="index.html" class="nav-logo">
-    <svg class="mark" viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
 <defs><linearGradient id="tu-sheen-g" gradientUnits="userSpaceOnUse" x1="4" y1="2" x2="28" y2="30"><stop offset="0" stop-color="var(--glow,#ff5cc8)"/><stop offset=".55" stop-color="var(--iris,#b39cff)"/><stop offset="1" stop-color="var(--ice,#9cc5e8)"/></linearGradient></defs>
 <g fill="none" stroke="url(#tu-sheen-g)" stroke-linecap="round" stroke-linejoin="round">
 <path pathLength="1" class="mk-wave" d="M10 3.2 Q16 0.2 22 3.2" stroke-width=".8"/><path pathLength="1" class="mk-wave mk-wave2" d="M12.4 0.9 Q16 -1 19.6 0.9" stroke-width=".7"/>
@@ -405,323 +33,194 @@
 <path pathLength="1" class="mk-stem" d="M16 21.5 L16 30" stroke-width="1"/>
 <path pathLength="1" class="mk-curl" d="M16 27 C13.2 27 11.8 25.2 12.6 23.9 C13.3 22.9 14.6 23.5 14.1 24.4" stroke-width=".7"/>
 <path pathLength="1" class="mk-curl" d="M16 25.4 C18.8 25.4 20.2 23.6 19.4 22.3 C18.7 21.3 17.4 21.9 17.9 22.8" stroke-width=".7"/>
-</g></svg>
-    <span>THE UNFOLDING</span>
-  </a>
-  <div class="nav-links">
-    <a href="index.html" class="nav-back-link">
-      <span class="nav-back-arrow">←</span> Back to the book
-    </a>
+</g></svg><span>The Unfolding</span></a>
+    <ul>
+      <li><a href="index.html#story">Story</a></li>
+      <li><a href="reader.html">Read</a></li>
+      <li><a href="reviews.html" aria-current="page">Reviews</a></li>
+      <li><a href="wiki.html">Wiki</a></li>
+      <li><a href="map.html">Map</a></li>
+    </ul>
+    <a class="tu-btn tu-btn--glow" href="enter.html" data-join>Join the Fold</a>
   </div>
-</nav>
+</header>
 
-<div class="rv-wrap">
-  <a href="index.html" class="rv-back">← Back to the book</a>
-
-  <div class="rv-eyebrow">Readers · Volume I</div>
-  <h1 class="rv-title">What readers <em>say</em>.</h1>
-  <p class="rv-subtitle">A wall of reviews. From here, from Goodreads.</p>
-
-  <div class="rv-top-cta">
-    <a href="reader.html?review=open" class="rv-cta-btn">✍ Share your review</a>
-    <span class="rv-top-cta-note" data-shop-text="Get 50% off the shop · helps other readers find the book · support the author.">Helps other readers find the book · supports the author.</span>
-  </div>
-
-  <!-- Critical / editorial reviews — prioritized above reader voices -->
-  <div id="rv-critical-section" hidden>
-    <div class="rv-section-heading">Critical reviews</div>
-    <div class="rv-list" id="rv-critical-list"></div>
-  </div>
-
-  <div class="rv-section-heading">Reader reviews</div>
-  <div id="rv-content">
-    <div class="rv-loading">Loading reviews…</div>
-  </div>
-
-  <!-- Sticky floating share button (appears on scroll) -->
-  <a href="reader.html?review=open" id="rv-sticky" class="rv-sticky" aria-label="Share your review">
-    <span class="rv-sticky-icon">✍</span>
-    <span class="rv-sticky-label">Share your review</span>
-  </a>
-
-  <div class="rv-cta">
-    <div class="rv-cta-title">Share your review.</div>
-    <div class="rv-cta-sub" data-shop-text="Get 50% off the shop · helps other readers find the book · support the author.">Helps other readers find the book · supports the author.</div>
-    <a href="reader.html?review=open" class="rv-cta-btn">✍ Leave a review</a>
-  </div>
-</div>
-
-<div id="site-footer"></div>
-<script src="js/features.js"></script>
-<script src="js/footer.js"></script>
-<script>if (window.TU_FEATURES && window.TU_FEATURES.shop) document.querySelectorAll("[data-shop-text]").forEach(e => { e.textContent = e.dataset.shopText; });</script>
-
-<script>
-// ── Critical reviews (editorial — loaded from data/critical-reviews.json) ──
-(async function loadCriticalReviews() {
-  const section = document.getElementById('rv-critical-section');
-  const list    = document.getElementById('rv-critical-list');
-  if (!section || !list) return;
-
-  function esc(s) {
-    return String(s || '').replace(/[&<>"']/g, c => ({
-      '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
-    }[c]));
-  }
-
-  // Allow only <em>…</em> and <mark>…</mark> in body text. Escape everything else.
-  function sanitizeInline(html) {
-    return String(html || '')
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/&lt;em&gt;/g, '<em>')
-      .replace(/&lt;\/em&gt;/g, '</em>')
-      .replace(/&lt;mark&gt;/g, '<mark>')
-      .replace(/&lt;\/mark&gt;/g, '</mark>');
-  }
-
-  function stars(n) {
-    let out = '';
-    for (let i = 1; i <= 5; i++) out += i <= n ? '★' : '<span class="empty">★</span>';
-    return out;
-  }
-
-  function scoreCell(label, value, max, isTotal) {
-    return `
-      <div class="rv-score-cell${isTotal ? ' rv-score-cell--total' : ''}">
-        <span class="rv-score-label">${esc(label)}</span>
-        <span class="rv-score-value">${esc(value)}/${esc(max)}</span>
-      </div>`;
-  }
-
-  function renderCard(r) {
-    const initial = (r.reviewer || '?').trim().charAt(0).toUpperCase();
-    const hasSubscores = r.scores && Object.values(r.scores).some(v => v != null);
-    let scoresHtml = '';
-    if (hasSubscores) {
-      const segLabels = [
-        ['Appearance',   r.scores?.appearance],
-        ['Plot',         r.scores?.plot],
-        ['Development',  r.scores?.development],
-        ['Formatting',   r.scores?.formatting],
-        ['Marketability',r.scores?.marketability],
-      ];
-      const segHtml = segLabels.map(([l, v]) => scoreCell(l, v ?? '–', 5, false)).join('');
-      const totalHtml = scoreCell('Total', r.total ?? '–', r.max_total ?? 25, true);
-      scoresHtml = `<div class="rv-scores">${segHtml}${totalHtml}</div>`;
-    }
-
-    const sourceLink = r.source_url
-      ? `<a href="${esc(r.source_url)}" target="_blank" rel="noopener" class="rv-source rv-source--rf">${esc(r.source)}</a>`
-      : `<span class="rv-source rv-source--rf">${esc(r.source)}</span>`;
-
-    const bodyHtml = (r.body || []).map(p => `<p class="rv-body">${sanitizeInline(p)}</p>`).join('');
-    const igHtml = instagramHtml(r);
-
-    return `
-      <div class="rv-card rv-card--critical">
-        <div class="rv-card-head">
-          <div class="rv-avatar rv-avatar--placeholder">${esc(initial)}</div>
-          <div class="rv-meta">
-            <div class="rv-name">${esc(r.reviewer)}</div>
-            <div class="rv-sub">
-              <span>Editorial review</span>
-              ${sourceLink}
-            </div>
-          </div>
-          ${r.overall ? `<div class="rv-stars" aria-label="${esc(r.overall)} out of 5">${stars(r.overall)}</div>` : ''}
+<main id="main">
+  <section class="rv-hero">
+    <div class="wrap">
+      <p class="label">What readers say</p>
+      <h1 class="rv-h1">Reviews</h1>
+      <figure class="rv-lead">
+        <img src="assets/Readers-Favorite-5star-shiny-small-dark-300x300.webp" width="150" height="150" alt="Readers’ Favorite five-star seal" />
+        <div>
+          <blockquote class="tu-sheen">“Science fiction at its finest.”</blockquote>
+          <figcaption>Jamie Michele · Readers’ Favorite</figcaption>
         </div>
-        ${scoresHtml}
-        ${bodyHtml}
-        ${igHtml}
-      </div>`;
-  }
+      </figure>
+    </div>
+  </section>
 
-  // Shared Instagram renderer — same for critical and reader reviews.
-  // - instagram_url: required (any URL counts — the link card always works)
-  // - instagram_embed: optional bool — true renders the iframe IF the post
-  //   shortcode can be parsed from the URL; otherwise falls back to the link.
-  function instagramHtml(r) {
-    const url = r.instagram_url;
-    if (!url) return '';
-    const m = String(url).match(/instagram\.com\/(?:p|reel|tv)\/([A-Za-z0-9_-]+)/);
-    const code = m ? m[1] : null;
+  <section class="rv-critics" id="critics" aria-labelledby="critics-title" hidden>
+    <div class="wrap">
+      <p class="label">Editorial reviews</p>
+      <h2 class="title" id="critics-title">The critics</h2>
+      <div class="rv-critic-list" id="rv-critical-list"></div>
+    </div>
+  </section>
 
-    if (r.instagram_embed && code) {
-      const embedSrc = `https://www.instagram.com/p/${esc(code)}/embed/`;
-      return `
-        <div class="rv-ig-embed">
-          <iframe
-            src="${embedSrc}"
-            loading="lazy"
-            scrolling="no"
-            allowtransparency="true"
-            title="Instagram post by ${esc(r.display_name || r.reviewer || 'reader')}"
-          ></iframe>
-        </div>`;
-    }
+  <section class="rv-readers" id="readers" aria-labelledby="readers-title">
+    <div class="wrap">
+      <p class="label">Reader reviews</p>
+      <h2 class="title" id="readers-title">The readers</h2>
+      <div id="rv-content"><p class="rv-empty">Loading reviews…</p></div>
+    </div>
+  </section>
 
-    const handle = r.instagram_handle ? `@${esc(r.instagram_handle)}` : 'View on Instagram';
-    return `
-      <a href="${esc(url)}" target="_blank" rel="noopener" class="rv-ig-link">
-        <span class="rv-ig-icon"></span>
-        <span>${handle}</span>
-      </a>`;
-  }
+  <section class="rv-share" id="share" aria-labelledby="share-title">
+    <div class="wrap">
+      <p class="label">Read it already?</p>
+      <h2 class="title" id="share-title">Share your review</h2>
+      <p class="rv-share-note" data-shop-text="Get 50% off the shop · helps other readers find the book · supports the author.">A few lines help other readers find the book.</p>
+      <a class="tu-btn tu-btn--bloom" href="reader.html?review=open">Write a review</a>
+    </div>
+  </section>
+</main>
 
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Stuart Nyland</span>
+    <nav aria-label="Footer">
+      <a href="reader.html">Read</a>
+      <a href="wiki.html">Wiki</a>
+      <a href="map.html">Map</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="legal.html">Privacy &amp; terms</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="js/features.js"></script>
+<script src="https://unpkg.com/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
+<script src="js/fold-gate.js" defer></script>
+<script>
+if (window.TU_FEATURES && window.TU_FEATURES.shop) document.querySelectorAll('[data-shop-text]').forEach(e => { e.textContent = e.dataset.shopText; });
+
+// Join the Fold: open the in-page gate when it is available, else go to /enter
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('[data-join]');
+  if (!a || !window.FoldGate) return;
+  e.preventDefault();
+  if (window._track) window._track('join_fold_cta', { source: 'reviews' });
+  window.FoldGate.show({ context: 'default', readerState: 'Just arriving' }).catch(() => {});
+});
+
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+}
+// Allow only <em> and <mark> in review bodies; escape everything else.
+function sanitizeInline(html) {
+  return esc(html)
+    .replace(/&lt;(\/?)em&gt;/g, '<$1em>')
+    .replace(/&lt;(\/?)mark&gt;/g, '<$1mark>');
+}
+function stars(n) {
+  n = Math.round(Number(n) || 0);
+  return `<span class="rv-stars" role="img" aria-label="${n} out of 5 stars">${'★'.repeat(n)}<span class="off">${'★'.repeat(Math.max(0, 5 - n))}</span></span>`;
+}
+const TONES = ['bloom', 'iris', 'ice'];
+
+// ── Critics (data/critical-reviews.json) ──
+(async function loadCritics() {
+  const section = document.getElementById('critics');
+  const list = document.getElementById('rv-critical-list');
   try {
     const res = await fetch('data/critical-reviews.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error('fetch failed');
     const data = await res.json();
-    if (!Array.isArray(data) || data.length === 0) return;
-    list.innerHTML = data.map(renderCard).join('');
+    if (!Array.isArray(data) || !data.length) return;
+    list.innerHTML = data.map((r, i) => {
+      const scores = r.scores && Object.values(r.scores).some(v => v != null)
+        ? `<dl class="rv-scores">${[['Appearance','appearance'],['Plot','plot'],['Development','development'],['Formatting','formatting'],['Marketability','marketability']]
+            .map(([l, k]) => `<div><dt>${l}</dt><dd>${esc(r.scores[k] ?? '–')}</dd></div>`).join('')}
+            <div class="total"><dt>Total</dt><dd>${esc(r.total)}/${esc(r.max_total ?? 25)}</dd></div></dl>`
+        : '';
+      const source = r.source_url
+        ? `<a href="${esc(r.source_url)}" target="_blank" rel="noopener">${esc(r.source)}</a>`
+        : esc(r.source);
+      const body = (r.body || []).map(p => `<p>${sanitizeInline(p)}</p>`).join('');
+      return `
+        <article class="rv-critic rv-critic--${TONES[i % 3]}">
+          <header>
+            <p class="rv-source">${source}</p>
+            ${r.overall ? stars(r.overall) : ''}
+          </header>
+          <h3 class="rv-headline">“${esc(String(r.headline || '').replace(/\s+/g, ' ').trim())}”</h3>
+          <p class="rv-by">${esc(String(r.reviewer || '').trim())}</p>
+          ${body ? `<details class="rv-more"><summary><span class="open">Read the full review</span><span class="close">Close the review</span></summary>${scores}<div class="rv-body">${body}</div></details>` : ''}
+        </article>`;
+    }).join('');
     section.hidden = false;
   } catch (err) {
-    // Silently swallow — the reader-reviews section still loads.
     console.warn('Critical reviews load failed:', err);
   }
 })();
-</script>
 
-<script src="https://unpkg.com/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-<script>
-(async function () {
+// ── Readers (curated JSON + reviews left on the site) ──
+(async function loadReaders() {
+  const container = document.getElementById('rv-content');
   const SUPA_URL = 'https://sscpikfblqtmcefegrpv.supabase.co';
   const SUPA_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNzY3Bpa2ZibHF0bWNlZmVncnB2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzczNzUzMzgsImV4cCI6MjA5Mjk1MTMzOH0.I9qzVnzmiYxwZ6RPLV7KWva8P9L0Q1MHFqgmlmr3g0g';
-  const db = window.supabase.createClient(SUPA_URL, SUPA_KEY, {
-    auth: { lock: (_name, _ttl, fn) => fn() },
-  });
-
-  const container = document.getElementById('rv-content');
-
-  async function fetchCuratedReaderReviews() {
+  async function curatedReviews() {
     try {
       const res = await fetch('data/reader-reviews.json', { cache: 'no-cache' });
       if (!res.ok) return [];
       const arr = await res.json();
       return Array.isArray(arr) ? arr : [];
-    } catch {
-      return [];
-    }
+    } catch { return []; }
   }
+  async function siteReviews() {
+    try {
+      if (!window.supabase) return [];
+      const db = window.supabase.createClient(SUPA_URL, SUPA_KEY, { auth: { lock: (_n, _t, fn) => fn() } });
+      const { data, error } = await db.from('reviews')
+        .select('id, rating, body, goodreads_url, display_name, avatar_url, source, created_at')
+        .order('created_at', { ascending: false });
+      if (error) throw error;
+      return (data || []).map(r => ({ ...r, source_url: r.goodreads_url || null }));
+    } catch (e) { console.warn('Site reviews load failed:', e); return []; }
+  }
+  const SOURCES = { goodreads: 'Goodreads', 'goodreads/booksprout': 'Goodreads', amazon: 'Amazon', site: 'On this site', curated: 'Curated' };
+  const month = iso => iso ? new Date(iso).toLocaleDateString('en-GB', { year: 'numeric', month: 'long' }) : '';
+  // Curated reviews show at once; reviews left on the site join them when they arrive.
+  const sitePromise = siteReviews();
+  const curated = await curatedReviews();
+  render(curated, true);
+  render([...curated, ...(await sitePromise)], false);
 
-  const [supabaseRes, curated] = await Promise.all([
-    db.from('reviews')
-      .select('id, rating, body, goodreads_url, display_name, avatar_url, source, created_at')
-      .order('created_at', { ascending: false }),
-    fetchCuratedReaderReviews(),
-  ]);
-
-  const { data: dbData, error } = supabaseRes;
-
-  if (error && curated.length === 0) {
-    container.innerHTML = `<div class="rv-empty"><em>Couldn't load reviews right now.</em><br/>${error.message || ''}</div>`;
+  function render(list, pending) {
+  const rows = [...list].sort((a, b) => new Date(b.created_at || 0) - new Date(a.created_at || 0));
+  if (!rows.length) {
+    if (!pending) container.innerHTML = `<p class="rv-empty">Reader reviews will appear here.</p>`;
     return;
   }
-
-  const dbRows = (dbData || []).map(r => ({
-    ...r,
-    external_url: r.goodreads_url || null,
-  }));
-  const curatedRows = curated.map(r => ({
-    ...r,
-    external_url: r.source_url || null,
-  }));
-  const data = [...curatedRows, ...dbRows].sort((a, b) => {
-    const da = new Date(a.created_at || 0).getTime();
-    const db = new Date(b.created_at || 0).getTime();
-    return db - da;
-  });
-
-  if (data.length === 0) {
-    container.innerHTML = `
-      <div class="rv-empty">
-        <em>Reviews coming soon.</em><br/>
-        The book just landed, and the early readers are still reading.
-      </div>`;
-    return;
-  }
-
-  function stars(rating) {
-    const r = rating || 0;
-    let out = '';
-    for (let i = 1; i <= 5; i++) {
-      out += i <= r ? '★' : '<span class="empty">★</span>';
-    }
-    return out;
-  }
-
-  function initial(name) {
-    if (!name) return '?';
-    return name.trim().charAt(0).toUpperCase();
-  }
-
-  function formatDate(iso) {
-    if (!iso) return '';
-    const d = new Date(iso);
-    return d.toLocaleDateString(undefined, { year: 'numeric', month: 'long' });
-  }
-
-  function sourceBadge(src) {
-    if (!src || src === 'site') return '<span class="rv-source rv-source--site">Site</span>';
-    if (src === 'goodreads')    return '<span class="rv-source rv-source--goodreads">Goodreads</span>';
-    if (src === 'curated')      return '<span class="rv-source rv-source--curated">Curated</span>';
-    return `<span class="rv-source">${src}</span>`;
-  }
-
-  function escapeHtml(s) {
-    return String(s || '').replace(/[&<>"']/g, c => ({
-      '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
-    }[c]));
-  }
-
-  // Show the sticky button once the user has scrolled past the top CTA
-  (function setupStickyToggle() {
-    const sticky = document.getElementById('rv-sticky');
-    const topCta = document.querySelector('.rv-top-cta');
-    if (!sticky || !topCta || !('IntersectionObserver' in window)) {
-      sticky?.classList.add('rv-sticky--visible'); // fallback: always show
-      return;
-    }
-    const io = new IntersectionObserver(([entry]) => {
-      // If the top CTA is OUT of view, show the sticky button
-      sticky.classList.toggle('rv-sticky--visible', !entry.isIntersecting);
-    }, { threshold: 0 });
-    io.observe(topCta);
-  })();
-
-  container.innerHTML = `<div class="rv-list">` + data.map(r => {
-    const name = escapeHtml(r.display_name || 'Anonymous reader');
-    const av = r.avatar_url
-      ? `<img class="rv-avatar" src="${escapeHtml(r.avatar_url)}" alt="${name}" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;rv-avatar rv-avatar--placeholder&quot;>${initial(name)}</div>'"/>`
-      : `<div class="rv-avatar rv-avatar--placeholder">${initial(name)}</div>`;
-    const date = formatDate(r.created_at);
-    const bodyHtml = r.body
-      ? `<p class="rv-body rv-body--quote">${escapeHtml(r.body)}</p>`
-      : (r.goodreads_url
-          ? `<p class="rv-body" style="font-style:italic;color:var(--muted)">Linked review on Goodreads.</p>`
-          : '');
-    const grLink = r.goodreads_url
-      ? `<a class="rv-link" href="${escapeHtml(r.goodreads_url)}" target="_blank" rel="noopener">Read on Goodreads →</a>`
-      : '';
+  container.innerHTML = `<div class="rv-reader-grid">` + rows.map((r, i) => {
+    const name = esc(r.display_name || 'A reader');
+    const init = esc((r.display_name || '?').trim().charAt(0).toUpperCase());
+    const src = SOURCES[r.source || 'site'] || esc(r.source);
+    const link = r.source_url ? `<a class="rv-link" href="${esc(r.source_url)}" target="_blank" rel="noopener">Read on ${src} →</a>` : '';
+    const body = r.body ? `<blockquote>${esc(r.body)}</blockquote>` : '';
     return `
-      <div class="rv-card">
-        <div class="rv-card-head">
-          ${av}
-          <div class="rv-meta">
-            <div class="rv-name">${name}</div>
-            <div class="rv-sub">
-              ${date ? `<span>${date}</span>` : ''}
-              ${sourceBadge(r.source)}
-            </div>
-          </div>
-          ${r.rating ? `<div class="rv-stars" aria-label="${r.rating} out of 5">${stars(r.rating)}</div>` : ''}
-        </div>
-        ${bodyHtml}
-        ${grLink}
-      </div>`;
+      <figure class="rv-reader rv-reader--${TONES[i % 3]}">
+        <header>
+          <span class="rv-avatar" aria-hidden="true">${init}</span>
+          <span class="rv-who"><strong>${name}</strong><span>${[src, month(r.created_at)].filter(Boolean).join(' · ')}</span></span>
+        </header>
+        ${r.rating ? stars(r.rating) : ''}
+        ${body}
+        ${link}
+      </figure>`;
   }).join('') + `</div>`;
+  }
 })();
 </script>
 <script src="js/analytics.js"></script>
