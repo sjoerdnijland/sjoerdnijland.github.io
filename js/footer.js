@@ -21,7 +21,7 @@
             <h4>The Book</h4>
             <a href="index.html#synopsis">Synopsis</a>
             <a href="index.html#excerpt">First Chapter</a>
-            <a href="index.html#buy">Pre-order</a>
+            ${(window.TU_FEATURES && window.TU_FEATURES.shop) ? '<a href="index.html#buy">Pre-order</a>' : '<a href="enter.html">Join the Fold</a>'}
           </div>
           <div>
             <h4>Community</h4>

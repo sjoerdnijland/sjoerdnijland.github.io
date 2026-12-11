@@ -86,7 +86,7 @@
         </a>
       </div>
 
-      <div class="mr-block">
+      ${(window.TU_FEATURES && window.TU_FEATURES.shop) ? `<div class="mr-block">
         <h3 class="mr-block-title">The Commissary</h3>
         <p class="mr-block-body">
           Citizen privilege: 25% off the colony commissary. Code <em>CITIZEN25</em> is applied automatically through this link.
@@ -94,7 +94,7 @@
         <a class="mr-block-cta" href="https://nyland-shop.fourthwall.com/promo/CITIZEN25" target="_blank" rel="noopener">
           Visit the commissary <span aria-hidden="true">→</span>
         </a>
-      </div>
+      </div>` : ''}
 
       <div class="mr-block">
         <h3 class="mr-block-title">Part Two — early access</h3>
