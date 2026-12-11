@@ -22,7 +22,6 @@ const PAGES = [
   'enter.html',
   'join-muro.html',
   'legal.html',
-  'podcast-player.html', // loaded by the reader
   'dashboard.html',      // admin, behind Discord OAuth + RLS
   'commons/muro/index.html',
   'transit/delta/index.html',
