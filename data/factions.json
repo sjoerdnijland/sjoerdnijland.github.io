@@ -125,7 +125,7 @@
     "aliases": "Quorum Assembly",
     "desc": "Called by Commander Vilde at dawn of the 36th click since the Unfolding in the Freydome, and declared formal and binding: the governing body of the Freya Fleet and the Mairee Colony, taking executive authority from the Directorate's emergency governance. The seated captains and chiefs vote: Bellamy for Orbital Command, Laris of the Bygul, Chezin of the Trjegul, Westhoff as proxy for Jia and Heston, Thieman for Delta Operations and the Leaf, Heimward Samantha Hall, and Carlson for the Brisinger. Vilde has two votes and a suspensive veto. Corbin's empty chair forfeits his directorship. Banners hang from the struts: the Freya's Valkyrie, the Guard's shield, Ivaldi's anvil and stars, Yggdrasil's silver tree, the Dáinn's chain and cog, the Brisinger's comet, and an ox head each for Bygul and Trjegul.",
     "chapter": 34,
-    "image": "",
+    "image": "/assets/factions/the-quorum.webp",
     "id": "the-quorum",
     "narration": "Nine votes, a veto, and a man reading clauses like his own autopsy. Democracy, at last. Hold the applause. They didn't."
   },

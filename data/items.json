@@ -233,7 +233,7 @@
     "aliases": "Muffle",
     "desc": "A sulfur-yellow gas of heavy isotopes and neurosedatives that Reed's CIX on Yreus Station uses to \"quiet the passenger\" in a subject. Synthetic reagents kept failing; the muffle needs organic compounds such as neuropeptides, pineal distillates, spinal fluid and stem cells.",
     "chapter": 26,
-    "image": "",
+    "image": "/assets/items/the-muffle.webp",
     "id": "the-muffle",
     "narration": "Yellow fog, rising from the floor. It's meant to calm the guest. The host doesn't get a vote.",
     "updates": [
@@ -255,7 +255,7 @@
     "aliases": "Antler emblem",
     "desc": "A carbon-fiber sliver as thin as a fingernail, etched with a dark center and eight sharp spikes radiating out like antlers. Reed sends it with Ian Perera as a \"shopping list\" for Kaspar Savannen: essentials to continue the integration.",
     "chapter": 26,
-    "image": "",
+    "image": "/assets/items/antler-shim.webp",
     "id": "antler-shim",
     "narration": "Eight antlers round a dark heart. Put it in the right hands and things start arriving that shouldn't.",
     "updates": [
@@ -277,7 +277,7 @@
     "aliases": "Smile shim",
     "desc": "A carbon-fiber shim as thin as a thumbnail with a smiley etched into its center: two dots and a curve. Malewicz dies with one hidden in his cuff. In a reader it shows a human brain threaded with a second, golden network: anomalous neural signature localized.",
     "chapter": 29,
-    "image": "",
+    "image": "/assets/items/smile-shim.webp",
     "id": "smile-shim",
     "narration": "Two dots and a curve. A joke, until somebody dies hiding one.",
     "updates": [
@@ -299,7 +299,7 @@
     "aliases": "Suppressor",
     "desc": "A pale, shell-like device that Vilde brings to stop what is rising in a host. Kaspar Savannen designed it, and it needs a special power cell, like the Egg.",
     "chapter": 38,
-    "image": "",
+    "image": "/assets/items/handheld-suppressor.webp",
     "id": "handheld-suppressor",
     "narration": "A shell with a cloudy vial in its belly. Point it at what's singing. Hope you've got the battery.",
     "updates": [
@@ -325,7 +325,7 @@
     "aliases": "The hairpin",
     "desc": "The clasp off Commander Vilde's command braid: a steel spike as long as a finger, heavier than hair needs, with a small open ring for a head. She sends it to Lysanne at the Quorum with a note: \"The pin is for your courage. It holds things together. Find the boy. He'll have a use for it.\"",
     "chapter": 34,
-    "image": "",
+    "image": "/assets/items/braid-pin.webp",
     "id": "braid-pin",
     "narration": "Heavier than a hairpin should be. She knew why. She let a hydro find out.",
     "updates": [
@@ -343,7 +343,7 @@
     "aliases": "",
     "desc": "Heavier Köldur suits for the radiation of the deep below Ivaldi. There are only six on the Plateau, each spent after one dive. Forty more wait on the Dáinn. Miners scratch curses on the corridor walls while they wait to change (ROTKNUCKLES, CREAKSHANKS, GRAVETOES).",
     "chapter": 28,
-    "image": "",
+    "image": "/assets/items/rad-koldur.webp",
     "id": "rad-koldur",
     "narration": "Made for bigger, younger men. You change in a slot in the rock under one orange heater. Swear while you do it. Everyone does."
   },
@@ -355,7 +355,7 @@
     "aliases": "",
     "desc": "A wall-mounted reclaimer with a fan, an intake mesh and a desiccant cartridge. The same model Lysanne scrapped at the Homestead. It waits for a Grid signal to release its water; with the Grid down, someone has to switch the cartridge over by hand.",
     "chapter": 35,
-    "image": "",
+    "image": "/assets/items/aquaqu-g3.webp",
     "id": "aquaqu-g3",
     "narration": "Old, wheezing, and without its orders it just holds on to the water. Hydros know the type."
   },
@@ -367,7 +367,7 @@
     "aliases": "",
     "desc": "Purple fruit from a supply crate at the caldera. Honey spiked with a sharp, spicy pickle, and the bite gives a small, live clench in your mouth.",
     "chapter": 33,
-    "image": "",
+    "image": "/assets/items/fumefigs.webp",
     "id": "fumefigs",
     "narration": "After cycles of paste, a festival. It clenches back. Eat it anyway."
   },
@@ -379,7 +379,7 @@
     "aliases": "",
     "desc": "Stacey Kiran's light magrope on a drum at her hip. \"She's got a charge, a wire, and a temper.\" She bites with a small shock and nudges your hand like a cat. A red stud under a guard cage cuts her loose, and a yellow stripe shows when she's almost all paid out.",
     "chapter": 48,
-    "image": "",
+    "image": "/assets/items/maggy.webp",
     "id": "maggy",
     "narration": "She keeps the five of you together. Don't pet her the wrong way."
   },
@@ -391,7 +391,7 @@
     "aliases": "",
     "desc": "Alistair Hale's scitter: full-spectrum survey lamp, live terrain mapping, and a magnetic ear-stud receiver so it can whisper to him. Say \"Shaggy. Showtime\" and it flashes colors and does a little jig.",
     "chapter": 48,
-    "image": "",
+    "image": "/assets/items/shaggy.webp",
     "id": "shaggy",
     "narration": "A survey drone with a dance routine. Sounds stupid. It came back when nothing else did."
   },
@@ -403,7 +403,7 @@
     "aliases": "Tesseractas",
     "desc": "Beltrán's name for the puzzles the Dáinn's fabricator prints for Iren Vanger, after the first one, which looked like a hypercube. Each opens only with physics: a field coil, a motor's heat, a freezer's shrink, two drops of citric acid.",
     "chapter": 40,
-    "image": "",
+    "image": "/assets/items/tesseracta.webp",
     "id": "tesseracta",
     "narration": "You don't solve them with your hands. You solve them with the ship."
   },
@@ -427,7 +427,7 @@
     "aliases": "Pebble",
     "desc": "A clear crystal with a gold spark turning slowly at its center, taken from the top of a stack in the cathedral of the Corkscrew ruins. It sings faintly behind Lysanne's eyes and chimes when tapped (\"Hey. That tickles\"). It tells her its name in two soft syllables she can't pronounce, so she calls it Pep, short for pebble.",
     "chapter": 42,
-    "image": "",
+    "image": "/assets/items/pep.webp",
     "id": "pep",
     "narration": "Lysanne pocketed a singing rock in a dead city. It liked her. That's how these things start.",
     "updates": [

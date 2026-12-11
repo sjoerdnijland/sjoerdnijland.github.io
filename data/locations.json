@@ -443,7 +443,7 @@
     "aliases": "Hóf",
     "desc": "A small chamber at Ivaldi on the Plateau, reached through a low gap behind a banner reading HÓF on the tafl floor's eastern wall. White stones glow like reefs in niches in the black walls. The dead lie on a low stone bench until the miners decide what to do with them.",
     "chapter": 28,
-    "image": "",
+    "image": "/assets/locations/the-hof.webp",
     "id": "the-hof",
     "narration": "Behind the banner it's warmer. That's where they put you when you've stopped needing it."
   },
@@ -455,7 +455,7 @@
     "aliases": "The crystal, Anomaly 134",
     "desc": "A shaft below Ivaldi deeper than anything the Smiths have cut, reached by a welded cage on a single cable. The walls light up with glowing reefs of plants in the stone. At the bottom, terraced rings step down toward an amber crystal heart in which lights drift like schools of fish. Grooves run to the center and crystal shapes bow toward it, and above it hangs an upside-down glowing tree. The radiation runs past forty rem. Those who go down hear a song that reaches them without passing through the ears. Heston: \"Not them. Visitors. Like us.\"",
     "chapter": 28,
-    "image": "",
+    "image": "/assets/locations/ivaldi-deep.webp",
     "id": "ivaldi-deep",
     "narration": "Somebody built a temple around a light and left. The light stayed. It sings if you're quiet enough. Don't sit down."
   },
@@ -467,7 +467,7 @@
     "aliases": "The camp",
     "desc": "The expedition camp just under the caldera's rim, against the inner wall beneath an overhang of dark rock: nine pressurized tents, a water reclaimer and a cargo net staked to the rock. The Stingray lands on a flat stretch nearby. Lena Hague turns a few square meters of soil into what she insists will be a garden. People don't sleep well there. The ground breathes.",
     "chapter": 30,
-    "image": "",
+    "image": "/assets/locations/caldera-camp.webp",
     "id": "caldera-camp",
     "narration": "Nine tents and a garden that isn't one yet. The ground licks your boots when you stand still. Don't stand still.",
     "updates": [
@@ -493,7 +493,7 @@
     "aliases": "The throat",
     "desc": "A seam in the basalt of the caldera's western ridge, eight meters wide where it meets the ground and pinching in toward the top. Inside, the floor slopes down and gives a little underfoot. The walls are ridged and warm like the roof of a mouth, the air is charged, and a body-warm stream carries a glowing film. It leads to a pool under interlocking stones laced with mycelium, and below that to a vast flooded vault where something huge moves.",
     "chapter": 30,
-    "image": "",
+    "image": "/assets/locations/the-mouth.webp",
     "id": "the-mouth",
     "narration": "Cave was the wrong word. So was gap. It's a mouth. It opens when it wants to, and it eats when someone feeds it.",
     "updates": [
@@ -515,7 +515,7 @@
     "aliases": "Skinwall",
     "desc": "The passages Læsa opens beneath the caldera: rubbery, wet walls of mycelium that give off a sugarcane-blue light, too soft for rock and more like skin. They swell as you breathe in and shrink as you breathe out. Touching them sends heat up your arm. \"Keep one hand on the wall. It wants your touch.\"",
     "chapter": 36,
-    "image": "",
+    "image": "/assets/locations/skinwalls.webp",
     "id": "skinwalls",
     "narration": "Put your hand on it. Warm. Now notice it's breathing with you. Now try to stop."
   },
@@ -527,7 +527,7 @@
     "aliases": "The tree, the spiral",
     "desc": "A chamber under the caldera floored with broad mushroom caps, cream to pink, that darken under boots, shape themselves to a body and swell overnight into chair backs. Moss curtains of mycelium hang on the walls. At the center a milky-white spiral of selenite with rose-gray veins rises toward the surface, hung with natural tapestries. Its steps tilt and change size, made for feet that don't move like ours. Passages branch from it at odd heights. A mist that smells like hand cream sends you to sleep.",
     "chapter": 36,
-    "image": "",
+    "image": "/assets/locations/selenite-tower.webp",
     "id": "selenite-tower",
     "narration": "Best bed on the planet. That's what worried him.",
     "updates": [
@@ -557,7 +557,7 @@
     "aliases": "",
     "desc": "Deep below the caldera, sheets of white, cream and honey-colored calcite hang in folds that chime against each other in the draft. Fossil mats of giant membranes show inside the stone. It was warm and wet here once. Not-bats nest in the folds.",
     "chapter": 45,
-    "image": "",
+    "image": "/assets/locations/calcite-curtains.webp",
     "id": "calcite-curtains",
     "narration": "The stone rings like curtains of bells. Something sleeps in every fold."
   },
@@ -581,7 +581,7 @@
     "aliases": "The stone choir, the black gate",
     "desc": "An amphitheater sloping down in shallow steps toward a mirror-black gate set between two spiraling columns. Row upon row, stone figures of not-bats stand facing the gate, chins raised, mouths open mid-song. The oldest rows at the back are worn to lumps. On the lowest step a fist-sized hollow has been pried empty. The walls ring in tune with any song. When the song is finished, the columns spin and the gate's stone turns to liquid and evaporates.",
     "chapter": 45,
-    "image": "",
+    "image": "/assets/locations/singers-gate.webp",
     "id": "singers-gate",
     "narration": "A choir that sang itself to stone. There's an empty place in the front row. Someone took it.",
     "updates": [
@@ -599,7 +599,7 @@
     "aliases": "Drop",
     "desc": "A reclamation post on a wide brown bend of river, leaning against a rocky ridge. Its modular hexes stand in three staggered tiers, the lowest almost under water. A ring of black emitter stakes hums at the waterline, and deep gouges mark the wall. Inside there are grit channels, sediment troughs, sand-filter cylinders, a membrane stage added later, and pumps. Pale roots have grown through the filters and the wiring. It has just lost its hydro.",
     "chapter": 35,
-    "image": "",
+    "image": "/assets/locations/drop-four.webp",
     "id": "drop-four",
     "narration": "Built for one reason: thirst. The planet decided the filters were the contaminant. Then it developed a taste for hydros.",
     "updates": [
@@ -617,7 +617,7 @@
     "aliases": "Corkscrew, the ring bowl, the Flaperture",
     "desc": "Deep in the uncharted jungle a bare stone ridge opens onto a shallow bowl of concentric rings narrowing to a dark center, with terraces stepping down that are too wide for a human stride. In the center a round, edged shaft drops into the rock with a worn spiral stair that doesn't fit human feet (Lysanne's name for it: the Crusty Corkscrew with Grisly Groove). At sunset a golden beam lights it a full turn down. Below lie a gallery of empty niches, a corridor whose ceiling climbs in steps, and a vast gate carved seamlessly from the rock, its frame later scratched with symbols (wings, bowls, eyes, trees, staves, webs) and hung with a rotted drape. Beyond it is a hall of slanted pillars that turn into root cords higher up, and in one of them a body in resin.",
     "chapter": 39,
-    "image": "",
+    "image": "/assets/locations/the-corkscrew.webp",
     "id": "the-corkscrew",
     "narration": "Someone got here first. They built stairs for feet we don't have, and they left one of themselves in the wall.",
     "updates": [
@@ -635,7 +635,7 @@
     "aliases": "Tank",
     "desc": "The Dáinn's crew rehabilitation unit: a corridor just wide enough for two, opening onto three rooms (a cot and a steam-scrubber, a gym, and the meditation room). The meditation room has earth-toned cushions and smells of vetiver, frankincense and bergamot. Dozens of cords hang from the ceiling, each ending in a polished stone. Cliff Cooper runs it. Captains don't go in, or so Ionie Jia thought.",
     "chapter": 32,
-    "image": "",
+    "image": "/assets/locations/the-tank.webp",
     "id": "the-tank",
     "narration": "Cushions, incense and a ceiling full of stones on strings. Nowhere else on the ship do you forget you're in a can. That's what it's for."
   },
@@ -647,7 +647,7 @@
     "aliases": "Orrery",
     "desc": "Dr. Ines Martel's lab on the Dáinn, lit by a slowly turning hologram of a neural topology that fills nearly the whole room. She builds it from her own mapping since the collapse and from the brain profiles on the smiley shim.",
     "chapter": 40,
-    "image": "",
+    "image": "/assets/locations/the-orrery.webp",
     "id": "the-orrery",
     "narration": "A brain the size of a room, turning. The blue bits are the ones that aren't only human anymore."
   },
@@ -659,7 +659,7 @@
     "aliases": "Keel",
     "desc": "The oldest and deepest part of the Freya. In flight it was her backbone, carrying holds, rings and reactor like meat hanging from a rail. An iron spiral stair winds down past a mezzanine, ballast pumps and trim tanks to the keel-plate, a wide bronze slab set into the rock with green edges, engraved with names in remembrance, out of love, and a little out of mischief. Sections can be sealed and lifted out by heavy-lift craft.",
     "chapter": 43,
-    "image": "",
+    "image": "/assets/locations/the-keel.webp",
     "id": "the-keel",
     "narration": "Everyone who carved their name in the bronze thought they were being funny. Then it became a memorial.",
     "updates": [
@@ -677,7 +677,7 @@
     "aliases": "The slabs",
     "desc": "A vast chamber where gravity grows lighter the deeper you go: packs weigh less and water drops hang in the air. A path of dinner-plate slabs floats across the void with nothing holding it. Stand in the middle and a slab holds; lean, and it carries you wherever you lean, up slanted shafts into the rock. Glyphs on the edge explain the crossing to anyone who can read them.",
     "chapter": 49,
-    "image": "",
+    "image": "/assets/locations/gravity-bridge.webp",
     "id": "gravity-bridge",
     "narration": "Stand still and it holds. Lean and it goes. Don't lean on a feeling. Somebody did."
   },
@@ -689,7 +689,7 @@
     "aliases": "The map",
     "desc": "A polished, angular shaft ending in a floor-to-ceiling panel of barbed, layered inscriptions. Behind it every surface is covered in glowing fungi that form a living map of the whole underground system: tunnels branching like a tree, coming together far below in a dense knot. Touching it, you can feel where everyone is.",
     "chapter": 49,
-    "image": "",
+    "image": "/assets/locations/the-map-room.webp",
     "id": "the-map-room",
     "narration": "A map of everything down here, grown on the walls. It shows you where your friends are. It also shows you who's with them."
   },
@@ -701,7 +701,7 @@
     "aliases": "Drill",
     "desc": "At the bottom of a steep shaft sits the butt end of a colossal drill, as wide as a shuttle pad, pitted and scarred, with spiral grooves left by its descent. Mycelia are packed around it in tight rings and grip every mechanism. No farther, Mairee decided. A hatch opens on ruined consoles, glyphs, and a seat where one of its makers still sits.",
     "chapter": 50,
-    "image": "",
+    "image": "/assets/locations/the-drill.webp",
     "id": "the-drill",
     "narration": "Someone tried to drill to the heart of the planet. The planet held their machine in a fist. It's still holding.",
     "updates": [
@@ -719,7 +719,7 @@
     "aliases": "Mycotron",
     "desc": "A vast pump-like machine filling a chamber: three dark lobes around a central spindle, membranous sacs that contract, thick translucent veins running into the walls, mineral plates grown over some parts and flaked off others to show valves and bearings. It answers to a pitch. Adrian Farley boots it with his hand inside it.",
     "chapter": 51,
-    "image": "",
+    "image": "/assets/locations/the-mycotron.webp",
     "id": "the-mycotron",
     "narration": "A heart the size of a hall. Someone has to squeeze it to make it beat. Don't volunteer."
   },
@@ -731,7 +731,7 @@
     "aliases": "The trunk",
     "desc": "At the bottom of the system, where all the branches meet: a hollow trunk of huge ribs spiraling round an empty core, its growth rings stretched into stairs, bridges crossing the void at odd angles, hundreds of openings glowing white, gold, violet and fungal blue down into haze. A falling drill barely chipped it.",
     "chapter": 51,
-    "image": "",
+    "image": "/assets/locations/central-tower.webp",
     "id": "central-tower",
     "narration": "You're inside a tree that grew upside down into the planet. Try not to look down. There's no down."
   },
@@ -743,7 +743,7 @@
     "aliases": "Wellspring",
     "desc": "Named by Captain Gupta in the Brisinger's last days: the source he means to reach before it runs dry, and rejoin.",
     "chapter": 20,
-    "image": "",
+    "image": "/assets/locations/the-wellspring.webp",
     "id": "the-wellspring",
     "narration": "Where the currents spring from. Everyone on this planet wants it. Most of them want it for themselves.",
     "updates": [

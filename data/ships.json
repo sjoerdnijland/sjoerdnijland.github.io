@@ -263,7 +263,7 @@
     "aliases": "Valkyrie",
     "desc": "The heavy-lift craft that can take the Homestead apart piece by piece and carry it away, each the size of a small chapel, named for the women who carried men from battlefields. The Homestead was built to be dismantled because Orbit One's eight years of survey data showed that every five or six Mayas the Sickle brings a storm it can't survive. There are nine.",
     "chapter": 43,
-    "image": "",
+    "image": "/assets/fleet/valkyries.webp",
     "id": "valkyries",
     "narration": "A town built to be packed up. Nine angels to carry it. On the night it mattered, three of them got off the ground.",
     "updates": [
