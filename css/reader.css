@@ -1781,3 +1781,12 @@ button.spk-mark:hover { opacity: 1; }
 .narration-speaker .nsp-name { font-family: var(--font-display); font-size: 12px; letter-spacing: .26em; text-transform: uppercase; }
 .narration-speaker .nsp-btn:hover { color: var(--ink); }
 @media (max-width: 640px) { .narration-speaker img { width: 60px; height: 60px; } .narration-counter .nst-icon { width: 34px; height: 34px; } }
+
+/* Ships in this chapter: wide thumbnails (or the ship's icon) */
+.ch-ships { margin-top: 22px; }
+.ch-ship img { width: 84px; height: 52px; border-radius: 6px; object-fit: cover; object-position: center; }
+.ch-ship .ch-ship-icon { width: 84px; height: 52px; border-radius: 6px; display: grid; place-items: center;
+  border: 2px solid transparent; background: linear-gradient(var(--ground), var(--ground)) padding-box, linear-gradient(135deg, var(--glow), var(--iris) 55%, var(--ice)) border-box; }
+.ch-ship .ch-ship-icon .tu-icon { width: 36px; height: 36px; }
+.wiki-popup[data-tag="ship"] .wp-img { background-position: center; height: 240px; }
+.ch-ship .ch-ship-initial { font-family: var(--font-display); font-weight: 600; font-size: 20px; letter-spacing: .1em; color: var(--ice); }
