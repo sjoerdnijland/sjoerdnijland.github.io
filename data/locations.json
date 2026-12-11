@@ -127,7 +127,7 @@
     "aliases": "The Queen's Chamber",
     "desc": "A secret chamber inside the Ivaldi base with a checkerboard floor, star-chart dome, six white banners, a Trestle Board of dark glass, and a stone sarcophagus.",
     "chapter": 11,
-    "image": "",
+    "image": "/assets/locations/the-anchor.webp",
     "id": "the-anchor",
     "narration": "A perfect room hidden in the rock. Checkerboard floor. Star-chart ceiling. Six banners. A sarcophagus. The Masons did not build this. Or — if they did — they were doing the bidding of someone older."
   },
@@ -163,7 +163,7 @@
     "aliases": "",
     "desc": "The orbital guidance network enabling smooth transit between the Homestead, Delta, Plateau, and orbital stations. Ground-based relay antennas dot the landscape.",
     "chapter": 3,
-    "image": "",
+    "image": "/assets/locations/the-corridor.webp",
     "id": "the-corridor",
     "narration": "Bellamy's tightrope. A guidance lattice that lets ships move between settlements without hitting the weather. At least, that was the idea."
   },
@@ -176,7 +176,7 @@
     "aliases": "—",
     "desc": "The closest planet to Yra. A scorched, iron-rich world. Temperatures high enough to melt lead on its dayside. No atmosphere worth speaking of — what little gas clings to its surface is metallic vapour. Geologically violent and entirely inhospitable. Nobody has proposed a use for it yet.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/muspel.webp",
     "narration": "The first planet. A scorched iron ball close enough to its sun to melt the lead in a bullet. Nobody has proposed a use for it yet. Nobody likely will."
   },
   {
@@ -188,7 +188,7 @@
     "aliases": "—",
     "desc": "Third planet of the Yreus system. A cold desert with a thin carbon dioxide atmosphere and polar ice caps of frozen water. Surface temperatures average -60°C. Possible future outpost — the ice caps suggest subsurface liquid water may have existed, and may exist still. It would be a difficult one. Everything here would be.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/ysk.webp",
     "narration": "The third planet. A cold desert with polar ice caps. Liquid water may have existed once. Some part of us thinks — we could live here, if Mairee turns on us. Some part of us already does."
   },
   {
@@ -200,7 +200,7 @@
     "aliases": "Ginnunga Gap",
     "desc": "A wide, dense asteroid belt beyond Ysk — far larger and more concentrated than Sol's own. Named for the mythological void of Norse cosmology. Rich in silicates, iron-nickel, and volatile ices. Navigation through it is technically possible but practically dangerous without good sensor coverage. The Muninn and Hugin would have been useful here.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/ginnunga-gap.webp",
     "narration": "An asteroid belt larger than Sol's. Wide. Dense. Full of useful metals and one immortal navigational headache. The science ships we lost would have been useful here. They are not here."
   },
   {
@@ -212,7 +212,7 @@
     "aliases": "—",
     "desc": "The larger of Yreus's two gas giants. Dark and majestic, with deep charcoal-grey banding and a system of rings — thin and dark, absorbing rather than reflecting light. Ymir has the silent authority of something enormous and indifferent. Its gravity well is a navigational hazard for anything on a low-fuel trajectory inbound from the Fold.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/ymir.webp",
     "narration": "The big gas giant. Dark banded. Quiet. Indifferent. The kind of presence that does not notice you, and that — somehow — you notice anyway."
   },
   {
@@ -224,7 +224,7 @@
     "aliases": "—",
     "desc": "The outermost planet of the Yreus system. A smaller ice giant that glows deep blue in the distant twilight — methane-rich upper atmosphere scattering short wavelengths back into the void. Cold enough to freeze nitrogen. Barely visible from Mairee with the naked eye. It looks like a star that never quite made it.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/nefir.webp",
     "narration": "The outermost. A small blue ice giant on the far edge of the system. Visible from Mairee, barely. Looks like a star that didn't make it."
   },
   {
@@ -236,7 +236,7 @@
     "aliases": "",
     "desc": "The largest of Mairee's three moons. Named for the Norn of the future. Tidally locked, heavily cratered on its far side. Its gravitational interaction with Mairee is thought to contribute to the planet's unusually stable axial tilt — one of the reasons Mairee was hospitable enough to colonise in the first place.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/skuld.webp",
     "narration": "Mairee's biggest moon. Named for the Norn of the future. Holds the planet steady. One of the reasons we are alive here. Allegedly."
   },
   {
@@ -248,7 +248,7 @@
     "aliases": "",
     "desc": "The middle moon of Mairee. Named for the Norn of the present. Smaller and faster than Skuld, completing its orbit in just over a Mairee day. From the surface, it rises and sets twice in a single click. Some colonists track it compulsively — there is something about its speed that feels like time passing faster than it should.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/verdandi.webp",
     "narration": "The middle moon. Named for the Norn of the present. Fast — rises and sets twice in a click. Some colonists track her. Something about her speed feels like time passing faster than it should."
   },
   {
@@ -260,7 +260,7 @@
     "aliases": "—",
     "desc": "The smallest and most distant of Mairee's three moons. Named for the Norn of the past. Barely more than a captured asteroid — irregular, dark, with a retrograde orbit suggesting it arrived from the Ginnunga Gap. It rarely appears in the same part of the sky as Skuld or Verdandi. It keeps its own schedule.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/urdra.webp",
     "narration": "The smallest moon. Named for the Norn of the past. Probably a captured asteroid. Keeps her own schedule. Does not align with the others. Rarely seen in the same part of the sky."
   },
   {
@@ -272,7 +272,7 @@
     "aliases": "Kepler",
     "desc": "A deep-space communications relay positioned near the Sol mouth of the Zaytsev Fold to maximize signal range across the transit gap. Designed to bridge transmissions between the Sol system and the Yreus colony fleet. Became permanently silent when the Fold collapsed. Currently drifting — no crew, no function, no future.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/kepler-array.webp",
     "narration": "The phone line home. Sat on the Sol side of the Fold, waiting to bridge transmissions across the gap. The gap is now permanent. Kepler is now drifting. Nothing about her works anymore."
   },
   {
@@ -284,7 +284,7 @@
     "aliases": "O1, The Eyes, Peeping Tom",
     "desc": "The surveillance and weather monitoring station in close orbit around Mairee. Originally part of the FNS Yggdrasil network. Tracks atmospheric events, spore storm formation, and surface movement. Data feeds directly to Orbital Command and FreyOps Central. Also known, less charitably, as the Peeping Tom. Nobody asks who else it watches.",
     "chapter": 2,
-    "image": "",
+    "image": "/assets/locations/orbit-one-the-eyes.webp",
     "narration": "Watches the weather. Tells us when the spore storms are coming. Also watches us. Less charitable name: the Peeping Tom. Nobody asks who else she watches."
   },
   {
@@ -296,7 +296,7 @@
     "aliases": "O2, The Lungs",
     "desc": "Atmospheric processing station in close orbit. Strips usable particles from the upper atmosphere — oxygen, nitrogen, trace compounds — and compresses them for life support distribution across the orbital network and surface facilities. Without it, the stations stop breathing. It does not stop working.",
     "chapter": 2,
-    "image": "",
+    "image": "/assets/locations/orbit-two-the-lungs.webp",
     "narration": "Strips usable particles from the upper atmosphere and pipes them to life support. The stations breathe because she breathes. She does not stop."
   },
   {
@@ -308,7 +308,7 @@
     "aliases": "Solbay, Solac",
     "desc": "The colonial departure hub — docking, provisioning, final departure. The Freya fleet launched from here. Most of the people aboard had never gone past Solbay before.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/solbay.webp",
     "narration": "The harbor. Where they taught you to dream of the stars before kicking you into the void."
   },
   {
@@ -320,7 +320,7 @@
     "aliases": "Solac",
     "desc": "The training academy in orbit around Earth. Candidates trained, tested, and were told they were ready. ",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/solac.webp",
     "narration": "The academy. Where they trained you, tested you, and told you you were ready. None of you were ready. None of you are."
   },
   {
@@ -343,7 +343,7 @@
     "aliases": "The Hearth, The Hearth of the Homestead",
     "desc": "A shimmering, semi-transparent dome structure at the heart of the Homestead — the community's site for assemblies, quorums, and announcements. Reflects Mairee's light in shifting colors. Astrid Vilde addressed the settlers here at the moment of the Unfolding; the site of the Directorate's first gravitic-suppressor action against her.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/homestead-dome.webp",
     "id": "homestead-dome",
     "narration": "The Hearth. A soap bubble at the center of everything. We gather here when there's something to say. We were gathered here when the lights went out."
   },
@@ -355,7 +355,7 @@
     "aliases": "",
     "desc": "The colony's central communications center aboard the FNS Freya, staffed by ensigns and technicians monitoring fleet and Fold traffic. Site of Astrid Vilde's first confrontation with Muro's report of the Fold's collapse.",
     "chapter": 1,
-    "image": "",
+    "image": "/assets/locations/comms-bay.webp",
     "id": "comms-bay",
     "narration": "The communications center at Freya Homestead. The one place connecting humanities most remote settlement back to Earth. The one place you don't want to go silent."
   }
