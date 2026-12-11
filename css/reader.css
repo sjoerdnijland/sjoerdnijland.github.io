@@ -1740,3 +1740,11 @@ body.wiki-hints-on .para.active .wiki-link {
 /* letter-spacing adds space after the last letter; balance it so caps sit dead centre */
 .ch-opener .ch-title { padding-left: .14em; }
 .ch-opener .ch-eyebrow { padding-left: .32em; }
+
+/* Wiki popup: portrait on top for characters; cast and margin portraits open it */
+.wiki-popup .wp-img { height: 220px; margin: -1px -1px 0; background: center 22% / cover no-repeat; border-bottom: 1px solid var(--line);
+  -webkit-mask: linear-gradient(#000 70%, transparent); mask: linear-gradient(#000 70%, transparent); }
+.wiki-popup.wp-has-img .wp-head { margin-top: -36px; position: relative; }
+button.ch-cast-item { background: none; border: 0; padding: 0; cursor: pointer; }
+button.spk-mark { padding: 0; border: 0; background: none; cursor: pointer; pointer-events: auto; }
+button.spk-mark:hover { opacity: 1; }
