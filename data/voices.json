@@ -27,25 +27,25 @@
     "id": "guardian",
     "name": "Guardian",
     "voice_id": "MbrxCIK2KCrGGqsm5dEq",
-    "_note": "Voice-only entry for Ivaldi/Plateau guardians (Order of Magicians enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
+    "_note": "Voice-only entry for Ivaldi/Plateau guardians (Runemasters' enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
   },
   {
     "id": "mason",
-    "name": "Mason",
+    "name": "Smith",
     "voice_id": "jCQ8uWWBzw3HoBe23v4N",
-    "_note": "Voice-only entry for Ivaldi/Plateau guardians (Order of Magicians enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
+    "_note": "Voice-only entry for Ivaldi/Plateau guardians (Runemasters' enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
   },
   {
     "id": "magician",
-    "name": "The Magician",
+    "name": "The Runemaster",
     "voice_id": "ljo9gAlSqKOvF6D8sOsX",
-    "_note": "Voice-only entry for Ivaldi/Plateau guardians (Order of Magicians enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
+    "_note": "Voice-only entry for Ivaldi/Plateau guardians (Runemasters' enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
   },
   {
     "id": "queen",
     "name": "Queen Bee",
     "voice_id": "GSq0NPB1I3yKJdQ0rvzP",
-    "_note": "Voice-only entry for Ivaldi/Plateau guardians (Order of Magicians enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
+    "_note": "Voice-only entry for Ivaldi/Plateau guardians (Runemasters' enforcers). First speaks in chapter 13 — ritual questions at the chamber steps, and short directives. Fill in the ElevenLabs voice_id."
   },
   {
     "id": "song",
@@ -57,7 +57,7 @@
     "id": "samantha",
     "name": "Samantha (Sam)",
     "voice_id": "6u6JbqKdaQy89ENzLSju",
-    "_note": "Voice-only entry for Samantha — a guardian officer working under Centurion Jax. Short curls; calls herself Sam in the field. First speaks in Chapter 18 ('Song that Silence Mothers'), reporting Zoë's complaint to Jax and then standing outside the nursery office while Jax assaults Zoë — the chapter's bystander arc. Inner-voice italicised thoughts ('Go in. Stop him.' / 'If you don't move now…') also tagged to this speaker."
+    "_note": "Voice-only entry for Samantha — a guardian officer working under Heimward Jax. Short curls; calls herself Sam in the field. First speaks in Chapter 18 ('Song that Silence Mothers'), reporting Zoë's complaint to Jax and then standing outside the nursery office while Jax assaults Zoë — the chapter's bystander arc. Inner-voice italicised thoughts ('Go in. Stop him.' / 'If you don't move now…') also tagged to this speaker."
   },
   {
     "id": "whisper",
@@ -69,7 +69,7 @@
     "id": "older-guardian",
     "name": "Older Guardian",
     "voice_id": "oR4uRy4fHDUGGISL0Rev",
-    "_note": "Voice-only entry for the older, predatory perimeter guardian who intercepts Lysanne and Oliver at the industrial loading gate in Chapter 21 ('Full Reverse'). A canyon of cynical wrinkles, leering, quoting the Centurion's 'every able body is a colony asset' doctrine. Lower, rougher, slower delivery than the standard 'guardian' voice — the menace of long service, casual cruelty earned from rank. Distinct from the cryo-bay guardian (kept on the default 'guardian' voice)."
+    "_note": "Voice-only entry for the older, predatory perimeter guardian who intercepts Lysanne and Oliver at the industrial loading gate in Chapter 21 ('Full Reverse'). A canyon of cynical wrinkles, leering, quoting the Heimward's 'every able body is a colony asset' doctrine. Lower, rougher, slower delivery than the standard 'guardian' voice — the menace of long service, casual cruelty earned from rank. Distinct from the cryo-bay guardian (kept on the default 'guardian' voice)."
   },
   {
     "id": "urael",

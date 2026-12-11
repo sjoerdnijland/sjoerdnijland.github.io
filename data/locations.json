@@ -27,13 +27,13 @@
     "name": "The Plateau",
     "tag": "loc",
     "role": "Industrial site",
-    "affil": "Ivaldi Base / Guild of Masons",
+    "affil": "Ivaldi Base / The Smiths",
     "aliases": "Ivaldi Base, The Anvil, Beta-2",
-    "desc": "A geologically ancient basaltic shield. Cold (-60°C to -18°C), thin-aired, radioactive. Site of the Ivaldi industrial base, the Maw ore processor, and the Masonic chambers.",
+    "desc": "A geologically ancient basaltic shield. Cold (-60°C to -18°C), thin-aired, radioactive. Site of the Ivaldi industrial base, the Maw ore processor, and the Smiths' chambers.",
     "chapter": 3,
     "image": "/assets/fleet/ivaldi.webp",
     "id": "the-plateau",
-    "narration": "The opposite of paradise. Cold. Thin air. Radiation. We dropped the Ivaldi onto it and called it home. The Masons built a temple in the basement. Of course they did."
+    "narration": "The opposite of paradise. Cold. Thin air. Radiation. We dropped the Ivaldi onto it and called it home. The Smiths built a temple in the basement. Of course they did."
   },
   {
     "name": "The Delta",
@@ -122,14 +122,14 @@
   {
     "name": "The Anchor",
     "tag": "loc",
-    "role": "Masonic ritual chamber",
-    "affil": "Guild of Masons",
+    "role": "The Smiths' ritual chamber",
+    "affil": "The Smiths",
     "aliases": "The Queen's Chamber",
     "desc": "A secret chamber inside the Ivaldi base with a checkerboard floor, star-chart dome, six white banners, a Trestle Board of dark glass, and a stone sarcophagus.",
     "chapter": 11,
     "image": "/assets/locations/the-anchor.webp",
     "id": "the-anchor",
-    "narration": "A perfect room hidden in the rock. Checkerboard floor. Star-chart ceiling. Six banners. A sarcophagus. The Masons did not build this. Or — if they did — they were doing the bidding of someone older."
+    "narration": "A perfect room hidden in the rock. Checkerboard floor. Star-chart ceiling. Six banners. A sarcophagus. The Smiths did not build this. Or — if they did — they were doing the bidding of someone older."
   },
   {
     "name": "The Zaytsev Aperture (Fold)",

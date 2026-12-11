@@ -51,13 +51,13 @@
     "name": "FNS Ivaldi",
     "tag": "ship",
     "role": "Industrial base",
-    "affil": "Guild of Masons",
+    "affil": "The Smiths",
     "aliases": "The Anvil, The Plateau",
-    "desc": "The industrial ship, landed and deployed onto the Plateau to form the Ivaldi Operations Base. Houses the Maw ore processor, the Masonic order's secret chambers including the Star Chamber and the Anchor.",
+    "desc": "The industrial ship, landed and deployed onto the Plateau to form the Ivaldi Operations Base. Houses the Maw ore processor, the Smiths' secret chambers including the Star Chamber and the Anchor.",
     "chapter": 3,
     "image": "/assets/fleet/ivaldi.webp",
     "id": "fns-ivaldi",
-    "narration": "FNS Ivaldi. The Anvil. Dropped onto the Plateau and told to stay there. The Masons live in her belly now. They built a temple in the basement. Of course they did."
+    "narration": "FNS Ivaldi. The Anvil. Dropped onto the Plateau and told to stay there. The Smiths live in her belly now. They built a temple in the basement. Of course they did."
   },
   {
     "name": "FNS Bygul",
