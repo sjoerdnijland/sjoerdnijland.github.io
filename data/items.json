@@ -17,11 +17,11 @@
     "role": "Population control system",
     "affil": "The Directorate",
     "aliases": "COG, the Grid",
-    "desc": "The Compassionate Oversight Grid. Originally a health monitoring system. Repurposed by Corbin into a total population control system controlling food, water, hab access, and dispensing aerosolized neuroregulators through atmospheric systems.",
+    "desc": "The Cognitive Oversight Grid. Originally a health monitoring system. Repurposed by Corbin into a total population control system controlling food, water, hab access, and dispensing aerosolized neuroregulators through atmospheric systems.",
     "chapter": 2,
     "image": "",
     "id": "the-grid-cog",
-    "narration": "The Compassionate Oversight Grid. The name is a lie in three parts. Started as health monitoring. Ended as a chemical leash. It is watching. It is feeding. It is medicating. It is compassionate. Allegedly."
+    "narration": "The Cognitive Oversight Grid. The name is a lie in three parts. Started as health monitoring. Ended as a chemical leash. It is watching. It is feeding. It is medicating. It is compassionate. Allegedly."
   },
   {
     "name": "CIX — Contained Intelligence Executor",
