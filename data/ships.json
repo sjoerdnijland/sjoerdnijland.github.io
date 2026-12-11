@@ -115,7 +115,7 @@
     "aliases": "Muninn",
     "desc": "Sensor and science vessel. One of the 'Stragglers' caught on the Sol side when the Fold collapsed. Without it, the colony remains mostly blind to Mairee's weather and spore storms.",
     "chapter": 4,
-    "image": "",
+    "image": "/assets/fleet/muninn.webp",
     "id": "fns-muninn",
     "narration": "FNS Muninn. The eyes we don't have. Lost to the Fold. The reason we don't know what the spore storms are going to do until they are already doing it."
   },
@@ -127,7 +127,7 @@
     "aliases": "Hugin",
     "desc": "Second science vessel. One of the 'Stragglers' caught on the Sol side when the Fold collapsed. Loss compounds the colony's inability to further explore the Yreus system.",
     "chapter": 4,
-    "image": "",
+    "image": "/assets/fleet/hugin.webp",
     "id": "fns-hugin",
     "narration": "FNS Hugin. Muninn's twin. Also lost. We are now a colony of very thoughtful guesses."
   },
