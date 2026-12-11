@@ -2755,8 +2755,8 @@ function renderChapter(ch) {
         <span class="ch-cast-label">In this chapter</span>
         <div class="ch-cast-list">${castIds.map(id => {
           const e = speakerEntry(id);
-          return `<a class="ch-cast-item" href="wiki.html?entry=${encodeURIComponent(id)}" target="_blank" rel="noopener" title="${escAttr(e.name)}">
-            <img src="${escAttr(e.image)}" alt="" loading="lazy"/><span>${e.name.split(' ')[0]}</span></a>`;
+          return `<button type="button" class="ch-cast-item" onclick="openWikiPopupById('${escAttr(id)}')" title="${escAttr(e.name)}">
+            <img src="${escAttr(e.image)}" alt="" loading="lazy"/><span>${e.name.split(' ')[0]}</span></button>`;
         }).join('')}</div>
       </div>` : '';
   const openerKind = ch.opener || 'mechanic';
@@ -3046,7 +3046,7 @@ function renderChapter(ch) {
       const displayText = text.replace(/\[#[a-z0-9_-]+\]/g, '').replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g, '').trim();
       const linked  = autoLink(parseMarkup(displayText));
       const spk = speakerEntry(speakerTag);
-      const markHtml = spk ? `<span class="spk-mark" aria-hidden="true" title="${escAttr(spk.name)}"><img src="${escAttr(spk.image)}" alt="" loading="lazy"/></span>` : '';
+      const markHtml = spk ? `<button type="button" class="spk-mark" title="${escAttr(spk.name)}" aria-label="About ${escAttr(spk.name)}" onclick="event.stopPropagation();openWikiPopupById('${escAttr(speakerTag)}')"><img src="${escAttr(spk.image)}" alt="" loading="lazy"/></button>` : '';
       paraIndex++;
       html += `
         <p class="para${isFirst ? ' drop-cap' : ''}${count > 0 ? ' has-comments' : ''}${spk ? ' has-speaker' : ''}"
@@ -3268,14 +3268,30 @@ async function deleteComment(id, pid) {
 }
 
 // ── Wiki popup ───────────────────────────────────────────
-function openWikiPopup(encodedName) {
+function openWikiPopupById(id) {
+  const entry = wikiById[id];
+  if (entry) openWikiPopup(encodeURIComponent(entry.name || entry.title), entry);
+}
+
+// First sentences of a wiki text, cut near `max` characters
+function shortText(html, max = 320) {
+  const t = String(html || '').replace(/<[^>]+>/g, '').trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max);
+  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('! '), cut.lastIndexOf('? '));
+  return (end > max * 0.5 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '') + '…');
+}
+
+function openWikiPopup(encodedName, direct) {
   const name  = decodeURIComponent(encodedName).toLowerCase();
-  const entry = wikiIndex[name];
+  const entry = direct || wikiIndex[name];
   if (!entry) return;
 
   const TAG_LABELS = { char:'Character', ship:'Ship', loc:'Location', item:'Item / Tech', ai:'AI', org:'Faction / Org', biology:'Biology', lore:'Lore' };
   const popup = document.getElementById('wiki-popup');
+  popup.classList.toggle('wp-has-img', !!entry.image);
   popup.innerHTML = `
+    ${entry.image ? `<div class="wp-img" style="background-image:url('${escAttr(entry.image)}')"></div>` : ''}
     <div class="wp-head">
       <div>
         <div class="wp-tag">${TAG_LABELS[entry.tag] || entry.tag || 'Entry'}</div>
@@ -3285,12 +3301,12 @@ function openWikiPopup(encodedName) {
       <button class="wp-close" onclick="closeWikiPopup()">✕</button>
     </div>
     <div class="wp-body">
-      <p class="wp-desc">${entry.desc || entry.content || ''}</p>
+      <p class="wp-desc">${shortText(entry.desc || entry.content)}</p>
       <div class="wp-meta">
         ${entry.affil ? `<span class="wp-chip">${entry.affil}</span>` : ''}
         ${entry.aliases ? `<span class="wp-chip">aka ${entry.aliases}</span>` : ''}
       </div>
-      ${entry.id ? `<a class="wp-full-link" href="wiki.html?entry=${entry.id}" target="_blank">Full entry in wiki →</a>` : ''}
+      ${entry.id && entry.tag ? `<a class="wp-full-link" href="wiki.html?entry=${encodeURIComponent(entry.id)}" target="_blank" rel="noopener">Full entry in the wiki →</a>` : ''}
     </div>`;
 
   document.getElementById('wiki-overlay').classList.add('open');
