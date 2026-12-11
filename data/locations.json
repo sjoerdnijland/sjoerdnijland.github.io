@@ -545,7 +545,7 @@
     "aliases": "",
     "desc": "A cavern of white stone veined with gold where fruit hangs high and low, some still unripe, some split open. It is reached through a flooded squeeze. It is where the tree gives away what it holds most dear.",
     "chapter": 41,
-    "image": "",
+    "image": "/assets/locations/fruit-cavern.webp",
     "id": "fruit-cavern",
     "narration": "It smells like ripe fruit. Don't come here hungry. Don't come here at all."
   },
@@ -569,7 +569,7 @@
     "aliases": "",
     "desc": "A corridor too straight and smooth to have formed on its own, walled with seamless calcite slabs. Sing to a slab and faint glyphs bleed into the wall: barbed arcs hooked into one another.",
     "chapter": 45,
-    "image": "",
+    "image": "/assets/locations/glyph-corridor.webp",
     "id": "glyph-corridor",
     "narration": "The walls answer if you sing. Nobody here knows what they're saying back."
   },
