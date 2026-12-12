@@ -109,28 +109,59 @@ async function init() {
 }
 
 // ── Spoiler bar ───────────────────────────────────────────
+function chapterLabel(ch) {
+  if (ch <= 0) return 'Not started';
+  if (ch >= MAX_CHAPTER) return 'Finished';
+  return `${ch < PART2_FIRST ? 'Part I' : 'Part II'} · <strong>Ch ${ch}</strong>`;
+}
+
 function buildSpoilerBar() {
-  const pills = document.getElementById('chapter-pills');
-  const options = [
-    { label: 'Not started', value: 0 },
-    { part: 'Part I' },
-    ...Array.from({ length: PART2_FIRST - 1 }, (_, i) => ({ label: `Ch ${i + 1}`, value: i + 1 })),
-    { part: 'Part II' },
-    ...Array.from({ length: MAX_CHAPTER - PART2_FIRST }, (_, i) => ({ label: `Ch ${i + PART2_FIRST}`, value: i + PART2_FIRST })),
-    { label: 'Finished', value: MAX_CHAPTER },
-  ];
+  const box = document.getElementById('chapter-pills');
+  const pct = v => (v / MAX_CHAPTER * 100).toFixed(2) + '%';
+  box.innerHTML = `
+    <div class="ch-slider">
+      <div class="ch-readout">
+        <button type="button" class="ch-step" aria-label="Previous chapter" onclick="stepChapter(-1)">‹</button>
+        <span id="ch-readout" aria-live="polite"></span>
+        <button type="button" class="ch-step" aria-label="Next chapter" onclick="stepChapter(1)">›</button>
+      </div>
+      <div class="ch-track">
+        <input type="range" id="ch-range" min="0" max="${MAX_CHAPTER}" step="1" value="${readerChapter}"
+               aria-label="Chapter you are on" style="--pct:${pct(readerChapter)}">
+        <div class="ch-scale">
+          <span style="left:${pct((PART2_FIRST - 1) / 2 + 0.5)}">Part I</span>
+          <span class="ch-tick" style="left:${pct(PART2_FIRST - 0.5)}"></span>
+          <span style="left:${pct((PART2_FIRST + MAX_CHAPTER) / 2)}">Part II</span>
+        </div>
+      </div>
+    </div>`;
 
-  pills.innerHTML = options.map(o => o.part ? `<span class="chapter-part">${o.part}</span>` : `
-    <button
-      class="chapter-pill${readerChapter === o.value ? ' active' : ''}"
-      data-ch="${o.value}"
-      onclick="setChapter(${o.value})"
-    >${o.label}</button>
-  `).join('');
+  const range = document.getElementById('ch-range');
+  let raf = 0;
+  range.addEventListener('input', () => {
+    const ch = parseInt(range.value, 10);
+    updateChapterUi(ch);
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(() => setChapter(ch));
+  });
 
-  // Set initial toggle state
+  updateChapterUi(readerChapter);
   updateImageToggle();
   updateSpoilerHint();
+}
+
+function updateChapterUi(ch) {
+  const range = document.getElementById('ch-range');
+  if (range) {
+    range.value = ch;
+    range.style.setProperty('--pct', (ch / MAX_CHAPTER * 100).toFixed(2) + '%');
+  }
+  const out = document.getElementById('ch-readout');
+  if (out) out.innerHTML = chapterLabel(ch);
+}
+
+function stepChapter(d) {
+  setChapter(Math.max(0, Math.min(MAX_CHAPTER, readerChapter + d)));
 }
 
 function toggleImages() {
@@ -156,10 +187,7 @@ function setChapter(ch) {
   readerChapter = ch;
   saveChapterPref(ch);
 
-  // Update pill active state
-  document.querySelectorAll('.chapter-pill').forEach(p => {
-    p.classList.toggle('active', parseInt(p.dataset.ch, 10) === ch);
-  });
+  updateChapterUi(ch);
 
   updateSpoilerHint();
   renderActiveTab();
