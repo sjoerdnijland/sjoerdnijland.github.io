@@ -262,7 +262,8 @@ function renderCards(container, items) {
     const spoiler  = isSpoiler(item);
     const tag      = TAG_LABELS[item.tag] || item.tag;
     const ch       = item.chapter ?? 1;
-    const bgStyle  = (item.image && imagesOn) ? `style="--card-bg: url('${item.image}')"` : '';
+    const imgUrl   = item.image && !/^(\/|https?:)/.test(item.image) ? '/' + item.image : item.image; // CSS var url() resolves against the stylesheet, so keep it absolute
+    const bgStyle  = (item.image && imagesOn) ? `style="--card-bg: url('${imgUrl}')"` : '';
     const bgClass  = (item.image && imagesOn) ? ' has-image' : '';
 
     if (spoiler) {
@@ -273,7 +274,7 @@ function renderCards(container, items) {
           <div class="card-inner">
             <span class="spoiler-chapter-badge">Ch ${ch}</span>
             <span class="card-tag tag-${item.tag}">${tag}</span>
-            <h3>${item.name ?? item.title}</h3>
+            <h3>${displayName(item)}</h3>
             <p class="card-preview scrambled-text">${scrambledPreview}…</p>
             <div class="card-meta scrambled-text">${scrambledMeta}</div>
             <div class="spoiler-lock">
@@ -290,7 +291,7 @@ function renderCards(container, items) {
       <div class="wiki-card${bgClass}" ${bgStyle} onclick="openModal(${safeItem})">
         <div class="card-inner">
           <span class="card-tag tag-${item.tag}">${tag}</span>
-          <h3>${item.name ?? item.title}</h3>
+          <h3>${displayName(item)}</h3>
           <p class="card-preview">${preview}…</p>
           <div class="card-meta">${item.role}</div>
         </div>
@@ -420,7 +421,7 @@ function emptyState() {
 function renderEmailGateModal(item, opts = {}) {
   const content = document.getElementById('modal-content');
   if (!content) return;
-  const label = item.name ?? item.title ?? 'this entry';
+  const label = displayName(item) || 'this entry';
   if (window._track) window._track('email_gate_shown', { source: 'wiki_modal', entry: item.id || label });
   content.innerHTML = `
     <div class="modal-body">
@@ -489,7 +490,7 @@ function openModal(item, opts = {}) {
     ${imgHtml}
     <div class="modal-body">
       ${tagLabel ? `<span class="card-tag tag-${item.tag || 'lore'}">${tagLabel}</span>` : ''}
-      <h2 class="modal-title">${item.name ?? item.title}</h2>
+      <h2 class="modal-title">${displayName(item)}</h2>
       ${isLore ? '' : `
       <dl class="modal-dl">
         <dt>Role</dt>        <dd>${item.role || '—'}</dd>
@@ -511,6 +512,14 @@ function openModal(item, opts = {}) {
   document.body.style.overflow = 'hidden';
 
   if (item.narration) initModalAudio(item.narration, item.id, item.voice_id);
+}
+
+// Chapter-gated renames: names: [{chapter, name}] — the latest one the reader has reached wins.
+function displayName(item) {
+  let name = item.name ?? item.title ?? '';
+  (item.names || []).slice().sort((a, b) => a.chapter - b.chapter)
+    .forEach(n => { if (n.chapter <= readerChapter) name = n.name; });
+  return name;
 }
 
 // Later developments: [{chapter, text}], each shown only once the reader is past that chapter.

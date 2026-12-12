@@ -1113,6 +1113,12 @@
         "chapter": 54,
         "text": "Gabræl: \"Your father came down to my door and offered me that which was not his to give.\""
       }
+    ],
+    "names": [
+      {
+        "chapter": 39,
+        "name": "Kaspar Savannen"
+      }
     ]
   },
   {
@@ -1441,7 +1447,7 @@
     "appearance": "",
     "desc": "A Dáinn doctor who talks Sachin Juyal through first aid and compressions over a wrist slate while Malewicz bleeds out in the shaft. \"Do not pull that key.\"",
     "chapter": 29,
-    "image": "",
+    "image": "/assets/char/jobava.webp",
     "id": "jobava",
     "voice_id": "",
     "narration": "Calm voice, too far away. She did everything right from three decks up."
@@ -1519,7 +1525,7 @@
     "appearance": "Ginger stubble turning into a scruffy beard.",
     "desc": "Rides the Dáinn's sensor stack, combing diagnostics. Laughs when the station says no to the non-negotiable.",
     "chapter": 32,
-    "image": "",
+    "image": "/assets/char/parson.webp",
     "id": "parson",
     "voice_id": "",
     "narration": "He watches the screens so the rest of the bridge can watch each other."
@@ -1751,7 +1757,7 @@
     "appearance": "A girl in a soaked gown with an empty basket.",
     "desc": "One of the people strung up as players in Jason Galindo's flowerman show during the Dawning. She gives Ben Westhoff an invisible sprig of rosemary, \"for remembrance\", and he sees his wife's kitchen but not her face.",
     "chapter": 43,
-    "image": "",
+    "image": "/assets/char/rosemary.webp",
     "id": "rosemary",
     "voice_id": "",
     "narration": "She hands you a flower that isn't there. Then it is. Then you remember the thing you'd forgotten you'd forgotten."
@@ -1765,7 +1771,7 @@
     "appearance": "A photo on a chit tucked behind a rifle's cheek pad: a girl with a ridiculous amount of hair.",
     "desc": "Jordan Axel's granddaughter on Earth. She stammered. She has an illness Earth could not cure, and Axel came to Mairee because he had heard it would bring miracles.",
     "chapter": 46,
-    "image": "",
+    "image": "/assets/char/isabel.webp",
     "id": "isabel",
     "voice_id": "",
     "narration": "The reason one old guardian crossed the stars. She's seventeen now. If."
@@ -1779,7 +1785,7 @@
     "appearance": "",
     "desc": "Two rangers of the first rescue party into the Mouth. Bibi names them from what the creature in the vault left.",
     "chapter": 48,
-    "image": "",
+    "image": "/assets/char/dierks-paulsen.webp",
     "id": "dierks-paulsen",
     "voice_id": "",
     "narration": "They went in to bring someone back. Bibi made sure their names came back up."
