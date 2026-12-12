@@ -3,9 +3,17 @@
     "time": "54 Cycles before Unfolding (~8 Earth years prior)",
     "title": "Mairee Prospects Final Review",
     "desc": "Commander Vilde, General Reed, and Professor Adrian Farley finalize the 'Freya' mission plan, selecting the Sickle for the Homestead and the Plateau for industry.",
-    "chapter": 1,
+    "chapter": 2,
     "image": "",
     "id": "mairee-prospects-review"
+  },
+  {
+    "time": "40 Cycles before Unfolding",
+    "title": "Envee in Viviflux One",
+    "chapter": 26,
+    "image": "",
+    "id": "envee-viviflux",
+    "desc": "On Yreus Station, General Reed watches Subject N. V. fight the muffle in Viviflux Module One. He sends Ian Perera back with a shim for Kaspar Savannen: \"No one must know. Not even your wife.\""
   },
   {
     "time": "2 Cycles and 42 Clicks before Unfolding",
@@ -40,7 +48,7 @@
     "id": "muro-fold-confirmation"
   },
   {
-    "time": "5 Clicks Post-Unfolding",
+    "time": "6 Clicks Post-Unfolding",
     "title": "The Dáinn Intercepts",
     "desc": "Captain Westhoff defies Directorate orders to return to orbit, setting an intercept course for the unresponsive FNS Brisinger.",
     "chapter": 3,
@@ -72,14 +80,22 @@
   },
   {
     "time": "13 Clicks Post-Unfolding",
-    "title": "The Stingray Enters",
-    "desc": "Hale and Kiran board the derelict Brisinger via a maintenance shaft. Meanwhile, at the Homestead, Ian Perera helps Oliver bypass the Grid to play Mechdroid.",
+    "title": "Mechdroid",
+    "desc": "At the Homestead, Ian Perera finds Oliver drawing power past the Grid to play Mechdroid, and helps him instead of reporting him.",
     "chapter": 7,
+    "image": "",
+    "id": "oliver-mechdroid"
+  },
+  {
+    "time": "14 Clicks Post-Unfolding",
+    "title": "The Stingray Reaches the Brisinger",
+    "desc": "Alistair Hale and Stacey Kiran find the derelict Brisinger dark, her gravity fluxing between 0.8 and 1.2 G. A beam of light from a port-side maintenance shaft invites them in.",
+    "chapter": 10,
     "image": "",
     "id": "stingray-boarding"
   },
   {
-    "time": "14 Clicks Post-Unfolding",
+    "time": "15 Clicks Post-Unfolding",
     "title": "Grief at The Leaf",
     "desc": "After losing recruit Ahmed Nasr to the bog, Kirsten Strand and Sarah Farley clash over the survival of the survey team in the hostile Delta.",
     "chapter": 11,
@@ -135,9 +151,9 @@
     "id": "dainn-surrender"
   },
   {
-    "time": "32 Clicks Post-Unfolding",
+    "time": "31 Clicks Post-Unfolding",
     "title": "The Edge of Everything",
-    "desc": "Alistair and Stacey calibrate the Stingray and share a moment of intimacy before the Brisinger begins its hot descent to Freya Port.",
+    "desc": "Alistair and Stacey take the Stingray out for a calibration run and share a moment of intimacy. A click later, the Brisinger begins her hot descent toward Freya Port.",
     "chapter": 21,
     "image": "",
     "id": "stingray-calibration"
@@ -151,15 +167,7 @@
     "id": "brisinger-groundfall"
   },
   {
-    "time": "40 Cycles before Unfolding",
-    "title": "Envee in Viviflux One",
-    "chapter": 26,
-    "image": "",
-    "id": "envee-viviflux",
-    "desc": "On Yreus Station, General Reed watches Subject N. V. fight the muffle in Viviflux Module One. He sends Ian Perera back with a shim for Kaspar Savannen: \"No one must know. Not even your wife.\""
-  },
-  {
-    "time": "33 Clicks Post Unfolding",
+    "time": "33 Clicks Post-Unfolding",
     "title": "Isaac in the Hóf",
     "chapter": 28,
     "image": "",
@@ -167,7 +175,7 @@
     "desc": "At Ivaldi, Chief Heston shows Ben Westhoff the body of young Isaac, dead from the deep, and then the crystal at the bottom of the shaft."
   },
   {
-    "time": "34 Clicks Post Unfolding",
+    "time": "34 Clicks Post-Unfolding",
     "title": "Jia takes the Dáinn to Yreus",
     "chapter": 26,
     "image": "",
@@ -175,7 +183,7 @@
     "desc": "Ionie Jia reads Ben's log 4B-YREUS and decides to haul Yreus Station to Mairee instead of supplying it. Controller Bellamy looks the other way."
   },
   {
-    "time": "36th Click Post Unfolding",
+    "time": "36 Clicks Post-Unfolding",
     "title": "The first Quorum",
     "chapter": 34,
     "image": "",
@@ -183,12 +191,12 @@
     "desc": "The Quorum is formalized as the government of the Freya Fleet and the Mairee Colony. Corbin forfeits his directorship; Samantha Hall is the new Heimward."
   },
   {
-    "time": "After the Quorum",
+    "time": "36 Clicks Post-Unfolding, that night",
     "title": "The Dawning",
     "chapter": 43,
     "image": "",
     "id": "the-dawning-night",
-    "desc": "With the Grid down, the song takes the Homestead. The shimmerstorm rolls up from the Brisinger, the Emergency Muster is called, and Commander Vilde falls."
+    "desc": "Earlier that night, Vilde wakes Kaspar Savannen from cryostasis. Then, with the Grid down, the song takes the Homestead. The shimmerstorm rolls up from the Brisinger, the Emergency Muster is called, and Commander Vilde falls."
   },
   {
     "time": "After the Quorum",
@@ -199,7 +207,7 @@
     "desc": "Gail's teams board Yreus Station and bring out the captain. Reed and his people are held in Cargo Bay 6."
   },
   {
-    "time": "Dawn after the Dawning",
+    "time": "Dawn, after the Wellspring",
     "title": "The Trjegul comes down",
     "chapter": 55,
     "image": "",
