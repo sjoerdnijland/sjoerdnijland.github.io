@@ -403,7 +403,7 @@
     "aliases": "",
     "desc": "Orange ointment from a flat tube that smells of rotten fish mixed with lemon. Everywhere the suit doesn't cover, and then everywhere you think it does. It keeps the sporewives' spores from seeding in your skin.",
     "chapter": 39,
-    "image": "",
+    "image": "/assets/items/jungle-ointment.webp",
     "id": "jungle-ointment",
     "narration": "You'll smell like a fish market with a lemon problem. You'll also still be you."
   },
