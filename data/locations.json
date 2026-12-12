@@ -753,12 +753,24 @@
       },
       {
         "chapter": 52,
-        "text": "A chamber deep below the caldera: white slivers hanging in blue-violet light, a parliament of not-bats on every ledge, a breeding mass full of their young, glowing isopods and root cords, and a pool that isn't water. When Adrian Farley claps, the colony scatters and the whole place lights up."
+        "text": "Adrian Farley finds the way down to it: the Wellspring chamber deep below the caldera."
       },
       {
         "chapter": 54,
         "text": "Past the black gate lies a cathedral that keeps unfolding, a golden tree, and a garden with a mirror-smooth lake from which rivers flow out in every direction, upward too. Under Gabræl's fire the lake turns to molten glass. From here, Læsa says, they could go anywhere."
       }
     ]
+  },
+  {
+    "name": "The Wellspring chamber",
+    "tag": "loc",
+    "role": "Not-bat colony",
+    "affil": "Mairee",
+    "aliases": "",
+    "desc": "A chamber deep below the caldera, reached on foot down a long slope into a warm breeze that smells of a barn. White slivers hang from the ceiling in blue-violet fungal light. Not-bats crowd every ledge and the chalk-white calcified bells, a whole parliament of them, around a breeding mass of swollen lobes tied up in mycelium with their young curled inside. Glowing isopods crawl through the silt between root cords as thick as bootlaces, and a small pool holds water that isn't water. When Adrian Farley claps, the colony scatters and the whole place lights up.",
+    "chapter": 52,
+    "image": "/assets/locations/the-wellspring-chamber.webp",
+    "id": "the-wellspring-chamber",
+    "narration": "Clap once and the whole cave answers. Mind the pool. It wants you to drink."
   }
 ]
