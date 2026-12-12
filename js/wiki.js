@@ -26,8 +26,12 @@ const TAG_LABELS = {
   biology: 'Biology',
 };
 
-const MAX_CHAPTER = 55;          // Part I: 1–25 · Part II: 26–54 · 55 = Part II epilogue
+// Part I: 1–25 · Part II: 26–54 · 55 = Part II epilogue.
+// Until release, Part II is only open with the access code (js/part2-access.js);
+// without it the wiki stops at the end of Part I.
 const PART2_FIRST = 26;
+const PART2_OPEN = !!(window.Part2Access && window.Part2Access.isUnlocked());
+const MAX_CHAPTER = PART2_OPEN ? 55 : PART2_FIRST - 1;
 const DEFAULT_CHAPTER = 3; // shown before user sets a chapter
 
 // Scramble chars — deliberately alien-looking
@@ -43,6 +47,8 @@ let imagesOn      = true; // on by default
 function loadChapterPref() {
   const stored = sessionStorage.getItem('unfolding_chapter');
   readerChapter = stored !== null ? parseInt(stored, 10) : DEFAULT_CHAPTER;
+  if (!(readerChapter >= 0)) readerChapter = DEFAULT_CHAPTER;
+  readerChapter = Math.min(readerChapter, MAX_CHAPTER);
   const storedImg = sessionStorage.getItem('unfolding_images');
   imagesOn = storedImg === null ? true : storedImg === 'true';
 }
@@ -111,7 +117,7 @@ async function init() {
 // ── Spoiler bar ───────────────────────────────────────────
 function chapterLabel(ch) {
   if (ch <= 0) return 'Not started';
-  if (ch >= MAX_CHAPTER) return 'Finished';
+  if (ch >= MAX_CHAPTER) return PART2_OPEN ? 'Finished' : 'End of Part I';
   return `${ch < PART2_FIRST ? 'Part I' : 'Part II'} · <strong>Chapter ${ch}</strong>`;
 }
 
@@ -126,14 +132,23 @@ function buildSpoilerBar() {
                aria-label="Chapter you are on" style="--pct:${pct(readerChapter)}">
         <div class="ch-scale">
           <span class="ch-end" style="left:0">Start</span>
+          ${PART2_OPEN ? `
           <span style="left:${pct((PART2_FIRST - 1) / 2 + 0.5)}">Part I</span>
           <span class="ch-tick" style="left:${pct(PART2_FIRST - 0.5)}"></span>
-          <span style="left:${pct((PART2_FIRST + MAX_CHAPTER) / 2)}">Part II</span>
+          <span style="left:${pct((PART2_FIRST + MAX_CHAPTER) / 2)}">Part II</span>` : `
+          <span style="left:50%">Part I</span>`}
           <span class="ch-end ch-end--r" style="left:100%">End</span>
         </div>
       </div>
       <button type="button" class="ch-step" aria-label="Next chapter" onclick="stepChapter(1)">›</button>
-    </div>`;
+    </div>
+    ${PART2_OPEN ? '' : `
+    <div class="p2-wiki-lock">
+      <span class="p2-wiki-lock-text"><strong>Part II</strong> · Its entries arrive with the book in spring 2027. Stay tuned.</span>
+    </div>`}`;
+  if (!PART2_OPEN && window.Part2Access) {
+    box.querySelector('.p2-wiki-lock').appendChild(window.Part2Access.form(() => location.reload()));
+  }
 
   const range = document.getElementById('ch-range');
   let raf = 0;
@@ -199,7 +214,7 @@ function updateSpoilerHint() {
   if (readerChapter === 0) {
     hint.innerHTML = 'Slide to the chapter you’ve reached. Only spoiler-free entries for now.';
   } else if (readerChapter >= MAX_CHAPTER) {
-    hint.innerHTML = 'You’ve finished the book. Every entry is revealed.';
+    hint.innerHTML = PART2_OPEN ? 'You’ve finished the book. Every entry is revealed.' : 'You’ve finished Part I. Every Part I entry is revealed.';
   } else {
     hint.innerHTML = `Nothing after chapter ${readerChapter} is shown.`;
   }
@@ -210,6 +225,10 @@ async function loadSection(section) {
   try {
     const res    = await fetch(section.file);
     section.data = await res.json();
+    // Without the code, Part II entries are left out entirely (not just scrambled)
+    if (!PART2_OPEN && Array.isArray(section.data)) {
+      section.data = section.data.filter(d => (parseInt(d.chapter, 10) || 1) < PART2_FIRST);
+    }
   } catch (e) {
     console.error(`Failed to load ${section.file}`, e);
     section.data = [];

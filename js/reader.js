@@ -2031,14 +2031,19 @@ let wikiIndex        = {};   // name/alias → entry
 let wikiById         = {};   // id → entry  (for speaker tag lookups)
 let commentCounts    = {};   // paragraphId → count
 
-// ── Chapters — loaded from <CHAPTER_FILE_DIR>/chapter-N.json ──
-// Part 1 is the default. `?part=2` switches to the Undergrowth preview
-// (single chapter, no paywall, separate JSON dir). Add more parts here
-// as they ship by extending PART_CONFIGS below.
+// ── Chapters — loaded from data/chapters/chapter-N.json ──
+// One continuous book: Prologue + chapters 1–25 (Part I), then Part II
+// (chapters 26–54 + the Epilogue as 55). Until release Part II is only open
+// with the access code (js/part2-access.js): its chapter files are encrypted.
+// `?part=2` opens the reader at the start of Part II.
 window.V3_WORD_MODE = 'estimate'; // default: word-by-word for v3 voices
 
 // Shop switch (js/features.js). Off until release: no paywall, no shop rewards.
 const SHOP_ENABLED = !!(window.TU_FEATURES && window.TU_FEATURES.shop);
+
+const PART2_FIRST = 26;
+const PART2_LAST  = 55;
+const PART2_OPEN  = () => !!(window.Part2Access && window.Part2Access.isUnlocked());
 
 const PART_CONFIGS = {
   1: {
@@ -2047,28 +2052,24 @@ const PART_CONFIGS = {
     firstChapter: 0,           // 0 = Prologue
     chapterDir: 'data/chapters',
     freeLimit: 8,
-    names: { 0:'Prologue', 1:'Assembly', 2:'The Startend', 3:'Doubt and Certainty', 4:'The Grid', 5:'Two Courses', 6:'Levers of Command', 7:'Scrapper vs Juggernaut', 8:'Hotel Stingray', 9:'Through the Vurnshaft', 10:'The Bris', 11:'Rebound', 12:'A New Science', 13:'The Walls Have Ears', 14:'Ex Nihilo', 15:'The Jester', 16:'Wings', 17:'Undercurrents', 18:'It’s Raining Below', 19:'Mother’s Song', 20:'Portamus Futurum', 21:'At the Edge of Everything', 22:'Full Reverse', 23:'The Bridge', 24:'The Endstart', 25:'Next' },
-  },
-  2: {
-    bookTitle: 'Undergrowth',
-    chapterCount: 1,           // secret preview — chapter 1 only for now
-    chapterDir: 'data/chapters/p2',
-    freeLimit: 1,              // no paywall on the preview
-    names: { 1: 'Revoked' },
+    names: { 0:'Prologue', 1:'Assembly', 2:'The Startend', 3:'Doubt and Certainty', 4:'The Grid', 5:'Two Courses', 6:'Levers of Command', 7:'Scrapper vs Juggernaut', 8:'Hotel Stingray', 9:'Through the Vurnshaft', 10:'The Bris', 11:'Rebound', 12:'A New Science', 13:'The Walls Have Ears', 14:'Ex Nihilo', 15:'The Jester', 16:'Wings', 17:'Undercurrents', 18:'It’s Raining Below', 19:'Mother’s Song', 20:'Portamus Futurum', 21:'At the Edge of Everything', 22:'Full Reverse', 23:'The Bridge', 24:'The Endstart', 25:'Next',
+             26:'Dead Radio', 27:'Welcome Back, Commander', 28:'Anomaly 134', 29:'Compressed', 30:'Swallowed', 31:'Tonguebinder', 32:'We Endure', 33:'SMILE', 34:'The Quorum', 35:'This Way, Lysanne', 36:'Follow Me, Dusty', 37:'The Holm', 38:'Needles and Threads', 39:'Bean', 40:'Bishop', 41:'Not-Rabbit', 42:'Don’t Even Think About Touching That', 43:'The Dawning', 44:'Rook and Knight', 45:'Tuned', 46:'The Ones We Carry', 47:'Rattled', 48:'Maggy and Shaggy', 49:'Everything Down Here', 50:'The Hatch', 51:'Mhā’ru', 52:'Let There Be Light', 53:'Marei-thain Ul Oso', 54:'The Wellspring', 55:'Epilogue' },
   },
 };
 
 const _readerParams = new URLSearchParams(window.location.search);
-const CURRENT_PART  = PART_CONFIGS[_readerParams.get('part')] ? Number(_readerParams.get('part')) : 1;
-const _partCfg      = PART_CONFIGS[CURRENT_PART];
+const CURRENT_PART  = 1;
+const _partCfg      = PART_CONFIGS[1];
 
-let CHAPTER_COUNT     = _partCfg.chapterCount;
+// Without the code the book ends at chapter 25 and Part II shows a "spring 2027" card.
+let CHAPTER_COUNT     = PART2_OPEN() ? PART2_LAST : _partCfg.chapterCount;
 let CHAPTER_FILE_DIR  = _partCfg.chapterDir;
 let chapterNames      = _partCfg.names;
-const FIRST_CHAPTER   = _partCfg.firstChapter ?? 1;
+const FIRST_CHAPTER   = _readerParams.get('part') === '2' ? PART2_FIRST : (_partCfg.firstChapter ?? 1);
 
-// "Prologue" for chapter 0, "Chapter n" otherwise
-function chapterLabel(n) { return n === 0 ? 'Prologue' : `Chapter ${n}`; }
+// "Prologue" for chapter 0, "Epilogue" for 55, "Chapter n" otherwise
+function chapterLabel(n) { return n === 0 ? 'Prologue' : n === PART2_LAST ? 'Epilogue' : `Chapter ${n}`; }
+function chapterShort(n) { return n === 0 ? 'Prologue' : n === PART2_LAST ? 'Epilogue' : `Ch. ${n}`; }
 
 // Speaking characters with a portrait (from the wiki index), for the cast row and dialogue markers
 function speakerEntry(id) {
@@ -2076,15 +2077,10 @@ function speakerEntry(id) {
   return e && e.image ? e : null;
 }
 
-// Email gate — Part 1 chapters 4+ require a subscribed citizen.
-// (Part 2 is the secret preview; the URL itself is the gate.)
+// Email gate — Part I chapters past the limit require a subscribed citizen.
 // Without the shop, chapter 1 is open to everyone and joining the Fold opens the rest.
-const EMAIL_GATE_LIMIT = (CURRENT_PART === 1) ? (SHOP_ENABLED ? 3 : 1) : Infinity;
-
-// Reflect the part in the document title without rewriting the rest of the page.
-if (CURRENT_PART !== 1) {
-  document.title = `Read — The Unfolding: ${_partCfg.bookTitle}`;
-}
+// Part II has its own gate: the access code.
+const EMAIL_GATE_LIMIT = SHOP_ENABLED ? 3 : 1;
 
 // End-card button at the citizen gate: open the Fold, then carry on reading.
 function joinFoldToContinue(next) {
@@ -2104,14 +2100,20 @@ async function loadChapter(n) {
   renderChapterPills();
   closeSidebar();
 
+  // Part II: closed until release, unless this browser has the access code.
+  if (n >= PART2_FIRST && !PART2_OPEN()) {
+    renderPart2Teaser();
+    return;
+  }
+
   // Email gate — chapters past EMAIL_GATE_LIMIT require a subscribed citizen.
-  if (n > EMAIL_GATE_LIMIT && window.FoldGate && !window.FoldGate.isSubscribed()) {
+  if (n < PART2_FIRST && n > EMAIL_GATE_LIMIT && window.FoldGate && !window.FoldGate.isSubscribed()) {
     renderEmailGateChapter(n);
     return;
   }
 
   // Paywall gate — chapters 9+ require a paid purchase
-  if (n > FREE_CHAPTERS_LIMIT) {
+  if (SHOP_ENABLED && n > FREE_CHAPTERS_LIMIT && n < PART2_FIRST) {
     const paid = await hasPaid();
     if (!paid) {
       renderLockedChapter(n);
@@ -2124,9 +2126,14 @@ async function loadChapter(n) {
 
   let ch;
   try {
-    const res = await fetch(`${CHAPTER_FILE_DIR}/chapter-${n}.json`);
-    ch = await res.json();
+    if (n >= PART2_FIRST) {
+      ch = await window.Part2Access.fetchJson(`${CHAPTER_FILE_DIR}/p2/chapter-${n}.enc.json`);
+    } else {
+      const res = await fetch(`${CHAPTER_FILE_DIR}/chapter-${n}.json`);
+      ch = await res.json();
+    }
   } catch(e) {
+    if (n >= PART2_FIRST && !PART2_OPEN()) { CHAPTER_COUNT = _partCfg.chapterCount; renderChapterPills(); renderPart2Teaser(); return; }
     el.innerHTML = `<div style="text-align:center;padding:80px;font-family:var(--serif);font-style:italic;color:var(--muted)">Chapter not found.</div>`;
     return;
   }
@@ -2155,14 +2162,21 @@ async function injectReaderEndCard(n, chapterTitle) {
   el.querySelectorAll('.chapter-end-card').forEach(c => c.remove());
   const hasNext = n < CHAPTER_COUNT;
   const reachedPaywall = SHOP_ENABLED && hasNext && n >= FREE_CHAPTERS_LIMIT;
-  const reachedGate = hasNext && n >= EMAIL_GATE_LIMIT && window.FoldGate && !window.FoldGate.isSubscribed();
+  const reachedGate = hasNext && n >= EMAIL_GATE_LIMIT && n + 1 < PART2_FIRST && window.FoldGate && !window.FoldGate.isSubscribed();
 
   const paid = currentUser ? await hasPaid() : false;
 
   let primaryActionsHtml;
   let paywallNote = '';
-  if (!hasNext) {
-    // Last chapter — no Continue. The new edition follows in spring 2027: invite them into the Fold.
+  if (!hasNext && n === _partCfg.chapterCount) {
+    // End of Part I without the code: Part II follows in spring 2027.
+    primaryActionsHtml = `<button class="cec-btn primary" onclick="loadChapter(${PART2_FIRST})">Part II · Undergrowth →</button>`;
+    paywallNote = `
+        <div class="cec-paywall-note">
+          Part II continues the story in spring 2027. Stay tuned, and join the Fold to hear first.
+        </div>`;
+  } else if (!hasNext) {
+    // Last chapter — no Continue. Invite them into the Fold.
     primaryActionsHtml = `<a href="enter.html" class="cec-btn primary">Join the Fold →</a>`;
   } else if (reachedPaywall) {
     if (paid) {
@@ -2191,7 +2205,7 @@ async function injectReaderEndCard(n, chapterTitle) {
           Chapter ${n + 1} onward is open to citizens of the Fold. Joining is free: leave a comm channel and the rest of the book unlocks, in text and audio.
         </div>`;
   } else {
-    primaryActionsHtml = `<button class="cec-btn primary" onclick="continueToNextChapter(${n + 1})">Continue to Chapter ${n + 1} →</button>`;
+    primaryActionsHtml = `<button class="cec-btn primary" onclick="continueToNextChapter(${n + 1})">${continueLabel(n + 1)}</button>`;
   }
 
   const card = document.createElement('div');
@@ -2207,17 +2221,56 @@ async function injectReaderEndCard(n, chapterTitle) {
   el.appendChild(card);
 }
 
+function continueLabel(next) {
+  if (next === PART2_FIRST) return `Continue to Part II · Chapter ${next} →`;
+  if (next === PART2_LAST) return 'Continue to the Epilogue →';
+  return `Continue to Chapter ${next} →`;
+}
+
+// Part II without the access code: a "spring 2027" card with the code form.
+function renderPart2Teaser() {
+  currentChapter = PART2_FIRST;
+  renderChapterPills();
+  const el = document.getElementById('chapter-content');
+  el.innerHTML = `
+    <div class="ch-hero">
+      <div class="ch-eyebrow">Part II</div>
+      <h1 class="ch-title">Undergrowth</h1>
+    </div>
+    <div class="chapter-end-card visible p2-teaser" style="margin: 60px auto 40px; text-align:center;">
+      <div class="cec-label">Spring 2027</div>
+      <div class="cec-title">Stay tuned</div>
+      <div class="cec-sub">The story continues in Part II. Citizens of the Fold hear first when it opens.</div>
+      <div class="cec-actions">
+        <a href="enter.html" class="cec-btn primary">Join the Fold →</a>
+        <button class="cec-btn" onclick="loadChapter(${_partCfg.chapterCount})">← Chapter ${_partCfg.chapterCount}</button>
+      </div>
+    </div>`;
+  if (window.Part2Access) {
+    el.querySelector('.p2-teaser').appendChild(window.Part2Access.form(() => {
+      CHAPTER_COUNT = PART2_LAST;
+      wikiIndex = {}; buildWikiIndex().finally(() => loadChapter(PART2_FIRST));
+    }));
+  }
+  window.scrollTo(0, 0);
+}
+
 function renderChapterPills() {
   const el = document.getElementById('chapter-pills');
-  const numbers = Array.from({ length: CHAPTER_COUNT - FIRST_CHAPTER + 1 }, (_, i) => i + FIRST_CHAPTER);
+  const first = _partCfg.firstChapter ?? 0;
+  const numbers = Array.from({ length: CHAPTER_COUNT - first + 1 }, (_, i) => i + first);
   const pillsHtml = numbers.map(n => `
     <button class="cp-btn ${n === currentChapter ? 'active' : ''}" onclick="loadChapter(${n})">
-      ${n === 0 ? 'Prologue' : `Ch. ${n}`}
+      ${chapterShort(n)}
     </button>`).join('');
-  const optsHtml = numbers.map(n => {
-    const label = n === 0 ? 'Prologue' : (chapterNames[n] ? `Chapter ${n} · ${chapterNames[n]}` : `Chapter ${n}`);
+  const opt = n => {
+    const label = (n === 0 || n === PART2_LAST) ? chapterLabel(n) : (chapterNames[n] ? `Chapter ${n} · ${chapterNames[n]}` : `Chapter ${n}`);
     return `<option value="${n}" ${n === currentChapter ? 'selected' : ''}>${label}</option>`;
-  }).join('');
+  };
+  const p1 = numbers.filter(n => n < PART2_FIRST), p2 = numbers.filter(n => n >= PART2_FIRST);
+  const optsHtml = `<optgroup label="Part I">${p1.map(opt).join('')}</optgroup>` + (p2.length
+    ? `<optgroup label="Part II">${p2.map(opt).join('')}</optgroup>`
+    : `<optgroup label="Part II"><option value="${PART2_FIRST}" ${currentChapter >= PART2_FIRST ? 'selected' : ''}>Part II · Undergrowth (spring 2027)</option></optgroup>`);
   // Render both — CSS shows pills on desktop, select on mobile.
   // For >8 chapters, force the dropdown on desktop too.
   el.classList.toggle('cp-force-dropdown', CHAPTER_COUNT > 8);
@@ -2237,7 +2290,7 @@ const DATA_FILES = [
 async function buildWikiIndex() {
   const all = await Promise.all(DATA_FILES.map(f => fetch(f).then(r => r.json()).catch(() => [])));
   // Part I text never links to entries that first appear in Part II (chapter 26+)
-  const lastLinkable = CURRENT_PART === 1 ? PART_CONFIGS[1].chapterCount : Infinity;
+  const lastLinkable = PART2_OPEN() ? Infinity : _partCfg.chapterCount;
   all.flat().forEach(entry => {
     if (entry.id) wikiById[entry.id] = entry;
     if ((entry.chapter ?? 1) > lastLinkable) return;
@@ -3651,8 +3704,10 @@ function showNarrationChapterEnd() {
     <div class="cec-title">${chapterNames[n] || ''}</div>
     <div class="cec-actions">
       ${hasNext
-        ? `<button class="cec-btn primary" onclick="continueToNextChapter(${n + 1})">Continue to Chapter ${n + 1} →</button>`
-        : `<a href="enter.html" class="cec-btn primary">Join the Fold →</a>`}
+        ? `<button class="cec-btn primary" onclick="continueToNextChapter(${n + 1})">${continueLabel(n + 1)}</button>`
+        : n === _partCfg.chapterCount
+          ? `<button class="cec-btn primary" onclick="stopNarration();loadChapter(${PART2_FIRST})">Part II · Undergrowth →</button>`
+          : `<a href="enter.html" class="cec-btn primary">Join the Fold →</a>`}
     </div>`;
 
   // Show inside the narration overlay text area

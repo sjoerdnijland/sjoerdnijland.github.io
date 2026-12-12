@@ -1820,3 +1820,19 @@ button.spk-mark:hover { opacity: 1; }
 .ch-ship .ch-ship-icon .tu-icon { width: 36px; height: 36px; }
 .wiki-popup[data-tag="ship"] .wp-img { background-position: center; height: 240px; }
 .ch-ship .ch-ship-initial { font-family: var(--font-display); font-weight: 600; font-size: 20px; letter-spacing: .1em; color: var(--ice); }
+
+/* Part II access code (js/part2-access.js) */
+.p2-code { display: grid; justify-items: center; gap: 8px; margin: 36px auto 0; max-width: 340px; }
+.p2-code-label { font-family: var(--mono, monospace); font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.p2-code-row { display: flex; gap: 8px; width: 100%; }
+.p2-code input {
+  flex: 1; min-width: 0; padding: 8px 10px; font: inherit; font-size: 0.9rem;
+  background: transparent; color: inherit; border: 1px solid var(--line-strong, rgba(255,255,255,0.2)); border-radius: 2px;
+}
+.p2-code input:focus { outline: none; border-color: var(--rose, #ff5abe); }
+.p2-code button {
+  padding: 8px 14px; font-family: var(--mono, monospace); font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase;
+  background: transparent; color: inherit; border: 1px solid var(--line-strong, rgba(255,255,255,0.2)); border-radius: 2px; cursor: pointer;
+}
+.p2-code button:hover { border-color: var(--rose, #ff5abe); color: var(--rose, #ff5abe); }
+.p2-code-msg { min-height: 1.2em; font-style: italic; font-size: 0.85rem; color: var(--muted); }
