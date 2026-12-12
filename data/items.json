@@ -248,28 +248,6 @@
     ]
   },
   {
-    "name": "Reed's shim",
-    "tag": "item",
-    "role": "Data shim",
-    "affil": "General Reed",
-    "aliases": "Antler emblem",
-    "desc": "A carbon-fiber sliver as thin as a fingernail, etched with a dark center and eight sharp spikes radiating out like antlers. Reed sends it with Ian Perera as a \"shopping list\" for Kaspar Savannen: essentials to continue the integration.",
-    "chapter": 26,
-    "image": "/assets/items/antler-shim.webp",
-    "id": "antler-shim",
-    "narration": "Eight antlers round a dark heart. Put it in the right hands and things start arriving that shouldn't.",
-    "updates": [
-      {
-        "chapter": 37,
-        "text": "The same antlered emblem is stamped on sealed vials on the Holm."
-      },
-      {
-        "chapter": 52,
-        "text": "And on the cap of the last ampule Lysanne threads into the Egg."
-      }
-    ]
-  },
-  {
     "name": "Smiley shim",
     "tag": "item",
     "role": "Data shim",
