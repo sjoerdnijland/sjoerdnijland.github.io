@@ -71,12 +71,17 @@
 
     <!-- Spoiler bar -->
     <div class="spoiler-bar">
-      <label>I'm on</label>
+      <div class="sb-top">
+        <div class="sb-where">
+          <label for="ch-range">I'm on</label>
+          <span id="ch-readout" aria-live="polite"></span>
+        </div>
+        <span class="spoiler-hint" id="spoiler-hint"></span>
+        <button class="image-toggle-btn" id="image-toggle-btn" onclick="toggleImages()">
+          <span class="img-toggle-icon">◈</span> Images off
+        </button>
+      </div>
       <div class="chapter-pills" id="chapter-pills"></div>
-      <span class="spoiler-hint" id="spoiler-hint"></span>
-      <button class="image-toggle-btn" id="image-toggle-btn" onclick="toggleImages()">
-        <span class="img-toggle-icon">◈</span> Images off
-      </button>
     </div>
 
     <!-- Tabs -->
