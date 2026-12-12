@@ -753,7 +753,7 @@
       },
       {
         "chapter": 52,
-        "text": "Adrian Farley finds the way down to it: the Wellspring chamber deep below the caldera."
+        "text": "Adrian Farley finds the way down to it, through the not-chamber deep below the caldera."
       },
       {
         "chapter": 54,
@@ -762,15 +762,15 @@
     ]
   },
   {
-    "name": "The Wellspring chamber",
+    "name": "The not-chamber",
     "tag": "loc",
     "role": "Not-bat colony",
     "affil": "Mairee",
     "aliases": "",
     "desc": "A chamber deep below the caldera, reached on foot down a long slope into a warm breeze that smells of a barn. White slivers hang from the ceiling in blue-violet fungal light. Not-bats crowd every ledge and the chalk-white calcified bells, a whole parliament of them, around a breeding mass of swollen lobes tied up in mycelium with their young curled inside. Glowing isopods crawl through the silt between root cords as thick as bootlaces, and a small pool holds water that isn't water. When Adrian Farley claps, the colony scatters and the whole place lights up.",
     "chapter": 52,
-    "image": "/assets/locations/the-wellspring-chamber.webp",
-    "id": "the-wellspring-chamber",
+    "image": "/assets/locations/the-not-chamber.webp",
+    "id": "the-not-chamber",
     "narration": "Clap once and the whole cave answers. Mind the pool. It wants you to drink."
   }
 ]
