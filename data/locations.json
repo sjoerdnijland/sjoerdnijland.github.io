@@ -581,7 +581,7 @@
     "aliases": "The stone choir, the black gate",
     "desc": "An amphitheater sloping down in shallow steps toward a mirror-black gate set between two spiraling columns. Row upon row, stone figures of not-bats stand facing the gate, chins raised, mouths open mid-song. The oldest rows at the back are worn to lumps. On the lowest step a fist-sized hollow has been pried empty. The walls ring in tune with any song. When the song is finished, the columns spin and the gate's stone turns to liquid and evaporates.",
     "chapter": 45,
-    "image": "/assets/locations/singers-gate.webp",
+    "image": "",
     "id": "singers-gate",
     "narration": "A choir that sang itself to stone. There's an empty place in the front row. Someone took it.",
     "updates": [
