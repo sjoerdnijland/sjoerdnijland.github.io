@@ -766,7 +766,7 @@
 
 /* Chapter slider in the spoiler bar */
 .ch-slider { display: flex; align-items: center; gap: 22px; width: 100%; }
-.ch-readout { display: flex; align-items: center; gap: 6px; min-width: 190px; }
+.ch-readout { display: flex; align-items: center; gap: 6px; flex: none; width: 210px; }
 #ch-readout {
   flex: 1; text-align: center;
   font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
@@ -809,4 +809,13 @@
 @media (max-width: 700px) {
   .ch-slider { flex-direction: column; align-items: stretch; gap: 10px; }
   .ch-readout { min-width: 0; }
+}
+
+/* Fixed widths so the slider track never resizes while dragging */
+.spoiler-bar .chapter-pills { min-width: 0; }
+.spoiler-bar .spoiler-hint { flex: none; width: 210px; text-align: right; }
+@media (max-width: 700px) {
+  .ch-readout { width: auto; }
+  .spoiler-bar .chapter-pills { flex-basis: 100%; }
+  .spoiler-bar .spoiler-hint { width: auto; text-align: left; }
 }
