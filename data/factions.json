@@ -89,7 +89,7 @@
     "aliases": "Thieman's group, the deserters",
     "desc": "A community of colonists who have deserted the Directorate regime and established themselves in a hidden volcanic caldera valley.",
     "chapter": 10,
-    "image": "/assets/locations/caldera.webp",
+    "image": "/assets/locations/caldera-camp.webp",
     "id": "the-caldera-resistance",
     "narration": "The deserters. The ones who walked off the colony's payroll and into the jungle. Thieman runs the place. Sarah Farley runs the perimeter. The map says they don't exist. The map is several clicks behind."
   },
