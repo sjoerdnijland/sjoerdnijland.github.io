@@ -822,3 +822,26 @@
   .ch-slider { gap: 10px; }
   .ch-step { width: 40px; height: 40px; margin-top: -9px; }
 }
+
+/* Part II lock line under the slider (without the access code) */
+.p2-wiki-lock {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px 18px; flex-wrap: wrap;
+  margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line);
+}
+.p2-wiki-lock-text { font-family: var(--serif); font-style: italic; font-size: 0.9rem; color: var(--muted); }
+.p2-wiki-lock-text strong { font-family: var(--mono); font-style: normal; font-weight: 600; font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--rose-soft); }
+.p2-code { display: flex; align-items: center; gap: 6px 10px; flex-wrap: wrap; }
+.p2-code-label { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.p2-code-row { display: flex; gap: 6px; }
+.p2-code input {
+  width: 150px; padding: 6px 9px; font-family: var(--mono); font-size: 0.75rem;
+  background: transparent; color: var(--ivory); border: 1px solid var(--line-strong); border-radius: 2px;
+}
+.p2-code input:focus { outline: none; border-color: var(--rose); }
+.p2-code button {
+  padding: 6px 12px; font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase;
+  background: transparent; color: var(--muted); border: 1px solid var(--line-strong); border-radius: 2px; cursor: pointer;
+}
+.p2-code button:hover { border-color: var(--rose); color: var(--rose); }
+.p2-code-msg { font-family: var(--serif); font-style: italic; font-size: 0.82rem; color: var(--muted); }
+.p2-code-msg:empty { display: none; }
