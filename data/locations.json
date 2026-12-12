@@ -7,7 +7,7 @@
     "aliases": "She",
     "desc": "Earth-like planet orbiting Yra, a G-type star. Has a breathable atmosphere, liquid water, three moons (Skuld, Verdandi, Urdra), and is home to the planet-wide Myco-Rhizomic System.",
     "chapter": 1,
-    "image": "assets/locations/mairee.webp",
+    "image": "/assets/locations/mairee.webp",
     "id": "mairee",
     "narration": "Our second home. The promise. The lie. From orbit, she looks like a jewel. We are the infection. She knows it."
   },
@@ -379,7 +379,7 @@
     "aliases": "Yreus Array, Yreus Station",
     "desc": "The relay on the Yreus side of the Fold, meant to carry transmissions home across the gap. The manifest lists it as unmanned. With the Fold gone it relays nothing.",
     "chapter": 1,
-    "image": "assets/locations/holm.webp",
+    "image": "/assets/locations/holm.webp",
     "id": "yreus-station-the-holm",
     "narration": "The other end of the phone line home. Unmanned, says the manifest. Manifests say a lot of things.",
     "updates": [
