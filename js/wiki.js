@@ -112,7 +112,7 @@ async function init() {
 function chapterLabel(ch) {
   if (ch <= 0) return 'Not started';
   if (ch >= MAX_CHAPTER) return 'Finished';
-  return `${ch < PART2_FIRST ? 'Part I' : 'Part II'} · <strong>Ch ${ch}</strong>`;
+  return `${ch < PART2_FIRST ? 'Part I' : 'Part II'} · <strong>Chapter ${ch}</strong>`;
 }
 
 function buildSpoilerBar() {
@@ -120,20 +120,19 @@ function buildSpoilerBar() {
   const pct = v => (v / MAX_CHAPTER * 100).toFixed(2) + '%';
   box.innerHTML = `
     <div class="ch-slider">
-      <div class="ch-readout">
-        <button type="button" class="ch-step" aria-label="Previous chapter" onclick="stepChapter(-1)">‹</button>
-        <span id="ch-readout" aria-live="polite"></span>
-        <button type="button" class="ch-step" aria-label="Next chapter" onclick="stepChapter(1)">›</button>
-      </div>
+      <button type="button" class="ch-step" aria-label="Previous chapter" onclick="stepChapter(-1)">‹</button>
       <div class="ch-track">
         <input type="range" id="ch-range" min="0" max="${MAX_CHAPTER}" step="1" value="${readerChapter}"
                aria-label="Chapter you are on" style="--pct:${pct(readerChapter)}">
         <div class="ch-scale">
+          <span class="ch-end" style="left:0">Start</span>
           <span style="left:${pct((PART2_FIRST - 1) / 2 + 0.5)}">Part I</span>
           <span class="ch-tick" style="left:${pct(PART2_FIRST - 0.5)}"></span>
           <span style="left:${pct((PART2_FIRST + MAX_CHAPTER) / 2)}">Part II</span>
+          <span class="ch-end ch-end--r" style="left:100%">End</span>
         </div>
       </div>
+      <button type="button" class="ch-step" aria-label="Next chapter" onclick="stepChapter(1)">›</button>
     </div>`;
 
   const range = document.getElementById('ch-range');
@@ -158,6 +157,8 @@ function updateChapterUi(ch) {
   }
   const out = document.getElementById('ch-readout');
   if (out) out.innerHTML = chapterLabel(ch);
+  const steps = document.querySelectorAll('.ch-step');
+  if (steps.length === 2) { steps[0].disabled = ch <= 0; steps[1].disabled = ch >= MAX_CHAPTER; }
 }
 
 function stepChapter(d) {
@@ -196,11 +197,11 @@ function setChapter(ch) {
 function updateSpoilerHint() {
   const hint = document.getElementById('spoiler-hint');
   if (readerChapter === 0) {
-    hint.innerHTML = 'Showing safe entries only';
+    hint.innerHTML = 'Slide to the chapter you’ve reached. Only spoiler-free entries for now.';
   } else if (readerChapter >= MAX_CHAPTER) {
-    hint.innerHTML = 'All entries revealed';
+    hint.innerHTML = 'You’ve finished the book. Every entry is revealed.';
   } else {
-    hint.innerHTML = `Spoilers hidden after <em>Ch ${readerChapter}</em>`;
+    hint.innerHTML = `Nothing after chapter ${readerChapter} is shown.`;
   }
 }
 
