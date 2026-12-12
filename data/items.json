@@ -396,18 +396,6 @@
     "narration": "A survey drone with a dance routine. Sounds stupid. It came back when nothing else did."
   },
   {
-    "name": "Tesseracta",
-    "tag": "item",
-    "role": "Puzzle",
-    "affil": "FNS Dáinn",
-    "aliases": "Tesseractas",
-    "desc": "Beltrán's name for the puzzles the Dáinn's fabricator prints for Iren Vanger, after the first one, which looked like a hypercube. Each opens only with physics: a field coil, a motor's heat, a freezer's shrink, two drops of citric acid.",
-    "chapter": 40,
-    "image": "/assets/items/tesseracta.webp",
-    "id": "tesseracta",
-    "narration": "You don't solve them with your hands. You solve them with the ship."
-  },
-  {
     "name": "Jungle ointment",
     "tag": "item",
     "role": "Field supply",
@@ -415,7 +403,7 @@
     "aliases": "",
     "desc": "Orange ointment from a flat tube that smells of rotten fish mixed with lemon. Everywhere the suit doesn't cover, and then everywhere you think it does. It keeps the sporewives' spores from seeding in your skin.",
     "chapter": 39,
-    "image": "",
+    "image": "/assets/items/jungle-ointment.webp",
     "id": "jungle-ointment",
     "narration": "You'll smell like a fish market with a lemon problem. You'll also still be you."
   },
