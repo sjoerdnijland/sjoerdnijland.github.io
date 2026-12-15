@@ -301,6 +301,14 @@ function updateTabCounts() {
 }
 
 // ── Card render ───────────────────────────────────────────
+// Location/ship icon (Sjoerd's line art, assets/ui/icons). Organic places glow rose, tech in ice.
+const ORGANIC_ICONS = ['undergrowth', 'delta', 'leaf', 'caldera', 'holm'];
+function iconHtml(item, cls) {
+  if (!item.icon) return '';
+  const org = ORGANIC_ICONS.includes(item.icon) ? ' is-organic' : '';
+  return `<span class="wiki-icon ${cls}${org}" style="--icon:url('/assets/ui/icons/${item.icon}.svg')" aria-hidden="true"></span>`;
+}
+
 function renderCards(container, items) {
   if (items.length === 0) {
     container.innerHTML = emptyState();
@@ -338,6 +346,7 @@ function renderCards(container, items) {
     return `
       <div class="wiki-card${bgClass}" ${bgStyle} onclick="openModal(${safeItem})">
         <div class="card-inner">
+          ${iconHtml(item, 'card-icon')}
           <span class="card-tag tag-${item.tag}">${tag}</span>
           <h3>${displayName(item)}</h3>
           <p class="card-preview">${preview}…</p>
@@ -538,7 +547,7 @@ function openModal(item, opts = {}) {
     ${imgHtml}
     <div class="modal-body">
       ${tagLabel ? `<span class="card-tag tag-${item.tag || 'lore'}">${tagLabel}</span>` : ''}
-      <h2 class="modal-title">${displayName(item)}</h2>
+      <h2 class="modal-title">${iconHtml(item, 'modal-icon')}${displayName(item)}</h2>
       ${isLore ? '' : `
       <dl class="modal-dl">
         <dt>Role</dt>        <dd>${item.role || '—'}</dd>

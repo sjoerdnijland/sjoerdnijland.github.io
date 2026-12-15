@@ -9,7 +9,8 @@
     "chapter": 1,
     "image": "/assets/locations/mairee.webp",
     "id": "mairee",
-    "narration": "Our second home. The promise. The lie. From orbit, she looks like a jewel. We are the infection. She knows it."
+    "narration": "Our second home. The promise. The lie. From orbit, she looks like a jewel. We are the infection. She knows it.",
+    "icon": "undergrowth"
   },
   {
     "name": "The Sickle",
@@ -33,7 +34,8 @@
     "chapter": 3,
     "image": "/assets/fleet/ivaldi.webp",
     "id": "the-plateau",
-    "narration": "The opposite of paradise. Cold. Thin air. Radiation. We dropped the Ivaldi onto it and called it home. The Smiths built a temple in the basement. Of course they did."
+    "narration": "The opposite of paradise. Cold. Thin air. Radiation. We dropped the Ivaldi onto it and called it home. The Smiths built a temple in the basement. Of course they did.",
+    "icon": "plateau"
   },
   {
     "name": "The Delta",
@@ -45,7 +47,8 @@
     "chapter": 4,
     "image": "/assets/locations/delta.webp",
     "id": "the-delta",
-    "narration": "A churning petri dish. The perfect place to plant a garden — if you like crops that bite back. Everything here is alive. Most of it is opinionated."
+    "narration": "A churning petri dish. The perfect place to plant a garden — if you like crops that bite back. Everything here is alive. Most of it is opinionated.",
+    "icon": "delta"
   },
   {
     "name": "The Leaf",
@@ -63,7 +66,8 @@
         "chapter": 35,
         "text": "A clearing of tents and habitat modules. Without the Grid, Marco wants it to stay down."
       }
-    ]
+    ],
+    "icon": "leaf"
   },
   {
     "name": "The Caldera",
@@ -85,7 +89,8 @@
         "chapter": 49,
         "text": "It isn't a volcano. It's an impact crater, and someone drilled into it."
       }
-    ]
+    ],
+    "icon": "caldera"
   },
   {
     "name": "Orbital Three",
@@ -97,7 +102,8 @@
     "chapter": 2,
     "image": "/assets/locations/ears.webp",
     "id": "orbital-three-the-ears",
-    "narration": "Muro's man cave. Mostly listens to static now. The static, lately, listens back."
+    "narration": "Muro's man cave. Mostly listens to static now. The static, lately, listens back.",
+    "icon": "o3"
   },
   {
     "name": "Orbital Command",
@@ -109,7 +115,8 @@
     "chapter": 3,
     "image": "/assets/fleet/yggdrasil.webp",
     "id": "orbital-command",
-    "narration": "The trunk of the old Yggdrasil. The brain that decides what moves where through the Corridor. Bellamy lives here. So does her wine."
+    "narration": "The trunk of the old Yggdrasil. The brain that decides what moves where through the Corridor. Bellamy lives here. So does her wine.",
+    "icon": "orbital-command"
   },
   {
     "name": "FreyOps Central",
@@ -131,7 +138,8 @@
         "chapter": 43,
         "text": "On the night of the Dawning the officers start to sing."
       }
-    ]
+    ],
+    "icon": "freyops"
   },
   {
     "name": "The Star Chamber",
@@ -357,7 +365,8 @@
     "desc": "The colonial departure hub — docking, provisioning, final departure. The Freya fleet launched from here. Most of the people aboard had never gone past Solbay before.",
     "chapter": 1,
     "image": "/assets/locations/solbay.webp",
-    "narration": "The harbor. Where they taught you to dream of the stars before kicking you into the void."
+    "narration": "The harbor. Where they taught you to dream of the stars before kicking you into the void.",
+    "icon": "solbay"
   },
   {
     "id": "solac",
@@ -395,7 +404,8 @@
         "chapter": 44,
         "text": "Boarded by the Dáinn. Before power can be cut, the station goes dark on its own, and its corridors fill with shimmers, cold and loops."
       }
-    ]
+    ],
+    "icon": "holm"
   },
   {
     "name": "Homestead Dome",
@@ -421,7 +431,8 @@
         "chapter": 47,
         "text": "A falling Valkyrie tears it open."
       }
-    ]
+    ],
+    "icon": "homestead"
   },
   {
     "name": "Comms-Bay",

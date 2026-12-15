@@ -845,3 +845,19 @@
 .p2-code button:hover { border-color: var(--rose); color: var(--rose); }
 .p2-code-msg { font-family: var(--serif); font-style: italic; font-size: 0.82rem; color: var(--muted); }
 .p2-code-msg:empty { display: none; }
+
+/* Location / ship icons (line art masks from assets/ui/icons) */
+.wiki-icon {
+  display: inline-block; flex: none;
+  background-color: var(--ice, #b9d6ff);
+  -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat;
+}
+.wiki-icon.is-organic { background-color: var(--rose); }
+.card-icon {
+  position: absolute; top: 18px; right: 18px; width: 34px; height: 34px; opacity: 0.75;
+  transition: opacity 0.2s;
+}
+.wiki-card:hover .card-icon { opacity: 1; }
+.wiki-card:has(.card-icon) h3 { padding-right: 40px; }
+.modal-title:has(.modal-icon) { display: flex; align-items: center; gap: 16px; }
+.modal-icon { width: 52px; height: 52px; }
