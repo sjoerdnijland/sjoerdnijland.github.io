@@ -19,7 +19,8 @@
         "chapter": 47,
         "text": "The Homestead is lost."
       }
-    ]
+    ],
+    "icon": "homestead"
   },
   {
     "name": "FNS Brisinger",
@@ -49,7 +50,8 @@
         "chapter": 47,
         "text": "A long line of people follows a winged creature into the wreck. \"The Bris is… theirs.\""
       }
-    ]
+    ],
+    "icon": "brisinger"
   },
   {
     "name": "FNS Dáinn",
@@ -71,7 +73,8 @@
         "chapter": 44,
         "text": "Locks eight tether lines onto the Holm."
       }
-    ]
+    ],
+    "icon": "dainn"
   },
   {
     "name": "FNS Yggdrasil",
@@ -101,7 +104,8 @@
         "chapter": 28,
         "text": "Below Ivaldi lies a shaft to a crystal nobody human built."
       }
-    ]
+    ],
+    "icon": "plateau"
   },
   {
     "name": "FNS Bygul",
@@ -165,7 +169,8 @@
     "chapter": 4,
     "image": "/assets/fleet/alsvin.webp",
     "id": "fns-alsvin",
-    "narration": "FNS Alsvin. The fabrication ship. Oliver's mother boarded her for the next transit. There was no next transit. She is still aboard. Probably."
+    "narration": "FNS Alsvin. The fabrication ship. Oliver's mother boarded her for the next transit. There was no next transit. She is still aboard. Probably.",
+    "icon": "alsvin"
   },
   {
     "name": "FNS Muninn",
@@ -211,7 +216,8 @@
         "chapter": 48,
         "text": "Opened up on the caldera plain so her power cell can feed the suppressors."
       }
-    ]
+    ],
+    "icon": "stingray"
   },
   {
     "name": "Depeche",
@@ -223,7 +229,8 @@
     "chapter": 6,
     "image": "/assets/fleet/depeche.webp",
     "id": "depeche",
-    "narration": "Depeche. Corbin's ride. Black. Quiet. Punctual. Her arrival is never good news."
+    "narration": "Depeche. Corbin's ride. Black. Quiet. Punctual. Her arrival is never good news.",
+    "icon": "depeche"
   },
   {
     "name": "Beetle",
@@ -235,7 +242,8 @@
     "chapter": 7,
     "image": "/assets/fleet/beetle.webp",
     "id": "beetle",
-    "narration": "Beetle. Nabiha's shuttle. Small. Ugly. Indestructible. Pilots love her. Engineers do not."
+    "narration": "Beetle. Nabiha's shuttle. Small. Ugly. Indestructible. Pilots love her. Engineers do not.",
+    "icon": "beetle"
   },
   {
     "name": "Vanguard",

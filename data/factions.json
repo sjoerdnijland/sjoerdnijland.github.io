@@ -103,7 +103,8 @@
     "chapter": 3,
     "image": "/assets/char/eva_bellamy.webp",
     "id": "orbital-command",
-    "narration": "Bellamy's domain. The Corridor. The patrol craft. The haulers. Officially neutral. In practice — leaning whichever way the Director needs them to lean. She has good wine and bad nights."
+    "narration": "Bellamy's domain. The Corridor. The patrol craft. The haulers. Officially neutral. In practice — leaning whichever way the Director needs them to lean. She has good wine and bad nights.",
+    "icon": "orbital-command"
   },
   {
     "name": "Fleet Logistics Guard",
