@@ -1762,9 +1762,7 @@ button.spk-mark:hover { opacity: 1; }
   -webkit-mask-image: url(/assets/ui/frames/frame-organic.webp); mask-image: url(/assets/ui/frames/frame-organic.webp); }
 .narration-overlay[data-opener="combined"] .narration-art {
   background: linear-gradient(160deg, var(--bloom) 0%, var(--iris) 50%, var(--ice) 100%);
-  -webkit-mask-image: url(/assets/ui/frames/frame-mechanic.webp), url(/assets/ui/frames/frame-organic.webp);
-          mask-image: url(/assets/ui/frames/frame-mechanic.webp), url(/assets/ui/frames/frame-organic.webp);
-  -webkit-mask-size: 100% 100%, 100% 100%; mask-size: 100% 100%, 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+  -webkit-mask-image: url(/assets/ui/frames/frame-combined.webp); mask-image: url(/assets/ui/frames/frame-combined.webp); }
 .narration-overlay.code-mode .narration-art { opacity: .1; }
 /* Ships named in the current line: a card on the left (inline under the speaker on small screens) */
 .narration-ships { position: absolute; left: 40px; top: 50%; transform: translate(-8px, -50%); display: grid; gap: 14px;
