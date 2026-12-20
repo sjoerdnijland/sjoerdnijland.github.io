@@ -2044,6 +2044,8 @@ const SHOP_ENABLED = !!(window.TU_FEATURES && window.TU_FEATURES.shop);
 const PART2_FIRST = 26;
 const PART2_LAST  = 55;
 const PART2_OPEN  = () => !!(window.Part2Access && window.Part2Access.isUnlocked());
+// Pre-read link (?preread=…, from the email to readers of the earlier Part One): opens chapter 26 only.
+const PREREAD     = () => !PART2_OPEN() && !!(window.Part2Access && window.Part2Access.hasPreread());
 
 const PART_CONFIGS = {
   1: {
@@ -2065,7 +2067,10 @@ const _partCfg      = PART_CONFIGS[1];
 let CHAPTER_COUNT     = PART2_OPEN() ? PART2_LAST : _partCfg.chapterCount;
 let CHAPTER_FILE_DIR  = _partCfg.chapterDir;
 let chapterNames      = _partCfg.names;
-const FIRST_CHAPTER   = _readerParams.get('part') === '2' ? PART2_FIRST : (_partCfg.firstChapter ?? 1);
+// ?ch=N opens a given chapter (e.g. ?ch=8 for Hotel Stingray); ?part=2 opens Part II.
+const _chParam        = parseInt(_readerParams.get('ch'), 10);
+const FIRST_CHAPTER   = (_chParam >= 0 && _chParam <= PART2_LAST) ? _chParam
+                      : _readerParams.get('part') === '2' ? PART2_FIRST : (_partCfg.firstChapter ?? 1);
 
 // "Prologue" for chapter 0, "Epilogue" for 55, "Chapter n" otherwise
 function chapterLabel(n) { return n === 0 ? 'Prologue' : n === PART2_LAST ? 'Epilogue' : `Chapter ${n}`; }
@@ -2101,7 +2106,7 @@ async function loadChapter(n) {
   closeSidebar();
 
   // Part II: closed until release, unless this browser has the access code.
-  if (n >= PART2_FIRST && !PART2_OPEN()) {
+  if (n >= PART2_FIRST && !PART2_OPEN() && !(n === PART2_FIRST && PREREAD())) {
     renderPart2Teaser();
     return;
   }
@@ -2126,7 +2131,9 @@ async function loadChapter(n) {
 
   let ch;
   try {
-    if (n >= PART2_FIRST) {
+    if (n >= PART2_FIRST && !PART2_OPEN()) {
+      ch = await window.Part2Access.fetchPreread(`${CHAPTER_FILE_DIR}/p2/chapter-${n}.pre.json`);
+    } else if (n >= PART2_FIRST) {
       ch = await window.Part2Access.fetchJson(`${CHAPTER_FILE_DIR}/p2/chapter-${n}.enc.json`);
     } else {
       const res = await fetch(`${CHAPTER_FILE_DIR}/chapter-${n}.json`);
@@ -2168,7 +2175,15 @@ async function injectReaderEndCard(n, chapterTitle) {
 
   let primaryActionsHtml;
   let paywallNote = '';
-  if (!hasNext && n === _partCfg.chapterCount) {
+  if (n === PART2_FIRST && !PART2_OPEN()) {
+    // End of the pre-read: the rest of Part II follows with the book.
+    primaryActionsHtml = `<button class="cec-btn primary" onclick="loadChapter(8)">Read Hotel Stingray →</button>`;
+    paywallNote = `
+        <div class="cec-paywall-note">
+          That was a pre-read of Part II. The rest of Undergrowth arrives with the book in spring 2027.
+          Tell me what you thought: just reply to the email.
+        </div>`;
+  } else if (!hasNext && n === _partCfg.chapterCount) {
     // End of Part I without the code: Part II follows in spring 2027.
     primaryActionsHtml = `<button class="cec-btn primary" onclick="loadChapter(${PART2_FIRST})">Part II · Undergrowth →</button>`;
     paywallNote = `
@@ -2270,7 +2285,9 @@ function renderChapterPills() {
   const p1 = numbers.filter(n => n < PART2_FIRST), p2 = numbers.filter(n => n >= PART2_FIRST);
   const optsHtml = `<optgroup label="Part I">${p1.map(opt).join('')}</optgroup>` + (p2.length
     ? `<optgroup label="Part II">${p2.map(opt).join('')}</optgroup>`
-    : `<optgroup label="Part II"><option value="${PART2_FIRST}" ${currentChapter >= PART2_FIRST ? 'selected' : ''}>Part II · Undergrowth (spring 2027)</option></optgroup>`);
+    : PREREAD()
+      ? `<optgroup label="Part II"><option value="${PART2_FIRST}" ${currentChapter >= PART2_FIRST ? 'selected' : ''}>Chapter ${PART2_FIRST} · ${chapterNames[PART2_FIRST]} (pre-read)</option></optgroup>`
+      : `<optgroup label="Part II"><option value="${PART2_FIRST}" ${currentChapter >= PART2_FIRST ? 'selected' : ''}>Part II · Undergrowth (spring 2027)</option></optgroup>`);
   // Render both — CSS shows pills on desktop, select on mobile.
   // For >8 chapters, force the dropdown on desktop too.
   el.classList.toggle('cp-force-dropdown', CHAPTER_COUNT > 8);
@@ -3707,7 +3724,9 @@ function showNarrationChapterEnd() {
         ? `<button class="cec-btn primary" onclick="continueToNextChapter(${n + 1})">${continueLabel(n + 1)}</button>`
         : n === _partCfg.chapterCount
           ? `<button class="cec-btn primary" onclick="stopNarration();loadChapter(${PART2_FIRST})">Part II · Undergrowth →</button>`
-          : `<a href="enter.html" class="cec-btn primary">Join the Fold →</a>`}
+          : (n === PART2_FIRST && !PART2_OPEN())
+            ? `<button class="cec-btn primary" onclick="stopNarration();loadChapter(8)">Read Hotel Stingray →</button>`
+            : `<a href="enter.html" class="cec-btn primary">Join the Fold →</a>`}
     </div>`;
 
   // Show inside the narration overlay text area
