@@ -284,3 +284,23 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 });
+
+// ── Entry icons (same line art as the wiki) ────────────────
+(function(){
+  const ICONS = {
+    'e-solbay':'solbay', 'e-kepler':'kepler', 'e-brisinger':'brisinger', 'e-dainn':'dainn',
+    'e-yreus-array':'holm', 'e-orbital-command':'orbital-command', 'e-orbit-one':'o1',
+    'e-orbit-two':'o2', 'e-orbit-three':'o3', 'e-mairee':'undergrowth', 'e-freya':'homestead',
+    'e-ivaldi':'plateau', 'e-delta':'delta',
+  };
+  const ORGANIC = ['undergrowth','delta','leaf','caldera','holm'];
+  Object.entries(ICONS).forEach(([id, icon])=>{
+    const h = document.querySelector(`#${id} .ae-h`);
+    if (!h || h.querySelector('.ae-icon')) return;
+    const s = document.createElement('span');
+    s.className = 'ae-icon' + (ORGANIC.includes(icon) ? ' is-organic' : '');
+    s.style.setProperty('--icon', `url('/assets/ui/icons/${icon}.svg')`);
+    s.setAttribute('aria-hidden','true');
+    h.appendChild(s);
+  });
+})();

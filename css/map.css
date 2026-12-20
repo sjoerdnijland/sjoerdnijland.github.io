@@ -179,3 +179,10 @@ body::after{content:'';position:fixed;inset:0;z-index:9998;pointer-events:none;o
   .map-pane{top:auto;left:0;width:100vw;max-height:72vh;border-left:0;border-top:1px solid var(--line-s);transform:translateY(105%);}
   .map-pane.open{transform:none;}
 }
+
+/* Line-art icon beside a map entry (same artwork as the wiki) */
+.ae-icon{width:26px;height:26px;margin-left:auto;flex-shrink:0;background-color:var(--muted);opacity:.85;
+  -webkit-mask:var(--icon) center/contain no-repeat;mask:var(--icon) center/contain no-repeat;transition:opacity .2s,background-color .2s}
+.ae-icon.is-organic{background-color:var(--rose)}
+.ae:hover .ae-icon,.ae.on .ae-icon{opacity:1;background-color:var(--ivory)}
+.ae:hover .ae-icon.is-organic,.ae.on .ae-icon.is-organic{background-color:var(--rose)}

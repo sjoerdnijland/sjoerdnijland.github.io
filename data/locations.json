@@ -323,7 +323,8 @@
     "desc": "A deep-space communications relay positioned near the Sol mouth of the Zaytsev Fold to maximize signal range across the transit gap. Designed to bridge transmissions between the Sol system and the Yreus colony fleet. Became permanently silent when the Fold collapsed. Currently drifting — no crew, no function, no future.",
     "chapter": 1,
     "image": "/assets/locations/kepler-array.webp",
-    "narration": "The phone line home. Sat on the Sol side of the Fold, waiting to bridge transmissions across the gap. The gap is now permanent. Kepler is now drifting. Nothing about her works anymore."
+    "narration": "The phone line home. Sat on the Sol side of the Fold, waiting to bridge transmissions across the gap. The gap is now permanent. Kepler is now drifting. Nothing about her works anymore.",
+    "icon": "kepler"
   },
   {
     "id": "orbit-one-the-eyes",
@@ -341,7 +342,8 @@
         "chapter": 43,
         "text": "Eight years of its survey data showed the Sickle storms that the Homestead was built to flee."
       }
-    ]
+    ],
+    "icon": "o1"
   },
   {
     "id": "orbit-two-the-lungs",
@@ -353,7 +355,8 @@
     "desc": "Atmospheric processing station in close orbit. Strips usable particles from the upper atmosphere — oxygen, nitrogen, trace compounds — and compresses them for life support distribution across the orbital network and surface facilities. Without it, the stations stop breathing. It does not stop working.",
     "chapter": 2,
     "image": "/assets/locations/orbit-two-the-lungs.webp",
-    "narration": "Strips usable particles from the upper atmosphere and pipes them to life support. The stations breathe because she breathes. She does not stop."
+    "narration": "Strips usable particles from the upper atmosphere and pipes them to life support. The stations breathe because she breathes. She does not stop.",
+    "icon": "o2"
   },
   {
     "id": "solbay",
