@@ -89,7 +89,10 @@
         </a>
       </div>
       <div class="cover">
-        <img src="assets/ui/art/cover-3d.webp" width="807" height="1100" alt="The Unfolding, Part I &amp; II by S. Nyland as a paperback with sprayed edges: a glowing flower over a bloom of roots and cables" fetchpriority="high" />
+        <div class="cover-book">
+          <img src="assets/ui/art/cover-3d.webp" width="807" height="1100" alt="The Unfolding, Part I &amp; II by S. Nyland as a paperback with sprayed edges: a glowing flower over a bloom of roots and cables" fetchpriority="high" />
+          <span class="cover-glare" aria-hidden="true"></span>
+        </div>
       </div>
     </div>
   </section>
@@ -316,6 +319,31 @@
     const set = (v) => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => root.style.setProperty('--sheen', Math.round(v))); };
     addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') set(e.clientX / innerWidth * 100); }, { passive: true });
     addEventListener('scroll', () => set(20 + (scrollY / Math.max(1, document.body.scrollHeight - innerHeight)) * 60), { passive: true });
+  }
+
+  // The book turns a little toward the mouse, with light sliding over the cover
+  const cover = document.querySelector('.cover');
+  if (cover && !still && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    let craf = 0;
+    cover.addEventListener('pointermove', (e) => {
+      const r = cover.getBoundingClientRect();
+      const nx = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) - .5;
+      const ny = Math.min(1, Math.max(0, (e.clientY - r.top) / r.height)) - .5;
+      cancelAnimationFrame(craf);
+      craf = requestAnimationFrame(() => {
+        cover.classList.add('is-tilting');
+        cover.style.setProperty('--ry', (nx * 12).toFixed(2) + 'deg');
+        cover.style.setProperty('--rx', (-ny * 8).toFixed(2) + 'deg');
+        cover.style.setProperty('--sx', (-nx * 22).toFixed(1) + 'px');
+        cover.style.setProperty('--gx', ((nx + .5) * 100).toFixed(1) + '%');
+        cover.style.setProperty('--gy', ((ny + .5) * 100).toFixed(1) + '%');
+      });
+    });
+    cover.addEventListener('pointerleave', () => {
+      cancelAnimationFrame(craf);
+      cover.classList.remove('is-tilting');
+      ['--ry', '--rx', '--sx'].forEach((k) => cover.style.removeProperty(k));
+    });
   }
 
   // Sections glow in once as they enter
