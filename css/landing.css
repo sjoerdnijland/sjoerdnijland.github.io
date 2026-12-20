@@ -203,19 +203,6 @@ section { padding-block: clamp(var(--space-12), 9vw, var(--space-24)); position:
 @media (max-width: 700px) { .explore-grid { grid-template-columns: 1fr; } .door { padding: var(--space-6); } }
 
 /* ── Spring 2027 ─────────────────────────────────── */
-/* The book's endpapers (marbled space) behind the release, darkened toward the text */
-.release {
-  position: relative;
-  background:
-    linear-gradient(180deg, var(--ground) 0%, transparent 16%, transparent 84%, var(--ground-deep) 100%),
-    linear-gradient(90deg, color-mix(in srgb, var(--ground) 40%, transparent) 0%, color-mix(in srgb, var(--ground) 78%, transparent) 42%, var(--ground) 80%),
-    url(/assets/ui/art/endpaper-marble.webp) left center / cover no-repeat;
-}
-@media (max-width: 860px) {
-  .release { background:
-    linear-gradient(180deg, color-mix(in srgb, var(--ground) 40%, transparent) 0%, color-mix(in srgb, var(--ground) 85%, transparent) 45%, var(--ground) 75%),
-    url(/assets/ui/art/endpaper-marble.webp) center top / cover no-repeat; }
-}
 .release .wrap { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(var(--space-8), 6vw, var(--space-16)); align-items: center; }
 .release .tu-opener { margin-inline: auto; width: 100%; }
 .release-when { font-family: var(--font-display); font-weight: 500; font-size: clamp(40px, 6vw, 72px); line-height: 1; letter-spacing: .04em; text-transform: uppercase; margin: 0 0 var(--space-6); }
