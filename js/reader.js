@@ -2862,11 +2862,18 @@ function preloadChapterSfx(ch) {
   if (tags.size) console.log('[SFX] Preloading ' + tags.size + ' effect(s):', [...tags].join(', '));
 }
 
-// Ships named in a text (full name, bare name without "FNS", or alias), as [index, entry] in order of first mention
+// Ships and stations named in a text (full name, bare name without "FNS", or alias), as [index, entry]
+// in order of first mention. Stations are the few locations that are vessels or relays in orbit.
+const STATION_IDS = new Set(['yreus-station-the-holm', 'orbital-three-the-ears', 'orbital-command', 'solbay']);
 function shipsMentioned(text) {
   const hits = [];
-  Object.values(wikiById).filter(e => e.tag === 'ship').forEach(e => {
-    const names = [e.name, (e.name || '').replace(/^FNS\s+/, ''), ...String(e.aliases || '').split(',')]
+  const all = Object.values(wikiById);
+  // An alias that is also the name of another entry (the Plateau, for the Ivaldi) names that place, not the ship
+  const otherNames = new Set(all.filter(e => e.tag !== 'ship').map(e => (e.name || e.title || '').trim().toLowerCase()));
+  all.filter(e => e.tag === 'ship' || STATION_IDS.has(e.id)).forEach(e => {
+    const aliases = String(e.aliases || '').split(',').map(n => n.trim())
+      .filter(n => n && (STATION_IDS.has(e.id) || !otherNames.has(n.toLowerCase())));
+    const names = [e.name, (e.name || '').replace(/^FNS\s+/, ''), ...aliases]
       .map(n => n && n.trim()).filter(n => n && n.length >= 4);
     let first = Infinity;
     names.forEach(n => {
@@ -2927,8 +2934,8 @@ function renderChapter(ch) {
   ]).join(' \n ').replace(/\*|\[[^\]]*\]/g, '');
   const shipHits = shipsMentioned(chText);
   const shipsHtml = shipHits.length ? `
-      <div class="ch-cast ch-ships" aria-label="Ships in this chapter">
-        <span class="ch-cast-label">Ships</span>
+      <div class="ch-cast ch-ships" aria-label="Ships and stations in this chapter">
+        <span class="ch-cast-label">Ships &amp; stations</span>
         <div class="ch-cast-list">${shipHits.map(([, e]) => {
           const thumb = shipThumb(e);
           return `<button type="button" class="ch-cast-item ch-ship" onclick="openWikiPopupById('${escAttr(e.id)}')" title="${escAttr(e.name)}">
