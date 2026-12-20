@@ -15,6 +15,35 @@
   const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
   const toB64 = buf => btoa(String.fromCharCode(...new Uint8Array(buf)));
 
+  // Pre-read: one chapter (the first of Part II) for readers of the earlier
+  // Part One, opened by a link with its own key (?preread=…), sent by email.
+  // That key opens only chapter-26.pre.json, nothing else.
+  const PRE_STORE = 'tu_preread_key';
+  try {
+    const u = new URL(location.href);
+    const pre = u.searchParams.get('preread');
+    if (pre && /^[A-Za-z0-9_-]{40,50}$/.test(pre)) {
+      try { localStorage.setItem(PRE_STORE, pre); } catch (e) {}
+      window.__tuPreread = pre;
+      u.searchParams.delete('preread');
+      history.replaceState(null, '', u.pathname + (u.search || '') + u.hash);
+    }
+  } catch (e) {}
+  function prereadKey() {
+    if (window.__tuPreread) return window.__tuPreread;
+    try { return localStorage.getItem(PRE_STORE); } catch (e) { return null; }
+  }
+  function hasPreread() { return !!prereadKey(); }
+  async function fetchPreread(url) {
+    const raw = prereadKey();
+    if (!raw) throw new Error('locked');
+    const bytes = Uint8Array.from(atob(raw.replace(/-/g, '+').replace(/_/g, '/') + '='.repeat((4 - raw.length % 4) % 4)), c => c.charCodeAt(0));
+    const key = await importRaw(bytes);
+    const blob = await (await fetch(url)).json();
+    try { return JSON.parse(await decryptBlob(key, blob)); }
+    catch (e) { try { localStorage.removeItem(PRE_STORE); } catch (_) {} throw new Error('locked'); }
+  }
+
   let keyPromise = null;
   let accessPromise = null;
 
@@ -104,5 +133,5 @@
     return wrap;
   }
 
-  window.Part2Access = { isUnlocked, unlock, lock, fetchJson, form, PART2_FIRST, PART2_LAST };
+  window.Part2Access = { isUnlocked, unlock, lock, fetchJson, form, hasPreread, fetchPreread, PART2_FIRST, PART2_LAST };
 })();
