@@ -36,6 +36,8 @@ const PAGES = [
 const STATIC = [
   'CNAME',
   'robots.txt',
+  'llms.txt',
+  'b1a5a7d15502524991a116e2619e9036.txt',
   'favicon.ico',
   'favicon.svg',
   'favicon-180.png',
