@@ -212,7 +212,7 @@
    "type": "scene-break"
   },
   {
-   "heading": "THE CORRIDOR\nEN ROUTE TO FREYA PORT",
+   "heading": "THE CORRIDOR\nEN ROUTE TO FREYPORT",
    "paragraphs": [
     {
      "text": "Corbin’s shuttle, the *Depeche*, fell to the surface in a vibration-free bubble, then glided into the Corridor. The Corridor enabled transit between the Homestead, the Delta, the Plateau, and the orbital stations. Below the viewport the relay antennas lit up like buoys in a sea of ochre. Despite the bleak outlook, Ulre felt surprisingly good. The meetings with Bellamy had been a success. The *Dáinn* was being hauled back like a stubborn dog on a leash. And the *Bris*, well, she would simply fall into his lap. Now, for the restless surface."
@@ -227,7 +227,7 @@
      "text": "As an experiment, the first few habs had been connected to the atmospheric neuroregulators, and the results were promising. The data left no doubt, and he had his proof: in the regulated habs, stress-related infractions had dropped sharply. So *fear*, the most chaotic and most human of the variables, could be controlled after all. It could be smoothed out and optimized and managed like power and water. Now he would put it into every hab."
     },
     {
-     "text": "The *Depeche* decelerated, approaching Freya Port. The final buoy of the Corridor guided her in. A smooth yet rapid descent. Systems recalibrated. Course corrected. The landing grid gracefully received her with only a slight shudder."
+     "text": "The *Depeche* decelerated, approaching Freyport. The final buoy of the Corridor guided her in. A smooth yet rapid descent. Systems recalibrated. Course corrected. The landing grid gracefully received her with only a slight shudder."
     },
     {
      "text": "*They call me cold,* he thought, pressing his fingertips together. *They want warmth. They want Astrid Vilde to hold their hand and tell them everything will be alright. But warmth is entropy. Warmth is loss of energy. Waste.*",
@@ -278,7 +278,7 @@
     }
    ],
    "time": "THE CORRIDOR",
-   "place": "EN ROUTE TO FREYA PORT",
+   "place": "EN ROUTE TO FREYPORT",
    "icon": "depeche"
   },
   {

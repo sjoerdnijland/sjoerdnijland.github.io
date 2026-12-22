@@ -188,11 +188,11 @@
     ]
   },
   {
-    "name": "Freya Harbor / Port",
+    "name": "Freyport",
     "tag": "loc",
     "role": "Docking facility",
     "affil": "Freya Homestead",
-    "aliases": "Freya Port, the Harbor",
+    "aliases": "Freya Port, the Harbor, the Port",
     "desc": "The main docking and landing facility at the Homestead. Contains docking cranes, cargo drones on magnetic rails, and the landing grid. Site of the Brisinger's crash.",
     "chapter": 2,
     "image": "/assets/locations/harbor.webp",
