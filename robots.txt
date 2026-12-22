@@ -12,3 +12,5 @@ Disallow: /supabase/
 Disallow: /scripts/
 Disallow: /src/
 Disallow: /assets/the-unfolding.epub
+
+Sitemap: https://the-unfolding.net/sitemap.xml

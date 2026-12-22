@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>The Unfolding — a novel by S. Nyland</title>
 <meta name="description" content="The Unfolding, Part I & II: a psychedelic space opera by S. Nyland. Coming spring 2027. Read and listen to the online edition, explore the wiki and the map." />
+<link rel="canonical" href="https://the-unfolding.net/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="The Unfolding — a novel by S. Nyland" />
 <meta property="og:description" content="Imagine that every step you take sends a signal to every tree, every shrub, every parasite. Welcome to Mairee." />
@@ -30,12 +31,57 @@
 {
   "@context": "https://schema.org",
   "@type": "Book",
+  "@id": "https://the-unfolding.net/#book",
   "name": "The Unfolding, Part I & II",
-  "author": { "@type": "Person", "name": "S. Nyland", "alternateName": "Stuart Nyland" },
-  "genre": "Science fiction",
+  "alternateName": "The Unfolding",
+  "author": {
+    "@type": "Person",
+    "@id": "https://the-unfolding.net/#author",
+    "name": "S. Nyland",
+    "alternateName": [
+      "Stuart Nyland",
+      "Sjoerd Nijland"
+    ],
+    "url": "https://the-unfolding.net/#author"
+  },
+  "description": "A psychedelic space opera with fungal horror: three thousand colonists are stranded on Mairee, a planet with a mind of its own.",
+  "genre": [
+    "Science fiction",
+    "Space opera",
+    "Horror"
+  ],
+  "keywords": "first contact, space colony, sentient planet, fungal horror, biological horror",
   "inLanguage": "en",
+  "image": "https://the-unfolding.net/meta/og-2027.jpg",
   "url": "https://the-unfolding.net/",
-  "workExample": [{ "@type": "Book", "isbn": "9789083301310", "bookFormat": "https://schema.org/Paperback", "inLanguage": "en" }]
+  "workExample": [
+    {
+      "@type": "Book",
+      "isbn": "9789083301310",
+      "bookFormat": "https://schema.org/Paperback",
+      "inLanguage": "en"
+    }
+  ],
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://the-unfolding.net/#part-1",
+      "name": "The Unfolding: Mairee",
+      "alternateName": "The Unfolding, Part I",
+      "position": 1,
+      "author": {
+        "@id": "https://the-unfolding.net/#author"
+      },
+      "isbn": "9789403891347",
+      "bookFormat": "https://schema.org/EBook",
+      "datePublished": "2026-04-27",
+      "inLanguage": "en",
+      "sameAs": [
+        "https://www.goodreads.com/book/show/251501817",
+        "https://www.amazon.com/dp/B0GX32VNTY"
+      ]
+    }
+  ]
 }
 </script>
 <script src="https://unpkg.com/@supabase/supabase-js@2.49.4/dist/umd/supabase.js" defer crossorigin="anonymous"></script>
@@ -222,6 +268,25 @@
         </figure>
       </div>
       <a class="tu-btn tu-btn--quiet" href="reviews.html">All reviews</a>
+    </div>
+  </section>
+
+  <section class="likes" id="for-readers-of" aria-labelledby="likes-title">
+    <div class="wrap">
+      <p class="label">Who it’s for</p>
+      <h2 class="title" id="likes-title">For readers of</h2>
+      <div class="prose">
+        <p><em>The Unfolding</em> is a space opera with fungal horror in its roots: three thousand colonists, stranded on a sentient planet.</p>
+      </div>
+      <dl class="likes-list">
+        <div><dt>Annihilation</dt><dd>The jungle studies the people who walk into it, and the spores get into their heads.</dd></div>
+        <div><dt>The Expanse</dt><dd>Working people keep a stranded fleet running while the head of logistics takes control of their food and water.</dd></div>
+        <div><dt>Lost</dt><dd>The way home closes behind them, and the place they’re stuck in has plans of its own.</dd></div>
+        <div><dt>Battlestar Galactica</dt><dd>A fleet is cut off from Earth, and its commander has to keep the people together.</dd></div>
+      </dl>
+      <div class="prose">
+        <p>Part I first came out in April 2026 as <em>The Unfolding: Mairee</em>. You can read what people thought of it <a href="https://www.goodreads.com/book/show/251501817" target="_blank" rel="noopener">on Goodreads</a>.</p>
+      </div>
     </div>
   </section>
 
