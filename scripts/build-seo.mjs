@@ -1,0 +1,186 @@
+// Runs after `vite build` (see package.json). Works on _site/ only:
+//   - world/<entry>.html  one plain page per open wiki entry, plus world/index.html
+//   - <noscript> text in reader.html, wiki.html and reviews.html, for crawlers that don't run JavaScript
+//   - sitemap.xml
+//
+// Only what a visitor can read without signing in is written out:
+// chapter 1, and wiki entries up to chapter 2 (WIKI_EMAIL_GATE_LIMIT in js/wiki.js),
+// without their `updates`, which are later developments.
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+const ROOT = resolve(import.meta.dirname, '..');
+const OUT = resolve(ROOT, '_site');
+const SITE = 'https://the-unfolding.net';
+
+const read = (p) => readFileSync(resolve(ROOT, p), 'utf8');
+const json = (p) => JSON.parse(read(p));
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const plain = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+// Curly quotes, as in the book: "x" -> “x”, it's -> it’s.
+const smart = (s) => s.replace(/(^|[\s(\[—–-])"/g, '$1“').replace(/"/g, '”').replace(/(^|[\s(\[—–-])'/g, '$1‘').replace(/'/g, '’');
+const slugify = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+const gate = read('js/wiki.js').match(/WIKI_EMAIL_GATE_LIMIT\s*=\s*(\d+)/);
+if (!gate) throw new Error('build-seo: WIKI_EMAIL_GATE_LIMIT not found in js/wiki.js');
+const OPEN_UNTIL = Number(gate[1]);
+
+const KINDS = [
+  ['characters', 'Characters'], ['ships', 'Ships'], ['locations', 'Locations'], ['items', 'Items & tech'],
+  ['factions', 'Factions'], ['biology', 'Biology'], ['lore', 'Lore'],
+];
+
+const summary = (text, max = 155) => {
+  const t = plain(text);
+  if (t.length <= max) return t;
+  return t.slice(0, max - 1).replace(/\s+\S*$/, '').replace(/[,;:.\s—–-]+$/, '') + '…';
+};
+
+const entries = KINDS.flatMap(([file, kind]) =>
+  json(`data/${file}.json`)
+    .filter((d) => (parseInt(d.chapter, 10) || 1) <= OPEN_UNTIL)
+    .map((d) => ({ ...d, kind, title: d.name ?? d.title, body: smart(plain(d.desc ?? d.content)), slug: slugify(d.id) })));
+const slugs = new Set(entries.map((e) => e.slug));
+if (slugs.size !== entries.length) throw new Error('build-seo: two wiki entries share a slug');
+
+// Header and footer come from reviews.html, so they stay in step with the site.
+const chrome = (tag) => {
+  const m = read('reviews.html').match(new RegExp(`<${tag} class="(?:nav|foot)">[\\s\\S]*?</${tag}>`));
+  if (!m) throw new Error(`build-seo: <${tag}> not found in reviews.html`);
+  return m[0].replace(/ aria-current="page"/g, '').replace(/href="(?!https?:|\/|#)/g, 'href="/');
+};
+const HEADER = chrome('header');
+const FOOTER = chrome('footer');
+
+function page({ path, title, description, image, crumbs, main }) {
+  const url = SITE + path;
+  const ld = {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + p })),
+  };
+  return `<!doctype html>
+<html lang="en" data-theme="night">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}" />
+<link rel="canonical" href="${url}" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="${esc(title)}" />
+<meta property="og:description" content="${esc(description)}" />
+<meta property="og:image" content="${esc(SITE + (image || '/meta/og-2027.jpg'))}" />
+<meta property="og:url" content="${url}" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0d0b1c" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/favicon-180.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,500&family=Jost:wght@400;500;600&display=swap" />
+<link rel="stylesheet" href="/css/tokens.css" />
+<link rel="stylesheet" href="/css/components.css" />
+<link rel="stylesheet" href="/css/landing.css" />
+<link rel="stylesheet" href="/css/mark.css" />
+<link rel="stylesheet" href="/css/world.css" />
+<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+${HEADER}
+<main id="main">
+${main}
+</main>
+${FOOTER}
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>
+`;
+}
+
+mkdirSync(resolve(OUT, 'world'), { recursive: true });
+
+for (const e of entries) {
+  const facts = [['Role', e.role], ['Affiliation', e.affil], ['Also known as', e.aliases]].filter(([, v]) => v);
+  const units = (e.units || []).map((u) => `<li><strong>${esc(u.name)}</strong>: ${esc(u.duration)}. ${esc(u.note)}.</li>`).join('');
+  const siblings = entries.filter((o) => o.kind === e.kind && o !== e);
+  writeFileSync(resolve(OUT, 'world', `${e.slug}.html`), page({
+    path: `/world/${e.slug}.html`,
+    title: `${e.title} — The Unfolding wiki`,
+    description: summary(`${e.role ? `${e.title}, ${e.role}. ` : ''}${e.body}`),
+    image: e.image ? e.image.replace(/^(?!\/)/, '/') : '',
+    crumbs: [['The Unfolding', '/'], ['The world of Mairee', '/world/'], [e.title, `/world/${e.slug}.html`]],
+    main: `  <section class="world-entry">
+    <div class="wrap${e.image ? '' : ' no-image'}">
+      ${e.image ? `<img src="${esc(encodeURI(e.image.replace(/^(?!\/)/, '/')))}" alt="${esc(e.title)}" />` : ''}
+      <div>
+        <p class="label"><a href="/world/">The world of Mairee</a> · ${esc(e.kind)}</p>
+        <h1 class="title">${esc(e.title)}</h1>
+        ${facts.length ? `<dl>${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
+        <div class="prose">
+          <p>${esc(e.body)}</p>
+          ${e.appearance ? `<p>${esc(smart(plain(e.appearance)))}</p>` : ''}
+          ${units ? `<ul>${units}</ul>` : ''}
+          <p class="world-note">From the wiki of <a href="/"><em>The Unfolding</em></a>, a psychedelic space opera by S. Nyland.</p>
+        </div>
+        <div class="actions">
+          <a class="tu-btn tu-btn--bloom" href="/reader.html">Read chapter 1</a>
+          <a class="tu-btn tu-btn--quiet" href="/wiki.html?entry=${encodeURIComponent(e.id)}">Open in the wiki</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  ${siblings.length ? `<section class="world-more"><div class="wrap">
+    <h2 class="label">More ${esc(e.kind.toLowerCase())}</h2>
+    <ul>${siblings.map((o) => `<li><a href="/world/${o.slug}.html">${esc(o.title)}</a></li>`).join('')}</ul>
+  </div></section>` : ''}`,
+  }));
+}
+
+const groups = KINDS.map(([, kind]) => [kind, entries.filter((e) => e.kind === kind)]).filter(([, l]) => l.length);
+writeFileSync(resolve(OUT, 'world', 'index.html'), page({
+  path: '/world/',
+  title: 'The world of Mairee — The Unfolding',
+  description: 'The people, ships, places and technology of Mairee, the living planet in The Unfolding by S. Nyland. Every open entry of the wiki on one page.',
+  crumbs: [['The Unfolding', '/'], ['The world of Mairee', '/world/']],
+  main: `  <section class="world-index"><div class="wrap">
+    <p class="label">The open entries</p>
+    <h1 class="title">The world of Mairee</h1>
+    <p class="prose">These are the wiki entries from the opening of the book. The rest are in <a href="/wiki.html">the full wiki</a>.</p>
+${groups.map(([kind, list]) => `    <h2 class="label">${esc(kind)}</h2>
+    <ul>${list.map((e) => `<li><a href="/world/${e.slug}.html">${esc(e.title)}</a><span>${esc(e.role || summary(e.body, 80))}</span></li>`).join('')}</ul>`).join('\n')}
+  </div></section>`,
+}));
+
+// ── Text for crawlers that don't run JavaScript ─────────────
+function inject(file, anchor, html) {
+  const p = resolve(OUT, file);
+  const src = readFileSync(p, 'utf8');
+  const at = src.search(anchor);
+  if (at < 0) throw new Error(`build-seo: anchor not found in ${file}`);
+  writeFileSync(p, `${src.slice(0, at)}<noscript>${html}</noscript>${src.slice(at)}`);
+}
+
+// Drop audio cues such as [nervous], [RESONANT] and [#sfx], and turn the *markup* into HTML.
+const prose = (t) => esc(t.replace(/\[#?[a-zA-Z][^\]]*\]/g, '').replace(/[ \t]+/g, ' ').trim())
+  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/~~([^~]+)~~/g, '$1').replace(/\*/g, '').replace(/\n/g, '<br>');
+const ch1 = json('data/chapters/chapter-1.json');
+inject('reader.html', /<div class="chapter-content"/, `<article class="chapter-content"><h1>The Unfolding, chapter 1: ${esc(ch1.title)}</h1>${ch1.sections.map((s) =>
+  (s.heading ? `<h2>${prose(s.heading)}</h2>` : '') + (s.paragraphs || []).filter((p) => p.text).map((p) => `<p>${prose(p.text)}</p>`).join('')).join('')}</article>`);
+
+inject('wiki.html', /<div id="?characters"? class="?wiki-section/, groups.map(([kind, list]) =>
+  `<h2>${esc(kind)}</h2><ul>${list.map((e) => `<li><a href="/world/${e.slug}.html">${esc(e.title)}</a>: ${esc(summary(e.body, 200))}</li>`).join('')}</ul>`).join(''));
+
+inject('reviews.html', /<section class="?rv-readers/, `<ul>${json('data/critical-reviews.json').map((r) =>
+  `<li>${r.headline ? `“${esc(plain(r.headline))}” ` : ''}${esc(r.reviewer)}${r.source && r.source !== r.reviewer ? `, ${esc(r.source)}` : ''}${r.overall ? ` (${esc(r.overall)} out of 5)` : ''}</li>`).join('')}</ul>`);
+
+// ── Sitemap ─────────────────────────────────────────────────
+const urls = ['/', '/reader.html', '/wiki.html', '/map.html', '/reviews.html', '/enter.html', '/join-muro.html', '/christmas.html', '/legal.html',
+  '/world/', ...entries.map((e) => `/world/${e.slug}.html`)];
+writeFileSync(resolve(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}
+</urlset>
+`);
+console.log(`build-seo: ${entries.length} wiki pages, ${urls.length} URLs in sitemap.xml`);

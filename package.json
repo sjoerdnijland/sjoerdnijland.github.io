@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "vite",
-    "build": "npm run build:jsx && vite build",
+    "build": "npm run build:jsx && vite build && node scripts/build-seo.mjs",
     "build:jsx": "babel src --out-dir dist --presets=@babel/preset-react --extensions=.jsx --no-babelrc",
     "preview": "vite preview --outDir _site",
     "check": "node scripts/check-console.js"
