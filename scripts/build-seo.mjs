@@ -175,8 +175,38 @@ inject('wiki.html', /<div id="?characters"? class="?wiki-section/, groups.map(([
 inject('reviews.html', /<section class="?rv-readers/, `<ul>${json('data/critical-reviews.json').map((r) =>
   `<li>${r.headline ? `“${esc(plain(r.headline))}” ` : ''}${esc(r.reviewer)}${r.source && r.source !== r.reviewer ? `, ${esc(r.source)}` : ''}${r.overall ? ` (${esc(r.overall)} out of 5)` : ''}</li>`).join('')}</ul>`);
 
+// ── Reviews as structured data (no star average: the ratings belong to the review sites) ──
+{
+  const p = resolve(OUT, 'reviews.html');
+  const reviews = json('data/critical-reviews.json').map((r) => {
+    const who = String(r.reviewer || '').trim();
+    const source = String(r.source || '').trim();
+    const sameName = who.toLowerCase() === source.toLowerCase();
+    return {
+      '@type': 'Review',
+      name: plain(r.headline),
+      reviewBody: plain(r.headline),
+      author: sameName ? { '@type': 'Organization', name: source } : { '@type': 'Person', name: who },
+      ...(sameName ? {} : { publisher: { '@type': 'Organization', name: source } }),
+      ...(r.date ? { datePublished: r.date } : {}),
+      ...(r.source_url ? { url: r.source_url } : {}),
+      ...(r.overall ? { reviewRating: { '@type': 'Rating', ratingValue: r.overall, bestRating: 5, worstRating: 1 } } : {}),
+    };
+  });
+  const ld = {
+    '@context': 'https://schema.org', '@type': 'Book', '@id': `${SITE}/#part-1`,
+    name: 'The Unfolding: Mairee', alternateName: 'The Unfolding, Part I', isbn: '9789403891347',
+    bookFormat: 'https://schema.org/EBook', inLanguage: 'en', datePublished: '2026-04-27',
+    author: { '@type': 'Person', '@id': `${SITE}/#author`, name: 'S. Nyland', url: `${SITE}/author.html` },
+    isPartOf: { '@id': `${SITE}/#book` },
+    review: reviews,
+  };
+  const src = readFileSync(p, 'utf8');
+  writeFileSync(p, src.replace('</head>', `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script></head>`));
+}
+
 // ── Sitemap ─────────────────────────────────────────────────
-const urls = ['/', '/reader.html', '/wiki.html', '/map.html', '/reviews.html', '/enter.html', '/join-muro.html', '/christmas.html', '/legal.html',
+const urls = ['/', '/reader.html', '/wiki.html', '/map.html', '/reviews.html', '/enter.html', '/join-muro.html', '/christmas.html', '/author.html', '/press.html', '/legal.html',
   '/world/', ...entries.map((e) => `/world/${e.slug}.html`)];
 writeFileSync(resolve(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

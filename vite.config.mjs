@@ -23,6 +23,8 @@ const PAGES = [
   'join-muro.html',
   'legal.html',
   'christmas.html',
+  'author.html',
+  'press.html',
   'dashboard.html',      // admin, behind Discord OAuth + RLS
   'commons/muro/index.html',
   'transit/delta/index.html',
