@@ -16,3 +16,16 @@
 .world-index ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: var(--space-4) var(--space-6); }
 .world-index li span { display: block; font-size: 16px; color: var(--ink-muted); }
 @media (max-width: 760px) { .world-entry .wrap { grid-template-columns: 1fr; } }
+
+/* /read/: the opening as a plain page */
+.read-page { padding-block: clamp(var(--space-12), 8vw, var(--space-16)); }
+.read-page .wrap { max-width: 46rem; }
+.read-intro { font-size: 19px; color: var(--ink-muted); }
+.read-toc { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-6); margin: var(--space-6) 0 var(--space-12); font-family: var(--font-display); font-size: 15px; }
+.read-chapter { margin-bottom: var(--space-16); }
+.read-chapter .prose p { margin: 0 0 1em; }
+.read-scene h3, .read-uplink h3 { font-family: var(--font-display); font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-muted); margin: var(--space-10, 40px) 0 var(--space-4); }
+.read-uplink { margin: var(--space-8) 0; padding: var(--space-4) var(--space-6); border-left: 2px solid var(--rule); font-family: var(--font-display); font-size: 15px; }
+.read-uplink p { margin: 0 0 .8em; }
+.read-next { border-top: 1px solid var(--rule); padding-top: var(--space-8); }
+.read-next .actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-4); }

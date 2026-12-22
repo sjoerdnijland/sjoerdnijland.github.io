@@ -175,6 +175,42 @@ inject('wiki.html', /<div id="?characters"? class="?wiki-section/, groups.map(([
 inject('reviews.html', /<section class="?rv-readers/, `<ul>${json('data/critical-reviews.json').map((r) =>
   `<li>${r.headline ? `“${esc(plain(r.headline))}” ` : ''}${esc(r.reviewer)}${r.source && r.source !== r.reviewer ? `, ${esc(r.source)}` : ''}${r.overall ? ` (${esc(r.overall)} out of 5)` : ''}</li>`).join('')}</ul>`);
 
+// ── The opening as plain pages: /read/ (prologue and chapter 1, the chapters open without signing in) ──
+{
+  mkdirSync(resolve(OUT, 'read'), { recursive: true });
+  const chapters = [0, 1].map((n) => ({ n, ...json(`data/chapters/chapter-${n}.json`) }));
+  const label = (c) => (c.n === 0 ? 'Prologue' : `Chapter ${c.n}`);
+  const body = (c) => c.sections.map((s) => {
+    const paras = (s.paragraphs || []).filter((p) => p.text).map((p) => `<p>${prose(p.text)}</p>`).join('');
+    const head = s.heading ? `<h3>${prose(s.heading)}</h3>` : '';
+    return s.type === 'uplink' ? `<aside class="read-uplink">${head}${paras}</aside>` : `${head ? `<div class="read-scene">${head}</div>` : ''}${paras}`;
+  }).join('\n');
+  const main = `  <article class="read-page"><div class="wrap">
+    <p class="label">Read the opening · free</p>
+    <h1 class="title">The Unfolding</h1>
+    <p class="read-intro">The prologue and first chapter of <em>The Unfolding</em> by <a href="/author.html">S. Nyland</a>. For narration with full character voices, wiki links and the map, open the <a href="/reader.html">online reader</a>.</p>
+    <nav class="read-toc" aria-label="Chapters">${chapters.map((c) => `<a href="#${c.n === 0 ? 'prologue' : `chapter-${c.n}`}">${c.title === label(c) ? label(c) : `${label(c)}: ${esc(c.title)}`}</a>`).join('')}</nav>
+${chapters.map((c) => `    <section class="read-chapter" id="${c.n === 0 ? 'prologue' : `chapter-${c.n}`}">
+      ${c.title === label(c) ? '' : `<p class="label">${label(c)}</p>`}
+      <h2 class="title">${esc(c.title)}</h2>
+      <div class="prose">
+${body(c)}
+      </div>
+    </section>`).join('\n')}
+    <div class="read-next">
+      <p>The story continues in the online reader. The rest of Part I is free for Citizens of the Fold.</p>
+      <div class="actions"><a class="tu-btn tu-btn--bloom" href="/reader.html">Continue in the reader</a><a class="tu-btn tu-btn--quiet" href="/enter.html">Join the Fold</a></div>
+    </div>
+  </div></article>`;
+  writeFileSync(resolve(OUT, 'read', 'index.html'), page({
+    path: '/read/',
+    title: 'Read the opening of The Unfolding by S. Nyland — prologue and chapter 1',
+    description: 'Read the prologue and first chapter of The Unfolding, a psychedelic space opera by S. Nyland, free: a lone listening post, a silent Earth, and a colony stranded on Mairee.',
+    crumbs: [['The Unfolding', '/'], ['Read the opening', '/read/']],
+    main,
+  }));
+}
+
 // ── Reviews as structured data (no star average: the ratings belong to the review sites) ──
 {
   const p = resolve(OUT, 'reviews.html');
@@ -207,7 +243,7 @@ inject('reviews.html', /<section class="?rv-readers/, `<ul>${json('data/critical
 
 // ── Sitemap ─────────────────────────────────────────────────
 const urls = ['/', '/reader.html', '/wiki.html', '/map.html', '/reviews.html', '/enter.html', '/join-muro.html', '/christmas.html', '/author.html', '/press.html', '/legal.html',
-  '/world/', ...entries.map((e) => `/world/${e.slug}.html`)];
+  '/read/', '/world/', ...entries.map((e) => `/world/${e.slug}.html`)];
 writeFileSync(resolve(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}
