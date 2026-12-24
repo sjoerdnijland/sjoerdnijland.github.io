@@ -173,7 +173,9 @@ header.hero { margin-bottom: 0; }
 /* focus view: the book's frame line art behind the line, speaker portrait above it */
 body.focus::after { content: ''; position: fixed; inset: 0 0 96px; z-index: 0; pointer-events: none; opacity: .16;
   background: linear-gradient(160deg, var(--ice) 0%, var(--iris) 55%, var(--bloom) 100%);
-  -webkit-mask: var(--frame) center / 100% 100% no-repeat; mask: var(--frame) center / 100% 100% no-repeat; }
+  -webkit-mask: url(/assets/ui/frames/frame-cables-wide.webp) center / 100% 100% no-repeat; mask: url(/assets/ui/frames/frame-cables-wide.webp) center / 100% 100% no-repeat; }
+@media (max-aspect-ratio: 5/4) { body.focus::after { -webkit-mask-image: url(/assets/ui/frames/frame-cables-square.webp); mask-image: url(/assets/ui/frames/frame-cables-square.webp); } }
+@media (max-aspect-ratio: 3/4) { body.focus::after { -webkit-mask-image: url(/assets/ui/frames/frame-cables-tall.webp); mask-image: url(/assets/ui/frames/frame-cables-tall.webp); } }
 body.focus .tu-divider { display: none; }
 body.focus .line.on .who { gap: 12px; }
 body.focus .line.on .who img { width: 52px; height: 52px; box-shadow: 0 0 22px color-mix(in srgb, var(--c) 35%, transparent); }
