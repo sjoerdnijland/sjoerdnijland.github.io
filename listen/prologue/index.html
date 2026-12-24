@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0d0b1c"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=Lexend:wght@300;400&display=swap"/>
 <link rel="stylesheet" href="/css/tokens.css"/>
 <style>
   *, *::before, *::after { box-sizing: border-box; }
@@ -118,6 +118,25 @@
     background: color-mix(in srgb, var(--surface) 92%, transparent);
   }
   .resume.show { display: block; }
+
+  /* focus view: one line at a time, large, left-aligned, high contrast */
+  body.focus header, body.focus .after { display: none; }
+  body.focus main { position: fixed; inset: 0 0 112px 0; z-index: 2; overflow-y: auto; display: flex; padding: 32px 24px; }
+  body.focus .line { display: none; }
+  body.focus .line.on {
+    display: block; margin: auto; width: 100%; max-width: 30em;
+    font-family: 'Lexend', var(--font-display); font-weight: 300;
+    font-size: clamp(21px, 2.9vw, 29px); line-height: 1.95; letter-spacing: 0.02em; word-spacing: 0.14em;
+    animation: focusin .35s ease-out;
+  }
+  body.focus .line.on .who { font-size: 13px; margin-bottom: 10px; opacity: .9; }
+  body.focus .line[data-mode="memory"] .txt { font-style: normal; }
+  body.focus .w { opacity: 1; color: var(--ink-muted); }
+  body.focus .w.said { color: var(--ink); }
+  body.focus .line:not([data-sp="narrator"]) .w.said { color: var(--ink); }
+  body.focus .w.now { text-shadow: none; }
+  @keyframes focusin { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { body.focus .line.on { animation: none; } }
   @media (max-width: 560px) {
     body { font-size: 19px; }
     .wrap { padding-top: 48px; }
@@ -140,7 +159,7 @@
       <span style="--c: var(--iris)">George</span>
     </div>
     <button class="start" id="start" type="button">Listen &amp; read along</button>
-    <p class="hint">About 6 minutes. Best with headphones. Tap any word to jump there.</p>
+    <p class="hint"><a href="/listen/proloog/" hreflang="nl" lang="nl">Nederlands</a> · About 6 minutes. Best with headphones. Tap any word to jump there, or switch to Focus for one line at a time.</p>
   </header>
 
   <main id="text" aria-live="off"></main>
@@ -168,6 +187,7 @@
   <div class="side">
     <button class="chip" id="back" type="button" aria-label="Back 10 seconds">−10s</button>
     <button class="chip" id="speed" type="button" aria-label="Playback speed">1×</button>
+    <button class="chip" id="focus" type="button" aria-pressed="false" title="One line at a time, large and easy to read">Focus</button>
     <button class="chip" id="follow" type="button" aria-pressed="true">Follow</button>
   </div>
 </div>
@@ -209,6 +229,7 @@
       frag.appendChild(p); lineEls.push(p);
     });
     text.appendChild(frag);
+    if (new URLSearchParams(location.search).get('view') === 'focus') setFocus(true);
   }
 
   // binary search: last word whose start <= t
@@ -227,7 +248,7 @@
     cur = i;
     const li = i >= 0 ? lineOf[i] : -1;
     if (li !== curLine) {
-      if (curLine >= 0) lineEls[curLine].classList.remove('on');
+      text.querySelectorAll('.line.on').forEach(el => el.classList.remove('on'));
       if (li >= 0) { lineEls[li].classList.add('on'); $('nowwho').textContent = NAMES[lines[li].speaker]; }
       curLine = li;
     }
@@ -238,7 +259,8 @@
     if (!follow || Date.now() - userScrollAt < 4000) { $('resume').classList.toggle('show', follow && !audio.paused && !inView(el)); return; }
     $('resume').classList.remove('show');
     const r = el.getBoundingClientRect(), vh = innerHeight;
-    if (r.top < vh * 0.28 || r.bottom > vh * 0.62) {
+    const focus = document.body.classList.contains('focus');
+    if (focus ? (r.top < 40 || r.bottom > vh - 150) : (r.top < vh * 0.28 || r.bottom > vh * 0.62)) {
       programmaticScroll = Date.now();
       el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
@@ -275,6 +297,16 @@
     follow = !follow; e.currentTarget.setAttribute('aria-pressed', String(follow));
     if (follow) { userScrollAt = 0; if (cur >= 0) maybeScroll(wordEls[cur]); } else $('resume').classList.remove('show');
   });
+  function setFocus(on) {
+    document.body.classList.toggle('focus', on);
+    $('focus').setAttribute('aria-pressed', String(on));
+    if (on && curLine < 0 && lineEls[0]) lineEls[0].classList.add('on');
+    if (!on && curLine < 0) text.querySelectorAll('.line.on').forEach(el => el.classList.remove('on'));
+    const u = new URL(location.href); on ? u.searchParams.set('view', 'focus') : u.searchParams.delete('view');
+    history.replaceState(null, '', u);
+    userScrollAt = 0; if (cur >= 0) maybeScroll(wordEls[cur]);
+  }
+  $('focus').addEventListener('click', () => setFocus(!document.body.classList.contains('focus')));
   $('resume').addEventListener('click', () => { userScrollAt = 0; if (cur >= 0) maybeScroll(wordEls[cur]); });
 
   text.addEventListener('click', (e) => {
@@ -298,7 +330,7 @@
 
   // reading ahead or back pauses auto-follow for a few seconds
   const markUser = () => { if (Date.now() - programmaticScroll > 900) userScrollAt = Date.now(); };
-  addEventListener('wheel', markUser, { passive: true });
+  addEventListener('wheel', markUser, { passive: true, capture: true });
   addEventListener('touchmove', markUser, { passive: true });
 
   if ('mediaSession' in navigator) {
