@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Writes the /listen/ read-along pages from one template. Run: python3 scripts/build-listen.py"""
+import json, os, html
+
+PAGES = {
+  'listen/prologue/index.html': dict(
+    lang='en', title='Prologue, full-cast audio — The Unfolding: Mairee',
+    desc='Listen to the prologue of The Unfolding as a full-cast audio drama, with the text following along word by word.',
+    brand='The Unfolding', kind='Full-cast audio', label='Prologue', heading='Orbital Three “The Ears”', icon='o3', opener='mechanic',
+    start='Listen &amp; read along',
+    hint='About 7 minutes. Best with headphones. Tap a word to jump there, tap an underlined name for its wiki card, or switch to Focus for one line at a time.',
+    other=('/listen/proloog/', 'nl', 'Nederlands'),
+    after='The story continues in Chapter 1.', after_link=('/reader.html', 'Keep reading'),
+    bar=dict(region='Audio player', play='Play', seek='Seek', back='Back 10 seconds', speed='Playback speed', follow='Follow', focus='Focus',
+             focus_title='One line at a time, large and easy to read', resume='Back to the voice'),
+    cfg=dict(
+      data='/data/drama-prologue.json',
+      names={'narrator': 'Narrator', 'frank': 'Frank Muro', 'gary': 'Gary', 'george': 'George', 'announcer': ''},
+      cast={'frank': 'frank-muro', 'gary': 'gary'},
+      heroCast=['frank-muro', 'gary'], heroPlaces=['orbital-three-the-ears', 'fns-brisinger', 'yreus-station-the-holm', 'mairee'],
+      wikiAliases={},
+      displayNames={},
+      media={'title': 'Prologue', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'},
+      strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Ships & stations', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
+               'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
+      labels={'message': 'personal channel', 'memory': 'remembered'},
+    )),
+  'listen/proloog/index.html': dict(
+    lang='nl', title='Proloog, hoorspel — Na de Omslag',
+    desc='Luister naar de proloog van Na de Omslag als hoorspel, met de tekst die woord voor woord meeloopt.',
+    brand='Na de Omslag', kind='Hoorspel', label='Proloog', heading='Orbit Drie “De Oren”', icon='o3', opener='mechanic',
+    start='Luister en lees mee',
+    hint='Ongeveer 7 minuten. Het mooist met een koptelefoon. Tik op een woord om daarheen te springen, op een onderstreepte naam voor de wikikaart, of kies Focus voor één regel tegelijk.',
+    other=('/listen/prologue/', 'en', 'English'),
+    after='Ook in het Engels te beluisteren.', after_link=('/listen/prologue/', 'English version'),
+    bar=dict(region='Audiospeler', play='Afspelen', seek='Zoeken', back='10 seconden terug', speed='Afspeelsnelheid', follow='Volgen', focus='Focus',
+             focus_title='Eén regel tegelijk, groot en rustig leesbaar', resume='Terug naar de stem'),
+    cfg=dict(
+      data='/data/drama-proloog.json',
+      names={'narrator': 'Verteller', 'frank': 'Frank Muro', 'gary': 'Geert', 'george': 'George', 'announcer': ''},
+      cast={'frank': 'frank-muro', 'gary': 'gary'},
+      heroCast=['frank-muro', 'gary'], heroPlaces=['orbital-three-the-ears', 'fns-brisinger', 'yreus-station-the-holm', 'mairee'],
+      wikiAliases={'geert': 'gary', 'geerts': 'gary', 'geertje': 'gary', 'orbit drie': 'orbital-three-the-ears', 'de oren': 'orbital-three-the-ears',
+                   'yreus-array': 'yreus-station-the-holm', 'orbit command': 'orbital-command', 'yreus-zijde': 'yreus-station-the-holm', 'franks': 'frank-muro'},
+      displayNames={'gary': 'Geert', 'orbital-three-the-ears': 'Orbit Drie', 'yreus-station-the-holm': 'Yreus-array'},
+      media={'title': 'Proloog', 'artist': 'S. Nyland', 'album': 'Na de Omslag — hoorspel'},
+      strings={'play': 'Afspelen', 'pause': 'Pauzeren', 'cast': 'Rollen', 'places': 'Schepen & stations', 'close': 'Sluiten', 'fullEntry': 'Volledige wiki (Engels) →',
+               'tags': {'char': 'Personage', 'ship': 'Schip', 'loc': 'Locatie', 'item': 'Object / techniek', 'ai': 'AI', 'org': 'Factie', 'biology': 'Biologie', 'lore': 'Achtergrond'}},
+      labels={'message': 'privékanaal', 'memory': 'herinnering'},
+    )),
+}
+
+TPL = """<!doctype html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{title}</title>
+<meta name="description" content="{desc}"/>
+<meta name="robots" content="noindex"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<meta name="theme-color" content="#0d0b1c"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&family=Lexend:wght@300;400&display=swap"/>
+<link rel="stylesheet" href="/css/tokens.css"/>
+<link rel="stylesheet" href="/css/components.css"/>
+<link rel="stylesheet" href="/css/listen.css"/>
+<style>
+  :root {{ --frame: url(/assets/ui/frames/frame-{opener}.webp); }}
+  .line[data-mode="message"] .who::after {{ content: ' · {lbl_message}'; letter-spacing: 0.16em; opacity: .7; }}
+  .line[data-mode="memory"] .who::after {{ content: ' · {lbl_memory}'; letter-spacing: 0.16em; opacity: .7; }}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow"><a href="/">{brand}</a> · {kind}</p>
+    <div class="tu-opener tu-opener--{opener}">
+      <div>
+        <span class="tu-icon" data-icon="{icon}" aria-hidden="true"></span>
+        <p class="tu-opener__label">{label}</p>
+        <h1 class="tu-opener__title">{heading}</h1>
+      </div>
+    </div>
+    <button class="start" id="start" type="button">{start}</button>
+    <p class="hint"><a href="{other_href}" hreflang="{other_lang}" lang="{other_lang}">{other_name}</a> · {hint}</p>
+    <div id="hero-extra"></div>
+  </header>
+
+  <main id="text" aria-live="off"></main>
+
+  <div class="after" id="after" hidden>
+    {after}<br/>
+    <a href="{after_href}">{after_text}</a>
+  </div>
+</div>
+
+<button class="resume" id="resume" type="button">{b_resume}</button>
+
+<div class="bar" role="region" aria-label="{b_region}">
+  <button class="play" id="play" type="button" aria-label="{b_play}">
+    <svg id="ic-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>
+    <svg id="ic-pause" viewBox="0 0 24 24" fill="currentColor" hidden><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg>
+  </button>
+  <div class="mid">
+    <div class="now-who" id="nowwho"><span>{label}</span></div>
+    <div class="track" id="track" role="slider" aria-label="{b_seek}" aria-valuemin="0" tabindex="0">
+      <div class="fill" id="fill"></div><div class="knob" id="knob"></div>
+    </div>
+    <div class="times"><span id="tcur">0:00</span><span id="ttot">0:00</span></div>
+  </div>
+  <div class="side">
+    <button class="chip" id="back" type="button" aria-label="{b_back}">−10s</button>
+    <button class="chip" id="speed" type="button" aria-label="{b_speed}">1×</button>
+    <button class="chip" id="focus" type="button" aria-pressed="false" title="{b_focus_title}">{b_focus}</button>
+    <button class="chip" id="follow" type="button" aria-pressed="true">{b_follow}</button>
+  </div>
+</div>
+
+<div class="wiki-overlay" id="wiki-overlay"><div class="wiki-popup" id="wiki-popup" role="dialog" aria-modal="true"></div></div>
+
+<audio id="audio" preload="metadata"></audio>
+<script>window.LISTEN = {cfg};</script>
+<script src="/js/listen.js"></script>
+</body>
+</html>
+"""
+
+root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+for path, p in PAGES.items():
+    out = TPL.format(
+        lang=p['lang'], title=p['title'], desc=p['desc'], brand=p['brand'], kind=p['kind'], label=p['label'],
+        heading=p['heading'], icon=p['icon'], opener=p['opener'], start=p['start'], hint=p['hint'],
+        other_href=p['other'][0], other_lang=p['other'][1], other_name=p['other'][2],
+        after=p['after'], after_href=p['after_link'][0], after_text=p['after_link'][1],
+        lbl_message=p['cfg']['labels']['message'], lbl_memory=p['cfg']['labels']['memory'],
+        **{'b_' + k: v for k, v in p['bar'].items()},
+        cfg=json.dumps(p['cfg'], ensure_ascii=False).replace('</', '<\\/'))
+    os.makedirs(os.path.join(root, os.path.dirname(path)), exist_ok=True)
+    open(os.path.join(root, path), 'w').write(out)
+    print('wrote', path)
