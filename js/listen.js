@@ -1,0 +1,249 @@
+// Full-cast read-along player (/listen/…). Page config comes from window.LISTEN.
+(() => {
+  const C = window.LISTEN;
+  const T = C.strings;
+  const NAMES = C.names;
+  const $ = (id) => document.getElementById(id);
+  const audio = $('audio'), text = $('text');
+  let words = [], wordEls = [], lineOf = [], lineEls = [], lines = [];
+  let cur = -1, curLine = -1, follow = true, userScrollAt = 0, programmaticScroll = 0, raf = 0;
+  const wiki = { byId: {}, index: {} };
+
+  const fmt = (s) => { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  const WIKI_FILES = ['characters', 'ships', 'locations', 'items', 'factions', 'biology', 'lore'].map((f) => `/data/${f}.json`);
+
+  Promise.all([
+    fetch(C.data).then((r) => r.json()),
+    Promise.all(WIKI_FILES.map((f) => fetch(f).then((r) => r.json()).catch(() => []))),
+  ]).then(([d, sets]) => { buildWiki(sets.flat()); build(d); buildHero(); });
+
+  // ── wiki index: names and aliases, Part I only, no ordinary words ──
+  function buildWiki(entries) {
+    entries.forEach((e) => {
+      if (!e.id) return;
+      wiki.byId[e.id] = e;
+      if ((e.chapter ?? 1) > 25 || e.nolink || e.tag === 'voice') return;
+      const names = [e.name || e.title, ...(e.aliases ? e.aliases.split(',') : [])].map((n) => (n || '').trim()).filter((n) => n.length >= 4);
+      const bare = (e.name || '').replace(/^FNS\s+/, '');
+      if (bare !== e.name && bare.length >= 4) names.push(bare);
+      names.forEach((n) => { wiki.index[n.toLowerCase()] ??= e; });
+    });
+    Object.entries(C.wikiAliases || {}).forEach(([n, id]) => { if (wiki.byId[id]) wiki.index[n] = wiki.byId[id]; });
+  }
+  const norm = (s) => s.toLowerCase().replace(/^[“”"‘’'(\[]+|[“”"‘’')\].,!?;:—–-]+$/g, '').replace(/[’']s$/, '');
+
+  function build(d) {
+    lines = d.lines;
+    audio.src = d.audio;
+    $('ttot').textContent = fmt(d.duration);
+    const frag = document.createDocumentFragment();
+    const linked = new Set();   // link each wiki entry once, at its first mention
+    lines.forEach((L, li) => {
+      if (L.mode === 'outro') frag.appendChild(Object.assign(document.createElement('span'), { className: 'tu-divider', ariaHidden: 'true' }));
+      const p = document.createElement('p');
+      p.className = 'line'; p.dataset.sp = L.speaker; if (L.mode) p.dataset.mode = L.mode;
+      if (L.speaker !== 'narrator' && L.speaker !== 'announcer') {
+        const who = document.createElement('span'); who.className = 'who';
+        const img = portrait(L.speaker);
+        who.innerHTML = (img ? `<img src="${esc(img)}" alt="" loading="lazy">` : '') + `<span>${esc(NAMES[L.speaker] || L.speaker)}</span>`;
+        p.appendChild(who);
+      }
+      const t = document.createElement('span'); t.className = 'txt';
+      const keys = L.w.map(([s]) => norm(s));
+      for (let i = 0; i < L.w.length; i++) {
+        // longest wiki name starting here (up to three words)
+        let hit = null, span = 1;
+        const proper = /^[“"‘'(]*\p{Lu}/u.test(L.w[i][0]);
+        for (let n = 3; n >= 1 && !hit && proper && L.speaker !== 'announcer'; n--) {
+          if (i + n > L.w.length) continue;
+          const e = wiki.index[keys.slice(i, i + n).join(' ')];
+          if (e && !linked.has(e.id)) { hit = e; span = n; linked.add(e.id); }
+        }
+        const host = hit ? Object.assign(document.createElement('span'), { className: 'wl' }) : t;
+        if (hit) { host.dataset.wiki = hit.id; host.title = 'Wiki: ' + (hit.name || hit.title); t.appendChild(host); }
+        for (let j = i; j < i + span; j++) {
+          const [s, a] = L.w[j];
+          const w = document.createElement('span'); w.className = 'w'; w.textContent = s;
+          w.dataset.i = words.length;
+          words.push(a); wordEls.push(w); lineOf.push(li);
+          host.appendChild(w);
+          if (j < i + span - 1) host.appendChild(document.createTextNode(' '));
+        }
+        if (i + span < L.w.length) t.appendChild(document.createTextNode(' '));
+        i += span - 1;
+      }
+      p.appendChild(t);
+      frag.appendChild(p); lineEls.push(p);
+    });
+    text.appendChild(frag);
+    if (new URLSearchParams(location.search).get('view') === 'focus') setFocus(true);
+  }
+
+  function portrait(sp) {
+    const e = wiki.byId[(C.cast || {})[sp]];
+    return e && e.image;
+  }
+
+  // cast and ships/places rows under the chapter opener, as in the reader
+  function buildHero() {
+    const row = (label, ids, cls) => {
+      const items = ids.map((id) => wiki.byId[id]).filter(Boolean);
+      if (!items.length) return '';
+      return `<div class="ch-cast ${cls}"><span class="ch-cast-label">${esc(label)}</span><div class="ch-cast-list">${items.map((e) => `
+        <button type="button" class="ch-cast-item" data-wiki="${esc(e.id)}" title="${esc(e.name)}">
+          ${e.image ? `<img src="${esc(e.image)}" alt="" loading="lazy">` : ''}<span>${esc((C.displayNames || {})[e.id] || (e.name || '').replace(/^FNS\s+/, ''))}</span></button>`).join('')}</div></div>`;
+    };
+    $('hero-extra').innerHTML = row(T.cast, C.heroCast || [], 'ch-cast--people') + row(T.places, C.heroPlaces || [], 'ch-ships');
+  }
+
+  // ── wiki popup ──
+  function shortText(html, max = 320) {
+    const t = String(html || '').replace(/<[^>]+>/g, '').trim();
+    if (t.length <= max) return t;
+    const cut = t.slice(0, max);
+    const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('! '), cut.lastIndexOf('? '));
+    return end > max * 0.5 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '') + '…';
+  }
+  function openWiki(id) {
+    const e = wiki.byId[id]; if (!e) return;
+    const pop = $('wiki-popup');
+    pop.classList.toggle('wp-has-img', !!e.image);
+    pop.innerHTML = `
+      ${e.image ? `<div class="wp-img" style="background-image:url('${esc(e.image)}')"></div>` : ''}
+      <div class="wp-head"><div>
+        <div class="wp-tag">${esc(T.tags[e.tag] || e.tag || '')}</div>
+        <div class="wp-title">${esc((C.displayNames || {})[e.id] || e.name || e.title)}</div>
+        ${e.role ? `<div class="wp-role">${esc(e.role)}</div>` : ''}
+      </div><button class="wp-close" type="button" aria-label="${esc(T.close)}">✕</button></div>
+      <div class="wp-body">
+        <p class="wp-desc">${esc(shortText(e.desc || e.content))}</p>
+        <a class="wp-full-link" href="/wiki.html?entry=${encodeURIComponent(e.id)}" target="_blank" rel="noopener">${esc(T.fullEntry)}</a>
+      </div>`;
+    $('wiki-overlay').classList.add('open');
+    pop.querySelector('.wp-close').focus();
+  }
+  const closeWiki = () => $('wiki-overlay').classList.remove('open');
+  $('wiki-overlay').addEventListener('click', (e) => { if (e.target === $('wiki-overlay') || e.target.closest('.wp-close')) closeWiki(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeWiki(); });
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('.ch-cast-item[data-wiki]'); if (b) openWiki(b.dataset.wiki);
+  });
+
+  // binary search: last word whose start <= t
+  function indexAt(t) {
+    let lo = 0, hi = words.length - 1, ans = -1;
+    while (lo <= hi) { const m = (lo + hi) >> 1; if (words[m] <= t + 0.03) { ans = m; lo = m + 1; } else hi = m - 1; }
+    return ans;
+  }
+
+  function setIndex(i) {
+    if (i === cur) return;
+    if (i > cur) { for (let k = Math.max(cur, 0); k < i; k++) wordEls[k].classList.add('said'); }
+    else { for (let k = i + 1; k <= cur; k++) wordEls[k] && wordEls[k].classList.remove('said'); }
+    if (cur >= 0 && wordEls[cur]) wordEls[cur].classList.remove('now');
+    if (i >= 0) { wordEls[i].classList.add('said'); wordEls[i].classList.add('now'); }
+    cur = i;
+    const li = i >= 0 ? lineOf[i] : -1;
+    if (li !== curLine) {
+      text.querySelectorAll('.line.on').forEach((el) => el.classList.remove('on'));
+      if (li >= 0) {
+        lineEls[li].classList.add('on');
+        const sp = lines[li].speaker, img = portrait(sp);
+        $('nowwho').innerHTML = (img ? `<img src="${esc(img)}" alt="">` : '') + `<span>${esc(NAMES[sp] || '')}</span>`;
+      }
+      curLine = li;
+    }
+    if (i >= 0) maybeScroll(wordEls[i]);
+  }
+
+  function maybeScroll(el) {
+    if (!follow || Date.now() - userScrollAt < 4000) { $('resume').classList.toggle('show', follow && !audio.paused && !inView(el)); return; }
+    $('resume').classList.remove('show');
+    const r = el.getBoundingClientRect(), vh = innerHeight;
+    const focus = document.body.classList.contains('focus');
+    if (focus ? (r.top < 40 || r.bottom > vh - 150) : (r.top < vh * 0.28 || r.bottom > vh * 0.62)) {
+      programmaticScroll = Date.now();
+      el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+  }
+  const inView = (el) => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; };
+
+  function tick() {
+    const t = audio.currentTime, d = audio.duration || 1;
+    setIndex(indexAt(t));
+    const pct = Math.min(100, (t / d) * 100);
+    $('fill').style.width = pct + '%'; $('knob').style.left = pct + '%';
+    $('tcur').textContent = fmt(t);
+    $('track').setAttribute('aria-valuenow', Math.round(t));
+    if (!audio.paused) raf = requestAnimationFrame(tick);
+  }
+
+  function play() { audio.play(); }
+  function toggle() { audio.paused ? play() : audio.pause(); }
+  audio.addEventListener('play', () => { $('ic-play').toggleAttribute('hidden', true); $('ic-pause').toggleAttribute('hidden', false); $('play').setAttribute('aria-label', T.pause); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); });
+  audio.addEventListener('pause', () => { $('ic-play').toggleAttribute('hidden', false); $('ic-pause').toggleAttribute('hidden', true); $('play').setAttribute('aria-label', T.play); tick(); });
+  audio.addEventListener('seeked', tick);
+  audio.addEventListener('loadedmetadata', () => { $('ttot').textContent = fmt(audio.duration); $('track').setAttribute('aria-valuemax', Math.round(audio.duration)); });
+  audio.addEventListener('ended', () => { $('after').hidden = false; if (!document.body.classList.contains('focus')) $('after').scrollIntoView({ block: 'center', behavior: 'smooth' }); });
+
+  $('play').addEventListener('click', toggle);
+  $('start').addEventListener('click', () => { audio.currentTime = 0; userScrollAt = 0; play(); });
+  $('back').addEventListener('click', () => { audio.currentTime = Math.max(0, audio.currentTime - 10); });
+  const SPEEDS = [1, 1.15, 1.3, 0.9];
+  $('speed').addEventListener('click', (e) => {
+    const n = SPEEDS[(SPEEDS.indexOf(audio.playbackRate) + 1) % SPEEDS.length] || 1;
+    audio.playbackRate = n; e.currentTarget.textContent = String(n).replace(/^0/, '') + '×';
+  });
+  $('follow').addEventListener('click', (e) => {
+    follow = !follow; e.currentTarget.setAttribute('aria-pressed', String(follow));
+    if (follow) { userScrollAt = 0; if (cur >= 0) maybeScroll(wordEls[cur]); } else $('resume').classList.remove('show');
+  });
+  function setFocus(on) {
+    document.body.classList.toggle('focus', on);
+    $('focus').setAttribute('aria-pressed', String(on));
+    if (on && curLine < 0 && lineEls[0]) lineEls[0].classList.add('on');
+    if (!on && curLine < 0) text.querySelectorAll('.line.on').forEach((el) => el.classList.remove('on'));
+    const u = new URL(location.href); on ? u.searchParams.set('view', 'focus') : u.searchParams.delete('view');
+    history.replaceState(null, '', u);
+    userScrollAt = 0; if (cur >= 0) maybeScroll(wordEls[cur]);
+  }
+  $('focus').addEventListener('click', () => setFocus(!document.body.classList.contains('focus')));
+  $('resume').addEventListener('click', () => { userScrollAt = 0; if (cur >= 0) maybeScroll(wordEls[cur]); });
+
+  // a wiki name opens its card; any other word jumps the audio there
+  text.addEventListener('click', (e) => {
+    const wl = e.target.closest('.wl');
+    if (wl) { openWiki(wl.dataset.wiki); return; }
+    const w = e.target.closest('.w'); if (!w) return;
+    audio.currentTime = Math.max(0, words[+w.dataset.i] - 0.05);
+    userScrollAt = 0; if (audio.paused) play();
+  });
+
+  // seek bar (pointer + keys)
+  const track = $('track');
+  const seekFrom = (x) => { const r = track.getBoundingClientRect(); const f = Math.min(1, Math.max(0, (x - r.left) / r.width)); if (audio.duration) audio.currentTime = f * audio.duration; };
+  track.addEventListener('pointerdown', (e) => { track.setPointerCapture(e.pointerId); seekFrom(e.clientX); userScrollAt = 0; });
+  track.addEventListener('pointermove', (e) => { if (track.hasPointerCapture(e.pointerId)) seekFrom(e.clientX); });
+  track.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') { audio.currentTime += 5; e.preventDefault(); }
+    if (e.key === 'ArrowLeft') { audio.currentTime -= 5; e.preventDefault(); }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.code === 'Space' && !/^(BUTTON|INPUT|TEXTAREA|A)$/.test(e.target.tagName) && !$('wiki-overlay').classList.contains('open')) { e.preventDefault(); toggle(); }
+  });
+
+  // reading ahead or back pauses auto-follow for a few seconds
+  const markUser = () => { if (Date.now() - programmaticScroll > 900) userScrollAt = Date.now(); };
+  addEventListener('wheel', markUser, { passive: true, capture: true });
+  addEventListener('touchmove', markUser, { passive: true });
+
+  if ('mediaSession' in navigator) {
+    navigator.mediaSession.metadata = new MediaMetadata(Object.assign({ artwork: [{ src: '/assets/cover.webp', sizes: '512x512', type: 'image/webp' }] }, C.media));
+    navigator.mediaSession.setActionHandler('play', play);
+    navigator.mediaSession.setActionHandler('pause', () => audio.pause());
+    navigator.mediaSession.setActionHandler('seekbackward', () => { audio.currentTime -= 10; });
+    navigator.mediaSession.setActionHandler('seekforward', () => { audio.currentTime += 10; });
+  }
+})();
