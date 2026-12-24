@@ -182,7 +182,48 @@ body[data-frame="mixed"] { --fw: url(/assets/ui/frames/frame-mixed-wide.webp); -
 body.focus .tu-divider { display: none; }
 body.focus .line.on .who { gap: 12px; }
 body.focus .line.on .who img { width: 52px; height: 52px; box-shadow: 0 0 22px color-mix(in srgb, var(--c) 35%, transparent); }
-body.focus .line.on[data-sp="announcer"] { font-family: var(--font-display); font-size: clamp(18px, 2.6vw, 26px); letter-spacing: .24em; text-align: center; }
+
+/* title cards (announcer lines): film-title style, centred, words surface from a blur as they are spoken */
+.line[data-sp="announcer"] .tg { display: block; }
+.line[data-sp="announcer"] .tg + .tg { margin-top: .5em; }
+.line[data-id="a1"] .tg:first-child { font-size: 1.5em; letter-spacing: .3em; }
+.line[data-id="a2"] .tg:last-child { font-size: 1.25em; }
+body.focus .line.on[data-sp="announcer"] {
+  position: relative; margin: auto !important; max-width: none; text-align: center;
+  font-family: var(--font-display); font-weight: 300; line-height: 1.25; letter-spacing: .5em; word-spacing: 0;
+  font-size: clamp(12px, 1.3vw, 15px); color: var(--ink-muted); animation: titlein 1.6s ease-out both; }
+body.focus .line.on[data-sp="announcer"]::before { content: ''; position: absolute; left: 50%; top: 50%; z-index: -1;
+  width: min(1100px, 120vw); height: 460px; transform: translate(-50%, -50%); pointer-events: none;
+  background: radial-gradient(ellipse at center, color-mix(in srgb, var(--iris) 16%, transparent) 0%, color-mix(in srgb, var(--ice-deep) 8%, transparent) 38%, transparent 70%);
+  animation: glowin 4s ease-out both; }
+body.focus .line[data-sp="announcer"] .tg { margin: 0; }
+body.focus .line[data-sp="announcer"] .tg + .tg { margin-top: 1.6em; }
+body.focus .line[data-sp="announcer"] .w { display: inline-block; opacity: 0; filter: blur(10px); transform: translateY(.25em) scale(1.04);
+  color: var(--ink); text-shadow: none; background: none; box-shadow: none;
+  transition: opacity 1.4s ease-out, filter 1.6s ease-out, transform 2.2s cubic-bezier(.2,.7,.2,1); }
+body.focus .line[data-sp="announcer"] .w.said { opacity: 1; filter: none; transform: none; }
+body.focus .line[data-sp="announcer"] .w.now { color: var(--ink); text-shadow: none; }
+/* book title: large and luminous */
+body.focus .line[data-id="a1"] .tg:first-child { font-size: clamp(30px, 5.2vw, 68px); letter-spacing: .34em; margin-right: -.34em;
+  font-weight: 300; color: var(--petal); }
+body.focus .line[data-id="a1"] .tg:first-child .w.said { text-shadow: 0 0 28px color-mix(in srgb, var(--bloom) 45%, transparent), 0 0 80px color-mix(in srgb, var(--iris) 30%, transparent); color: var(--petal); }
+body.focus .line[data-id="a1"] .tg:nth-child(2) { font-size: clamp(15px, 1.9vw, 22px); letter-spacing: .7em; margin-right: -.7em; color: var(--ice); }
+body.focus .line[data-id="a1"] .tg:nth-child(2) .w { color: var(--ice); }
+body.focus .line[data-id="a1"] .tg:last-child { margin-top: 3.2em; }
+/* chapter card: small eyebrow, a rule that draws itself, then the chapter title */
+body.focus .line[data-id="a2"] .tg:first-child { color: var(--ice); }
+body.focus .line[data-id="a2"] .tg:first-child .w { color: var(--ice); }
+body.focus .line[data-id="a2"] .tg:first-child::after { content: ''; display: block; height: 1px; margin: 1.4em auto 0; width: 0;
+  background: linear-gradient(90deg, transparent, var(--iris), transparent); transition: width 2.4s cubic-bezier(.2,.7,.2,1); }
+body.focus .line[data-id="a2"] .tg:first-child:has(.w.said)::after { width: min(260px, 50vw); }
+body.focus .line[data-id="a2"] .tg:last-child { font-size: clamp(24px, 4vw, 50px); letter-spacing: .22em; margin-right: -.22em; color: var(--petal); }
+body.focus .line[data-id="a2"] .tg:last-child .w.said { color: var(--petal); text-shadow: 0 0 30px color-mix(in srgb, var(--iris) 40%, transparent); }
+body.focus .line[data-mode="outro"] .tg { font-size: clamp(16px, 2.2vw, 26px); letter-spacing: .3em; color: var(--petal); }
+@keyframes titlein { from { opacity: 0; } to { opacity: 1; } }
+@keyframes glowin { from { opacity: 0; transform: translate(-50%, -50%) scale(.85); } to { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  body.focus .line[data-sp="announcer"] .w { transition: opacity .4s; filter: none; transform: none; }
+  body.focus .line.on[data-sp="announcer"], body.focus .line.on[data-sp="announcer"]::before { animation: none; } }
 @media (max-width: 560px) {
   body { font-size: 19px; }
   .wrap { padding-top: 48px; }

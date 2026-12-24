@@ -52,6 +52,23 @@
         p.appendChild(who);
       }
       const t = document.createElement('span'); t.className = 'txt';
+      p.dataset.id = L.id;
+      if (L.speaker === 'announcer') {
+        // title cards: one group per spoken phrase ("Prologue." / "Orbital Three, “The Ears.”"), styled as a film title
+        let g = null;
+        L.w.forEach(([s, a], j) => {
+          if (!g) { g = document.createElement('span'); g.className = 'tg'; t.appendChild(g); }
+          const end = /[.!?][”"]?$/.test(s) && !/^\p{Lu}\.$/u.test(s);   // "S." is an initial, not a phrase end
+          const w = document.createElement('span'); w.className = 'w';
+          w.textContent = end ? s.replace(/\.([”"]?)$/, '$1') : s;           // no full stops on a title card
+          w.dataset.i = words.length; words.push(a); wordEls.push(w); lineOf.push(li);
+          g.appendChild(w);
+          if (end) g = null; else g.appendChild(document.createTextNode(' '));
+          if (!g && j < L.w.length - 1) t.appendChild(document.createTextNode(' '));
+        });
+        p.appendChild(t); frag.appendChild(p); lineEls.push(p);
+        return;
+      }
       const keys = L.w.map(([s]) => norm(s));
       for (let i = 0; i < L.w.length; i++) {
         // longest wiki name starting here (up to three words)
