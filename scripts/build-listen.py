@@ -2,6 +2,11 @@
 """Writes the /listen/ read-along pages from one template. Run: python3 scripts/build-listen.py"""
 import json, os, html, hashlib
 
+SCENES = [['n01', '/assets/listen/prologue/scene-1.webp'], ['n02', '/assets/listen/prologue/scene-2.webp'],
+          ['n05', '/assets/listen/prologue/scene-3.webp'], ['n11', '/assets/listen/prologue/scene-4.webp'],
+          ['n12', '/assets/listen/prologue/scene-5.webp'], ['n13', '/assets/listen/prologue/scene-6.webp'],
+          ['n14', '/assets/listen/prologue/scene-7.webp'], ['n17', '/assets/listen/prologue/scene-8.webp']]
+
 PAGES = {
   'listen/prologue/index.html': dict(
     lang='en', title='Prologue, full-cast audio — The Unfolding: Mairee',
@@ -12,7 +17,8 @@ PAGES = {
     other=('/listen/proloog/', 'nl', 'Nederlands'),
     after='The story continues in Chapter 1.', after_link=('/reader.html', 'Keep reading'),
     bar=dict(region='Audio player', play='Play', seek='Seek', back='Back 10 seconds', speed='Playback speed', follow='Follow', focus='Focus',
-             focus_title='One line at a time, large and easy to read', resume='Back to the voice'),
+             focus_title='One line at a time, large and easy to read', resume='Back to the voice',
+             scenes='Images', scenes_title='Scene images behind the text (Focus view)'),
     cfg=dict(
       data='/data/drama-prologue.json',
       names={'narrator': 'Narrator', 'frank': 'Frank Muro', 'gary': 'Gary', 'george': 'George', 'announcer': ''},
@@ -34,7 +40,8 @@ PAGES = {
     other=('/listen/prologue/', 'en', 'English'),
     after='Ook in het Engels te beluisteren.', after_link=('/listen/prologue/', 'English version'),
     bar=dict(region='Audiospeler', play='Afspelen', seek='Zoeken', back='10 seconden terug', speed='Afspeelsnelheid', follow='Volgen', focus='Focus',
-             focus_title='Eén regel tegelijk, groot en rustig leesbaar', resume='Terug naar de stem'),
+             focus_title='Eén regel tegelijk, groot en rustig leesbaar', resume='Terug naar de stem',
+             scenes='Beelden', scenes_title='Scènebeelden achter de tekst (Focus-weergave)'),
     cfg=dict(
       data='/data/drama-proloog.json',
       names={'narrator': 'Verteller', 'frank': 'Frank Muro', 'gary': 'Geert', 'george': 'George', 'announcer': ''},
@@ -114,6 +121,7 @@ TPL = """<!doctype html>
     <button class="chip" id="back" type="button" aria-label="{b_back}">−10s</button>
     <button class="chip" id="speed" type="button" aria-label="{b_speed}">1×</button>
     <button class="chip" id="focus" type="button" aria-pressed="false" title="{b_focus_title}">{b_focus}</button>
+    <button class="chip" id="scenes" type="button" aria-pressed="true" title="{b_scenes_title}" hidden>{b_scenes}</button>
     <button class="chip" id="follow" type="button" aria-pressed="true">{b_follow}</button>
   </div>
 </div>
@@ -132,6 +140,7 @@ def ver(rel):
     # content hash, so browsers fetch a fresh copy whenever the file changes
     return hashlib.sha1(open(os.path.join(root, rel.lstrip('/').split('?')[0]), 'rb').read()).hexdigest()[:8]
 for path, p in PAGES.items():
+    p['cfg'].setdefault('scenes', SCENES)
     p['cfg']['data'] = p['cfg']['data'].split('?')[0] + '?v=' + ver(p['cfg']['data'])
     out = TPL.format(V_JS=ver('js/listen.js'), V_CSS=ver('css/listen.css'),
         lang=p['lang'], title=p['title'], desc=p['desc'], brand=p['brand'], kind=p['kind'], label=p['label'],

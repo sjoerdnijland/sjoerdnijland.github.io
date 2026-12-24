@@ -18,7 +18,7 @@
   Promise.all([
     fetch(C.data, { cache: "no-cache" }).then((r) => r.json()),
     Promise.all(WIKI_FILES.map((f) => fetch(f).then((r) => r.json()).catch(() => []))),
-  ]).then(([d, sets]) => { buildWiki(sets.flat()); build(d); buildHero(); });
+  ]).then(([d, sets]) => { buildWiki(sets.flat()); build(d); initScenes(); buildHero(); });
 
   // ── wiki index: names and aliases, Part I only, no ordinary words ──
   function buildWiki(entries) {
@@ -188,9 +188,40 @@
   }
   const inView = (el) => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; };
 
+  // scene images behind the text in Focus view: crossfade between two layers as the story reaches each scene
+  const scenes = [];
+  let sceneOn = true, sceneCur = -1, sceneLayer = 0;
+  try { sceneOn = localStorage.getItem('listen-scenes') !== 'off'; } catch (e) {}
+  const stage = document.createElement('div'); stage.id = 'scene'; stage.setAttribute('aria-hidden', 'true');
+  stage.innerHTML = '<div class="sc"></div><div class="sc"></div>';
+  document.body.prepend(stage);
+  function initScenes() {
+    (C.scenes || []).forEach(([id, img]) => {
+      const L = lines.find((l) => l.id === id);
+      if (L && L.w.length) { scenes.push({ t: L.w[0][1] - 0.6, img }); new Image().src = img; }
+    });
+    scenes.sort((a, b) => a.t - b.t);
+    if (scenes.length) { $('scenes').hidden = false; $('scenes').setAttribute('aria-pressed', String(sceneOn)); }
+    document.body.classList.toggle('scenes-off', !sceneOn);
+  }
+  function showScene(t) {
+    let k = -1;
+    for (let i = 0; i < scenes.length; i++) if (t >= scenes[i].t) k = i;
+    if (k === sceneCur) return;
+    sceneCur = k;
+    const layers = stage.children;
+    if (k < 0) { layers[0].classList.remove('on'); layers[1].classList.remove('on'); return; }
+    sceneLayer = 1 - sceneLayer;
+    const next = layers[sceneLayer], prev = layers[1 - sceneLayer];
+    next.style.backgroundImage = `url("${scenes[k].img}")`;
+    next.classList.remove('kb'); void next.offsetWidth; next.classList.add('kb');
+    next.classList.add('on'); prev.classList.remove('on');
+  }
+
   function tick() {
     const t = audio.currentTime, d = audio.duration || 1;
     setIndex(indexAt(t));
+    if (scenes.length) showScene(t);
     const pct = Math.min(100, (t / d) * 100);
     $('fill').style.width = pct + '%'; $('knob').style.left = pct + '%';
     $('tcur').textContent = fmt(t);
@@ -228,6 +259,11 @@
     userScrollAt = 0; if (cur >= 0) maybeScroll(wordEls[cur]);
   }
   $('focus').addEventListener('click', () => setFocus(!document.body.classList.contains('focus')));
+  $('scenes').addEventListener('click', () => {
+    sceneOn = !sceneOn; document.body.classList.toggle('scenes-off', !sceneOn);
+    $('scenes').setAttribute('aria-pressed', String(sceneOn));
+    try { localStorage.setItem('listen-scenes', sceneOn ? 'on' : 'off'); } catch (e) {}
+  });
   $('resume').addEventListener('click', () => { userScrollAt = 0; if (cur >= 0) maybeScroll(wordEls[cur]); });
 
   // a wiki name opens its card; any other word jumps the audio there

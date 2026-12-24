@@ -231,3 +231,17 @@ body.focus .line[data-mode="outro"] .tg { font-size: clamp(16px, 2.2vw, 26px); l
   .side { grid-column: 1 / -1; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { .w { transition: none; } }
+
+/* scene images (Focus view): dim, slightly blurred, slow drift; crossfade between two layers */
+#scene { display: none; position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+body.focus #scene { display: block; }
+body.scenes-off #scene { display: none !important; }
+#scene .sc { position: absolute; inset: -3%; background: center / cover no-repeat; opacity: 0;
+  filter: blur(1.5px) saturate(.9) brightness(.75); transition: opacity 2.8s ease; }
+#scene .sc.on { opacity: .42; }
+#scene .sc.kb { animation: kenburns 40s ease-out both; }
+#scene::after { content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(12,10,26,.72) 0%, rgba(12,10,26,.45) 55%, rgba(12,10,26,.2) 100%); }
+@keyframes kenburns { from { transform: scale(1.0); } to { transform: scale(1.07); } }
+@media (prefers-reduced-motion: reduce) { #scene .sc.kb { animation: none; } #scene .sc { transition: opacity .6s; } }
+body:not(.focus) #scenes { display: none; }
