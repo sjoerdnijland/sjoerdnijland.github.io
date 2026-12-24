@@ -91,7 +91,7 @@ TPL = """<!doctype html>
       </div>
     </div>
     <button class="start" id="start" type="button">{start}</button>
-    <p class="hint"><a href="{other_href}" hreflang="{other_lang}" lang="{other_lang}">{other_name}</a> · {hint}</p>
+    <p class="hint">{hint}</p>
     <div id="hero-extra"></div>
   </header>
 
