@@ -171,11 +171,14 @@ header.hero { margin-bottom: 0; }
   color: var(--ice); text-decoration: none; border-bottom: 1px solid var(--ice-deep); }
 
 /* focus view: the book's frame line art behind the line, speaker portrait above it */
-body.focus::after { content: ''; position: fixed; inset: 0 0 96px; z-index: 0; pointer-events: none; opacity: .16;
+body.focus::after { content: ''; position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: .16;
   background: linear-gradient(160deg, var(--ice) 0%, var(--iris) 55%, var(--bloom) 100%);
-  -webkit-mask: url(/assets/ui/frames/frame-cables-wide.webp) center / 100% 100% no-repeat; mask: url(/assets/ui/frames/frame-cables-wide.webp) center / 100% 100% no-repeat; }
-@media (max-aspect-ratio: 5/4) { body.focus::after { -webkit-mask-image: url(/assets/ui/frames/frame-cables-square.webp); mask-image: url(/assets/ui/frames/frame-cables-square.webp); } }
-@media (max-aspect-ratio: 3/4) { body.focus::after { -webkit-mask-image: url(/assets/ui/frames/frame-cables-tall.webp); mask-image: url(/assets/ui/frames/frame-cables-tall.webp); } }
+  -webkit-mask: var(--fw) center / 100% 100% no-repeat; mask: var(--fw) center / 100% 100% no-repeat; }
+body { --fw: url(/assets/ui/frames/frame-cables-wide.webp); --fs: url(/assets/ui/frames/frame-cables-square.webp); --ft: url(/assets/ui/frames/frame-cables-tall.webp); }
+body[data-frame="vines"] { --fw: url(/assets/ui/frames/frame-vines-wide.webp); --fs: url(/assets/ui/frames/frame-vines-square.webp); --ft: url(/assets/ui/frames/frame-vines-tall.webp); }
+body[data-frame="mixed"] { --fw: url(/assets/ui/frames/frame-mixed-wide.webp); --fs: url(/assets/ui/frames/frame-mixed-square.webp); --ft: url(/assets/ui/frames/frame-mixed-tall.webp); }
+@media (max-aspect-ratio: 5/4) { body.focus::after { -webkit-mask-image: var(--fs); mask-image: var(--fs); } }
+@media (max-aspect-ratio: 3/4) { body.focus::after { -webkit-mask-image: var(--ft); mask-image: var(--ft); } }
 body.focus .tu-divider { display: none; }
 body.focus .line.on .who { gap: 12px; }
 body.focus .line.on .who img { width: 52px; height: 52px; box-shadow: 0 0 22px color-mix(in srgb, var(--c) 35%, transparent); }

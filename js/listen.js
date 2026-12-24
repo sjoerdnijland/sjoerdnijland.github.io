@@ -1,6 +1,7 @@
 // Full-cast read-along player (/listen/…). Page config comes from window.LISTEN.
 (() => {
   const C = window.LISTEN;
+  if (C.frame) document.body.dataset.frame = C.frame;
   const T = C.strings;
   const NAMES = C.names;
   const $ = (id) => document.getElementById(id);
@@ -15,7 +16,7 @@
   const WIKI_FILES = ['characters', 'ships', 'locations', 'items', 'factions', 'biology', 'lore'].map((f) => `/data/${f}.json`);
 
   Promise.all([
-    fetch(C.data).then((r) => r.json()),
+    fetch(C.data, { cache: "no-cache" }).then((r) => r.json()),
     Promise.all(WIKI_FILES.map((f) => fetch(f).then((r) => r.json()).catch(() => []))),
   ]).then(([d, sets]) => { buildWiki(sets.flat()); build(d); buildHero(); });
 
