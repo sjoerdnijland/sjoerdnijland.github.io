@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Writes the /listen/ read-along pages from one template. Run: python3 scripts/build-listen.py"""
-import json, os, html
+import json, os, html, hashlib
 
 PAGES = {
   'listen/prologue/index.html': dict(
@@ -65,7 +65,7 @@ TPL = """<!doctype html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&family=Lexend:wght@300;400&display=swap"/>
 <link rel="stylesheet" href="/css/tokens.css"/>
 <link rel="stylesheet" href="/css/components.css"/>
-<link rel="stylesheet" href="/css/listen.css"/>
+<link rel="stylesheet" href="/css/listen.css?v={V_CSS}"/>
 <style>
   :root {{ --frame: url(/assets/ui/frames/frame-{opener}.webp); }}
   .line[data-mode="message"] .who::after {{ content: ' · {lbl_message}'; letter-spacing: 0.16em; opacity: .7; }}
@@ -122,14 +122,18 @@ TPL = """<!doctype html>
 
 <audio id="audio" preload="metadata"></audio>
 <script>window.LISTEN = {cfg};</script>
-<script src="/js/listen.js"></script>
+<script src="/js/listen.js?v={V_JS}"></script>
 </body>
 </html>
 """
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def ver(rel):
+    # content hash, so browsers fetch a fresh copy whenever the file changes
+    return hashlib.sha1(open(os.path.join(root, rel.lstrip('/').split('?')[0]), 'rb').read()).hexdigest()[:8]
 for path, p in PAGES.items():
-    out = TPL.format(
+    p['cfg']['data'] = p['cfg']['data'].split('?')[0] + '?v=' + ver(p['cfg']['data'])
+    out = TPL.format(V_JS=ver('js/listen.js'), V_CSS=ver('css/listen.css'),
         lang=p['lang'], title=p['title'], desc=p['desc'], brand=p['brand'], kind=p['kind'], label=p['label'],
         heading=p['heading'], icon=p['icon'], opener=p['opener'], start=p['start'], hint=p['hint'],
         other_href=p['other'][0], other_lang=p['other'][1], other_name=p['other'][2],
