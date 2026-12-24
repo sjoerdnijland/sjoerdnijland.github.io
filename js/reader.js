@@ -1,5 +1,5 @@
 // ── Version ───────────────────────────────────────────────
-const READER_VERSION = 'v173';
+const READER_VERSION = 'v174';
 console.log('[reader.js] loaded', READER_VERSION);
 const V3_BLOCK_MODE_ENABLED = false; // feature toggle — set true to re-enable block highlight
 
@@ -30,6 +30,18 @@ let sfxVolume      = 0.60;
 const AMBIENT_VOL_DEFAULT = IS_IOS ? 0.07 : 0.135;
 
 const SFX_PAUSES = { 'pause': 800, 'pause2': 1600, 'pause3': 2500, 'pause4': 3500 };
+
+// Strip symbol-only tokens and bracketed caps for TTS (see narrationGoTo).
+function ttsSanitize(str) {
+  return String(str || '')
+    .replace(/\[([A-Z][A-Z0-9 _-]{2,})\]/g, '$1')        // [UNROUTABLE] → UNROUTABLE
+    .replace(/(^|\s)(-{2,}|\|)(?=\s|$)/g, ',')           // "--" and "|" → pause
+    .replace(/(^|\s)[<>\/|\\=~_#^]+(?=\s|$)/g, ' ')      // "<", "/>", "|", "//" …
+    .replace(/(\S)\/>(?=\s|$)/g, '$1')                    // "word/>"
+    .replace(/\s+,/g, ',')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
 
 function sfxLoad(tag) {
   if (SFX_PAUSES[tag] !== undefined) return; // pause tags handled by TTS, no MP3 needed
@@ -929,6 +941,13 @@ async function narrationGoTo(index) {
     // italic spans. It already strips asterisks from ttsText before sending to TTS.
     segments = buildSegments(rawText, speakerVoiceId, innerVoiceId);
   }
+  // Clean markup symbols out of the text sent to TTS (display keeps them).
+  // Transmission markup like "< TO: …", "/>", "--" and "|" made ElevenLabs produce
+  // odd noises; [CAPS] in brackets can be read as a v3 audio tag. Punctuation-only
+  // display tokens without timing are already handled by buildDisplayTokens.
+  segments = segments.map(seg => Object.assign({}, seg, { text: ttsSanitize(seg.text) })).filter(seg => seg.text);
+  text = ttsSanitize(text);
+  if (!segments.length) { narrationLocked = false; await narrationGoTo(index + 1); return; }
   const isStitched = segments.length > 1;
 
   // pause_before: cinematic pause before this paragraph (set in chapter JSON)
@@ -1815,7 +1834,9 @@ async function prefetchNext(index) {
     if (_rpm) rawText = rawText.slice(_rpm[0].length);
   }
   const charVoice  = multiVoiceEnabled ? detectSpeakerVoice(rawText) : null;
-  const segments   = buildSegments(text, charVoice, null);
+  const segments   = buildSegments(text, charVoice, null)
+    .map(seg => Object.assign({}, seg, { text: ttsSanitize(seg.text) })).filter(seg => seg.text);
+  if (!segments.length) return;
   const narratorModelOverride = document.getElementById(pid)?.dataset.narratorModel || null;
   const modelSuffix = narratorModelOverride ? '|' + narratorModelOverride : '';
   const cacheKey   = READER_VERSION + '|' + pid + modelSuffix + '|' + segments.map(s => (s.voiceId||'n')+':'+s.text.slice(0,20)).join('|');
