@@ -30,6 +30,7 @@ const PAGES = [
   'transit/delta/index.html',
   'route/index.html',
   'royal-road-verification/index.html',
+  'listen/prologue/index.html',
 ];
 
 // Static files and folders copied as they are (paths stay the same as today).
