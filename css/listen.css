@@ -41,7 +41,7 @@ header { text-align: center; margin-bottom: 56px; }
   display: block; font-family: var(--font-display); font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase;
   color: var(--c); opacity: .75; margin-bottom: 2px;
 }
-.line[data-mode="memory"] .txt { font-style: italic; }
+.line[data-mode="memory"] .txt, .line[data-mode="thought"] .txt { font-style: italic; }
 .w { color: var(--ink-muted); opacity: .62; cursor: pointer; border-radius: 3px; transition: color .25s, opacity .25s; }
 .w:hover { opacity: 1; }
 .w.said { color: var(--ink); opacity: 1; }

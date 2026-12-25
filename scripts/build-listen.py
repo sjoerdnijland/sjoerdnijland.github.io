@@ -31,6 +31,30 @@ PAGES = {
                'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
       labels={'message': 'personal channel', 'memory': 'remembered'},
     )),
+  'listen/chapter-1/index.html': dict(
+    lang='en', title='Chapter 1, scene 1, full-cast audio — The Unfolding: Mairee',
+    desc='Listen to the first scene of Chapter 1 of The Unfolding as a full-cast audio drama, with the text following along word by word.',
+    brand='The Unfolding', kind='Full-cast audio', label='Chapter 1', heading='Assembly', icon='homestead', opener='mechanic',
+    start='Listen &amp; read along',
+    hint='About 7 minutes. Best with headphones. Tap a word to jump there, tap an underlined name for its wiki card, or switch to Focus for one line at a time.',
+    other=None,
+    after='The story continues in the next scene.', after_link=('/reader.html', 'Keep reading'),
+    bar=dict(region='Audio player', play='Play', seek='Seek', back='Back 10 seconds', speed='Playback speed', follow='Follow', focus='Focus',
+             focus_title='One line at a time, large and easy to read', resume='Back to the voice',
+             scenes='Images', scenes_title='Scene images behind the text (Focus view)'),
+    cfg=dict(
+      data='/data/drama-chapter-1-scene-1.json',
+      names={'narrator': 'Narrator', 'astrid': 'Astrid Vilde', 'frank': 'Frank Muro', 'ulre': 'Ulre Corbin', 'bris': 'Brisinger crew', 'announcer': ''},
+      cast={'astrid': 'astrid-vilde', 'frank': 'frank-muro', 'ulre': 'ulre-corbin'},
+      heroCast=['astrid-vilde', 'ulre-corbin', 'frank-muro'], heroPlaces=['homestead-dome', 'comms-bay', 'orbital-three-the-ears', 'fns-brisinger'],
+      wikiAliases={'muro': 'frank-muro', 'muro’s': 'frank-muro', 'astrid': 'astrid-vilde', 'ulre': 'ulre-corbin', 'bris': 'fns-brisinger', 'the fold': 'the-zaytsev-aperture-fold', 'fold’s': 'the-zaytsev-aperture-fold'},
+      displayNames={},
+      scenes=[['i01', '/assets/listen/chapter-1/scene-1.webp'], ['i03', '/assets/listen/chapter-1/scene-2.webp'], ['sc', '/assets/listen/chapter-1/scene-3.webp'], ['n01', '/assets/listen/chapter-1/scene-4.webp'], ['n03', '/assets/listen/chapter-1/scene-5.webp'], ['n04', '/assets/listen/chapter-1/scene-6.webp'], ['n10', '/assets/listen/chapter-1/scene-7.webp'], ['n16', '/assets/listen/chapter-1/scene-8.webp'], ['n23', '/assets/listen/chapter-1/scene-9.webp'], ['u04', '/assets/listen/chapter-1/scene-10.webp'], ['a09', '/assets/listen/chapter-1/scene-11.webp']],
+      media={'title': 'Chapter 1 · Scene 1: Assembly', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'},
+      strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
+               'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
+      labels={'holo': 'holoscreen', 'thought': 'thinking', 'glitch': 'garbled transmission'},
+    )),
   'listen/proloog/index.html': dict(
     lang='nl', title='Proloog, hoorspel — Na de Omslag',
     desc='Luister naar de proloog van Na de Omslag als hoorspel, met de tekst die woord voor woord meeloopt.',
@@ -75,8 +99,7 @@ TPL = """<!doctype html>
 <link rel="stylesheet" href="/css/listen.css?v={V_CSS}"/>
 <style>
   :root {{ --frame: url(/assets/ui/frames/frame-{opener}.webp); }}
-  .line[data-mode="message"] .who::after {{ content: ' · {lbl_message}'; letter-spacing: 0.16em; opacity: .7; }}
-  .line[data-mode="memory"] .who::after {{ content: ' · {lbl_memory}'; letter-spacing: 0.16em; opacity: .7; }}
+{label_css}
 </style>
 </head>
 <body>
@@ -141,13 +164,13 @@ def ver(rel):
     return hashlib.sha1(open(os.path.join(root, rel.lstrip('/').split('?')[0]), 'rb').read()).hexdigest()[:8]
 for path, p in PAGES.items():
     p['cfg'].setdefault('scenes', SCENES)
+    p['cfg']['scenes'] = [x for x in p['cfg']['scenes'] if os.path.exists(os.path.join(root, x[1].lstrip('/')))]   # only images that are in the repo
     p['cfg']['data'] = p['cfg']['data'].split('?')[0] + '?v=' + ver(p['cfg']['data'])
     out = TPL.format(V_JS=ver('js/listen.js'), V_CSS=ver('css/listen.css'),
         lang=p['lang'], title=p['title'], desc=p['desc'], brand=p['brand'], kind=p['kind'], label=p['label'],
         heading=p['heading'], icon=p['icon'], opener=p['opener'], start=p['start'], hint=p['hint'],
-        other_href=p['other'][0], other_lang=p['other'][1], other_name=p['other'][2],
         after=p['after'], after_href=p['after_link'][0], after_text=p['after_link'][1],
-        lbl_message=p['cfg']['labels']['message'], lbl_memory=p['cfg']['labels']['memory'],
+        label_css='\n'.join(f"  .line[data-mode=\"{m}\"] .who::after {{ content: ' · {t}'; letter-spacing: 0.16em; opacity: .7; }}" for m, t in p['cfg']['labels'].items()),
         **{'b_' + k: v for k, v in p['bar'].items()},
         cfg=json.dumps(p['cfg'], ensure_ascii=False).replace('</', '<\\/'))
     os.makedirs(os.path.join(root, os.path.dirname(path)), exist_ok=True)
