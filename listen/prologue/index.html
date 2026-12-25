@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&family=Lexend:wght@300;400&display=swap"/>
 <link rel="stylesheet" href="/css/tokens.css"/>
 <link rel="stylesheet" href="/css/components.css"/>
-<link rel="stylesheet" href="/css/listen.css?v=6f483866"/>
+<link rel="stylesheet" href="/css/listen.css?v=c2048187"/>
 <style>
   :root { --frame: url(/assets/ui/frames/frame-mechanic.webp); }
   .line[data-mode="message"] .who::after { content: ' · personal channel'; letter-spacing: 0.16em; opacity: .7; }
@@ -33,14 +33,16 @@
     </div>
     <button class="start" id="start" type="button">Listen &amp; read along</button>
     <p class="hint">About 7 minutes. Best with headphones. Tap a word to jump there, tap an underlined name for its wiki card, or switch to Focus for one line at a time.</p>
+    <nav class="ep-nav" aria-label="Episodes"><span class="ep"></span><span class="ep-count">1 / 2</span><a class="ep next" href="/listen/chapter-1/" rel="next"><span>Chapter 1 · Scene 1 →</span><b>Assembly</b></a></nav>
     <div id="hero-extra"></div>
   </header>
 
   <main id="text" aria-live="off"></main>
 
   <div class="after" id="after" hidden>
-    The story continues in Chapter 1.<br/>
-    <a href="/reader.html">Keep reading</a>
+    <p class="up-label">Up next</p><p class="up-title">Chapter 1 · Scene 1 · Assembly</p>
+    <a href="/listen/chapter-1/?play=1" id="next-link">Play next scene</a>
+    <p class="up-auto" id="up-auto" hidden>Continuing in <span id="up-count">8</span> s · <button type="button" id="up-cancel">Stay here</button></p>
   </div>
 </div>
 
@@ -70,7 +72,7 @@
 <div class="wiki-overlay" id="wiki-overlay"><div class="wiki-popup" id="wiki-popup" role="dialog" aria-modal="true"></div></div>
 
 <audio id="audio" preload="metadata"></audio>
-<script>window.LISTEN = {"data": "/data/drama-prologue.json?v=4a19a2da", "names": {"narrator": "Narrator", "frank": "Frank Muro", "gary": "Gary", "george": "George", "announcer": ""}, "cast": {"frank": "frank-muro", "gary": "gary"}, "heroCast": ["frank-muro", "gary"], "heroPlaces": ["orbital-three-the-ears", "fns-brisinger", "yreus-station-the-holm", "mairee"], "wikiAliases": {}, "displayNames": {}, "media": {"title": "Prologue", "artist": "S. Nyland", "album": "The Unfolding: Mairee — full-cast audio"}, "strings": {"play": "Play", "pause": "Pause", "cast": "Cast", "places": "Ships & stations", "close": "Close", "fullEntry": "Full entry in the wiki →", "tags": {"char": "Character", "ship": "Ship", "loc": "Location", "item": "Item / Tech", "ai": "AI", "org": "Faction", "biology": "Biology", "lore": "Lore"}}, "labels": {"message": "personal channel", "memory": "remembered"}, "scenes": [["n01", "/assets/listen/prologue/scene-1.webp"], ["n02", "/assets/listen/prologue/scene-2.webp"], ["n05", "/assets/listen/prologue/scene-3.webp"], ["n11", "/assets/listen/prologue/scene-4.webp"], ["n12", "/assets/listen/prologue/scene-5.webp"], ["n13", "/assets/listen/prologue/scene-6.webp"], ["n14", "/assets/listen/prologue/scene-7.webp"], ["n17", "/assets/listen/prologue/scene-8.webp"]]};</script>
-<script src="/js/listen.js?v=62f8fc5f"></script>
+<script>window.LISTEN = {"data": "/data/drama-prologue.json?v=4a19a2da", "names": {"narrator": "Narrator", "frank": "Frank Muro", "gary": "Gary", "george": "George", "announcer": ""}, "cast": {"frank": "frank-muro", "gary": "gary"}, "heroCast": ["frank-muro", "gary"], "heroPlaces": ["orbital-three-the-ears", "fns-brisinger", "yreus-station-the-holm", "mairee"], "wikiAliases": {}, "displayNames": {}, "media": {"title": "Prologue", "artist": "S. Nyland", "album": "The Unfolding: Mairee — full-cast audio"}, "strings": {"play": "Play", "pause": "Pause", "cast": "Cast", "places": "Ships & stations", "close": "Close", "fullEntry": "Full entry in the wiki →", "tags": {"char": "Character", "ship": "Ship", "loc": "Location", "item": "Item / Tech", "ai": "AI", "org": "Faction", "biology": "Biology", "lore": "Lore"}}, "labels": {"message": "personal channel", "memory": "remembered"}, "scenes": [["n01", "/assets/listen/prologue/scene-1.webp"], ["n02", "/assets/listen/prologue/scene-2.webp"], ["n05", "/assets/listen/prologue/scene-3.webp"], ["n11", "/assets/listen/prologue/scene-4.webp"], ["n12", "/assets/listen/prologue/scene-5.webp"], ["n13", "/assets/listen/prologue/scene-6.webp"], ["n14", "/assets/listen/prologue/scene-7.webp"], ["n17", "/assets/listen/prologue/scene-8.webp"]], "prev": null, "next": {"href": "/listen/chapter-1/", "label": "Chapter 1 · Scene 1", "title": "Assembly"}};</script>
+<script src="/js/listen.js?v=d65c7c94"></script>
 </body>
 </html>
