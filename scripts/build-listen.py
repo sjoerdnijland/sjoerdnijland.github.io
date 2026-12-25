@@ -8,8 +8,8 @@ SCENES = [['n01', '/assets/listen/prologue/scene-1.webp'], ['n02', '/assets/list
           ['n14', '/assets/listen/prologue/scene-7.webp'], ['n17', '/assets/listen/prologue/scene-8.webp']]
 
 EPISODES = [   # English playthrough, in story order
-  dict(page='listen/prologue/index.html', href='/listen/prologue/', label='Prologue', title='Orbital Three “The Ears”'),
-  dict(page='listen/chapter-1/index.html', href='/listen/chapter-1/', label='Chapter 1 · Scene 1', title='Assembly'),
+  dict(page='listen/prologue/index.html', href='/listen/prologue/', label='Prologue', short='Prologue', title='Orbital Three “The Ears”'),
+  dict(page='listen/chapter-1/index.html', href='/listen/chapter-1/', label='Chapter 1 · Scene 1', short='Ch. 1 · Scene 1', title='Assembly'),
 ]
 
 PAGES = {
@@ -126,7 +126,7 @@ TPL = """<!doctype html>
 
   <main id="text" aria-live="off"></main>
 
-  <div class="after" id="after" hidden>
+  <div class="after" id="after">
 {after_html}
   </div>
 </div>
@@ -178,18 +178,21 @@ for path, p in PAGES.items():
     p['cfg']['next'] = {k: next_ep[k] for k in ('href', 'label', 'title')} if next_ep else None
     nav = ''
     if idx is not None:
-        cells = []
-        cells.append(f'<a class="ep prev" href="{prev_ep["href"]}" rel="prev"><span>← {prev_ep["label"]}</span><b>{prev_ep["title"]}</b></a>' if prev_ep else '<span class="ep"></span>')
-        cells.append(f'<span class="ep-count">{idx + 1} / {len(EPISODES)}</span>')
-        cells.append(f'<a class="ep next" href="{next_ep["href"]}" rel="next"><span>{next_ep["label"]} →</span><b>{next_ep["title"]}</b></a>' if next_ep else '<span class="ep"></span>')
-        nav = '    <nav class="ep-nav" aria-label="Episodes">' + ''.join(cells) + '</nav>'
+        steps = []
+        for i, e in enumerate(EPISODES):
+            cur = ' aria-current="page"' if i == idx else ''
+            steps.append(f'<li><a href="{e["href"]}"{cur}><span class="n">{i + 1:02d}</span><span class="l">{e.get("short", e["label"])}</span><span class="t">{e["title"]}</span></a></li>')
+        nav = '    <nav class="ep-steps" aria-label="Episodes"><ol>' + ''.join(steps) + '</ol></nav>'
+    prev_html = (f'<a class="up-prev" href="{prev_ep["href"]}" rel="prev">← {prev_ep["label"]} · {prev_ep["title"]}</a>' if prev_ep else '')
     if next_ep:
         after_html = (f'    <p class="up-label">Up next</p><p class="up-title">{next_ep["label"]} · {next_ep["title"]}</p>\n'
-                      f'    <a href="{next_ep["href"]}?play=1" id="next-link">Play next scene</a>\n'
-                      f'    <p class="up-auto" id="up-auto" hidden>Continuing in <span id="up-count">8</span> s · <button type="button" id="up-cancel">Stay here</button></p>')
+                      f'    <a class="up-go" href="{next_ep["href"]}?play=1" id="next-link" rel="next">Play next scene →</a>\n'
+                      f'    <p class="up-auto" id="up-auto" hidden>Continuing in <span id="up-count">8</span> s · <button type="button" id="up-cancel">Stay here</button></p>\n'
+                      f'    {prev_html}')
     elif idx is not None:
-        after_html = ('    That’s as far as the full-cast audio goes for now. More scenes are on the way.<br/>\n'
-                      f'    <a href="{p["after_link"][0]}">{p["after_link"][1]}</a>')
+        after_html = ('    <p class="up-label">You’re all caught up</p><p class="up-title">More scenes are on the way</p>\n'
+                      f'    <a class="up-go" href="{p["after_link"][0]}">{p["after_link"][1]}</a>\n'
+                      f'    {prev_html}')
     else:
         after_html = f'    {p["after"]}<br/>\n    <a href="{p["after_link"][0]}">{p["after_link"][1]}</a>'
     out = TPL.format(V_JS=ver('js/listen.js'), V_CSS=ver('css/listen.css'), ep_nav=nav, after_html=after_html,

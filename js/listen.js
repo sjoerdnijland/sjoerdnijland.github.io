@@ -231,6 +231,7 @@
     const t = audio.currentTime, d = audio.duration || 1;
     setIndex(indexAt(t));
     if (scenes.length) showScene(t);
+    upNextCheck(t);
     const pct = Math.min(100, (t / d) * 100);
     $('fill').style.width = pct + '%'; $('knob').style.left = pct + '%';
     $('tcur').textContent = fmt(t);
@@ -251,8 +252,14 @@
     return u.toString();
   }
   let upTimer = null;
+  // the Up next card: always at the bottom of the page; in Focus view it floats in once the outro starts
+  let outroAt = Infinity;
+  function upNextCheck(t) {
+    if (outroAt === Infinity && lines) { const o = lines.find((L) => L.mode === 'outro'); outroAt = o ? o.w[0][1] - 0.5 : (audio.duration || 1e9) - 12; }
+    $('after').classList.toggle('show', t >= outroAt);
+  }
   audio.addEventListener('ended', () => {
-    $('after').hidden = false;
+    $('after').classList.add('show');
     if (C.next) {
       const link = $('next-link'); link.href = nextHref();
       const auto = $('up-auto'); let n = 8; auto.hidden = false; $('up-count').textContent = n;
