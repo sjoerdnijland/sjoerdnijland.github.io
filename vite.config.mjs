@@ -32,6 +32,7 @@ const PAGES = [
   'royal-road-verification/index.html',
   'listen/prologue/index.html',
   'listen/proloog/index.html',
+  'listen/chapter-1/index.html',
 ];
 
 // Static files and folders copied as they are (paths stay the same as today).
