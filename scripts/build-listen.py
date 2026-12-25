@@ -10,6 +10,7 @@ SCENES = [['n01', '/assets/listen/prologue/scene-1.webp'], ['n02', '/assets/list
 EPISODES = [   # English playthrough, in story order
   dict(page='listen/prologue/index.html', href='/listen/prologue/', label='Prologue', short='Prologue', title='Orbital Three “The Ears”'),
   dict(page='listen/chapter-1/index.html', href='/listen/chapter-1/', label='Chapter 1 · Scene 1', short='Ch. 1 · Scene 1', title='Assembly'),
+  dict(page='listen/chapter-1-scene-2/index.html', href='/listen/chapter-1-scene-2/', label='Chapter 1 · Scene 2', short='Ch. 1 · Scene 2', title='The Hearth'),
 ]
 
 PAGES = {
@@ -39,7 +40,7 @@ PAGES = {
   'listen/chapter-1/index.html': dict(
     lang='en', title='Chapter 1, scene 1, full-cast audio — The Unfolding: Mairee',
     desc='Listen to the first scene of Chapter 1 of The Unfolding as a full-cast audio drama, with the text following along word by word.',
-    brand='The Unfolding', kind='Full-cast audio', label='Chapter 1', heading='Assembly', icon='homestead', opener='mechanic',
+    brand='The Unfolding', kind='Full-cast audio', label='Chapter 1 · Scene 1', heading='Assembly', icon='homestead', opener='mechanic',
     start='Listen &amp; read along',
     hint='About 7 minutes. Best with headphones. Tap a word to jump there, tap an underlined name for its wiki card, or switch to Focus for one line at a time.',
     other=None,
@@ -59,6 +60,30 @@ PAGES = {
       strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
                'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
       labels={'holo': 'holoscreen', 'thought': 'thinking', 'glitch': 'garbled transmission'},
+    )),
+  'listen/chapter-1-scene-2/index.html': dict(
+    lang='en', title='Chapter 1, scene 2, full-cast audio — The Unfolding: Mairee',
+    desc='Listen to the second scene of Chapter 1 of The Unfolding as a full-cast audio drama, with the text following along word by word.',
+    brand='The Unfolding', kind='Full-cast audio', label='Chapter 1 · Scene 2', heading='The Hearth', icon='homestead', opener='mechanic',
+    start='Listen &amp; read along',
+    hint='About 8 minutes. Best with headphones. Tap a word to jump there, tap an underlined name for its wiki card, or switch to Focus for one line at a time.',
+    other=None,
+    after='The story continues in the next scene.', after_link=('/reader.html', 'Keep reading'),
+    bar=dict(region='Audio player', play='Play', seek='Seek', back='Back 10 seconds', speed='Playback speed', follow='Follow', focus='Focus',
+             focus_title='One line at a time, large and easy to read', resume='Back to the voice',
+             scenes='Images', scenes_title='Scene images behind the text (Focus view)'),
+    cfg=dict(
+      data='/data/drama-chapter-1-scene-2.json',
+      names={'narrator': 'Narrator', 'astrid': 'Astrid Vilde', 'frank': 'Frank Muro', 'ulre': 'Ulre Corbin', 'voice': 'A voice from the crowd', 'announcer': ''},
+      cast={'astrid': 'astrid-vilde', 'frank': 'frank-muro', 'ulre': 'ulre-corbin'},
+      heroCast=['astrid-vilde'], heroPlaces=['homestead-dome', 'eyewyn-orbs', 'gravitic-suppressor'],
+      wikiAliases={'muro': 'frank-muro', 'muro’s': 'frank-muro', 'astrid': 'astrid-vilde', 'ulre': 'ulre-corbin', 'bris': 'fns-brisinger', 'the fold': 'the-zaytsev-aperture-fold', 'fold’s': 'the-zaytsev-aperture-fold'},
+      displayNames={},
+      scenes=[['u01', '/assets/listen/chapter-1-scene-2/scene-1.webp'], ['sc', '/assets/listen/chapter-1-scene-2/scene-2.webp'], ['h02', '/assets/listen/chapter-1-scene-2/scene-3.webp'], ['h05', '/assets/listen/chapter-1-scene-2/scene-4.webp'], ['h09', '/assets/listen/chapter-1-scene-2/scene-olly.webp'], ['h10', '/assets/listen/chapter-1-scene-2/scene-5.webp'], ['h13', '/assets/listen/chapter-1-scene-2/scene-6.webp'], ['h17', '/assets/listen/chapter-1-scene-2/scene-7.webp'], ['h24', '/assets/listen/chapter-1-scene-2/scene-8.webp'], ['h26', '/assets/listen/chapter-1-scene-2/scene-9.webp'], ['h27', '/assets/listen/chapter-1-scene-2/scene-10.webp']],
+      media={'title': 'Chapter 1 · Scene 2: The Hearth', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'},
+      strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
+               'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
+      labels={'thought': 'thinking', 'uplink': 'uplink', 'uplink-term': 'uplink'},
     )),
   'listen/proloog/index.html': dict(
     lang='nl', title='Proloog, hoorspel — Na de Omslag',

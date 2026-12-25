@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&family=Lexend:wght@300;400&display=swap"/>
 <link rel="stylesheet" href="/css/tokens.css"/>
 <link rel="stylesheet" href="/css/components.css"/>
-<link rel="stylesheet" href="/css/listen.css?v=b66dc3cd"/>
+<link rel="stylesheet" href="/css/listen.css?v=e33eccfc"/>
 <style>
   :root { --frame: url(/assets/ui/frames/frame-mechanic.webp); }
   .line[data-mode="holo"] .who::after { content: ' · holoscreen'; letter-spacing: 0.16em; opacity: .7; }
@@ -28,21 +28,22 @@
     <div class="tu-opener tu-opener--mechanic">
       <div>
         <span class="tu-icon" data-icon="homestead" aria-hidden="true"></span>
-        <p class="tu-opener__label">Chapter 1</p>
+        <p class="tu-opener__label">Chapter 1 · Scene 1</p>
         <h1 class="tu-opener__title">Assembly</h1>
       </div>
     </div>
     <button class="start" id="start" type="button">Listen &amp; read along</button>
     <p class="hint">About 7 minutes. Best with headphones. Tap a word to jump there, tap an underlined name for its wiki card, or switch to Focus for one line at a time.</p>
-    <nav class="ep-steps" aria-label="Episodes"><ol><li><a href="/listen/prologue/"><span class="n">01</span><span class="l">Prologue</span><span class="t">Orbital Three “The Ears”</span></a></li><li><a href="/listen/chapter-1/" aria-current="page"><span class="n">02</span><span class="l">Ch. 1 · Scene 1</span><span class="t">Assembly</span></a></li></ol></nav>
+    <nav class="ep-steps" aria-label="Episodes"><ol><li><a href="/listen/prologue/"><span class="n">01</span><span class="l">Prologue</span><span class="t">Orbital Three “The Ears”</span></a></li><li><a href="/listen/chapter-1/" aria-current="page"><span class="n">02</span><span class="l">Ch. 1 · Scene 1</span><span class="t">Assembly</span></a></li><li><a href="/listen/chapter-1-scene-2/"><span class="n">03</span><span class="l">Ch. 1 · Scene 2</span><span class="t">The Hearth</span></a></li></ol></nav>
     <div id="hero-extra"></div>
   </header>
 
   <main id="text" aria-live="off"></main>
 
   <div class="after" id="after">
-    <p class="up-label">You’re all caught up</p><p class="up-title">More scenes are on the way</p>
-    <a class="up-go" href="/reader.html">Keep reading</a>
+    <p class="up-label">Up next</p><p class="up-title">Chapter 1 · Scene 2 · The Hearth</p>
+    <a class="up-go" href="/listen/chapter-1-scene-2/?play=1" id="next-link" rel="next">Play next scene →</a>
+    <p class="up-auto" id="up-auto" hidden>Continuing in <span id="up-count">8</span> s · <button type="button" id="up-cancel">Stay here</button></p>
     <a class="up-prev" href="/listen/prologue/" rel="prev">← Prologue · Orbital Three “The Ears”</a>
   </div>
 </div>
@@ -55,7 +56,7 @@
     <svg id="ic-pause" viewBox="0 0 24 24" fill="currentColor" hidden><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg>
   </button>
   <div class="mid">
-    <div class="now-who" id="nowwho"><span>Chapter 1</span></div>
+    <div class="now-who" id="nowwho"><span>Chapter 1 · Scene 1</span></div>
     <div class="track" id="track" role="slider" aria-label="Seek" aria-valuemin="0" tabindex="0">
       <div class="fill" id="fill"></div><div class="knob" id="knob"></div>
     </div>
@@ -73,7 +74,7 @@
 <div class="wiki-overlay" id="wiki-overlay"><div class="wiki-popup" id="wiki-popup" role="dialog" aria-modal="true"></div></div>
 
 <audio id="audio" preload="metadata"></audio>
-<script>window.LISTEN = {"data": "/data/drama-chapter-1-scene-1.json?v=a7fd414b", "names": {"narrator": "Narrator", "astrid": "Astrid Vilde", "frank": "Frank Muro", "ulre": "Ulre Corbin", "bris": "Brisinger crew", "announcer": ""}, "cast": {"astrid": "astrid-vilde", "frank": "frank-muro", "ulre": "ulre-corbin"}, "heroCast": ["astrid-vilde", "ulre-corbin", "frank-muro"], "heroPlaces": ["homestead-dome", "comms-bay", "orbital-three-the-ears", "fns-brisinger"], "wikiAliases": {"muro": "frank-muro", "muro’s": "frank-muro", "astrid": "astrid-vilde", "ulre": "ulre-corbin", "bris": "fns-brisinger", "the fold": "the-zaytsev-aperture-fold", "fold’s": "the-zaytsev-aperture-fold"}, "displayNames": {}, "scenes": [["i01", "/assets/listen/chapter-1/scene-1.webp"], ["i03", "/assets/listen/chapter-1/scene-2.webp"], ["sc", "/assets/listen/chapter-1/scene-3.webp"], ["n01", "/assets/listen/chapter-1/scene-4.webp"], ["n03", "/assets/listen/chapter-1/scene-5.webp"], ["n04", "/assets/listen/chapter-1/scene-6.webp"], ["n10", "/assets/listen/chapter-1/scene-7.webp"], ["n16", "/assets/listen/chapter-1/scene-8.webp"], ["n23", "/assets/listen/chapter-1/scene-9.webp"], ["u04", "/assets/listen/chapter-1/scene-10.webp"], ["a09", "/assets/listen/chapter-1/scene-11.webp"]], "media": {"title": "Chapter 1 · Scene 1: Assembly", "artist": "S. Nyland", "album": "The Unfolding: Mairee — full-cast audio"}, "strings": {"play": "Play", "pause": "Pause", "cast": "Cast", "places": "Places & ships", "close": "Close", "fullEntry": "Full entry in the wiki →", "tags": {"char": "Character", "ship": "Ship", "loc": "Location", "item": "Item / Tech", "ai": "AI", "org": "Faction", "biology": "Biology", "lore": "Lore"}}, "labels": {"holo": "holoscreen", "thought": "thinking", "glitch": "garbled transmission"}, "prev": {"href": "/listen/prologue/", "label": "Prologue", "title": "Orbital Three “The Ears”"}, "next": null};</script>
-<script src="/js/listen.js?v=5e25036f"></script>
+<script>window.LISTEN = {"data": "/data/drama-chapter-1-scene-1.json?v=723dbf46", "names": {"narrator": "Narrator", "astrid": "Astrid Vilde", "frank": "Frank Muro", "ulre": "Ulre Corbin", "bris": "Brisinger crew", "announcer": ""}, "cast": {"astrid": "astrid-vilde", "frank": "frank-muro", "ulre": "ulre-corbin"}, "heroCast": ["astrid-vilde", "ulre-corbin", "frank-muro"], "heroPlaces": ["homestead-dome", "comms-bay", "orbital-three-the-ears", "fns-brisinger"], "wikiAliases": {"muro": "frank-muro", "muro’s": "frank-muro", "astrid": "astrid-vilde", "ulre": "ulre-corbin", "bris": "fns-brisinger", "the fold": "the-zaytsev-aperture-fold", "fold’s": "the-zaytsev-aperture-fold"}, "displayNames": {}, "scenes": [["i01", "/assets/listen/chapter-1/scene-1.webp"], ["i03", "/assets/listen/chapter-1/scene-2.webp"], ["sc", "/assets/listen/chapter-1/scene-3.webp"], ["n01", "/assets/listen/chapter-1/scene-4.webp"], ["n03", "/assets/listen/chapter-1/scene-5.webp"], ["n04", "/assets/listen/chapter-1/scene-6.webp"], ["n10", "/assets/listen/chapter-1/scene-7.webp"], ["n16", "/assets/listen/chapter-1/scene-8.webp"], ["n23", "/assets/listen/chapter-1/scene-9.webp"], ["u04", "/assets/listen/chapter-1/scene-10.webp"], ["a09", "/assets/listen/chapter-1/scene-11.webp"]], "media": {"title": "Chapter 1 · Scene 1: Assembly", "artist": "S. Nyland", "album": "The Unfolding: Mairee — full-cast audio"}, "strings": {"play": "Play", "pause": "Pause", "cast": "Cast", "places": "Places & ships", "close": "Close", "fullEntry": "Full entry in the wiki →", "tags": {"char": "Character", "ship": "Ship", "loc": "Location", "item": "Item / Tech", "ai": "AI", "org": "Faction", "biology": "Biology", "lore": "Lore"}}, "labels": {"holo": "holoscreen", "thought": "thinking", "glitch": "garbled transmission"}, "prev": {"href": "/listen/prologue/", "label": "Prologue", "title": "Orbital Three “The Ears”"}, "next": {"href": "/listen/chapter-1-scene-2/", "label": "Chapter 1 · Scene 2", "title": "The Hearth"}};</script>
+<script src="/js/listen.js?v=b9682f97"></script>
 </body>
 </html>
