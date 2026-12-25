@@ -51,9 +51,18 @@
     const frag = document.createDocumentFragment();
     const linked = new Set();   // link each wiki entry once, at its first mention
     lines.forEach((L, li) => {
-      if (L.mode === 'outro') frag.appendChild(Object.assign(document.createElement('span'), { className: 'tu-divider', ariaHidden: 'true' }));
+      // scene break (as in the printed book): the ornament divider before a new section and before the outro
+      if (L.mode === 'outro' || L.brk) frag.appendChild(Object.assign(document.createElement('span'), { className: 'tu-divider', ariaHidden: 'true' }));
       const p = document.createElement('p');
       p.className = 'line'; p.dataset.sp = L.speaker; if (L.mode) p.dataset.mode = L.mode;
+      if (L.scene) {
+        // scene header, as in the book: location icon, then time, then the (spoken) place
+        p.classList.add('scene-head');
+        const ic = document.createElement('span');
+        ic.className = 'tu-icon' + (L.scene.organic ? ' tu-icon--organic' : ''); ic.dataset.icon = L.scene.icon; ic.setAttribute('aria-hidden', 'true');
+        p.appendChild(ic);
+        if (L.scene.time) p.appendChild(Object.assign(document.createElement('span'), { className: 'tu-scene__time', textContent: L.scene.time }));
+      }
       if (L.speaker !== 'narrator' && L.speaker !== 'announcer') {
         const who = document.createElement('span'); who.className = 'who';
         const img = portrait(L.speaker);
