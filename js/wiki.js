@@ -108,6 +108,12 @@ async function init() {
       if (item) { found = item; foundSection = section; break; }
     }
     if (found) {
+      // ?entry= links duplicate the static /world/ page of an open entry: point search engines there
+      if ((parseInt(found.chapter, 10) || 1) <= WIKI_EMAIL_GATE_LIMIT) {
+        const ws = String(found.id).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        const c = document.querySelector('link[rel="canonical"]');
+        if (c) c.href = `https://the-unfolding.net/world/${ws}.html`;
+      }
       switchTab(foundSection.tab);
       setTimeout(() => openModal(found, { direct: true }), 100);
     }
