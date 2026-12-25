@@ -29,3 +29,11 @@
 .read-uplink p { margin: 0 0 .8em; }
 .read-next { border-top: 1px solid var(--rule); padding-top: var(--space-8); }
 .read-next .actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-4); }
+
+/* in-world voice line and book excerpt on entry pages */
+.world-entry .world-voice { margin: 1.4em 0; padding-left: 16px; border-left: 2px solid color-mix(in srgb, var(--bloom) 55%, transparent); color: var(--ink-muted); }
+.world-entry .world-quote { margin: 1.8em 0 1.2em; }
+.world-entry .world-quote blockquote { margin: 0; font-family: var(--font-serif); font-size: 1.08em; line-height: 1.6; color: var(--ink); }
+.world-entry .world-quote blockquote p::before { content: '“'; } .world-entry .world-quote blockquote p::after { content: '”'; }
+.world-entry .world-quote figcaption { margin-top: .6em; font-family: var(--font-display); font-size: 12px; letter-spacing: .08em; color: var(--ink-muted); }
+.world-entry .world-quote figcaption a { color: var(--ice); }

@@ -99,12 +99,51 @@ ${FOOTER}
 `;
 }
 
+
+// ── Where an entry turns up in the open chapters (prologue, chapter 1) ──
+const OPEN_CHAPTERS = [
+  [json('data/chapters/chapter-0.json'), 'the prologue', (i) => '/listen/prologue/'],
+  [json('data/chapters/chapter-1.json'), 'chapter 1', (i) => (i >= 3 ? '/listen/chapter-1-scene-2/' : '/listen/chapter-1/')],
+];
+const bookText = (t) => plain(String(t).replace(/\[#?[a-zA-Z][^\]]*\]/g, '').replace(/\*/g, ''));
+function findInBook(e) {
+  const names = [e.title, ...(e.aliases ? String(e.aliases).split(',') : [])].map((n) => n.trim()).filter((n) => n.length >= 4);
+  for (const [ch, where, listen] of OPEN_CHAPTERS) {
+    for (const [si, sec] of (ch.sections || []).entries()) {
+      for (const p of sec.paragraphs || []) {
+        const t = bookText(p.text ?? p);
+        const sentences = t.match(/[^.!?…]+[.!?…]+[”’)]*\s*/g) || [t];
+        const k = sentences.findIndex((x) => names.some((n) => new RegExp(`\\b${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(x)));
+        if (k >= 0) {
+          const quote = sentences.slice(k, k + 2).join('').trim();
+          if (quote.length >= 40) return { quote: smart(quote), where, listen: listen(si) };
+        }
+      }
+    }
+  }
+  return null;
+}
+// Link the first mention of other open entries inside an entry's text.
+function crossLink(text, self) {
+  let html = esc(text); const used = new Set();
+  const others = entries.filter((o) => o !== self && o.title && o.title.length >= 4).sort((a, b) => b.title.length - a.title.length);
+  const marks = [];
+  for (const o of others) {
+    const re = new RegExp(`\\b(${esc(o.title).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})\\b`);
+    if (used.has(o.slug) || !re.test(html)) continue;
+    html = html.replace(re, () => { marks.push(`<a href="/world/${o.slug}.html">${esc(o.title)}</a>`); return `\u0000${marks.length - 1}\u0000`; });
+    used.add(o.slug);
+  }
+  return html.replace(/\u0000(\d+)\u0000/g, (_, i) => marks[+i]);
+}
+
 mkdirSync(resolve(OUT, 'world'), { recursive: true });
 
 for (const e of entries) {
   const facts = [['Role', e.role], ['Affiliation', e.affil], ['Also known as', e.aliases]].filter(([, v]) => v);
   const units = (e.units || []).map((u) => `<li><strong>${esc(u.name)}</strong>: ${esc(u.duration)}. ${esc(u.note)}.</li>`).join('');
   const siblings = entries.filter((o) => o.kind === e.kind && o !== e);
+  const hit = findInBook(e);
   writeFileSync(resolve(OUT, 'world', `${e.slug}.html`), page({
     path: `/world/${e.slug}.html`,
     title: `${e.title} — The Unfolding wiki`,
@@ -119,9 +158,11 @@ for (const e of entries) {
         <h1 class="title">${esc(e.title)}</h1>
         ${facts.length ? `<dl>${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
         <div class="prose">
-          <p>${esc(e.body)}</p>
-          ${e.appearance ? `<p>${esc(smart(plain(e.appearance)))}</p>` : ''}
+          <p>${crossLink(e.body, e)}</p>
+          ${e.appearance ? `<p>${crossLink(smart(plain(e.appearance)), e)}</p>` : ''}
           ${units ? `<ul>${units}</ul>` : ''}
+          ${e.narration ? `<p class="world-voice"><em>${esc(smart(plain(e.narration)))}</em></p>` : ''}
+          ${hit ? `<figure class="world-quote"><blockquote><p>${esc(hit.quote)}</p></blockquote><figcaption>From ${hit.where} of <em>The Unfolding</em>. <a href="/reader.html">Read it</a> · <a href="${hit.listen}">Listen to the full-cast audio</a></figcaption></figure>` : ''}
           <p class="world-note">From the wiki of <a href="/"><em>The Unfolding</em></a>, a psychedelic space opera by S. Nyland.</p>
         </div>
         <div class="actions">
