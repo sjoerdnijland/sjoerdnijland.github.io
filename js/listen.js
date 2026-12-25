@@ -18,7 +18,16 @@
   Promise.all([
     fetch(C.data, { cache: "no-cache" }).then((r) => r.json()),
     Promise.all(WIKI_FILES.map((f) => fetch(f).then((r) => r.json()).catch(() => []))),
-  ]).then(([d, sets]) => { buildWiki(sets.flat()); build(d); initScenes(); buildHero(); });
+  ]).then(([d, sets]) => { buildWiki(sets.flat()); build(d); initScenes(); buildHero(); autoContinue(); });
+
+  // arriving from the previous scene (?play=1): start from the top; if the browser blocks autoplay, the Start button still works
+  function autoContinue() {
+    const u = new URL(location.href);
+    if (u.searchParams.get('play') !== '1') return;
+    u.searchParams.delete('play'); history.replaceState(null, '', u);
+    audio.currentTime = 0;
+    const p = audio.play(); if (p && p.catch) p.catch(() => {});
+  }
 
   // ── wiki index: names and aliases, Part I only, no ordinary words ──
   function buildWiki(entries) {
@@ -235,7 +244,24 @@
   audio.addEventListener('pause', () => { $('ic-play').toggleAttribute('hidden', false); $('ic-pause').toggleAttribute('hidden', true); $('play').setAttribute('aria-label', T.play); tick(); });
   audio.addEventListener('seeked', tick);
   audio.addEventListener('loadedmetadata', () => { $('ttot').textContent = fmt(audio.duration); $('track').setAttribute('aria-valuemax', Math.round(audio.duration)); });
-  audio.addEventListener('ended', () => { $('after').hidden = false; if (!document.body.classList.contains('focus')) $('after').scrollIntoView({ block: 'center', behavior: 'smooth' }); });
+  // playthrough: at the end, offer the next scene and continue on its own after a short countdown
+  function nextHref() {
+    const u = new URL(C.next.href, location.href); u.searchParams.set('play', '1');
+    if (document.body.classList.contains('focus')) u.searchParams.set('view', 'focus');
+    return u.toString();
+  }
+  let upTimer = null;
+  audio.addEventListener('ended', () => {
+    $('after').hidden = false;
+    if (C.next) {
+      const link = $('next-link'); link.href = nextHref();
+      const auto = $('up-auto'); let n = 8; auto.hidden = false; $('up-count').textContent = n;
+      upTimer = setInterval(() => { n -= 1; $('up-count').textContent = n; if (n <= 0) { clearInterval(upTimer); location.href = nextHref(); } }, 1000);
+      $('up-cancel').onclick = () => { clearInterval(upTimer); auto.hidden = true; };
+    }
+    $('after').scrollIntoView({ block: 'center', behavior: 'smooth' });
+  });
+  audio.addEventListener('play', () => { if (upTimer) { clearInterval(upTimer); upTimer = null; $('up-auto') && ($('up-auto').hidden = true); } });
 
   $('play').addEventListener('click', toggle);
   $('start').addEventListener('click', () => { audio.currentTime = 0; userScrollAt = 0; play(); });
@@ -299,5 +325,7 @@
     navigator.mediaSession.setActionHandler('pause', () => audio.pause());
     navigator.mediaSession.setActionHandler('seekbackward', () => { audio.currentTime -= 10; });
     navigator.mediaSession.setActionHandler('seekforward', () => { audio.currentTime += 10; });
+    if (C.next) navigator.mediaSession.setActionHandler('nexttrack', () => { location.href = nextHref(); });
+    if (C.prev) navigator.mediaSession.setActionHandler('previoustrack', () => { location.href = C.prev.href; });
   }
 })();

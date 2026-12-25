@@ -7,6 +7,11 @@ SCENES = [['n01', '/assets/listen/prologue/scene-1.webp'], ['n02', '/assets/list
           ['n12', '/assets/listen/prologue/scene-5.webp'], ['n13', '/assets/listen/prologue/scene-6.webp'],
           ['n14', '/assets/listen/prologue/scene-7.webp'], ['n17', '/assets/listen/prologue/scene-8.webp']]
 
+EPISODES = [   # English playthrough, in story order
+  dict(page='listen/prologue/index.html', href='/listen/prologue/', label='Prologue', title='Orbital Three “The Ears”'),
+  dict(page='listen/chapter-1/index.html', href='/listen/chapter-1/', label='Chapter 1 · Scene 1', title='Assembly'),
+]
+
 PAGES = {
   'listen/prologue/index.html': dict(
     lang='en', title='Prologue, full-cast audio — The Unfolding: Mairee',
@@ -115,14 +120,14 @@ TPL = """<!doctype html>
     </div>
     <button class="start" id="start" type="button">{start}</button>
     <p class="hint">{hint}</p>
+{ep_nav}
     <div id="hero-extra"></div>
   </header>
 
   <main id="text" aria-live="off"></main>
 
   <div class="after" id="after" hidden>
-    {after}<br/>
-    <a href="{after_href}">{after_text}</a>
+{after_html}
   </div>
 </div>
 
@@ -166,10 +171,30 @@ for path, p in PAGES.items():
     p['cfg'].setdefault('scenes', SCENES)
     p['cfg']['scenes'] = [x for x in p['cfg']['scenes'] if os.path.exists(os.path.join(root, x[1].lstrip('/')))]   # only images that are in the repo
     p['cfg']['data'] = p['cfg']['data'].split('?')[0] + '?v=' + ver(p['cfg']['data'])
-    out = TPL.format(V_JS=ver('js/listen.js'), V_CSS=ver('css/listen.css'),
+    idx = next((i for i, e in enumerate(EPISODES) if e['page'] == path), None)
+    prev_ep = EPISODES[idx - 1] if idx else None
+    next_ep = EPISODES[idx + 1] if idx is not None and idx + 1 < len(EPISODES) else None
+    p['cfg']['prev'] = {k: prev_ep[k] for k in ('href', 'label', 'title')} if prev_ep else None
+    p['cfg']['next'] = {k: next_ep[k] for k in ('href', 'label', 'title')} if next_ep else None
+    nav = ''
+    if idx is not None:
+        cells = []
+        cells.append(f'<a class="ep prev" href="{prev_ep["href"]}" rel="prev"><span>← {prev_ep["label"]}</span><b>{prev_ep["title"]}</b></a>' if prev_ep else '<span class="ep"></span>')
+        cells.append(f'<span class="ep-count">{idx + 1} / {len(EPISODES)}</span>')
+        cells.append(f'<a class="ep next" href="{next_ep["href"]}" rel="next"><span>{next_ep["label"]} →</span><b>{next_ep["title"]}</b></a>' if next_ep else '<span class="ep"></span>')
+        nav = '    <nav class="ep-nav" aria-label="Episodes">' + ''.join(cells) + '</nav>'
+    if next_ep:
+        after_html = (f'    <p class="up-label">Up next</p><p class="up-title">{next_ep["label"]} · {next_ep["title"]}</p>\n'
+                      f'    <a href="{next_ep["href"]}?play=1" id="next-link">Play next scene</a>\n'
+                      f'    <p class="up-auto" id="up-auto" hidden>Continuing in <span id="up-count">8</span> s · <button type="button" id="up-cancel">Stay here</button></p>')
+    elif idx is not None:
+        after_html = ('    That’s as far as the full-cast audio goes for now. More scenes are on the way.<br/>\n'
+                      f'    <a href="{p["after_link"][0]}">{p["after_link"][1]}</a>')
+    else:
+        after_html = f'    {p["after"]}<br/>\n    <a href="{p["after_link"][0]}">{p["after_link"][1]}</a>'
+    out = TPL.format(V_JS=ver('js/listen.js'), V_CSS=ver('css/listen.css'), ep_nav=nav, after_html=after_html,
         lang=p['lang'], title=p['title'], desc=p['desc'], brand=p['brand'], kind=p['kind'], label=p['label'],
         heading=p['heading'], icon=p['icon'], opener=p['opener'], start=p['start'], hint=p['hint'],
-        after=p['after'], after_href=p['after_link'][0], after_text=p['after_link'][1],
         label_css='\n'.join(f"  .line[data-mode=\"{m}\"] .who::after {{ content: ' · {t}'; letter-spacing: 0.16em; opacity: .7; }}" for m, t in p['cfg']['labels'].items()),
         **{'b_' + k: v for k, v in p['bar'].items()},
         cfg=json.dumps(p['cfg'], ensure_ascii=False).replace('</', '<\\/'))
