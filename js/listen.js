@@ -262,9 +262,10 @@
   stage.innerHTML = '<div class="sc"></div><div class="sc"></div>';
   document.body.prepend(stage);
   function initScenes() {
-    (C.scenes || []).forEach(([id, img]) => {
+    (C.scenes || []).forEach(([id, img, wi]) => {
+      // optional third value: start the image at that word of the line instead of its first word
       const L = lines.find((l) => l.id === id);
-      if (L && L.w.length) { scenes.push({ t: L.w[0][1] - 0.6, img }); new Image().src = img; }
+      if (L && L.w.length) { const w = L.w[Math.min(wi || 0, L.w.length - 1)]; scenes.push({ t: w[1] - (wi ? 0.2 : 0.6), img }); new Image().src = img; }
     });
     scenes.sort((a, b) => a.t - b.t);
     if (scenes.length) { $('scenes').hidden = false; $('scenes').setAttribute('aria-pressed', String(sceneOn)); }
