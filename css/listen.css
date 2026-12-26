@@ -321,13 +321,20 @@ body.hub { padding-bottom: 60px; }
 .ep-map__art svg { display: block; width: 100%; height: auto; }
 .ep-map svg text { transition: fill .5s, filter .5s; }
 .ep-map svg text.lit { fill: var(--ice); filter: drop-shadow(0 0 2px color-mix(in srgb, var(--ice) 70%, transparent)); }
-.ep-map.reveal svg text[data-lines] { animation: ep-map-sweep 2.4s var(--d, 0s) both; }
-@keyframes ep-map-sweep { 0% { fill: inherit; } 30% { fill: var(--ice); filter: drop-shadow(0 0 2px var(--ice)); } 100% { filter: none; } }
+.ep-map.reveal svg text[data-lines] { animation: ep-map-sweep 2.4s calc(var(--fy, 0) * var(--sweep, 3s)); }
+@keyframes ep-map-sweep { 30% { fill: var(--ice); filter: drop-shadow(0 0 2px var(--ice)); } }
 .ep-map figcaption { margin-top: 14px; font-family: var(--font-display); font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-muted); }
 .ep-map figcaption a { color: var(--ice); text-decoration: none; margin-left: .6em; }
 body.focus .ep-map { display: none; }
 body.focus main:has(.ep-map + .line.on) { flex-direction: column; justify-content: flex-start; }
-body.focus .ep-map:has(+ .line.on) { display: block; flex: none; order: 2; left: auto; transform: none; width: min(720px, 94vw, max(260px, calc((100vh - 560px) * .72))); margin: 0 auto; }
+/* Focus: the map fills the width and pans slowly downward through a window, labels lighting up as the pan reaches them */
+body.focus .ep-map:has(+ .line.on) { --winh: max(280px, calc(100vh - 570px)); --mw: min(900px, 96vw); --pan: 22s; --sweep: 20s;
+  display: block; flex: none; order: 2; left: auto; transform: none; width: var(--mw); margin: 0 auto; }
+body.focus .ep-map:has(+ .line.on) .ep-map__art { height: var(--winh); overflow: hidden;
+  -webkit-mask-image: linear-gradient(transparent, #000 9%, #000 91%, transparent); mask-image: linear-gradient(transparent, #000 9%, #000 91%, transparent); }
+body.focus .ep-map.reveal:has(+ .line.on) .ep-map__art svg { animation: ep-map-pan var(--pan) cubic-bezier(.45, 0, .55, 1) .8s both; }
+body.focus .ep-map.reveal:has(+ .line.on) svg text[data-lines] { animation-delay: calc(.8s + var(--fy, 0) * var(--sweep)); }
+@keyframes ep-map-pan { from { margin-top: 0; } to { margin-top: calc(var(--winh) - var(--mw) * 1.375); } }
 body.focus .ep-map + .line.on, body.focus .ep-map + .line.on[data-sp="announcer"] { order: 1; flex: none; margin: 0 auto 1em !important; text-align: center; }
 body.focus .ep-map:has(+ .line.on) figcaption { display: none; }
-@media (prefers-reduced-motion: reduce) { .ep-map.reveal svg text[data-lines] { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .ep-map.reveal svg text[data-lines], body.focus .ep-map.reveal .ep-map__art svg { animation: none !important; } body.focus .ep-map:has(+ .line.on) .ep-map__art { height: auto; } }
