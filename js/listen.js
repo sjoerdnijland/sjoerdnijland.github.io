@@ -127,9 +127,41 @@
       frag.appendChild(p); lineEls.push(p);
     });
     text.appendChild(frag);
+    buildFigure();
     // Focus view carries over between scenes: from the URL, or from earlier in this browser session
     let keep = null; try { keep = sessionStorage.getItem('tuListenFocus'); } catch (e) {}
     if (new URLSearchParams(location.search).get('view') === 'focus' || keep === '1') setFocus(true);
+  }
+
+  // a map (or other inline SVG) set into the text before a given line; its labels light up as the lines naming them play
+  let fig = null;
+  function buildFigure() {
+    const F = C.figure; if (!F) return;
+    const before = lineEls.find((el) => el.dataset.id === F.before);
+    fig = document.createElement('figure'); fig.className = 'ep-map';
+    fig.innerHTML = `<a class="ep-map__art" href="${esc(F.link || F.src)}" target="_blank" rel="noopener" aria-label="${esc(F.alt || '')}"></a>`
+      + (F.caption ? `<figcaption>${esc(F.caption)}${F.link ? ` <a href="${esc(F.link)}" target="_blank" rel="noopener">${esc(F.linkText || '')}</a>` : ''}</figcaption>` : '');
+    text.insertBefore(fig, before || null);
+    const byLabel = {};
+    Object.entries(F.labels || {}).forEach(([id, ls]) => ls.forEach((l) => (byLabel[l] ||= []).push(id)));
+    fetch(F.src).then((r) => r.text()).then((svg) => {
+      const art = fig.querySelector('.ep-map__art');
+      art.innerHTML = svg;
+      const root = art.querySelector('svg'); if (!root) return;
+      root.setAttribute('role', 'img'); root.setAttribute('aria-label', F.alt || '');
+      let n = 0;
+      root.querySelectorAll('text').forEach((t) => {
+        const ids = byLabel[t.textContent.trim()];
+        if (ids) { t.dataset.lines = ' ' + ids.join(' ') + ' '; t.style.setProperty('--d', (n++ * 0.09) + 's'); }
+      });
+      if (curLine >= 0) mapLight(lines[curLine].id);
+    }).catch(() => {});
+  }
+  function mapLight(id) {
+    if (!fig) return;
+    fig.querySelectorAll('text.lit').forEach((t) => t.classList.remove('lit'));
+    fig.querySelectorAll(`text[data-lines*=" ${id} "]`).forEach((t) => t.classList.add('lit'));
+    fig.classList.toggle('reveal', id === C.figure.before);
   }
 
   function portrait(sp) {
@@ -203,6 +235,7 @@
         lineEls[li].classList.add('on');
         const sp = lines[li].speaker, img = portrait(sp);
         $('nowwho').innerHTML = (img ? `<img src="${esc(img)}" alt="">` : '') + `<span>${esc(NAMES[sp] || '')}</span>`;
+        mapLight(lines[li].id);
       }
       curLine = li;
     }
