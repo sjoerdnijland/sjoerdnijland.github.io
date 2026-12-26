@@ -114,7 +114,9 @@
       frag.appendChild(p); lineEls.push(p);
     });
     text.appendChild(frag);
-    if (new URLSearchParams(location.search).get('view') === 'focus') setFocus(true);
+    // Focus view carries over between scenes: from the URL, or from earlier in this browser session
+    let keep = null; try { keep = sessionStorage.getItem('tuListenFocus'); } catch (e) {}
+    if (new URLSearchParams(location.search).get('view') === 'focus' || keep === '1') setFocus(true);
   }
 
   function portrait(sp) {
@@ -291,6 +293,11 @@
     follow = !follow; e.currentTarget.setAttribute('aria-pressed', String(follow));
     if (follow) { userScrollAt = 0; if (cur >= 0) maybeScroll(wordEls[cur]); } else $('resume').classList.remove('show');
   });
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a[href^="/listen/"]');
+    if (!a || !document.body.classList.contains('focus')) return;
+    const u = new URL(a.href, location.href); u.searchParams.set('view', 'focus'); a.href = u.toString();
+  }, true);
   function setFocus(on) {
     document.body.classList.toggle('focus', on);
     $('focus').setAttribute('aria-pressed', String(on));
@@ -298,6 +305,7 @@
     if (!on && curLine < 0) text.querySelectorAll('.line.on').forEach((el) => el.classList.remove('on'));
     const u = new URL(location.href); on ? u.searchParams.set('view', 'focus') : u.searchParams.delete('view');
     history.replaceState(null, '', u);
+    try { sessionStorage.setItem('tuListenFocus', on ? '1' : '0'); } catch (e) {}
     userScrollAt = 0; if (cur >= 0) maybeScroll(wordEls[cur]);
   }
   $('focus').addEventListener('click', () => setFocus(!document.body.classList.contains('focus')));
