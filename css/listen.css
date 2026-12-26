@@ -316,7 +316,7 @@ body.hub { padding-bottom: 60px; }
 .ep-steps .ep-all:hover { color: var(--ice); }
 
 /* ── inline map (Mission Assets): set into the text, labels light up as they are named ── */
-.ep-map { margin: 2.6em auto 2.2em; max-width: 560px; text-align: center; }
+.ep-map { margin: 2.8em 0 2.4em; width: min(880px, 96vw); position: relative; left: 50%; transform: translateX(-50%); text-align: center; }
 .ep-map__art { display: block; }
 .ep-map__art svg { display: block; width: 100%; height: auto; }
 .ep-map svg text { transition: fill .5s, filter .5s; }
@@ -326,8 +326,8 @@ body.hub { padding-bottom: 60px; }
 .ep-map figcaption { margin-top: 14px; font-family: var(--font-display); font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-muted); }
 .ep-map figcaption a { color: var(--ice); text-decoration: none; margin-left: .6em; }
 body.focus .ep-map { display: none; }
-body.focus main:has(.ep-map + .line.on) { flex-direction: column; }
-body.focus .ep-map:has(+ .line.on) { display: block; flex: none; width: min(400px, 80vw, max(220px, calc((100vh - 600px) * .66))); margin: 0 auto .4em; }
-body.focus .ep-map + .line.on, body.focus .ep-map + .line.on[data-sp="announcer"] { margin: 1.2em auto auto !important; text-align: center; }
+body.focus main:has(.ep-map + .line.on) { flex-direction: column; justify-content: flex-start; }
+body.focus .ep-map:has(+ .line.on) { display: block; flex: none; order: 2; left: auto; transform: none; width: min(720px, 94vw, max(260px, calc((100vh - 560px) * .72))); margin: 0 auto; }
+body.focus .ep-map + .line.on, body.focus .ep-map + .line.on[data-sp="announcer"] { order: 1; flex: none; margin: 0 auto 1em !important; text-align: center; }
 body.focus .ep-map:has(+ .line.on) figcaption { display: none; }
 @media (prefers-reduced-motion: reduce) { .ep-map.reveal svg text[data-lines] { animation: none; } }
