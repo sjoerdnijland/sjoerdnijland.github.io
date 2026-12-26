@@ -470,6 +470,7 @@ function dismissNarrationDisclaimer() {
 }
 
 async function startNarration() {
+  if (goFullCast()) return;
   if (!narrationHasConsent()) {
     showNarrationDisclaimer(() => startNarration());
     return;
@@ -1670,6 +1671,7 @@ function narrationNext() {
 }
 
 async function startNarrationFrom(pid) {
+  if (goFullCast(pid)) return;
   if (!narrationHasConsent()) {
     showNarrationDisclaimer(() => startNarrationFrom(pid));
     return;
@@ -2119,12 +2121,23 @@ function joinFoldToContinue(next) {
   }).catch(() => { /* dismissed */ });
 }
 
-// Chapters with a full-cast episode: the header button opens it instead of the single-voice narration.
+// Chapters with a full-cast episode: every listen/narrate control opens the episode instead of the single-voice narration.
 const FULL_CAST = { 0: '/listen/prologue/', 1: '/listen/chapter-1/' };
+function fullCastHref(pid) {
+  if (FULL_CAST[currentChapter] === undefined) return null;
+  if (currentChapter === 1 && pid && getSceneForPara(pid) > 1) return '/listen/chapter-1-scene-2/';
+  return FULL_CAST[currentChapter];
+}
+function narrateLabel() { return FULL_CAST[currentChapter] !== undefined ? '▶ Listen' : '▶ Narrate'; }
+function goFullCast(pid) {
+  const href = fullCastHref(pid); if (!href) return false;
+  location.href = href + '?play=1';
+  return true;
+}
 function updateListenButton(n) {
   const b = document.getElementById('narrate-btn'); if (!b) return;
   if (FULL_CAST[n] !== undefined) {
-    b.onclick = () => { location.href = FULL_CAST[n]; };
+    b.onclick = () => goFullCast();
     b.title = 'Listen to the full-cast audio drama of this chapter';
     b.innerHTML = '<span class="narrate-hero-icon">▶</span> Listen';
   } else {
@@ -3031,7 +3044,7 @@ function renderChapter(ch) {
            onclick="selectPara('${headingPid}', this)">
           <span class="para-toolbar">
             <button class="pt-btn" onclick="event.stopPropagation();openThread('${headingPid}')">💬 Thread</button>
-            <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${headingPid}')">▶ Narrate</button>
+            <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${headingPid}')">${narrateLabel()}</button>
           </span>
           ${labelHtml}
         </p>`;
@@ -3092,7 +3105,7 @@ function renderChapter(ch) {
             <span class="para-toolbar">
               <button class="pt-btn" onclick="event.stopPropagation();lookupSelection('${pid}')">🔍 Look up</button>
               <button class="pt-btn" onclick="event.stopPropagation();openThread('${pid}')">💬 Thread${count > 0 ? ` (${count})` : ''}</button>
-              <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">▶ Narrate</button>
+              <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">${narrateLabel()}</button>
             </span>
             ${transcriptLabel}${displayHtml}
           </p>`;
@@ -3140,7 +3153,7 @@ function renderChapter(ch) {
             <span class="para-toolbar">
               <button class="pt-btn" onclick="event.stopPropagation();lookupSelection('${pid}')">🔍 Look up</button>
               <button class="pt-btn" onclick="event.stopPropagation();openThread('${pid}')">💬 Thread${count > 0 ? ` (${count})` : ''}</button>
-              <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">▶ Narrate</button>
+              <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">${narrateLabel()}</button>
             </span>
             ${linked}
           </p>`;
@@ -3174,7 +3187,7 @@ function renderChapter(ch) {
              onclick="selectPara('${pid}', this)">
             <span class="para-toolbar">
               <button class="pt-btn" onclick="event.stopPropagation();openThread('${pid}')">💬 Thread${count > 0 ? ` (${count})` : ''}</button>
-              <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">▶ Narrate</button>
+              <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">${narrateLabel()}</button>
             </span>
             ${autoLink(parseMarkup(text.replace(/\[#[a-z0-9_-]+\]/g,'').replace(/\[(?!#)(?![A-Z]{3,}\])[a-zA-Z][a-zA-Z0-9 _-]*\]/g,'').replace(/</g,'&lt;').replace(/>/g,'&gt;')))}
           </p>`;
@@ -3214,7 +3227,7 @@ function renderChapter(ch) {
              onclick="selectPara('${pid}', this)">
             <span class="para-toolbar">
               <button class="pt-btn" onclick="event.stopPropagation();openThread('${pid}')">💬 Thread${count > 0 ? ` (${count})` : ''}</button>
-              <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">▶ Narrate</button>
+              <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">${narrateLabel()}</button>
             </span>
             ${linesHtml}
           </p>`;
@@ -3252,7 +3265,7 @@ function renderChapter(ch) {
          data-pause-before="1200"
          onclick="selectPara('${hpid}', this)">
         <span class="para-toolbar">
-          <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${hpid}')">▶ Narrate</button>
+          <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${hpid}')">${narrateLabel()}</button>
         </span>
         ${sceneHtml || sec.heading.replace(/\n/g, '<br>')}
       </p>`;
@@ -3284,7 +3297,7 @@ function renderChapter(ch) {
           <span class="para-toolbar">
             <button class="pt-btn" onclick="event.stopPropagation();lookupSelection('${pid}')">🔍 Look up</button>
             <button class="pt-btn" onclick="event.stopPropagation();openThread('${pid}')">💬 Thread${count > 0 ? ` (${count})` : ''}</button>
-              <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">▶ Narrate</button>
+              <button class="pt-btn pt-narrate" onclick="event.stopPropagation();startNarrationFrom('${pid}')">${narrateLabel()}</button>
           </span>
           ${markHtml}${linked}
         </p>`;
