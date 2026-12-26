@@ -2119,8 +2119,24 @@ function joinFoldToContinue(next) {
   }).catch(() => { /* dismissed */ });
 }
 
+// Chapters with a full-cast episode: the header button opens it instead of the single-voice narration.
+const FULL_CAST = { 0: '/listen/prologue/', 1: '/listen/chapter-1/' };
+function updateListenButton(n) {
+  const b = document.getElementById('narrate-btn'); if (!b) return;
+  if (FULL_CAST[n] !== undefined) {
+    b.onclick = () => { location.href = FULL_CAST[n]; };
+    b.title = 'Listen to the full-cast audio drama of this chapter';
+    b.innerHTML = '<span class="narrate-hero-icon">▶</span> Listen';
+  } else {
+    b.onclick = () => startNarration();
+    b.title = 'Listen to Charlotte narrate the story';
+    b.innerHTML = '<span class="narrate-hero-icon">▶</span> Narrate';
+  }
+}
+
 async function loadChapter(n) {
   currentChapter = n;
+  updateListenButton(n);
   currentParaId  = null;
   cacheClear();
   renderChapterPills();

@@ -6,7 +6,7 @@
 // Only what a visitor can read without signing in is written out:
 // chapter 1, and wiki entries up to chapter 2 (WIKI_EMAIL_GATE_LIMIT in js/wiki.js),
 // without their `updates`, which are later developments.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const ROOT = resolve(import.meta.dirname, '..');
@@ -283,8 +283,12 @@ ${body(c)}
 }
 
 // ── Sitemap ─────────────────────────────────────────────────
+// indexable full-cast episodes: listen/*/index.html that carry a canonical (the paused Dutch page is noindex)
+const LISTEN_EPISODES = readdirSync(resolve(ROOT, 'listen'), { withFileTypes: true }).filter((d) => d.isDirectory())
+  .filter((d) => { try { return !readFileSync(resolve(ROOT, 'listen', d.name, 'index.html'), 'utf8').includes('noindex'); } catch { return false; } })
+  .map((d) => `/listen/${d.name}/`);
 const urls = ['/', '/reader.html', '/wiki.html', '/map.html', '/reviews.html', '/enter.html', '/join-muro.html', '/christmas.html', '/author.html', '/press.html', '/legal.html',
-  '/read/', '/world/', ...entries.map((e) => `/world/${e.slug}.html`)];
+  '/read/', '/world/', '/listen/', ...LISTEN_EPISODES, ...entries.map((e) => `/world/${e.slug}.html`)];
 writeFileSync(resolve(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}

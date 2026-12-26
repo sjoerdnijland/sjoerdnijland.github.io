@@ -118,7 +118,7 @@ TPL = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>{title}</title>
 <meta name="description" content="{desc}"/>
-<meta name="robots" content="noindex"/>
+{robots}
 <link rel="icon" href="/favicon.ico" sizes="any"/>
 <meta name="theme-color" content="#0d0b1c"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -207,7 +207,7 @@ for path, p in PAGES.items():
         for i, e in enumerate(EPISODES):
             cur = ' aria-current="page"' if i == idx else ''
             steps.append(f'<li><a href="{e["href"]}"{cur}><span class="n">{i + 1:02d}</span><span class="l">{e.get("short", e["label"])}</span><span class="t">{e["title"]}</span></a></li>')
-        nav = '    <nav class="ep-steps" aria-label="Episodes"><ol>' + ''.join(steps) + '</ol></nav>'
+        nav = '    <nav class="ep-steps" aria-label="Episodes"><ol>' + ''.join(steps) + '</ol><a class="ep-all" href="/listen/">All episodes</a></nav>'
     prev_html = (f'<a class="up-prev" href="{prev_ep["href"]}" rel="prev">← {prev_ep["label"]} · {prev_ep["title"]}</a>' if prev_ep else '')
     if next_ep:
         after_html = (f'    <p class="up-label">Up next</p><p class="up-title">{next_ep["label"]} · {next_ep["title"]}</p>\n'
@@ -216,11 +216,12 @@ for path, p in PAGES.items():
                       f'    {prev_html}')
     elif idx is not None:
         after_html = ('    <p class="up-label">You’re all caught up</p><p class="up-title">More scenes are on the way</p>\n'
-                      f'    <a class="up-go" href="{p["after_link"][0]}">{p["after_link"][1]}</a>\n'
+                      f'    <a class="up-go" href="/listen/">All episodes</a>\n'
                       f'    {prev_html}')
     else:
         after_html = f'    {p["after"]}<br/>\n    <a href="{p["after_link"][0]}">{p["after_link"][1]}</a>'
     out = TPL.format(V_JS=ver('js/listen.js'), V_CSS=ver('css/listen.css'), ep_nav=nav, after_html=after_html,
+        robots=('<meta name="robots" content="noindex"/>' if idx is None else f'<link rel="canonical" href="https://the-unfolding.net/{path[:-10]}"/>'),
         lang=p['lang'], title=p['title'], desc=p['desc'], brand=p['brand'], kind=p['kind'], label=p['label'],
         heading=p['heading'], icon=p['icon'], opener=p['opener'], start=p['start'], hint=p['hint'],
         label_css='\n'.join(f"  .line[data-mode=\"{m}\"] .who::after {{ content: ' · {t}'; letter-spacing: 0.16em; opacity: .7; }}" for m, t in p['cfg']['labels'].items()),
@@ -229,3 +230,70 @@ for path, p in PAGES.items():
     os.makedirs(os.path.join(root, os.path.dirname(path)), exist_ok=True)
     open(os.path.join(root, path), 'w').write(out)
     print('wrote', path)
+
+
+# ── /listen/ hub: every released episode, in story order ──
+def mmss(sec):
+    sec = int(round(sec)); return f'{sec // 60}:{sec % 60:02d}'
+cards = []
+for i, e in enumerate(EPISODES):
+    p = PAGES[e['page']]
+    d = json.load(open(os.path.join(root, p['cfg']['data'].lstrip('/').split('?')[0])))
+    img = (p['cfg'].get('scenes') or [[None, '']])[0][1]
+    cards.append(f"""    <li><a class="ep-card" href="{e['href']}">
+      <span class="ep-img" style="background-image:url({img})"></span>
+      <span class="ep-meta"><span class="ep-n">{i + 1:02d}</span><span class="ep-l">{e['label']}</span>
+      <span class="ep-t">{e['title']}</span><span class="ep-d">{mmss(d['duration'])}</span></span>
+      <span class="ep-play" aria-hidden="true">▶</span></a></li>""")
+HUB = f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Full-cast audio drama — The Unfolding: Mairee</title>
+<meta name="description" content="Listen to The Unfolding by S. Nyland as a full-cast audio drama, scene by scene, with the text following along word by word. Free, with new scenes as they are finished."/>
+<link rel="canonical" href="https://the-unfolding.net/listen/"/>
+<meta property="og:title" content="The Unfolding — full-cast audio drama"/>
+<meta property="og:description" content="A psychedelic space opera, performed by a full cast, scene by scene. Free to listen."/>
+<meta property="og:image" content="https://the-unfolding.net{(PAGES[EPISODES[0]['page']]['cfg'].get('scenes') or [[0, '']])[0][1]}"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<meta name="theme-color" content="#0d0b1c"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&family=Lexend:wght@300;400&display=swap"/>
+<link rel="stylesheet" href="/css/tokens.css"/>
+<link rel="stylesheet" href="/css/components.css"/>
+<link rel="stylesheet" href="/css/listen.css?v={ver('css/listen.css')}"/>
+<style> :root {{ --frame: url(/assets/ui/frames/frame-mechanic.webp); }} </style>
+</head>
+<body class="hub">
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow"><a href="/">The Unfolding</a> · Full-cast audio</p>
+    <div class="tu-opener tu-opener--mechanic">
+      <div>
+        <span class="tu-icon" data-icon="o3" aria-hidden="true"></span>
+        <p class="tu-opener__label">Audio drama</p>
+        <h1 class="tu-opener__title">Listen to The Unfolding</h1>
+      </div>
+    </div>
+    <p class="hub-lede">The novel, performed by a full cast, scene by scene, with music and sound, and the text following along word by word. New scenes are added as they are finished.</p>
+    <a class="start" href="{EPISODES[0]['href']}">Start from the beginning</a>
+    <p class="hint">Best with headphones. Each scene plays on into the next.</p>
+  </header>
+  <main>
+    <ol class="ep-list">
+{chr(10).join(cards)}
+    </ol>
+    <div class="after hub-after">
+      <p class="up-label">More scenes on the way</p>
+      <p class="up-title">Can’t wait? Read ahead.</p>
+      <a class="up-go" href="/reader.html">Read chapter 1 in the reader</a>
+    </div>
+  </main>
+</div>
+</body>
+</html>
+"""
+open(os.path.join(root, 'listen/index.html'), 'w').write(HUB)
+print('wrote listen/index.html')
