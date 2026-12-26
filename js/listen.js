@@ -110,6 +110,19 @@
         if (i + span < L.w.length) t.appendChild(document.createTextNode(' '));
         i += span - 1;
       }
+      if (L.tn) {
+        // uplink entry: the first tn words are the term ("FNS Bygul & FNS Trjegul"), set as a block above the text
+        p.dataset.tn = L.tn;
+        const term = document.createElement('span'); term.className = 'term';
+        let n = 0;
+        while (t.firstChild && n < L.tn) {
+          const c = t.firstChild;
+          n += c.nodeType === 1 ? (c.classList.contains('w') ? 1 : c.querySelectorAll('.w').length) : 0;
+          term.appendChild(c);
+        }
+        while (t.firstChild && t.firstChild.nodeType === 3) t.removeChild(t.firstChild);
+        t.insertBefore(term, t.firstChild);
+      }
       p.appendChild(t);
       frag.appendChild(p); lineEls.push(p);
     });

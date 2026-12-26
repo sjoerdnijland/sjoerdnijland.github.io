@@ -2125,7 +2125,11 @@ function joinFoldToContinue(next) {
 const FULL_CAST = { 0: '/listen/prologue/', 1: '/listen/chapter-1/' };
 function fullCastHref(pid) {
   if (FULL_CAST[currentChapter] === undefined) return null;
-  if (currentChapter === 1 && pid && getSceneForPara(pid) > 1) return '/listen/chapter-1-scene-2/';
+  if (currentChapter === 1 && pid) {
+    const s = getSceneForPara(pid);
+    if (/assets/i.test((sceneMeta[s] && sceneMeta[s].place) || '')) return '/listen/chapter-1-assets/';
+    if (s > 1) return '/listen/chapter-1-scene-2/';
+  }
   return FULL_CAST[currentChapter];
 }
 function narrateLabel() { return FULL_CAST[currentChapter] !== undefined ? '▶ Listen' : '▶ Narrate'; }
