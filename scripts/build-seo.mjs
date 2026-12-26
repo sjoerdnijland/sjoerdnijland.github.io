@@ -295,3 +295,29 @@ ${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}
 </urlset>
 `);
 console.log(`build-seo: ${entries.length} wiki pages, ${urls.length} URLs in sitemap.xml`);
+
+// ── Cache-busting for plain (non-bundled) scripts ───────────────
+// js/*.js files are copied as-is, so browsers could keep an old copy after a deploy.
+// Stamp every local js/ src in the built pages with a content hash.
+import { createHash } from 'node:crypto';
+{
+  const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((d) =>
+    d.isDirectory() ? walk(resolve(dir, d.name)) : d.name.endsWith('.html') ? [resolve(dir, d.name)] : []);
+  const hashes = {};
+  const hashOf = (rel) => {
+    if (!(rel in hashes)) {
+      try { hashes[rel] = createHash('sha1').update(readFileSync(resolve(OUT, rel))).digest('hex').slice(0, 8); }
+      catch { hashes[rel] = null; }
+    }
+    return hashes[rel];
+  };
+  let n = 0;
+  for (const f of walk(OUT)) {
+    const src = readFileSync(f, 'utf8');
+    const out = src.replace(/(<script[^>]*\ssrc=")(\/?)(js\/[\w.-]+\.js)(")/g, (m, a, slash, rel, z) => {
+      const h = hashOf(rel); if (!h) return m; n++; return `${a}${slash}${rel}?v=${h}${z}`;
+    });
+    if (out !== src) writeFileSync(f, out);
+  }
+  console.log(`build-seo: cache-busted ${n} script tags`);
+}
