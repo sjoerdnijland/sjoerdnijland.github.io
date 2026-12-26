@@ -149,10 +149,15 @@
       art.innerHTML = svg;
       const root = art.querySelector('svg'); if (!root) return;
       root.setAttribute('role', 'img'); root.setAttribute('aria-label', F.alt || '');
-      let n = 0;
+      const vb = (root.getAttribute('viewBox') || '0 0 1 1').split(/[\s,]+/).map(Number);
       root.querySelectorAll('text').forEach((t) => {
         const ids = byLabel[t.textContent.trim()];
-        if (ids) { t.dataset.lines = ' ' + ids.join(' ') + ' '; t.style.setProperty('--d', (n++ * 0.09) + 's'); }
+        if (!ids) return;
+        t.dataset.lines = ' ' + ids.join(' ') + ' ';
+        // vertical position on the map (0 top … 1 bottom), so the sweep runs top to bottom with the pan
+        let y = +t.getAttribute('y') || 0;
+        for (let p = t.parentElement; p && p !== root; p = p.parentElement) if (p.tagName.toLowerCase() === 'svg') y += +p.getAttribute('y') || 0;
+        t.style.setProperty('--fy', Math.max(0, Math.min(1, (y - vb[1]) / vb[3])).toFixed(3));
       });
       if (curLine >= 0) mapLight(lines[curLine].id);
     }).catch(() => {});
