@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Chapter 1, Uplink: Mission Assets, full-cast audio — The Unfolding: Mairee</title>
+<meta name="description" content="Listen to the Mission Assets uplink that closes Chapter 1 of The Unfolding: every ship, orbital and camp of the fleet at Mairee, with the text following along word by word."/>
+<link rel="canonical" href="https://the-unfolding.net/listen/chapter-1-assets/"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<meta name="theme-color" content="#0d0b1c"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&family=Lexend:wght@300;400&display=swap"/>
+<link rel="stylesheet" href="/css/tokens.css"/>
+<link rel="stylesheet" href="/css/components.css"/>
+<link rel="stylesheet" href="/css/listen.css?v=674735a6"/>
+<style>
+  :root { --frame: url(/assets/ui/frames/frame-mechanic.webp); }
+  .line[data-mode="uplink"] .who::after { content: ' · uplink'; letter-spacing: 0.16em; opacity: .7; }
+  .line[data-mode="uplink-term"] .who::after { content: ' · uplink'; letter-spacing: 0.16em; opacity: .7; }
+  .line[data-mode="uplink-sys"] .who::after { content: ' · uplink'; letter-spacing: 0.16em; opacity: .7; }
+  .line[data-mode="uplink-sub"] .who::after { content: ' · uplink'; letter-spacing: 0.16em; opacity: .7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow"><a href="/">The Unfolding</a> · Full-cast audio</p>
+    <div class="tu-opener tu-opener--mechanic">
+      <div>
+        <span class="tu-icon" data-icon="orbital-command" aria-hidden="true"></span>
+        <p class="tu-opener__label">Chapter 1 · Uplink</p>
+        <h1 class="tu-opener__title">Mission Assets</h1>
+      </div>
+    </div>
+    <button class="start" id="start" type="button">Listen &amp; read along</button>
+    <p class="hint">About 5 minutes. Best with headphones. Tap a word to jump there, tap an underlined name for its wiki card, or switch to Focus for one line at a time.</p>
+    <nav class="ep-steps" aria-label="Episodes"><ol><li><a href="/listen/prologue/"><span class="n">01</span><span class="l">Prologue</span><span class="t">Orbital Three “The Ears”</span></a></li><li><a href="/listen/chapter-1/"><span class="n">02</span><span class="l">Ch. 1 · Scene 1</span><span class="t">Assembly</span></a></li><li><a href="/listen/chapter-1-scene-2/"><span class="n">03</span><span class="l">Ch. 1 · Scene 2</span><span class="t">The Hearth</span></a></li><li><a href="/listen/chapter-1-assets/" aria-current="page"><span class="n">04</span><span class="l">Ch. 1 · Uplink</span><span class="t">Mission Assets</span></a></li></ol><a class="ep-all" href="/listen/">All episodes</a></nav>
+    <div id="hero-extra"></div>
+  </header>
+
+  <main id="text" aria-live="off"></main>
+
+  <div class="after" id="after">
+    <p class="up-label">You’re all caught up</p><p class="up-title">More scenes are on the way</p>
+    <a class="up-go" href="/listen/">All episodes</a>
+    <a class="up-prev" href="/listen/chapter-1-scene-2/" rel="prev">← Chapter 1 · Scene 2 · The Hearth</a>
+  </div>
+</div>
+
+<button class="resume" id="resume" type="button">Back to the voice</button>
+
+<div class="bar" role="region" aria-label="Audio player">
+  <button class="play" id="play" type="button" aria-label="Play">
+    <svg id="ic-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>
+    <svg id="ic-pause" viewBox="0 0 24 24" fill="currentColor" hidden><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg>
+  </button>
+  <div class="mid">
+    <div class="now-who" id="nowwho"><span>Chapter 1 · Uplink</span></div>
+    <div class="track" id="track" role="slider" aria-label="Seek" aria-valuemin="0" tabindex="0">
+      <div class="fill" id="fill"></div><div class="knob" id="knob"></div>
+    </div>
+    <div class="times"><span id="tcur">0:00</span><span id="ttot">0:00</span></div>
+  </div>
+  <div class="side">
+    <button class="chip" id="back" type="button" aria-label="Back 10 seconds">−10s</button>
+    <button class="chip" id="speed" type="button" aria-label="Playback speed">1×</button>
+    <button class="chip" id="focus" type="button" aria-pressed="false" title="One line at a time, large and easy to read">Focus</button>
+    <button class="chip" id="scenes" type="button" aria-pressed="true" title="Scene images behind the text (Focus view)" hidden>Images</button>
+    <button class="chip" id="follow" type="button" aria-pressed="true">Follow</button>
+  </div>
+</div>
+
+<div class="wiki-overlay" id="wiki-overlay"><div class="wiki-popup" id="wiki-popup" role="dialog" aria-modal="true"></div></div>
+
+<audio id="audio" preload="metadata"></audio>
+<script>window.LISTEN = {"data": "/data/drama-chapter-1-assets.json?v=e6c3588e", "names": {"narrator": "Narrator", "astrid": "Astrid Vilde", "frank": "Frank Muro", "ulre": "Ulre Corbin", "voice": "A voice from the crowd", "announcer": ""}, "cast": {"astrid": "astrid-vilde", "frank": "frank-muro", "ulre": "ulre-corbin"}, "heroCast": [], "heroPlaces": ["mairee", "fns-brisinger", "orbital-command", "the-delta"], "wikiAliases": {"muro": "frank-muro", "muro’s": "frank-muro", "astrid": "astrid-vilde", "ulre": "ulre-corbin", "bris": "fns-brisinger", "the fold": "the-zaytsev-aperture-fold", "fold’s": "the-zaytsev-aperture-fold"}, "displayNames": {}, "scenes": [["up", "/assets/locations/solbay.webp"], ["m02", "/assets/locations/solac.webp"], ["m03", "/assets/locations/kepler-array.webp"], ["m04", "/assets/fleet/mimir.webp"], ["m05", "/assets/locations/mairee.webp"], ["m09", "/assets/fleet/brisinger.webp"], ["m10", "/assets/fleet/dainn.webp"], ["m12", "/assets/fleet/bygul-trjegul.webp"], ["m13", "/assets/fleet/yggdrasil.webp"], ["m14", "/assets/locations/the-corridor.webp"], ["m15", "/assets/locations/orbit-one-the-eyes.webp"], ["m16", "/assets/locations/orbit-two-the-lungs.webp"], ["m17", "/assets/locations/ears.webp"], ["m18", "/assets/locations/harbor.webp"], ["m19", "/assets/fleet/freya.webp"], ["m20", "/assets/fleet/ivaldi.webp"], ["m21", "/assets/locations/delta.webp"]], "media": {"title": "Chapter 1 · Uplink: Mission Assets", "artist": "S. Nyland", "album": "The Unfolding: Mairee — full-cast audio"}, "strings": {"play": "Play", "pause": "Pause", "cast": "Cast", "places": "Places & ships", "close": "Close", "fullEntry": "Full entry in the wiki →", "tags": {"char": "Character", "ship": "Ship", "loc": "Location", "item": "Item / Tech", "ai": "AI", "org": "Faction", "biology": "Biology", "lore": "Lore"}}, "labels": {"uplink": "uplink", "uplink-term": "uplink", "uplink-sys": "uplink", "uplink-sub": "uplink"}, "prev": {"href": "/listen/chapter-1-scene-2/", "label": "Chapter 1 · Scene 2", "title": "The Hearth"}, "next": null};</script>
+<script src="/js/listen.js?v=bec6a057"></script>
+</body>
+</html>

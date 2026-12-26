@@ -283,10 +283,14 @@ body.focus .line.scene-head .tu-icon { width: 72px; height: 72px; }
 .line[data-mode="uplink-head"] { margin: 1.6em 0 1.4em; }
 .line[data-mode="uplink-head"] .tg { display: inline; letter-spacing: .26em; text-transform: uppercase; font-size: 13px; font-weight: 600; color: var(--ice); }
 .line[data-mode="uplink-head"] .tg + .tg::before { content: ' · '; }
-.line[data-mode="uplink"], .line[data-mode="uplink-term"] { font-family: var(--font-display); font-size: .86em; line-height: 1.7; letter-spacing: .01em;
+.line[data-mode="uplink"], .line[data-mode="uplink-term"], .line[data-mode="uplink-sys"], .line[data-mode="uplink-sub"] { font-family: var(--font-display); font-size: .86em; line-height: 1.7; letter-spacing: .01em;
   padding: 2px 0 2px 18px; border-left: 2px solid color-mix(in srgb, var(--ice) 40%, transparent); color: color-mix(in srgb, var(--ink) 88%, var(--ice)); }
-.line[data-mode="uplink-term"] .txt > .w:first-child, .line[data-mode="uplink-term"] .txt > .wl:first-child { display: block; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ice); }
-body.focus .line[data-mode="uplink"], body.focus .line[data-mode="uplink-term"] { border-left: 0; padding-left: 0; }
+.line[data-mode="uplink-term"]:not([data-tn]) .txt > .w:first-child, .line[data-mode="uplink-term"]:not([data-tn]) .txt > .wl:first-child, .line[data-tn] .term { display: block; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ice); }
+.line[data-tn] .term .wl { color: inherit; }
+.line[data-mode="uplink-sys"] { margin-top: 1.5em; }
+.line[data-mode="uplink-sys"] .term { font-size: 1.12em; letter-spacing: .18em; margin-bottom: .15em; }
+.line[data-mode="uplink-sub"] { margin-top: 1.1em; font-weight: 600; font-style: italic; color: var(--ice); }
+body.focus .line[data-mode="uplink"], body.focus .line[data-mode="uplink-term"], body.focus .line[data-mode="uplink-sys"], body.focus .line[data-mode="uplink-sub"] { border-left: 0; padding-left: 0; }
 .line.scene-head .tg { display: inline; margin: 0 !important; }
 .line.scene-head .tg:not(:last-of-type)::after { content: ','; }
 

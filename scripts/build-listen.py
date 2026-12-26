@@ -11,6 +11,7 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/prologue/index.html', href='/listen/prologue/', label='Prologue', short='Prologue', title='Orbital Three “The Ears”'),
   dict(page='listen/chapter-1/index.html', href='/listen/chapter-1/', label='Chapter 1 · Scene 1', short='Ch. 1 · Scene 1', title='Assembly'),
   dict(page='listen/chapter-1-scene-2/index.html', href='/listen/chapter-1-scene-2/', label='Chapter 1 · Scene 2', short='Ch. 1 · Scene 2', title='The Hearth'),
+  dict(page='listen/chapter-1-assets/index.html', href='/listen/chapter-1-assets/', label='Chapter 1 · Uplink', short='Ch. 1 · Uplink', title='Mission Assets'),
 ]
 
 PAGES = {
@@ -84,6 +85,30 @@ PAGES = {
       strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
                'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
       labels={'thought': 'thinking', 'uplink': 'uplink', 'uplink-term': 'uplink'},
+    )),
+  'listen/chapter-1-assets/index.html': dict(
+    lang='en', title='Chapter 1, Uplink: Mission Assets, full-cast audio — The Unfolding: Mairee',
+    desc='Listen to the Mission Assets uplink that closes Chapter 1 of The Unfolding: every ship, orbital and camp of the fleet at Mairee, with the text following along word by word.',
+    brand='The Unfolding', kind='Full-cast audio', label='Chapter 1 · Uplink', heading='Mission Assets', icon='orbital-command', opener='mechanic',
+    start='Listen &amp; read along',
+    hint='About 5 minutes. Best with headphones. Tap a word to jump there, tap an underlined name for its wiki card, or switch to Focus for one line at a time.',
+    other=None,
+    after='Chapter 1 ends here. The story continues in Chapter 2.', after_link=('/reader.html', 'Keep reading'),
+    bar=dict(region='Audio player', play='Play', seek='Seek', back='Back 10 seconds', speed='Playback speed', follow='Follow', focus='Focus',
+             focus_title='One line at a time, large and easy to read', resume='Back to the voice',
+             scenes='Images', scenes_title='Scene images behind the text (Focus view)'),
+    cfg=dict(
+      data='/data/drama-chapter-1-assets.json',
+      names={'narrator': 'Narrator', 'astrid': 'Astrid Vilde', 'frank': 'Frank Muro', 'ulre': 'Ulre Corbin', 'voice': 'A voice from the crowd', 'announcer': ''},
+      cast={'astrid': 'astrid-vilde', 'frank': 'frank-muro', 'ulre': 'ulre-corbin'},
+      heroCast=[], heroPlaces=['mairee', 'fns-brisinger', 'orbital-command', 'the-delta'],
+      wikiAliases={'muro': 'frank-muro', 'muro’s': 'frank-muro', 'astrid': 'astrid-vilde', 'ulre': 'ulre-corbin', 'bris': 'fns-brisinger', 'the fold': 'the-zaytsev-aperture-fold', 'fold’s': 'the-zaytsev-aperture-fold'},
+      displayNames={},
+      scenes=[['up', '/assets/locations/solbay.webp'], ['m02', '/assets/locations/solac.webp'], ['m03', '/assets/locations/kepler-array.webp'], ['m04', '/assets/fleet/mimir.webp'], ['m05', '/assets/locations/mairee.webp'], ['m09', '/assets/fleet/brisinger.webp'], ['m10', '/assets/fleet/dainn.webp'], ['m12', '/assets/fleet/bygul-trjegul.webp'], ['m13', '/assets/fleet/yggdrasil.webp'], ['m14', '/assets/locations/the-corridor.webp'], ['m15', '/assets/locations/orbit-one-the-eyes.webp'], ['m16', '/assets/locations/orbit-two-the-lungs.webp'], ['m17', '/assets/locations/ears.webp'], ['m18', '/assets/locations/harbor.webp'], ['m19', '/assets/fleet/freya.webp'], ['m20', '/assets/fleet/ivaldi.webp'], ['m21', '/assets/locations/delta.webp']],
+      media={'title': 'Chapter 1 · Uplink: Mission Assets', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'},
+      strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
+               'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
+      labels={'uplink': 'uplink', 'uplink-term': 'uplink', 'uplink-sys': 'uplink', 'uplink-sub': 'uplink'},
     )),
   'listen/proloog/index.html': dict(
     lang='nl', title='Proloog, hoorspel — Na de Omslag',
