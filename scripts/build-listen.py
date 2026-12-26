@@ -99,6 +99,7 @@ PAGES = {
              scenes='Images', scenes_title='Scene images behind the text (Focus view)'),
     cfg=dict(
       data='/data/drama-chapter-1-assets.json',
+      figure={'before': 'a3', 'src': '/assets/listen/chapter-1-assets/map.svg', 'link': '/map.html', 'linkText': 'Open the star map →', 'alt': 'Map of mission assets: from Sol to Mairee', 'caption': 'Map of mission assets', 'labels': {'m01': ['SOL SYSTEM', 'SOL', 'EARTH'], 'm02': ['SOLBAY', 'departure hub'], 'm03': ['KEPLER ARRAY', 'deep-space relay · waypoint'], 'm04': ['the Stragglers, en route', 'FNS MIMIR', 'FNS MUNINN', 'FNS HUGIN', 'FNS ALSVIN'], 'm05': ['YREUS SYSTEM', 'YRA'], 'm06': ['MAIREE'], 'm07': ['YREUS RELAY', 'the Yreus side of the Fold'], 'm08': ['en route to Mairee'], 'm09': ['FNS BRISINGER'], 'm10': ['FNS DÁINN'], 'm11': ['MAIREE, HER MOONS AND ORBITALS'], 'm12': ['FNS BYGUL', 'FNS TRJEGUL'], 'm13': ['ORBITAL COMMAND', 'O1 · THE EYES', 'O2 · THE LUNGS', 'O3 · THE EARS'], 'm14': ['ORBITAL COMMAND'], 'm15': ['O1 · THE EYES'], 'm16': ['O2 · THE LUNGS'], 'm17': ['O3 · THE EARS'], 'm18': ['IVALDI', 'FREYA', 'DELTA'], 'm19': ['FREYA', 'Homestead · the Sickle'], 'm20': ['IVALDI', 'the Plateau'], 'm21': ['DELTA', 'the Leaf, main camp']}},
       names={'narrator': 'Narrator', 'astrid': 'Astrid Vilde', 'frank': 'Frank Muro', 'ulre': 'Ulre Corbin', 'voice': 'A voice from the crowd', 'announcer': ''},
       cast={'astrid': 'astrid-vilde', 'frank': 'frank-muro', 'ulre': 'ulre-corbin'},
       heroCast=[], heroPlaces=['mairee', 'fns-brisinger', 'orbital-command', 'the-delta'],
