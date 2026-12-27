@@ -35,6 +35,11 @@ header { text-align: center; margin-bottom: 56px; }
 .line[data-sp="frank"]  { --c: var(--ice); }
 .line[data-sp="gary"]   { --c: var(--bloom); }
 .line[data-sp="george"] { --c: var(--iris); }
+.line[data-sp="oliver"] { --c: var(--ice); }
+.line[data-sp="next"]   { --c: var(--bloom); }
+.line[data-sp="kaspar"], .line[data-sp="parents"] { --c: var(--iris); }
+.line[data-mode="epigraph"] .txt { font-style: italic; }
+.line[data-mode="epigraph"] { margin-left: 1.2em; margin-right: 1.2em; }
 .line:not([data-sp="narrator"]) { padding-left: 18px; border-left: 1px solid color-mix(in srgb, var(--c) 30%, transparent); }
 .line.on:not([data-sp="narrator"]) { border-left-color: var(--c); }
 .who {

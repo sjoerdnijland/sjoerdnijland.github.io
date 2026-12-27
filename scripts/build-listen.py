@@ -15,6 +15,7 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-1/index.html', href='/listen/chapter-1/', label='Chapter 1 · Scene 1', short='Ch. 1 · Scene 1', title='Assembly'),
   dict(page='listen/chapter-1-scene-2/index.html', href='/listen/chapter-1-scene-2/', label='Chapter 1 · Scene 2', short='Ch. 1 · Scene 2', title='The Hearth'),
   dict(page='listen/chapter-1-assets/index.html', href='/listen/chapter-1-assets/', label='Chapter 1 · Uplink', short='Ch. 1 · Uplink', title='Mission Assets'),
+  dict(page='listen/chapter-2/index.html', href='/listen/chapter-2/', label='Chapter 2 · Scene 1', short='Ch. 2 · Scene 1', title='The Startend'),
 ]
 
 PAGES = {
@@ -138,6 +139,31 @@ PAGES = {
                'tags': {'char': 'Personage', 'ship': 'Schip', 'loc': 'Locatie', 'item': 'Object / techniek', 'ai': 'AI', 'org': 'Factie', 'biology': 'Biologie', 'lore': 'Achtergrond'}},
       labels={'message': 'privékanaal', 'memory': 'herinnering'},
     )),
+  'listen/chapter-2/index.html': dict(
+    lang='en', title='Chapter 2, scene 1, full-cast audio — The Unfolding: Mairee',
+    desc='Listen to the first scene of Chapter 2 of The Unfolding as a full-cast audio drama, with the text following along word by word.',
+    brand='The Unfolding', kind='Full-cast audio', label='Chapter 2 · Scene 1', heading='The Startend', icon='homestead', opener='mechanic',
+    start='Listen &amp; read along',
+    hint='About 10 minutes. Best with headphones. Free for Maireean Citizens: sign up with your email to listen. Tap a word to jump there, or switch to Focus for one line at a time.',
+    other=None,
+    after='The story continues in the next scene.', after_link=('/reader.html', 'Keep reading'),
+    bar=dict(region='Audio player', play='Play', seek='Seek', back='Back 10 seconds', speed='Playback speed', follow='Follow', focus='Focus',
+             focus_title='One line at a time, large and easy to read', resume='Back to the voice',
+             scenes='Images', scenes_title='Scene images behind the text (Focus view)'),
+    cfg=dict(
+      data='/data/drama-chapter-2-scene-1.json',
+      gate=dict(heading='ENTER THE FOLD', body='Chapter 2 is for Maireean Citizens. Sign up with your email to keep listening, free.'),
+      names={'narrator': 'Narrator', 'oliver': 'Oliver Savannen', 'next': 'Next', 'kaspar': 'Kaspar Savannen', 'parents': 'Kaspar & Laura Savannen', 'announcer': ''},
+      cast={'oliver': 'oliver-savannen', 'next': 'next', 'kaspar': 'kaspar-savannen', 'parents': 'laura-savannen'},
+      heroCast=['oliver-savannen', 'next'], heroPlaces=['cog-egg', 'cix-contained-intelligence-executor', 'fns-brisinger', 'the-grid-cog'],
+      wikiAliases={'olly': 'oliver-savannen', 'oliver': 'oliver-savannen', 'bris': 'fns-brisinger', 'brisinger': 'fns-brisinger', 'brisinger’s': 'fns-brisinger', 'the fold': 'the-zaytsev-aperture-fold', 'cix': 'cix-contained-intelligence-executor', 'cog': 'the-grid-cog', 'egg': 'cog-egg', 'freya': 'fns-freya'},
+      displayNames={},
+      scenes=[['e01', '/assets/listen/chapter-2/scene-1.webp'], ['sc', '/assets/listen/chapter-2/scene-2.webp'], ['n07', '/assets/listen/chapter-2/scene-3.webp'], ['n14', '/assets/listen/chapter-2/scene-4.webp'], ['n21', '/assets/items/egg.webp'], ['n25', '/assets/listen/chapter-2/scene-5.webp'], ['n29', '/assets/items/CIX.webp'], ['n37', '/assets/listen/chapter-2/scene-6.webp'], ['n39', '/assets/listen/chapter-2/scene-7.webp'], ['n42', '/assets/listen/chapter-2/scene-8.webp'], ['n46', '/assets/listen/chapter-2/scene-9.webp']],
+      media={'title': 'Chapter 2 · Scene 1: The Startend', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'},
+      strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
+               'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
+      labels={'thought': 'thinking', 'memory': 'remembered'},
+    )),
 }
 
 TPL = """<!doctype html>
@@ -155,7 +181,7 @@ TPL = """<!doctype html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&family=Lexend:wght@300;400&display=swap"/>
 <link rel="stylesheet" href="/css/tokens.css"/>
 <link rel="stylesheet" href="/css/components.css"/>
-<link rel="stylesheet" href="/css/listen.css?v={V_CSS}"/>
+<link rel="stylesheet" href="/css/listen.css?v={V_CSS}"/>{gate_css}
 <style>
   :root {{ --frame: url(/assets/ui/frames/frame-{opener}.webp); }}
 {label_css}
@@ -212,7 +238,7 @@ TPL = """<!doctype html>
 <div class="wiki-overlay" id="wiki-overlay"><div class="wiki-popup" id="wiki-popup" role="dialog" aria-modal="true"></div></div>
 
 <audio id="audio" preload="metadata"></audio>
-<script>window.LISTEN = {cfg};</script>
+{gate_js}<script>window.LISTEN = {cfg};</script>
 <script src="/js/listen.js?v={V_JS}"></script>
 </body>
 </html>
@@ -251,7 +277,8 @@ for path, p in PAGES.items():
     else:
         after_html = f'    {p["after"]}<br/>\n    <a href="{p["after_link"][0]}">{p["after_link"][1]}</a>'
     pod_link = (f'    <a class="pod-link" href="{SPOTIFY}" target="_blank" rel="noopener">{SPOTIFY_SVG}<span>Also on Spotify</span></a>' if idx is not None else '')
-    out = TPL.format(V_JS=ver('js/listen.js'), V_CSS=ver('css/listen.css'), ep_nav=nav, pod_link=pod_link, after_html=after_html,
+    gate=bool(p['cfg'].get('gate'))
+    out = TPL.format(V_JS=ver('js/listen.js'), gate_css=('\n<link rel="stylesheet" href="/css/fold-gate.css"/>' if gate else ''), gate_js=('<script src="/js/fold-gate.js"></script>\n' if gate else ''), V_CSS=ver('css/listen.css'), ep_nav=nav, pod_link=pod_link, after_html=after_html,
         robots=('<meta name="robots" content="noindex"/>' if idx is None else f'<link rel="canonical" href="https://the-unfolding.net/{path[:-10]}"/>'),
         lang=p['lang'], title=p['title'], desc=p['desc'], brand=p['brand'], kind=p['kind'], label=p['label'],
         heading=p['heading'], icon=p['icon'], opener=p['opener'], start=p['start'], hint=p['hint'],
