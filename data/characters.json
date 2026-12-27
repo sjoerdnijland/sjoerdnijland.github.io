@@ -1039,7 +1039,7 @@
     "image": "/assets/char/mei_chezin.webp",
     "id": "mei-chezin",
     "voice_id": "1a0nAYA3FcNQcMMfbddY",
-    "narration": "Fleet Charter. ",
+    "narration": "Captain of the Trjegul. She reads the Fleet Charter to the Directorate on an open channel and asks for Vilde by name.",
     "updates": [
       {
         "chapter": 34,
@@ -1330,7 +1330,7 @@
     "image": "/assets/char/envee.webp",
     "id": "envee",
     "voice_id": "",
-    "narration": "Minus fifty-four on the readout and she sat there like it was a sunny bench. Reed called her Envee because her real name was getting too hard to say."
+    "narration": "Subject N. V., known to Reed's staff as Envee, was the first integration case on Yreus Station, forty cycles before the Unfolding. She sat at minus fifty-four degrees on a block of basalt and didn't feel the cold. When the muffle gas was purged from her chamber, folded wings split from her back."
   },
   {
     "name": "Uræl",
@@ -1344,7 +1344,7 @@
     "image": "/assets/char/urael.webp",
     "id": "urael",
     "voice_id": "ruirxsoakN0GWmGNIo04",
-    "narration": "He hates your knees, your teeth and your plumbing. He also thinks you're a masterpiece. Both are true. He'll tell you so himself.",
+    "narration": "Uræl is a Seiðr visitor who took over Ulre Corbin's body during the Director's ego death on the plaza. Æzal is his older brother, and Uræl wants nothing more to do with him. He loves crooked things and sour notes, and hides on a ledge above the Brisinger wreck, out of reach of the mycelium that would pull him back.",
     "updates": [
       {
         "chapter": 31,
@@ -1368,7 +1368,7 @@
     "image": "/assets/char/azal.webp",
     "id": "azal",
     "voice_id": "NwTfmofvvKEZRJsUayUt",
-    "narration": "He doesn't conquer you. He paints you in. You'll look wonderful, he says. Everyone does, in the end. Nobody gets to look back.",
+    "narration": "Æzal is the Seiðr who flowed into Captain Rajendra Gupta during the Brisinger's long transit through the Fold, and who rides the ship toward Mairee like a lightning rod. The Brisinger's crew paint his murals and speak of the Great Current. He wants everyone in his picture.",
     "updates": [
       {
         "chapter": 31,
@@ -1392,7 +1392,7 @@
     "image": "/assets/char/gabrael.webp",
     "id": "gabrael",
     "voice_id": "",
-    "narration": "Fire that keeps things instead of eating them. He'll tell you it's the same thing. It isn't.",
+    "narration": "Gabræl is the guardian of the Wellspring, a being of fire with wings like wheels of flame. He knows Æzal is coming and opposes it. He has a guard, and he carries those he chooses through the ground itself.",
     "updates": [
       {
         "chapter": 43,
@@ -1416,7 +1416,7 @@
     "image": "/assets/char/isaac.webp",
     "id": "isaac",
     "voice_id": "",
-    "narration": "Blind, so they sent him where nobody else could see a thing either. He heard the stone sing. They laid an amber bead in his hand. Amber keeps the heat."
+    "narration": "Isaac was a miner of Ivaldi from Tromsø, twenty-two and born blind, with better hands than his chief. He ran the deep-survey drones and named them Canary, Solveig, Gospel and Bob. When the survey lift jammed, he went down to the crystal below the Plateau, and he died of radiation before they could winch him up. He said he could hear the stone singing."
   },
   {
     "name": "Tomasz Malewicz",
@@ -1430,7 +1430,7 @@
     "image": "/assets/char/malewicz.webp",
     "id": "malewicz",
     "voice_id": "",
-    "narration": "He was fixing a pump when the ship turned over. He died with someone else's tool in him and a secret up his sleeve. He asked for it to be destroyed. It wasn't.",
+    "narration": "Tomasz Malewicz was a Dáinn engineer who worked the valve gallery with Sachin Juyal. During a grav-cycler turnover, Sachin's hex key was flung into his abdomen, and he died in the shaft. With his last strength he pressed a shim with a smiley into Sachin's hand and asked him to destroy it.",
     "updates": [
       {
         "chapter": 40,
@@ -1450,7 +1450,7 @@
     "image": "/assets/char/jobava.webp",
     "id": "jobava",
     "voice_id": "",
-    "narration": "Calm voice, too far away. She did everything right from three decks up."
+    "narration": "Dr. Jobava is the Dáinn doctor who talked Sachin Juyal through first aid and compressions over a wrist slate while Malewicz bled out three decks below her."
   },
   {
     "name": "Cliff Cooper",
@@ -1464,7 +1464,7 @@
     "image": "/assets/char/cliff-cooper.webp",
     "id": "cliff-cooper",
     "voice_id": "",
-    "narration": "He'll let you talk about keys for an hour. Then he'll ask where you found the last one. Wait for it.",
+    "narration": "Cliff Cooper runs the Tank, the Dáinn's rehabilitation unit. He takes people back through what they carry, patiently and without softening it: Sachin to his lost keys and his red bike, Captain Jia to her own share in Malewicz's death.",
     "updates": [
       {
         "chapter": 40,
@@ -1484,7 +1484,7 @@
     "image": "/assets/char/sergio-stacke.webp",
     "id": "sergio-stacke",
     "voice_id": "",
-    "narration": "Every bridge needs one. The one who says the quiet part, and then a joke about it, and then another joke.",
+    "narration": "Sergio Stacke is the Dáinn's comms officer and its running commentary. He called the Yreus haul negotiations like a chess match and has a standing bet with Parson about aliens.",
     "updates": [
       {
         "chapter": 40,
@@ -1508,7 +1508,7 @@
     "image": "/assets/char/ed-dubois.webp",
     "id": "ed-dubois",
     "voice_id": "",
-    "narration": "Ask him if it can be done. He'll ask you what it weighs. That's not him being difficult.",
+    "narration": "Ed Dubois runs propulsion on the Dáinn's bridge, one boot hooked under the console. Before he calculates how to haul something, he wants to know what it weighs.",
     "updates": [
       {
         "chapter": 37,
@@ -1528,7 +1528,7 @@
     "image": "/assets/char/parson.webp",
     "id": "parson",
     "voice_id": "",
-    "narration": "He watches the screens so the rest of the bridge can watch each other."
+    "narration": "Parson rides the Dáinn's sensor stack, combing the diagnostics, and holds the other side of Stacke's bet about the aliens."
   },
   {
     "name": "Brizola",
@@ -1542,7 +1542,7 @@
     "image": "/assets/char/brizola.webp",
     "id": "brizola",
     "voice_id": "",
-    "narration": "A board for every job and every job on the board. Then the jobs got stranger.",
+    "narration": "Brizola keeps the Dáinn's internal operations on a holographic Kanban board on the bridge.",
     "updates": [
       {
         "chapter": 44,
@@ -1562,7 +1562,7 @@
     "image": "/assets/char/pfenning.webp",
     "id": "pfenning",
     "voice_id": "",
-    "narration": "Built like a bulkhead. Something went into them anyway."
+    "narration": "Pfenning is a Dáinn marine on Team Knight for the boarding of the Holm. In the dark corridors, a shimmer wrapped around them and shot into their body."
   },
   {
     "name": "Arren",
@@ -1576,7 +1576,7 @@
     "image": "/assets/char/arren.webp",
     "id": "arren",
     "voice_id": "",
-    "narration": "He looks like a man sitting up in bed. Turn off the lights."
+    "narration": "Arren was the sixth person to reach full integration on Yreus Station. His human name was Nigel Roberts. Reed still visits him and understands perhaps a third of what he says. In the dark, his veins glow."
   },
   {
     "name": "Geanne",
@@ -1590,7 +1590,7 @@
     "image": "/assets/char/geanne.webp",
     "id": "geanne",
     "voice_id": "",
-    "narration": "Two of her. One wants out. One writes songs about staying. Both of them can see you through the glass.",
+    "narration": "Geanne lives in Viviflux Four, a contested integration: visitor and host don't match, so each keeps to her own side of a wall. Gee is fierce and has tried to breach the door in ingenious ways. Anne writes music in a language she invented, fixes telemetry faster than any engineer, and still says she volunteered.",
     "updates": [
       {
         "chapter": 40,
@@ -1614,7 +1614,7 @@
     "image": "/assets/char/opee.webp",
     "id": "opee",
     "voice_id": "",
-    "narration": "You won't see him. That's the point. The plants will, though."
+    "narration": "Opee is a visitor in the Holm's biodome that has fully subdued its host. It uses the mycelial network to hide from the sensors, the same way it hides from the eye. When it moves, the leaves lean against the glass to look."
   },
   {
     "name": "Gibbs & Fong",
@@ -1628,7 +1628,7 @@
     "image": "/assets/char/gibbs-fong.webp",
     "id": "gibbs-fong",
     "voice_id": "",
-    "narration": "\"Captain.\" \"Captain.\" One of them is always half a beat behind."
+    "narration": "Gibbs and Fong are two officers in the Holm's biodome control room who move as one and answer as one, a fraction of a second apart."
   },
   {
     "name": "Dr. Voss",
@@ -1642,7 +1642,7 @@
     "image": "/assets/char/dr-voss.webp",
     "id": "dr-voss",
     "voice_id": "",
-    "narration": "He reads your brain before he reads your name. He gets one of them right."
+    "narration": "Dr. Voss runs the neural intake on the Holm, in a white leather coat and gloves. He never gets Sachin Juyal's name right, and soon finds that the brain in his chair doesn't match the file."
   },
   {
     "name": "M. Jørgensen",
@@ -1656,7 +1656,7 @@
     "image": "/assets/char/jorgensen.webp",
     "id": "jorgensen",
     "voice_id": "",
-    "narration": "He checked the charter. There is a clause for gratitude. He used all of it."
+    "narration": "M. Jørgensen chaired the Quorum in the Freydome. He opened with a formal commendation of Commander Vilde, then read out, clause by clause, how the new government would work."
   },
   {
     "name": "Van Rooy",
@@ -1670,7 +1670,7 @@
     "image": "/assets/char/van-rooy.webp",
     "id": "van-rooy",
     "voice_id": "",
-    "narration": "Night shift at the only gate. Two men walk out of a smoking wreck. He laughed, which was the right call."
+    "narration": "Van Rooy was on night duty at the Homestead gatehouse when two men walked in off the Brisinger wreck. His welcome: \"Hell of a way to come knocking, gentlemen. Welcome to Mairee.\""
   },
   {
     "name": "Pell",
@@ -1684,7 +1684,7 @@
     "image": "/assets/char/pell.webp",
     "id": "pell",
     "voice_id": "",
-    "narration": "Talking to him is like a vending machine. Put in a question, get a yes. The butterflies leave him alone, and he knows why."
+    "narration": "Pell is the handyman at Drop Four: short answers, no small talk. The hiraë never land on him, and he tries not to look back when they look at him."
   },
   {
     "name": "Bibi",
@@ -1698,7 +1698,7 @@
     "image": "/assets/char/bibi.webp",
     "id": "bibi",
     "voice_id": "",
-    "narration": "Looks like someone's grandmother who wandered into the wrong war. Then she tells you the scientific name of the thing that's biting you.",
+    "narration": "Bibi is the oldest ranger at the caldera, seventy at least, and the only one who volunteered for the second descent into the Mouth. She checks heads for concussion with two fingers and a boop, and gives every creature its proper taxonomy.",
     "updates": [
       {
         "chapter": 50,
@@ -1722,7 +1722,7 @@
     "image": "/assets/bio/aelua.webp",
     "id": "aelua",
     "voice_id": "",
-    "narration": "Alani's grandmother said you don't name something until it sings its name to you. This one sang.",
+    "narration": "Aé'lua is the not-bat that came out of the calcite curtains, settled on Alani Jimenez's hands and refused to leave. It rides in his breast pocket. Sung back and forth, its name means something like moon-breath. It sang the glyph corridor awake.",
     "updates": [
       {
         "chapter": 45,
@@ -1746,7 +1746,7 @@
     "image": "/assets/bio/mharu.webp",
     "id": "mharu",
     "voice_id": "",
-    "narration": "Older than the choir it sang in. Bows like a courtier, swears like a sailor, and will not be carried."
+    "narration": "Mhā'ru is an ancient not-bat that cracked out of the oldest row of the stone choir like a chick from an egg. Smoke-gray, with one ear split nearly in two, it is a grump with standards. It sang Alani's and Sarah's names back to them and led them deeper. Lysanne calls it Her Highness."
   },
   {
     "name": "Rosemary",
@@ -1760,7 +1760,7 @@
     "image": "/assets/char/rosemary.webp",
     "id": "rosemary",
     "voice_id": "",
-    "narration": "She hands you a flower that isn't there. Then it is. Then you remember the thing you'd forgotten you'd forgotten."
+    "narration": "Rosemary is one of the players in Jason Galindo's flower show during the Dawning: a girl in a soaked gown with an empty basket. She gave Ben Westhoff an invisible sprig of rosemary, for remembrance, and he saw his wife's kitchen, but not her face."
   },
   {
     "name": "Isabel",
@@ -1774,7 +1774,7 @@
     "image": "/assets/char/isabel.webp",
     "id": "isabel",
     "voice_id": "",
-    "narration": "The reason one old guardian crossed the stars. She's seventeen now. If."
+    "narration": "Isabel is Jordan Axel's granddaughter on Earth. She stammered, and she has an illness Earth could not cure. Axel came to Mairee because he had heard it would bring miracles. He keeps her photo behind his rifle's cheek pad."
   },
   {
     "name": "Dierks & Paulsen",
@@ -1788,6 +1788,6 @@
     "image": "/assets/char/dierks-paulsen.webp",
     "id": "dierks-paulsen",
     "voice_id": "",
-    "narration": "They went in to bring someone back. Bibi made sure their names came back up."
+    "narration": "Dierks and Paulsen were two rangers in the first rescue party into the Mouth. They did not come back up. Bibi named them from what was left."
   }
 ]

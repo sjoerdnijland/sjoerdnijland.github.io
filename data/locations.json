@@ -9,7 +9,7 @@
     "chapter": 1,
     "image": "/assets/locations/mairee.webp",
     "id": "mairee",
-    "narration": "Our second home. The promise. The lie. From orbit, she looks like a jewel. We are the infection. She knows it.",
+    "narration": "Mairee is the Earth-like world the Freya Fleet came to settle, the second planet of the star Yra. It has a breathable atmosphere, liquid water and three moons: Skuld, Verdandi and Urdra. Beneath its surface runs the Myco-Rhizomic System, a fungal network that spans the whole planet.",
     "icon": "undergrowth"
   },
   {
@@ -22,7 +22,7 @@
     "chapter": 1,
     "image": "/assets/fleet/freya.webp",
     "id": "the-sickle",
-    "narration": "A basin between mountains, shielded from the worst of the weather. We built a town here. The mountains glow at the summits — green, phosphorescent — and nobody has bothered to ask why."
+    "narration": "The Sickle is a stable basin sheltered by a half-ring of mountains, and the site of the main colony. Phosphorescent green mists hang around the summits. Nobody has worked out why."
   },
   {
     "name": "The Plateau",
@@ -34,7 +34,7 @@
     "chapter": 3,
     "image": "/assets/fleet/ivaldi.webp",
     "id": "the-plateau",
-    "narration": "The opposite of paradise. Cold. Thin air. Radiation. We dropped the Ivaldi onto it and called it home. The Smiths built a temple in the basement. Of course they did.",
+    "narration": "The Plateau is an ancient basalt shield, thin-aired and radioactive, where the temperature swings between minus sixty and minus eighteen. The FNS Ivaldi was set down here as the colony's industrial base, home to the Maw ore processor and, far below, the chambers of the Smiths.",
     "icon": "plateau"
   },
   {
@@ -47,7 +47,7 @@
     "chapter": 4,
     "image": "/assets/locations/delta.webp",
     "id": "the-delta",
-    "narration": "A churning petri dish. The perfect place to plant a garden — if you like crops that bite back. Everything here is alive. Most of it is opinionated.",
+    "narration": "The Delta is a rich and lethal jungle, one tightly woven ecosystem: shimmercats, burr-vines, dartswarms, clackers, shriekers and vurnshafts, with the fungal network active underneath it all. It is also where the colony has to grow its food and find its water.",
     "icon": "delta"
   },
   {
@@ -60,7 +60,7 @@
     "chapter": 4,
     "image": "/assets/locations/theleaf.webp",
     "id": "the-leaf",
-    "narration": "The colony's foothold in the Delta. A scar in the forest, ringed with turrets. The forest is patient. The turrets are not.",
+    "narration": "The Leaf is the colony's survey camp in the Delta, built from a section of the Yggdrasil and ringed with turrets. It is the most dangerous posting on Mairee: from here, the crews run the Drop sites that supply about a fifth of the colony's drinking water.",
     "updates": [
       {
         "chapter": 35,
@@ -79,7 +79,7 @@
     "chapter": 10,
     "image": "/assets/locations/caldera.webp",
     "id": "the-caldera",
-    "narration": "A volcanic valley shaped like a crown, hidden inside the jungle. Thieman found it. He brought his people there. They will run out of reasons to come back.",
+    "narration": "The Caldera is a crown-shaped volcanic valley in the jungle, found through the vurnshafts. It has rich soil and high sheltering walls. Marco Thieman led his people there when they left the Directorate behind.",
     "updates": [
       {
         "chapter": 30,
@@ -102,7 +102,7 @@
     "chapter": 2,
     "image": "/assets/locations/ears.webp",
     "id": "orbital-three-the-ears",
-    "narration": "Muro's man cave. Mostly listens to static now. The static, lately, listens back.",
+    "narration": "Orbital Three is a small relay and comms station where Lieutenant Frank Muro listens to the void. Since the Fold collapsed, it mostly hears static, and the isolation is wearing him down.",
     "icon": "o3"
   },
   {
@@ -115,7 +115,7 @@
     "chapter": 3,
     "image": "/assets/fleet/yggdrasil.webp",
     "id": "orbital-command",
-    "narration": "The trunk of the old Yggdrasil. The brain that decides what moves where through the Corridor. Bellamy lives here. So does her wine.",
+    "narration": "Orbital Command is the station built from the trunk section of the FNS Yggdrasil. It runs the Corridor guidance system, the Vanguard patrol craft and all orbital logistics. Eva Bellamy lives here, and so does her wine.",
     "icon": "orbital-command"
   },
   {
@@ -128,7 +128,7 @@
     "chapter": 3,
     "image": "/assets/locations/freyops.webp",
     "id": "freyops-central",
-    "narration": "The Directorate's surface office. Holoscreens. Guardians. A polished floor that has never seen mud. From here, the Grid is watching.",
+    "narration": "FreyOps Central is the Directorate's surface command center, at the edge of the Homestead's residential district. The Grid control room is here, along with the main holoscreens that watch the colony.",
     "updates": [
       {
         "chapter": 27,
@@ -151,7 +151,7 @@
     "chapter": 11,
     "image": "/assets/locations/starchamber.webp",
     "id": "the-star-chamber",
-    "narration": "A cavern at the bottom of the Plateau where the wall is alive. Lights move inside the crystal. The drills make them dance faster. When we stop, they slow. The planet has noticed us."
+    "narration": "The Star Chamber is a deep cavern under the Plateau with a wall of obsidian-like crystal, and thousands of lights move inside it, forming constellations and geometric shapes. The lights react to vibration. When the drills run, they dance faster."
   },
   {
     "name": "The Anchor",
@@ -163,7 +163,7 @@
     "chapter": 11,
     "image": "/assets/locations/the-anchor.webp",
     "id": "the-anchor",
-    "narration": "A perfect room hidden in the rock. Checkerboard floor. Star-chart ceiling. Six banners. A sarcophagus. The Smiths did not build this. Or — if they did — they were doing the bidding of someone older."
+    "narration": "The Anchor is a secret chamber inside the Ivaldi base: a checkerboard floor, a dome painted with star charts, six white banners, a Trestle Board of dark glass and a stone sarcophagus. Nobody is sure the Smiths built it."
   },
   {
     "name": "The Zaytsev Aperture (Fold)",
@@ -175,7 +175,7 @@
     "chapter": 2,
     "image": "/assets/locations/fold.webp",
     "id": "the-zaytsev-aperture-fold",
-    "narration": "The door we came through. Closed behind us. We watched it close. Nobody has yet said the word permanently. Permanently.",
+    "narration": "The Zaytsev Aperture, known simply as the Fold, was a spatial fold discovered near Sol that opened onto the Yreus system. Every ship of the Freya Fleet reached Mairee through it. It collapsed after the Brisinger made the last transit, the event the colony calls the Unfolding. With it went the route home, and the ships still waiting on the Sol side.",
     "updates": [
       {
         "chapter": 43,
@@ -197,7 +197,7 @@
     "chapter": 2,
     "image": "/assets/locations/harbor.webp",
     "id": "freya-harbor-port",
-    "narration": "Where we dock the things we still have. Cranes. Cargo drones. The Brisinger landed here. Landed is generous.",
+    "narration": "Freyport is the Homestead's main docking and landing facility, with docking cranes, cargo drones on magnetic rails and the landing grid. It is where the Brisinger came down.",
     "updates": [
       {
         "chapter": 27,
@@ -215,7 +215,7 @@
     "chapter": 3,
     "image": "/assets/locations/the-corridor.webp",
     "id": "the-corridor",
-    "narration": "Bellamy's tightrope. A guidance lattice that lets ships move between settlements without hitting the weather. At least, that was the idea."
+    "narration": "The Corridor is the orbital guidance network that lets ships travel smoothly between the Homestead, the Delta, the Plateau and the orbital stations. Its ground relay antennas dot the landscape. Eva Bellamy keeps it running."
   },
   {
     "id": "muspel",
@@ -227,7 +227,7 @@
     "desc": "The closest planet to Yra. A scorched, iron-rich world. Temperatures high enough to melt lead on its dayside. No atmosphere worth speaking of — what little gas clings to its surface is metallic vapour. Geologically violent and entirely inhospitable. Nobody has proposed a use for it yet.",
     "chapter": 1,
     "image": "/assets/locations/muspel.webp",
-    "narration": "The first planet. A scorched iron ball close enough to its sun to melt the lead in a bullet. Nobody has proposed a use for it yet. Nobody likely will."
+    "narration": "Muspel is the innermost planet of the Yra system: a scorched, iron-rich world, hot enough on its day side to melt lead. What little atmosphere it has is metallic vapor. Nobody has proposed a use for it."
   },
   {
     "id": "ysk",
@@ -239,7 +239,7 @@
     "desc": "Third planet of the Yreus system. A cold desert with a thin carbon dioxide atmosphere and polar ice caps of frozen water. Surface temperatures average -60°C. Possible future outpost — the ice caps suggest subsurface liquid water may have existed, and may exist still. It would be a difficult one. Everything here would be.",
     "chapter": 1,
     "image": "/assets/locations/ysk.webp",
-    "narration": "The third planet. A cold desert with polar ice caps. Liquid water may have existed once. Some part of us thinks — we could live here, if Mairee turns on us. Some part of us already does."
+    "narration": "Ysk is the third planet: a cold desert averaging minus sixty, with a thin carbon dioxide atmosphere and polar caps of frozen water. Liquid water may once have run beneath its surface, and may still. If Mairee ever turns on the colony, Ysk is the backup nobody wants."
   },
   {
     "id": "ginnunga-gap",
@@ -251,7 +251,7 @@
     "desc": "A wide, dense asteroid belt beyond Ysk — far larger and more concentrated than Sol's own. Named for the mythological void of Norse cosmology. Rich in silicates, iron-nickel, and volatile ices. Navigation through it is technically possible but practically dangerous without good sensor coverage. The Muninn and Hugin would have been useful here.",
     "chapter": 1,
     "image": "/assets/locations/ginnunga-gap.webp",
-    "narration": "An asteroid belt larger than Sol's. Wide. Dense. Full of useful metals and one immortal navigational headache. The science ships we lost would have been useful here. They are not here."
+    "narration": "The Ginnunga Gap is the asteroid belt beyond Ysk, far wider and denser than Sol's, named for the void of Norse myth. It is rich in metals and ices, and dangerous to cross without good sensors. The science ships that could have mapped it were left behind on the Sol side."
   },
   {
     "id": "ymir",
@@ -263,7 +263,7 @@
     "desc": "The larger of Yreus's two gas giants. Dark and majestic, with deep charcoal-grey banding and a system of rings — thin and dark, absorbing rather than reflecting light. Ymir has the silent authority of something enormous and indifferent. Its gravity well is a navigational hazard for anything on a low-fuel trajectory inbound from the Fold.",
     "chapter": 1,
     "image": "/assets/locations/ymir.webp",
-    "narration": "The big gas giant. Dark banded. Quiet. Indifferent. The kind of presence that does not notice you, and that — somehow — you notice anyway."
+    "narration": "Ymir is the larger of the system's two gas giants, with deep charcoal-gray bands and thin dark rings that swallow light rather than reflect it. Its gravity well is a hazard to anything passing close."
   },
   {
     "id": "nefir",
@@ -275,7 +275,7 @@
     "desc": "The outermost planet of the Yreus system. A smaller ice giant that glows deep blue in the distant twilight — methane-rich upper atmosphere scattering short wavelengths back into the void. Cold enough to freeze nitrogen. Barely visible from Mairee with the naked eye. It looks like a star that never quite made it.",
     "chapter": 1,
     "image": "/assets/locations/nefir.webp",
-    "narration": "The outermost. A small blue ice giant on the far edge of the system. Visible from Mairee, barely. Looks like a star that didn't make it."
+    "narration": "Nefir is the outermost planet, a small ice giant cold enough to freeze nitrogen. Its methane atmosphere glows a deep blue. From Mairee it is barely visible, like a star that never quite caught."
   },
   {
     "id": "skuld",
@@ -287,7 +287,7 @@
     "desc": "The largest of Mairee's three moons. Named for the Norn of the future. Tidally locked, heavily cratered on its far side. Its gravitational interaction with Mairee is thought to contribute to the planet's unusually stable axial tilt — one of the reasons Mairee was hospitable enough to colonise in the first place.",
     "chapter": 1,
     "image": "/assets/locations/skuld.webp",
-    "narration": "Mairee's biggest moon. Named for the Norn of the future. Holds the planet steady. One of the reasons we are alive here. Allegedly."
+    "narration": "Skuld is Mairee's largest moon, named for the Norn of the future. It is tidally locked and heavily cratered on its far side. Its pull is thought to keep Mairee's axial tilt unusually steady, one of the reasons the planet could be settled at all."
   },
   {
     "id": "verdandi",
@@ -299,7 +299,7 @@
     "desc": "The middle moon of Mairee. Named for the Norn of the present. Smaller and faster than Skuld, completing its orbit in just over a Mairee day. From the surface, it rises and sets twice in a single click. Some colonists track it compulsively — there is something about its speed that feels like time passing faster than it should.",
     "chapter": 1,
     "image": "/assets/locations/verdandi.webp",
-    "narration": "The middle moon. Named for the Norn of the present. Fast — rises and sets twice in a click. Some colonists track her. Something about her speed feels like time passing faster than it should."
+    "narration": "Verdandi is Mairee's middle moon, named for the Norn of the present. It is smaller and faster than Skuld and rises and sets twice in a single click. Some colonists track it compulsively; its speed makes time feel like it's running faster."
   },
   {
     "id": "urdra",
@@ -311,7 +311,7 @@
     "desc": "The smallest and most distant of Mairee's three moons. Named for the Norn of the past. Barely more than a captured asteroid — irregular, dark, with a retrograde orbit suggesting it arrived from the Ginnunga Gap. It rarely appears in the same part of the sky as Skuld or Verdandi. It keeps its own schedule.",
     "chapter": 1,
     "image": "/assets/locations/urdra.webp",
-    "narration": "The smallest moon. Named for the Norn of the past. Probably a captured asteroid. Keeps her own schedule. Does not align with the others. Rarely seen in the same part of the sky."
+    "narration": "Urdra is the smallest and most distant moon, named for the Norn of the past: dark, irregular, probably an asteroid captured from the Ginnunga Gap. It orbits the wrong way and keeps its own schedule, rarely in the same part of the sky as the other two."
   },
   {
     "id": "kepler-array",
@@ -323,7 +323,7 @@
     "desc": "A deep-space communications relay positioned near the Sol mouth of the Zaytsev Fold to maximize signal range across the transit gap. Designed to bridge transmissions between the Sol system and the Yreus colony fleet. Became permanently silent when the Fold collapsed. Currently drifting — no crew, no function, no future.",
     "chapter": 1,
     "image": "/assets/locations/kepler-array.webp",
-    "narration": "The phone line home. Sat on the Sol side of the Fold, waiting to bridge transmissions across the gap. The gap is now permanent. Kepler is now drifting. Nothing about her works anymore.",
+    "narration": "The Kepler Array is a deep-space relay near the Sol mouth of the Fold, built to carry messages between Sol and the colony fleet. It went silent when the Fold collapsed and is now drifting, with no crew and nothing left to do.",
     "icon": "kepler"
   },
   {
@@ -336,7 +336,7 @@
     "desc": "The surveillance and weather monitoring station in close orbit around Mairee. Originally part of the FNS Yggdrasil network. Tracks atmospheric events, spore storm formation, and surface movement. Data feeds directly to Orbital Command and FreyOps Central. Also known, less charitably, as the Peeping Tom. Nobody asks who else it watches.",
     "chapter": 2,
     "image": "/assets/locations/orbit-one-the-eyes.webp",
-    "narration": "Watches the weather. Tells us when the spore storms are coming. Also watches us. Less charitable name: the Peeping Tom. Nobody asks who else she watches.",
+    "narration": "Orbit One is the surveillance and weather station in close orbit around Mairee, originally part of the Yggdrasil network. It tracks atmospheric events, the forming of spore storms, and movement on the surface, and feeds it all to Orbital Command and FreyOps Central. Less charitably, it's known as the Peeping Tom.",
     "updates": [
       {
         "chapter": 43,
@@ -355,7 +355,7 @@
     "desc": "Atmospheric processing station in close orbit. Strips usable particles from the upper atmosphere — oxygen, nitrogen, trace compounds — and compresses them for life support distribution across the orbital network and surface facilities. Without it, the stations stop breathing. It does not stop working.",
     "chapter": 2,
     "image": "/assets/locations/orbit-two-the-lungs.webp",
-    "narration": "Strips usable particles from the upper atmosphere and pipes them to life support. The stations breathe because she breathes. She does not stop.",
+    "narration": "Orbital Two is the atmospheric processing station. It strips oxygen, nitrogen and trace compounds from the upper atmosphere and compresses them for life support across the stations and the surface. If it stopped, the stations would stop breathing.",
     "icon": "o2"
   },
   {
@@ -368,7 +368,7 @@
     "desc": "The colonial departure hub — docking, provisioning, final departure. The Freya fleet launched from here. Most of the people aboard had never gone past Solbay before.",
     "chapter": 1,
     "image": "/assets/locations/solbay.webp",
-    "narration": "The harbor. Where they taught you to dream of the stars before kicking you into the void.",
+    "narration": "Solbay was the departure hub in Sol, where the Freya Fleet docked, provisioned and launched. For most of the people aboard, it was the farthest they had ever been from home.",
     "icon": "solbay"
   },
   {
@@ -381,7 +381,7 @@
     "desc": "The training academy in orbit around Earth. Candidates trained, tested, and were told they were ready. ",
     "chapter": 1,
     "image": "/assets/locations/solac.webp",
-    "narration": "The academy. Where they trained you, tested you, and told you you were ready. None of you were ready. None of you are."
+    "narration": "The Sol Academy is the training academy in orbit around Earth, where candidates were trained, tested and told they were ready."
   },
   {
     "name": "Yreus Relay",
@@ -393,7 +393,7 @@
     "chapter": 1,
     "image": "/assets/locations/holm.webp",
     "id": "yreus-station-the-holm",
-    "narration": "The other end of the phone line home. Unmanned, says the manifest. Manifests say a lot of things.",
+    "narration": "The Yreus Relay, known as the Holm, sits on the Yreus side of the Fold, built to carry transmissions home across the gap. The manifest lists it as unmanned. With the Fold gone, it relays nothing.",
     "updates": [
       {
         "chapter": 26,
@@ -420,7 +420,7 @@
     "chapter": 1,
     "image": "/assets/locations/homestead-dome.webp",
     "id": "homestead-dome",
-    "narration": "The Hearth. A soap bubble at the center of everything. We gather here when there's something to say. We were gathered here when the lights went out.",
+    "narration": "The Homestead Dome is the shimmering, half-transparent dome at the heart of the Homestead, where the colony gathers for assemblies and announcements. Astrid Vilde was addressing the settlers here at the moment of the Unfolding. It is also where the Directorate first used a gravitic suppressor, against her.",
     "updates": [
       {
         "chapter": 31,
@@ -447,7 +447,7 @@
     "chapter": 1,
     "image": "/assets/locations/comms-bay.webp",
     "id": "comms-bay",
-    "narration": "The communications center at Freya Homestead. The one place connecting humanities most remote settlement back to Earth. The one place you don't want to go silent."
+    "narration": "Comms-Bay is the colony's communications center aboard the FNS Freya, where ensigns and technicians monitor fleet and Fold traffic. It is where Astrid Vilde first heard Muro's report that the Fold had collapsed."
   },
   {
     "name": "The Hóf",
@@ -471,7 +471,7 @@
     "chapter": 28,
     "image": "/assets/locations/ivaldi-deep.webp",
     "id": "ivaldi-deep",
-    "narration": "Somebody built a temple around a light and left. The light stayed. It sings if you're quiet enough. Don't sit down."
+    "narration": "The Deep below Ivaldi is a shaft deeper than anything the Smiths have cut, reached by a welded cage on a single cable. Its walls glow with reefs of plants in the stone. At the bottom, terraced rings step down toward an amber crystal heart where lights drift like schools of fish. It sings, if you're quiet enough."
   },
   {
     "name": "Caldera camp",
@@ -483,7 +483,7 @@
     "chapter": 30,
     "image": "/assets/locations/caldera-camp.webp",
     "id": "caldera-camp",
-    "narration": "Nine tents and a garden that isn't one yet. The ground licks your boots when you stand still. Don't stand still.",
+    "narration": "The caldera camp sits just under the rim, against the inner wall beneath an overhang of dark rock: nine pressurized tents, a water reclaimer and a cargo net staked to the rock. Lena Hague is turning a few square meters into what she insists will be a garden. Nobody sleeps well here. The ground breathes.",
     "updates": [
       {
         "chapter": 46,
@@ -509,7 +509,7 @@
     "chapter": 30,
     "image": "/assets/locations/the-mouth.webp",
     "id": "the-mouth",
-    "narration": "Cave was the wrong word. So was gap. It's a mouth. It opens when it wants to, and it eats when someone feeds it.",
+    "narration": "The Mouth is a seam in the basalt of the caldera's western ridge, eight meters wide at the ground and narrowing toward the top. Inside, the floor slopes down and gives a little underfoot, the walls are ridged and warm like the roof of a mouth, and the air is charged.",
     "updates": [
       {
         "chapter": 36,
@@ -531,7 +531,7 @@
     "chapter": 36,
     "image": "/assets/locations/skinwalls.webp",
     "id": "skinwalls",
-    "narration": "Put your hand on it. Warm. Now notice it's breathing with you. Now try to stop."
+    "narration": "The skinwalls are the passages Læsa opens beneath the caldera: rubbery, wet walls of mycelium with a sugarcane-blue glow, softer than rock and more like skin. They swell as you breathe in and shrink as you breathe out. Touching them sends heat up your arm."
   },
   {
     "name": "The selenite tower",
@@ -543,7 +543,7 @@
     "chapter": 36,
     "image": "/assets/locations/selenite-tower.webp",
     "id": "selenite-tower",
-    "narration": "Best bed on the planet. That's what worried him.",
+    "narration": "The selenite tower is a chamber under the caldera floored with broad mushroom caps that shape themselves to a body and grow into chair backs overnight. At its center a milky-white spiral of selenite rises toward the surface, its steps made for feet that don't move like ours. It is the best bed on the planet, which is what worried them.",
     "updates": [
       {
         "chapter": 54,
@@ -561,7 +561,7 @@
     "chapter": 41,
     "image": "/assets/locations/fruit-cavern.webp",
     "id": "fruit-cavern",
-    "narration": "It smells like ripe fruit. Don't come here hungry. Don't come here at all."
+    "narration": "The fruit cavern is a chamber of white stone veined with gold, where fruit hangs high and low, some still unripe, some split open. It is reached through a flooded squeeze. This is where the tree gives away what it holds most dear."
   },
   {
     "name": "The calcite curtains",
@@ -573,7 +573,7 @@
     "chapter": 45,
     "image": "/assets/locations/calcite-curtains.webp",
     "id": "calcite-curtains",
-    "narration": "The stone rings like curtains of bells. Something sleeps in every fold."
+    "narration": "The calcite curtains hang deep below the caldera: sheets of white, cream and honey-colored stone that chime against each other in the draft. Fossil membranes show inside the calcite; it was warm and wet here once. Not-bats nest in the folds."
   },
   {
     "name": "The glyph corridor",
@@ -585,7 +585,7 @@
     "chapter": 45,
     "image": "/assets/locations/glyph-corridor.webp",
     "id": "glyph-corridor",
-    "narration": "The walls answer if you sing. Nobody here knows what they're saying back."
+    "narration": "The glyph corridor is too straight and smooth to have formed on its own, walled with seamless calcite slabs. Sing to a slab and faint glyphs bleed into the stone, barbed arcs hooked into one another. Nobody yet knows what they say."
   },
   {
     "name": "The singers' amphitheater",
@@ -597,7 +597,7 @@
     "chapter": 45,
     "image": "/assets/locations/singers-gate.webp",
     "id": "singers-gate",
-    "narration": "A choir that sang itself to stone. There's an empty place in the front row. Someone took it.",
+    "narration": "The singers' amphitheater slopes down in shallow steps toward a mirror-black gate between two spiraling columns. Row upon row, stone not-bats face the gate, chins raised, mouths open mid-song, and the oldest rows at the back are worn to lumps. On the lowest step is a fist-sized hollow, where something was pried out.",
     "updates": [
       {
         "chapter": 52,
@@ -615,7 +615,7 @@
     "chapter": 35,
     "image": "/assets/locations/drop-four.webp",
     "id": "drop-four",
-    "narration": "Built for one reason: thirst. The planet decided the filters were the contaminant. Then it developed a taste for hydros.",
+    "narration": "Drop Four is a water reclamation post on a wide brown bend of river, its hexes stacked in three tiers against a rocky ridge, the lowest almost under water. A ring of black emitter stakes hums at the waterline, and deep gouges mark the walls. It was built to filter water. The river has its own ideas.",
     "updates": [
       {
         "chapter": 46,
@@ -633,7 +633,7 @@
     "chapter": 39,
     "image": "/assets/locations/the-corkscrew.webp",
     "id": "the-corkscrew",
-    "narration": "Someone got here first. They built stairs for feet we don't have, and they left one of themselves in the wall.",
+    "narration": "The Corkscrew ruins lie deep in the uncharted jungle: a shallow bowl of concentric terraces, too wide for a human stride, narrowing to a dark center. A round shaft drops into the rock there, with a worn spiral stair that doesn't fit human feet.",
     "updates": [
       {
         "chapter": 42,
@@ -663,7 +663,7 @@
     "chapter": 40,
     "image": "/assets/locations/the-orrery.webp",
     "id": "the-orrery",
-    "narration": "A brain the size of a room, turning. The blue bits are the ones that aren't only human anymore."
+    "narration": "The Orrery is Dr. Ines Martel's lab on the Dáinn, lit by a slowly turning hologram of a neural topology that fills nearly the whole room. She has built it from her own mapping since the collapse and from the brain profiles on the smiley shim."
   },
   {
     "name": "The Keel",
@@ -675,7 +675,7 @@
     "chapter": 43,
     "image": "/assets/locations/the-keel.webp",
     "id": "the-keel",
-    "narration": "Everyone who carved their name in the bronze thought they were being funny. Then it became a memorial.",
+    "narration": "The Keel is the oldest and deepest part of the Freya. In flight it was her backbone, carrying holds, rings and reactor. An iron spiral stair winds down past ballast pumps and trim tanks to the keel-plate, a wide bronze slab set into the rock. The crew carved their names in it as a joke. It has become a memorial.",
     "updates": [
       {
         "chapter": 43,
@@ -693,7 +693,7 @@
     "chapter": 49,
     "image": "/assets/locations/gravity-bridge.webp",
     "id": "gravity-bridge",
-    "narration": "Stand still and it holds. Lean and it goes. Don't lean on a feeling. Somebody did."
+    "narration": "The floating bridge spans a vast chamber where gravity grows lighter the deeper you go: packs weigh less and water drops hang in the air. A path of stone slabs floats across the void with nothing holding it. Stand in the middle and a slab holds still; lean, and it carries you wherever you lean."
   },
   {
     "name": "The map room",
@@ -705,7 +705,7 @@
     "chapter": 49,
     "image": "/assets/locations/the-map-room.webp",
     "id": "the-map-room",
-    "narration": "A map of everything down here, grown on the walls. It shows you where your friends are. It also shows you who's with them."
+    "narration": "The map room lies at the end of a polished, angular shaft, behind a panel of barbed inscriptions. Every surface is grown over with glowing fungi that form a living map of the whole underground system, tunnels branching like a tree and meeting far below in a dense knot. Touch it and you can feel where the others are."
   },
   {
     "name": "The drill",
@@ -717,7 +717,7 @@
     "chapter": 50,
     "image": "/assets/locations/the-drill.webp",
     "id": "the-drill",
-    "narration": "Someone tried to drill to the heart of the planet. The planet held their machine in a fist. It's still holding.",
+    "narration": "At the bottom of a steep shaft sits the butt end of a colossal drill, as wide as a shuttle pad, scarred by its descent. Mycelia are packed around it in tight rings and grip every part of it. Someone tried to drill into the heart of the planet. Mairee decided they would go no farther.",
     "updates": [
       {
         "chapter": 51,
@@ -735,7 +735,7 @@
     "chapter": 51,
     "image": "/assets/locations/the-mycotron.webp",
     "id": "the-mycotron",
-    "narration": "A heart the size of a hall. Someone has to squeeze it to make it beat. Don't volunteer."
+    "narration": "The Mycotron is a vast pump-like machine filling a chamber: three dark lobes around a central spindle, membranous sacs that contract, and thick translucent veins running into the walls. It answers to a pitch. To start it, someone has to put a hand inside."
   },
   {
     "name": "The central tower",
@@ -747,7 +747,7 @@
     "chapter": 51,
     "image": "/assets/locations/central-tower.webp",
     "id": "central-tower",
-    "narration": "You're inside a tree that grew upside down into the planet. Try not to look down. There's no down."
+    "narration": "The central tower stands at the bottom of the system, where all the branches meet: a hollow trunk of huge ribs spiraling around an empty core, its growth rings stretched into stairs and bridges crossing the void at odd angles. Hundreds of openings glow white, gold, violet and blue down into the haze."
   },
   {
     "name": "The Wellspring",
@@ -759,7 +759,7 @@
     "chapter": 20,
     "image": "/assets/locations/the-wellspring.webp",
     "id": "the-wellspring",
-    "narration": "Where the currents spring from. Everyone on this planet wants it. Most of them want it for themselves.",
+    "narration": "The Wellspring is the source the currents spring from. Captain Gupta named it in the Brisinger's last days: the place he meant to reach before it ran dry, and rejoin. Everyone on this planet wants it, most of them for themselves.",
     "updates": [
       {
         "chapter": 43,
@@ -785,6 +785,6 @@
     "chapter": 52,
     "image": "/assets/locations/the-not-chamber.webp",
     "id": "the-not-chamber",
-    "narration": "Clap once and the whole cave answers. Mind the pool. It wants you to drink."
+    "narration": "The not-chamber lies deep below the caldera, down a long slope into a warm breeze that smells of a barn. White slivers hang from the ceiling in blue-violet light, and not-bats crowd every ledge, a whole parliament of them. Clap once and the whole cave answers."
   }
 ]

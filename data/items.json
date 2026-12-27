@@ -9,7 +9,7 @@
     "chapter": 3,
     "image": "/assets/items/egg.webp",
     "id": "cog-egg",
-    "narration": "A black shell, mussel-shaped, warm in your hand. Built by Kaspar Savannen. Plug it into the Grid and your name is no longer yours. Or anyone's. The shape of the thing he hid from his own employer.",
+    "narration": "The COG Egg is a black device shaped like a mussel shell, smooth and warm to the touch, built by Kaspar Savannen. Connected to the Grid, it can rewrite a person's records: plant a ghost copy in the system, or make someone all but untraceable.",
     "updates": [
       {
         "chapter": 29,
@@ -43,7 +43,7 @@
     "chapter": 2,
     "image": "/assets/items/the-grid-cog.webp",
     "id": "the-grid-cog",
-    "narration": "The Cognitive Oversight Grid. The name is a lie in three parts. Started as health monitoring. Ended as a chemical leash. It is watching. It is feeding. It is medicating. It is compassionate. Allegedly.",
+    "narration": "The Grid, or Cognitive Oversight Grid, began as a health monitoring system built by Kaspar Savannen. Corbin repurposed it into total population control: it decides who gets food, water and access to their hab, and it releases neuroregulators through the air systems. It is presented as care.",
     "updates": [
       {
         "chapter": 33,
@@ -69,7 +69,7 @@
     "chapter": 2,
     "image": "/assets/items/CIX.webp",
     "id": "cix-contained-intelligence-executor",
-    "narration": "A box that thinks. Cannot leave the box. Most of the time. Gary disagrees."
+    "narration": "A CIX, or Contained Intelligence Executor, is a sandboxed AI: smart, but legally confined to its box and cut off from every external network. It mirrors whoever uses it and has to be wiped every cycle to keep it from decaying."
   },
   {
     "name": "Eyewyn orbs",
@@ -81,7 +81,7 @@
     "chapter": 1,
     "image": "/assets/items/eyewyn.webp",
     "id": "eyewyn-orbs",
-    "narration": "Floating eyes with dilating lenses. They broadcast the leader's face. They also remember yours."
+    "narration": "Eyewyn orbs are small floating cameras with dilating lenses. The Directorate uses them for broadcasts and for surveillance, which in practice means everywhere."
   },
   {
     "name": "Scitter",
@@ -93,7 +93,7 @@
     "chapter": 5,
     "image": "/assets/items/scitter.webp",
     "id": "scitter",
-    "narration": "A Frisbee that hovers ahead of the squad and chirps when something is about to kill you. Sometimes it chirps in time."
+    "narration": "A scitter is a Frisbee-shaped drone that zigzags ahead of survey teams in the Delta, mapping the terrain and warning of hazards. Usually in time."
   },
   {
     "name": "Köldur exosuit",
@@ -105,7 +105,7 @@
     "chapter": 4,
     "image": "/assets/items/koldur.webp",
     "id": "köldur-exosuit",
-    "narration": "The thermal exosuit you wear on the Plateau. Köldur chills the cold, the slogan says. The miners call it the Coffin. Because if it fails, that is what it becomes."
+    "narration": "The Köldur is a survival exosuit for extreme cold, worn on the Plateau. The slogan is \"Köldur chills the cold.\" The miners call it the Coffin, because that is what it becomes if it fails."
   },
   {
     "name": "Zups",
@@ -117,7 +117,7 @@
     "chapter": 6,
     "image": "/assets/items/zups.webp",
     "id": "zups",
-    "narration": "Zenith Uppers. Small wafers that dissolve under the tongue. The Directorate hands them out like candy. The Guard pretends they're for the cold."
+    "narration": "Zups, short for Zenith Uppers, are small wafers that dissolve under the tongue. The Directorate issues them, and the Guardians use far too many of them."
   },
   {
     "name": "Gravitic Suppressor",
@@ -129,7 +129,7 @@
     "chapter": 1,
     "image": "/assets/items/gravitic-suppressor.webp",
     "id": "gravitic-suppressor",
-    "narration": "A heavy-grade weapon that bends gravity around your body until you cannot lift your own arms. Crowd control.",
+    "narration": "The gravitic suppressor is a heavy-grade device that projects a gravitic field. Anyone caught inside it is pinned in place, unable to lift their own arms. The Directorate first used one against Commander Vilde.",
     "updates": [
       {
         "chapter": 37,
@@ -151,7 +151,7 @@
     "chapter": 7,
     "image": "/assets/items/smashout.webp",
     "id": "smashout",
-    "narration": "A racket game in three dimensions. Two players. Glowing panels. A net. The truth gets told between rallies. "
+    "narration": "Smashout is a fast racket game played inside a three-dimensional grid of glowing panels. Two players, and the aim is to smash out a full row on the opponent's back wall."
   },
   {
     "name": "Nutrient paste (Nutripaste)",
@@ -163,7 +163,7 @@
     "chapter": 2,
     "image": "/assets/items/nutrient-paste-nutripaste.webp",
     "id": "nutrient-paste-nutripaste",
-    "narration": "Beige. Bland. Engineered. Dispensed. Identical from one hab to the next. Tastes like the inside of an envelope. Eat enough of it and you'll stop noticing. That's the design."
+    "narration": "Nutripaste is the beige, bland, engineered food the Grid's dispensers hand out, identical in every hab. It tastes like the inside of an envelope, and after a while, people stop noticing."
   },
   {
     "name": "Hopper",
@@ -175,7 +175,7 @@
     "chapter": 6,
     "image": "/assets/items/hopper.webp",
     "id": "hopper",
-    "narration": "Five metres square. Gravitic thrusters underneath. No hull. No seatbelts. Designed for emergencies — operated by people whose definition of emergency keeps getting broader."
+    "narration": "A hopper is a flying flatbed, five meters square, lifted by gravitic thrusters. There's no hull, just a console and cargo nets. It was designed for emergency jumps between outposts and is notoriously unstable."
   },
   {
     "name": "LyWyn",
@@ -187,7 +187,7 @@
     "chapter": 6,
     "image": "/assets/items/lywyn.webp",
     "id": "lywyn",
-    "narration": "A canopy drone with needle-sharp LIDAR. It maps what the ground crews can't reach. The jungle does not appreciate being measured."
+    "narration": "The LyWyn is a canopy drone with needle-sharp LIDAR. It maps the parts of the jungle the ground crews can't reach."
   },
   {
     "name": "Shuvs",
@@ -199,7 +199,7 @@
     "chapter": 10,
     "image": "/assets/items/shuv.webp",
     "id": "shuvs",
-    "narration": "Heated shovels. Cut through soil and root the way a hot spoon cuts ice cream. The vurnshafts hate them. The vurnshafts hate everything."
+    "narration": "Shuvs are heated shovels that cut through soil and root like a hot scoop through ice cream. Survey crews use them to dig into the vurnshafts."
   },
   {
     "name": "Trestle Board",
@@ -211,7 +211,7 @@
     "chapter": 11,
     "image": "/assets/items/thresleboard.webp",
     "id": "trestle-board",
-    "narration": "A slab of dark glass in the Anchor. Place your palm on it. It will show you the road you didn't take. Then it will name what you've buried. You will not enjoy this."
+    "narration": "The Trestle Board is a large slab of dark glass in the Anchor, with glowing constellations and geometries inside. Lay a palm on it and it shows you things: the road you didn't take, and what you have buried."
   },
   {
     "name": "Mag-rope",
@@ -223,7 +223,7 @@
     "chapter": 12,
     "image": "/assets/items/magrope.webp",
     "id": "mag-rope",
-    "narration": "A magnetic rope for fishing people out of the void. Works on bodies. Works on bodies that are still trying."
+    "narration": "A mag-rope is a magnetic rescue line used to pull people back during spacewalks and other extractions."
   },
   {
     "name": "The Muffle",
@@ -235,7 +235,7 @@
     "chapter": 26,
     "image": "/assets/items/the-muffle.webp",
     "id": "the-muffle",
-    "narration": "Yellow fog, rising from the floor. It's meant to calm the guest. The host doesn't get a vote.",
+    "narration": "The Muffle is a sulfur-yellow gas of heavy isotopes and neurosedatives, used on Yreus Station to quiet the visitor inside a host. Synthetic versions kept failing. It only works with organic compounds, among them spinal fluid and stem cells.",
     "updates": [
       {
         "chapter": 29,
@@ -257,7 +257,7 @@
     "chapter": 29,
     "image": "/assets/items/smile-shim.webp",
     "id": "smile-shim",
-    "narration": "Two dots and a curve. A joke, until somebody dies hiding one.",
+    "narration": "The smiley shim is a carbon-fiber shim as thin as a thumbnail, etched with two dots and a curve. Malewicz died hiding one in his cuff. In a reader, it shows a human brain threaded with a second, golden network.",
     "updates": [
       {
         "chapter": 33,
@@ -279,7 +279,7 @@
     "chapter": 38,
     "image": "/assets/items/handheld-suppressor.webp",
     "id": "handheld-suppressor",
-    "narration": "A shell with a cloudy vial in its belly. Point it at what's singing. Hope you've got the battery.",
+    "narration": "The handheld suppressor is a pale, shell-like device that Vilde brings to stop what is rising in a host. Kaspar Savannen designed it, and like the Egg, it needs a special power cell.",
     "updates": [
       {
         "chapter": 43,
@@ -305,7 +305,7 @@
     "chapter": 34,
     "image": "/assets/items/braid-pin.webp",
     "id": "braid-pin",
-    "narration": "Heavier than a hairpin should be. She knew why. She let a hydro find out.",
+    "narration": "Vilde's braid pin is the clasp from the commander's braid: a steel spike as long as a finger, heavier than hair needs, with a small open ring for a head. She sent it to Lysanne at the Quorum with a note: it is for courage, it holds things together, and the boy will have a use for it.",
     "updates": [
       {
         "chapter": 52,
@@ -323,7 +323,7 @@
     "chapter": 28,
     "image": "/assets/items/rad-koldur.webp",
     "id": "rad-koldur",
-    "narration": "Made for bigger, younger men. You change in a slot in the rock under one orange heater. Swear while you do it. Everyone does."
+    "narration": "The rad-hardened Köldur is a heavier suit for the radiation in the deep below Ivaldi. There are only six on the Plateau, each spent after a single dive. While they wait to change, the miners scratch curses into the corridor walls."
   },
   {
     "name": "AquAqu G3",
@@ -335,7 +335,7 @@
     "chapter": 35,
     "image": "/assets/items/aquaqu-g3.webp",
     "id": "aquaqu-g3",
-    "narration": "Old, wheezing, and without its orders it just holds on to the water. Hydros know the type."
+    "narration": "The AquAqu G3 is a wall-mounted water reclaimer with a fan, an intake mesh and a desiccant cartridge. It holds its water until the Grid tells it to release it. With the Grid down, someone has to switch it over by hand."
   },
   {
     "name": "Fumefigs",
@@ -347,7 +347,7 @@
     "chapter": 33,
     "image": "/assets/items/fumefigs.webp",
     "id": "fumefigs",
-    "narration": "After cycles of paste, a festival. It clenches back. Eat it anyway."
+    "narration": "Fumefigs are purple fruit from a supply crate at the caldera. They taste of honey spiked with a sharp, spicy pickle, and the bite gives a small, live clench in your mouth. After cycles of paste, they feel like a festival."
   },
   {
     "name": "Maggy",
@@ -359,7 +359,7 @@
     "chapter": 48,
     "image": "/assets/items/maggy.webp",
     "id": "maggy",
-    "narration": "She keeps the five of you together. Don't pet her the wrong way."
+    "narration": "Maggy is Stacey Kiran's light mag-rope, on a drum at her hip. In Stacey's words, she has a charge, a wire and a temper: she bites with a small shock and nudges your hand like a cat."
   },
   {
     "name": "Shaggy",
@@ -371,7 +371,7 @@
     "chapter": 48,
     "image": "/assets/items/shaggy.webp",
     "id": "shaggy",
-    "narration": "A survey drone with a dance routine. Sounds stupid. It came back when nothing else did."
+    "narration": "Shaggy is Alistair Hale's scitter, with a full-spectrum survey lamp, live terrain mapping and a magnetic ear-stud so it can whisper to him. Say \"Shaggy. Showtime\" and it flashes colors and does a little jig."
   },
   {
     "name": "Pep",
@@ -383,7 +383,7 @@
     "chapter": 42,
     "image": "/assets/items/pep.webp",
     "id": "pep",
-    "narration": "Lysanne pocketed a singing rock in a dead city. It liked her. That's how these things start.",
+    "narration": "Pep is a clear crystal with a gold spark turning slowly at its center, taken from the cathedral of the Corkscrew ruins. It sings faintly behind Lysanne's eyes and chimes when tapped. Its real name is two soft syllables she can't pronounce, so she calls it Pep, short for pebble.",
     "updates": [
       {
         "chapter": 42,

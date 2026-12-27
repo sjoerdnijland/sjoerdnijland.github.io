@@ -71,7 +71,7 @@
         "sound": "assets/sfx/hum-throb.mp3"
       }
     ],
-    "narration": "Time on Mairee is felt, not read. The cyclers hum. The ships pulse. A pulse is two minutes. A beat is twelve. A click is most of a day. A cycle is the seasons turning. Learn it or learn it the hard way."
+    "narration": "Fleet time is the colony's way of counting time, kept by the hum of the grav-cyclers rather than a sun. A pulse is two minutes, a beat is twelve, a click is most of a day, and a cycle is the turning of the seasons. New arrivals learn it fast, or learn it the hard way."
   },
   {
     "title": "The Myco-Rhizomic System (MRS)",
@@ -79,7 +79,7 @@
     "chapter": 5,
     "image": "",
     "id": "the-myco-rhizomic-system-mrs",
-    "narration": "The mycelium under the Delta. The planet's nervous system. It hears the drills. It hears the voices. It speaks back — in vibration and chemistry. The Seiðr ride it like rails. The rest of us, eventually, will too."
+    "narration": "The Myco-Rhizomic System is the mycelium that runs under the Delta and, as far as anyone can tell, the whole planet. It works like a nervous system: it hears the drills and the voices, and it answers in vibration and chemistry. The Seiðr travel along it like rails."
   },
   {
     "id": "smashout",
@@ -89,7 +89,7 @@
     "image": "/assets/items/smashout-court.webp",
     "link": "/smashout/smashout.html",
     "linkLabel": "⚡ SMASHOUT DEMO",
-    "narration": "A racket game on a three-dimensional grid of glowing panels. Played for sport. Played for redirection. Played for the truths you wouldn't tell in another room."
+    "narration": "On a long voyage, the smashout court became the place where crew said what they wouldn't say anywhere else. The rally gives them somewhere to look."
   },
   {
     "title": "Planetary Acclimatization Syndrome (PAS)",
@@ -97,7 +97,7 @@
     "chapter": 6,
     "image": "",
     "id": "planetary-acclimatization-syndrome-pas",
-    "narration": "The colony's quiet epidemic. Tinnitus. Visual static. Migraines. Seizures. The Grid will medicate it away. The Grid is also the reason it never resolves. The signal you are trying to attune to is the signal it is suppressing."
+    "narration": "Planetary Acclimatization Syndrome is the colony's quiet epidemic: tinnitus, visual static, migraines, seizures. The Grid medicates the symptoms away, and in doing so keeps them from ever resolving. Whatever the colonists are trying to tune in to, the Grid is suppressing."
   },
   {
     "title": "The COG: From Health Tool to Suppressor",
@@ -105,7 +105,7 @@
     "chapter": 3,
     "image": "",
     "id": "the-cog-from-health-tool-to-suppressor",
-    "narration": "Kaspar Savannen built the COG to watch over us. Corbin found the same architecture, gave it different intentions, and renamed nothing. The same web. Two purposes. We did not notice the swap until we were already inside the second one."
+    "narration": "Kaspar Savannen built the COG to watch over the colony's health. Corbin took the same architecture, gave it a different purpose, and renamed nothing. The same web now serves two ends, and most people didn't notice the swap until they were living inside the second one."
   },
   {
     "title": "Galley Draw Tradition",
@@ -113,7 +113,7 @@
     "chapter": 5,
     "image": "",
     "id": "galley-draw-tradition",
-    "narration": "Five names drawn at random every Voweday. Strangers cook a meal together. They eat at the same table. They become — for one evening — what they swore in for. Chef Omar's contribution to keeping a ship from killing itself with loneliness."
+    "narration": "The Galley Draw is Chef Omar's tradition aboard the Dáinn: every Voweday, five names are drawn at random, and those five strangers cook a meal together and eat at the same table. It is his answer to the loneliness of a long voyage."
   },
   {
     "id": "integration-states",
@@ -121,7 +121,7 @@
     "chapter": 37,
     "image": "",
     "content": "General Reed's scale for what happens when a visitor meets a host. Stage one, full control: the visitor runs the body and the person is still in there, submerged like a shadow. Stage two, contest: both fight, and the body is where they argue. Stage three, concordance: both are in charge, as if they had agreed. Last, fusion: they become one, neither survives the merge, and what's left is new. Everyone who came through the Fold is somewhere on that spectrum, with exceptions. Every adaptation shows up first in dreams; the visitors call that a courtesy.",
-    "narration": "Control, contest, concordance, fusion. Reed drew it as a line. It felt more like a tide.",
+    "narration": "Integration states describe how far a visitor and its human host have merged: control, contest, concordance, fusion. General Reed drew them as a line. In practice, they move more like a tide.",
     "updates": [
       {
         "chapter": 37,
@@ -135,7 +135,7 @@
     "chapter": 43,
     "image": "",
     "content": "Next to Frank Muro: \"Attunement is not unison. It is every voice finding harmony without surrendering its own song.\" It is how Next has changed bodies, and the terms Marcus Carlson says he and his visitor came to during the crossing. The singers under the caldera sing it as a warning: stay here, stay near, attune.",
-    "narration": "Not everyone singing the same note. Everyone singing their own, and it still working. Harder than it sounds."
+    "narration": "Attunement is the goal the colony keeps circling: not everyone singing the same note, but everyone singing their own and the whole still holding together. It is harder than it sounds."
   },
   {
     "id": "legend-of-aezal",
@@ -143,7 +143,7 @@
     "chapter": 43,
     "image": "",
     "content": "As Next tells it: those born of Mairee sang their own songs and made their own art, and both had the power to shape the world and mold other beings. One of them grew so powerful he wanted every living thing in his painting, so that no one could be anything but what he made of them. His brothers rose against him with the other free spirits of Mairee and cast him into the void between all things. As he vanished, a rift tore open, and a current flowed out of Mairee through it into space and into other dimensions. It still springs from here. His brother Gabræl has guarded its source ever since: the Wellspring. Æzal and all the Colors he had trapped seeped into every soul that flowed down that current, and the Brisinger became his chosen vessel home.",
-    "narration": "Once upon a time a painter wanted everyone in his picture. They threw him out of the frame. The hole he left is the Fold. You came in through it."
+    "narration": "The legend of Æzal and the Wellspring tells of a painter who wanted everyone in his picture. They threw him out of the frame, and the hole he left behind is the Fold. Everyone who came to Mairee came in through it."
   },
   {
     "id": "westhoff-institute",
@@ -151,7 +151,7 @@
     "chapter": 37,
     "image": "",
     "content": "An institute on Earth from before the mission, tied to the Westhoff name. General Reed lectured there on computational ethics applied to contact scenarios. Ben Westhoff told him he was right on the principles and entirely wrong on the framework, and they argued about it for years.",
-    "narration": "Where Reed and Westhoff learned to disagree properly.",
+    "narration": "The Westhoff Institute is where General Reed and Captain Westhoff learned to disagree properly. Chef Omar knew them both there.",
     "updates": [
       {
         "chapter": 38,
@@ -177,7 +177,7 @@
     "chapter": 30,
     "image": "",
     "content": "A day of the week, as Lena Hague keeps it: a day for spirit-work, for giving and receiving guidance.",
-    "narration": "Lena planted seeds on it. The ground took them."
+    "narration": "Siday is the ground where Lena Hague planted her seeds. The ground took them."
   },
   {
     "id": "the-dawning",
@@ -185,7 +185,7 @@
     "chapter": 43,
     "image": "",
     "content": "The night the song takes the Homestead after the Grid goes down. Officers at FreyOps start shouting at windows, sneezing, dancing, biting. The ground quakes and mycelium pushes up through the cracks. A shimmerstorm rolls up the basin from the Brisinger wreck, its spores fill everyone's hair, mouths and lungs, and people bloom in colors no one has names for. Vilde sounds the old alarm and orders the Emergency Muster; three Valkyries lift. By morning the Homestead is lost, and a long line of people follows a winged creature into the wreck.",
-    "narration": "Some nights stay with people forever, even when nobody agrees on what happened. This was one of those."
+    "narration": "The Dawning is the night of Jason Galindo's flowerman show. Nobody who was there agrees on what happened, and nobody forgets it."
   },
   {
     "id": "rook-and-knight",
@@ -193,7 +193,7 @@
     "chapter": 44,
     "image": "",
     "content": "Steven Gail's boarding of the Holm to get the captain back. The Dáinn locks eight tether lines onto the station's spine and habitat ring. Team Rook, four specialists in heavy vacuum armor, cuts in through the ventral hull; Team Knight goes in through defunct maintenance ports in pairs. Reed calls it treason. Before Gail can cut the power, the station goes dark on its own, and the corridors start doing things corridors shouldn't.",
-    "narration": "A chess player boarding a laboratory. He brought a bishop dressed as an engineer. The board had more players than he counted."
+    "narration": "Rook and Knight was the boarding of the Holm: a chess player leading a team onto a laboratory, with a bishop dressed as an engineer. There turned out to be more players on the board than he had counted."
   },
   {
     "id": "caldera-impact",
@@ -201,6 +201,6 @@
     "chapter": 49,
     "image": "",
     "content": "Reading the living map under the caldera, Alistair Hale sees the whole system branch down like a tree from a single point, as if caused by an impact: not a volcano but a crater, \"a cosmic lightning strike\". Rings, chambers and dead-straight shafts were made at different depths by someone not human, and a straight line runs down with another spiraling round it. Frank: \"They drilled here. And took something out of the ground.\"",
-    "narration": "It isn't a volcano. Something came down from the sky and the planet answered. Someone else came later with a drill."
+    "narration": "The caldera is not a volcano. Something came down from the sky, and the planet answered it. Much later, someone else came with a drill."
   }
 ]

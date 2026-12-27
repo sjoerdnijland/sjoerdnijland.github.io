@@ -9,7 +9,7 @@
     "desc": "A sleek, low-slung quadruped roughly the size of a large domestic cat. Bioluminescent patches along the spine pulse faintly in cool blues and greens, particularly when hunting or distressed. Its fur is fine and dark, absorbing ambient light. ",
     "chapter": 3,
     "image": "/assets/bio/shimmercat.webp",
-    "narration": "[sardonic]You won't see it coming. You'll feel it. [pause]A line of cold along the back of your neck. [pause]A breath that wasn't yours. [pause]Just enough to mark the moment your luck ran out. The Shimmercat. [pause]Not much bigger than the housecat back home. That part is the joke. The rest is that it survived a world that ate its competition for breakfast. You're not on its menu. You're just on its land. [pause]It only wants you to know you weren't invited.",
+    "narration": "The shimmercat is a low-slung predator about the size of a large housecat. Its fine dark fur swallows the light, so the first sign of one is usually the glowing patches along its spine, which pulse blue and green when it hunts or is cornered. Most people feel it before they see it.",
     "updates": [
       {
         "chapter": 42,
@@ -31,7 +31,7 @@
     "desc": "A two-meter-long, semi-aquatic predator native to the Mairee Delta. Protected by a blunt carapace and propelled by paddle-shaped limbs, the Clacker is defined by a colossal beak capable of crushing giant shellfish and shearing through metal building foundations. They hunt in packs and are a primary threat to water extraction outposts, though they can be repelled by high-frequency sonic emitters..",
     "chapter": 4,
     "image": "/assets/bio/clacker.webp",
-    "narration": "A wet clatter — armor moving like a barge through mud. They aren't hunting you. They're patrolling. The Delta is theirs. The water at the edge of it is also theirs. The metal pylons you sank into the soft ground to draw it out — those are theirs too, now. The beak. Black. Curved. Designed for shellfish but indifferent to the difference between a shell and a steel foundation. A high-frequency emitter will scare them off. Most of the time."
+    "narration": "The clacker is a two-meter, semi-aquatic predator of the Delta, armored in a blunt carapace and driven by paddle-shaped limbs. Its beak is made for crushing giant shellfish and shears through steel foundations just as easily. Clackers hunt in packs and are the main threat to the water outposts. A high-frequency emitter will usually drive them off."
   },
   {
     "id": "dartswarm",
@@ -43,7 +43,7 @@
     "desc": "A swarm of hand-sized, dragonfly-like insects native to the Mairee Delta. Defined by saw-edged razor wings and a hard chitinous shell, the Dartswarm is a relentless predator that attacks in massive, high-speed clusters. They are capable of stripping flesh in seconds. Their attacks are venomous and accompanied by a high-pitched shrieking.",
     "chapter": 5,
     "image": "/assets/bio/dart.webp",
-    "narration": "They come as a sound first. A high keening you mistake for wind, then for tinnitus. Before you know it they are actually inside your skull. Wings like razorblades. They strip what they close in on. If that didn't kill you, perhaps the venom will. "
+    "narration": "The dartswarm is a swarm of hand-sized, dragonfly-like insects with hard shells and saw-edged wings. It comes as a high keening first, then as a cloud moving faster than anyone can run. A swarm can strip flesh in seconds, and the stings are venomous."
   },
   {
     "id": "vurnshaft",
@@ -55,7 +55,7 @@
     "desc": "A Vurnshaft is a living subterranean tunnel system carved by the Talpochelys serpentina. It eats and shits its way through the soil. The shaft is characterized by rubbery, pulsing walls and sugarcane-blue bioluminescence, the network is deeply integrated into the planet's Myco-Rhizomic System. While they offer a \"highway\" beneath the hostile surface of Mairee, the tunnels are biologically active, capable of hardening to stone or liquefying in response to stimuli, and contain massive geothermal hatcheries known as Vurn nodes.",
     "chapter": 7,
     "image": "/assets/bio/vurnshaft.webp",
-    "narration": "A Vurnshaft is a living subterranean tunnel system carved by the Talpochelys serpentina. It eats and shits its way through the soil. You'll be told these tunnels are a shortcut. You'll want to believe it — mostly because anything on the surface will be trying very hard to kill you. The Vurnshaft is rubbery underfoot. Warm. It pulses with a blue light that feels like it knows you're there. The walls breathe. Sometimes they harden to stone in the time it takes you to turn around. It is a tunnel only in the sense that an esophagus is a tunnel."
+    "narration": "A vurnshaft is a living tunnel, dug through the soil by a vurn. The walls are rubbery and warm, they pulse with a sugarcane-blue light, and they are part of the planet's fungal network. The shafts run beneath the Delta like highways, out of reach of everything on the surface. They are also alive, and they can close."
   },
   {
     "id": "vurn",
@@ -67,7 +67,7 @@
     "desc": "A massive subterranean predator scientifically classified as Talpochelys serpentina. This \"part turtle, part serpent\" creature is defined by its obsidian-tipped claws and a beak that splits open to reveal a whip-like sensory tongue. The Vurn is responsible for creating the vast network of vurnshafts (tunnels) beneath the Mairee Delta. It is an apex threat capable of destroying armored shuttles and is deeply integrated into the planet's living fungal network.,\n  ",
     "chapter": 7,
     "image": "/assets/bio/vurn.webp",
-    "narration": "The taxonomists named it Talpochelys serpentina because they had to call it something. Part turtle. Part serpent. Neither word adequate. It moves through soil and rock the way you move through water. It hears with its skin. Its beak parts to reveal a tongue that is also a whip and also a sensor array. It made the vurnshafts. It maintains them. It consumes and shits out whatever was unwise enough to enter one — including, on one documented occasions, an armored shuttle. "
+    "narration": "The vurn, Talpochelys serpentina, is a massive burrowing predator, part turtle and part serpent, with obsidian-tipped claws and a beak that splits open around a whip-like sensory tongue. It digs the vurnshafts beneath the Delta and is woven into the planet's fungal network. It has destroyed armored shuttles."
   },
   {
     "id": "spore-storms",
@@ -79,7 +79,7 @@
     "desc": "A psychedelic atmospheric event triggered by the planet's world-spanning fungal network. Spore Storms are defined by shimmering, pearly particulates that create a colorful vortex in the sky. These storms are a major threat to human settlers, causing auditory hallucinations, blurred vision, and technical sensor failure. Survival requires specialized filtration masks to clear the air. ",
     "chapter": 3,
     "image": "/assets/bio/spore-storms.webp",
-    "narration": "You'll think it's beautiful. You'll be right. That's part of the problem. The sky will go pearly and start to spin — not visibly, just enough that your inner ear knows something has changed before your eyes do. Then the colors. The hum that isn't a hum. A choir you can't quite hear, singing in a register that bypasses your ears and goes straight to the part of you that decides what is real. Filtration masks help. Distance helps more. They aren't weather. They are a thought the planet is having. You happened to be inside it. The Blooms. Fog-heads. By the time you've named it, you've already inhaled the next sentence."
+    "narration": "Spore storms are psychedelic weather, set off by the planet's fungal network. Shimmering, pearly spores gather into a colored vortex in the sky. Inside one, people hear things that aren't there, their vision blurs and sensors fail. Filtration masks are the only real protection; distance is better."
   },
   {
     "id": "burr-vine",
@@ -91,7 +91,7 @@
     "desc": "A deceptively delicate, feathery plant native to the moist soils of the Mairee Delta. The Burr-vine is a significant environmental hazard defined by seed pods with microscopic barbs that latch onto clothing and skin. Once attached, the barbs burrow into the flesh, causing intense irritation and lethal infections.",
     "chapter": 2,
     "image": "/assets/bio/burr-vine.webp",
-    "narration": "It looks like a Wooly feather. That's the first lie. Run your hand against it the way you would against a fern back home, and you will spend the next six clicks of your life regretting it. The seeds are barbed in the microscopic sense of barbed. They don't catch on your skin. They go into it. The vine releases them as a courtesy — the way a host might offer a small parting gift. The infection comes later. Most settlers learn the cost early. Some learn it late, in a med-tent, while a medic explains what 'systemic' means. Grip-twig, the older hands call it. "
+    "narration": "The burr-vine is a feathery, delicate-looking plant of the Delta's wet soils. Its seed pods carry microscopic barbs that catch on clothing and skin and then burrow into the flesh. The irritation comes first. The infection that follows can kill."
   },
   {
     "id": "Shrieker",
@@ -103,7 +103,7 @@
     "desc": "A huge, funnel-shaped plant native to the Mairee Delta that resembles an antique gramophone. Capable of emitting sounds ranging from melancholic moans to piercing shrieks, the plant is a significant source of auditory disorientation. It often serves as a biological amplifier for wind and spore clouds, and under the influence of the planet’s consciousness, it can even produce strange, alien music.",
     "chapter": 6,
     "image": "/assets/bio/shrieker.webp",
-    "narration": "The plants on Mairee are louder. Sit with them long enough and you'll start asking the wrong questions. The Gramophone Plant is a funnel a meter across — sometimes two — sitting in deep clearings where the wind has somewhere to go. It moans. It shrieks. It whispers occasionally, on still days, like it's letting you in on something it heard down the line. Shriekers, the survey teams call them. Wind instruments grown by a world that wanted to sound like itself. Some claim it sings. Some claim it whispers. Some claims it sucks your soul from you. "
+    "narration": "The shrieker is a huge funnel-shaped plant of the Delta that looks like an antique gramophone. It amplifies the wind and the spore clouds, from a low moan to a piercing shriek, and survey teams lose their bearings near one. Sometimes, under the planet's influence, it plays something close to music."
   },
   {
     "id": "scrudgar",
@@ -115,7 +115,7 @@
     "desc": "A tusked, blubbery herbivore native to the slow rivers and valleys of the Sickle mountain range. Roughly the size and shape of a mud-caked barrel set on four stout legs. Scrudgars spend most of their days and nights submerged up to their small, beady eyes, lazily munching on submerged roots. At dusk they emerge to bask and grunt — a low, carrying call that echoes for kilometers through the Delta valleys. Despite the impressive tusks, scrudgars are placid and have shown no recorded aggression toward colonists or scitter drones. Among the first Mairee creatures to be widely adopted as a colony mascot; plushie versions are a common nursery fixture at the Freya Homestead.",
     "chapter": 19,
     "image": "/assets/bio/scrudgar.webp",
-    "narration": "Mud-caked. Blubbery. Mostly submerged. Tusks it almost never uses. The scrudgar spends its days and nights up to its small beady eyes in a muddy pool, munching on roots and — as best we can tell — more roots. At dusk they grunt. The sound carries for kilometers down the valleys. On Mairee, almost everything that wants to kill you announces itself differently. The scrudgar's grunt is, mostly, the sound of a creature being content. The crew loves them. Nobody looks too closely at the tusks."
+    "narration": "The scrudgar is a tusked, blubbery herbivore of the slow rivers in the Sickle, about the size and shape of a mud-caked barrel on four stout legs. It spends its days submerged to its small beady eyes, eating roots. At dusk it climbs out to bask and grunts, a low call that carries for kilometers. The colonists are fond of them."
   },
   {
     "name": "Hiraë",
@@ -127,7 +127,7 @@
     "chapter": 35,
     "image": "/assets/bio/hirae.webp",
     "id": "hirae",
-    "narration": "If it glows, shimmers or blooms, leave it alone. These do all three, and they want to show you the way."
+    "narration": "The hiraë are long-bodied butterflies with eyespots, their wings shifting from blue to green to violet, and they glow in the dark. They cover Drop Four in sheets. They can beat their wings in unison until thousands of eyespots become one gaze, then turn them into glyphs, row after row."
   },
   {
     "name": "Acid frogs",
@@ -139,7 +139,7 @@
     "chapter": 39,
     "image": "/assets/bio/acid-frogs.webp",
     "id": "acid-frogs",
-    "narration": "Too cute to be harmful. That's how they get you."
+    "narration": "Acid frogs are see-through frogs the size of a paperclip. They pile onto roots by the hundred and move together like a single snake. Their slime is corrosive; wrapped around prey together, they dissolve armor, skin and bone."
   },
   {
     "name": "Sporewife",
@@ -151,7 +151,7 @@
     "chapter": 39,
     "image": "/assets/bio/sporewife.webp",
     "id": "sporewife",
-    "narration": "Doesn't sting. Plants. You'd rather it stung."
+    "narration": "The sporewife is thumb-sized, furred and brown, and flies as if it were drunk. It lands on bare skin and plants spores that seep in. Treat the spot with ointment straight away, or it has to be cut out."
   },
   {
     "name": "Sapseat",
@@ -163,7 +163,7 @@
     "chapter": 39,
     "image": "/assets/bio/sapseat.webp",
     "id": "sapseat",
-    "narration": "A dry seat, right when you need one. Nothing out here is that kind."
+    "narration": "The sapseat is a tree with a broad, pale seat in its trunk, worn smooth, right where tired legs give out. Sit down and sticky resin wells up through the bark around you. Lysanne gave it its name."
   },
   {
     "name": "Widow bush",
@@ -175,7 +175,7 @@
     "chapter": 46,
     "image": "/assets/bio/widow-bush.webp",
     "id": "widow-bush",
-    "narration": "Burr-vines let go once they've caught you. This one moves in."
+    "narration": "The widow bush is a larger, angrier cousin of the burr-vine. Its thorns break off in the skin and keep growing, spinning fine threads along blood vessels and between muscle fibers. A medical monitor can only call it metabolic interference. Thieman named it; Lysanne calls it vein-vine."
   },
   {
     "name": "Fanged bloom",
@@ -187,7 +187,7 @@
     "chapter": 42,
     "image": "/assets/bio/fanged-bloom.webp",
     "id": "fanged-bloom",
-    "narration": "It doesn't chase. It doesn't have to. It just tells you, very loudly, to go back up."
+    "narration": "The fanged bloom is a thick-stemmed plant that pushes out of the mycelial web below the Corkscrew ruins. Its swollen head smells of sweet rot and opens like a mouth around a ring of ivory spines. Then it shrieks, at a pitch that needles the brain."
   },
   {
     "name": "Bark crawlers",
@@ -199,7 +199,7 @@
     "chapter": 42,
     "image": "/assets/bio/bark-crawlers.webp",
     "id": "bark-crawlers",
-    "narration": "The bark moved. Then the tree spat. Throw it your pack and run."
+    "narration": "Bark crawlers look like loose bark the color of dried blood around the foot of a tree. Each flake is a creature with jointed legs and antennae. When they rattle, the tree spits a jet of acid, and pale fibers grow over whatever it dissolves."
   },
   {
     "name": "Not-rabbit",
@@ -211,7 +211,7 @@
     "chapter": 41,
     "image": "/assets/bio/not-rabbit.webp",
     "id": "not-rabbit",
-    "narration": "It looks like a rabbit drawn by someone who'd heard about rabbits. Follow it if you like. It knows where it's going."
+    "narration": "The not-rabbit is white and rabbit-sized, but its proportions are off: a short flat snout, large black eyes, a small smile, front legs set too wide and a silky tail that trails like a bridal veil. Underground, it waits at every junction, as if to show the way."
   },
   {
     "name": "Not-bats",
@@ -223,7 +223,7 @@
     "chapter": 45,
     "image": "/assets/bio/aelua.webp",
     "id": "not-bats",
-    "narration": "Bats don't have hands. These have hands. They also have opinions.",
+    "narration": "Not-bats are small white flyers, part bat, part not-rabbit, with wings and tiny hands, oversized ears and a pink ringed tail. They nest in the calcite curtains and sing to the stone, and the stone answers in glyphs. They age as they sing. A whole life can pass in one song, and at the end of it, they turn to stone.",
     "updates": [
       {
         "chapter": 52,
@@ -241,7 +241,7 @@
     "chapter": 41,
     "image": "/assets/bio/tree-fruit.webp",
     "id": "tree-fruit",
-    "narration": "It tastes like it's tasting you back. Some fruit is meant for seeds. This one was meant for him."
+    "narration": "The tree's fruit is peach-shaped, with arteries under the skin and nectar beading at the stem. It tastes sweet, then sour like tamarind, then burns, and the heat blooms into visions of colored geometry. Spores are for strangers. This fruit is for the one the tree has chosen."
   },
   {
     "name": "Plugtopus",
@@ -253,7 +253,7 @@
     "chapter": 30,
     "image": "/assets/bio/plugtopus.webp",
     "id": "plugtopus",
-    "narration": "Too big for a lamp to find the end of. Alistair went in after Sarah, and it spat him back out.",
+    "narration": "In the flooded vault below the Mouth lives something huge and translucent, outlined in blue-green light that breaks into pink, with long tentacles. It answers song with rings of light. It has kept watch down there for a very long time.",
     "updates": [
       {
         "chapter": 36,
