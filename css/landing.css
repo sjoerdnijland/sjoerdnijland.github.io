@@ -337,3 +337,7 @@ section { padding-block: clamp(var(--space-12), 9vw, var(--space-24)); position:
   .like-img img { opacity: .8; filter: none; }
 }
 @media (prefers-reduced-motion: reduce) { .like, .like-img img { transition: none; } }
+
+.tu-btn--spotify { padding-inline: 12px; color: #1ed760; }
+.tu-btn--spotify svg { width: 22px; height: 22px; display: block; }
+.tu-btn--spotify:hover { border-color: #1ed760; }
