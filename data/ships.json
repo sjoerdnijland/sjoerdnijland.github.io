@@ -9,7 +9,7 @@
     "chapter": 1,
     "image": "/assets/fleet/freya.webp",
     "id": "fns-freya",
-    "narration": "FNS Freya. The flagship. Named for the Norse goddess of fertility and struggle. Settled down on Mairee. Surrounded by a mountain range called the Sickle. Repurposed as a village. The Homestead.",
+    "narration": "The FNS Freya was the flagship of the fleet, named for the Norse goddess of fertility and struggle. She was set down on Mairee, in the Sickle, and repurposed as the Homestead: FreyOps Central, Comms-Bay, the Homestead Dome, the stasis bay, schools, mess halls and the hexagonal hab blocks are all hers.",
     "updates": [
       {
         "chapter": 43,
@@ -32,7 +32,7 @@
     "chapter": 2,
     "image": "/assets/fleet/brisinger.webp",
     "id": "fns-brisinger",
-    "narration": "FNS Brisinger. The last ship through the door before it slammed shut. Came out the other side wearing flowers. Do not ask. Do not board.",
+    "narration": "The FNS Brisinger was the last ship through the Fold before it collapsed. Contact was lost in the transit, and her status stayed unknown until she reappeared over Mairee. She came out the other side wearing flowers.",
     "updates": [
       {
         "chapter": 27,
@@ -63,7 +63,7 @@
     "chapter": 1,
     "image": "/assets/fleet/dainn.webp",
     "id": "fns-dáinn",
-    "narration": "FNS Dáinn. The toolbox. Reactors. Ore processors. The engines of the next century. Without her, it's back to Stone Age.",
+    "narration": "The FNS Dáinn carries the colony's heavy industry: ore processors and reactor parts for the Plateau. She is also home to the Stingray shuttle, the Orrery lab, the mess halls and the Tank. Without her, the colony would be back to the Stone Age.",
     "updates": [
       {
         "chapter": 29,
@@ -86,7 +86,7 @@
     "chapter": 2,
     "image": "/assets/fleet/yggdrasil.webp",
     "id": "fns-yggdrasil",
-    "narration": "FNS Yggdrasil. The Tree. Cut into pieces to prop up the ceiling. Her roots became the Homestead. Her leaf became the Delta camp. Her trunk became Orbital Command. Whoever named her was an optimist."
+    "narration": "The FNS Yggdrasil arrived first, to establish the bridgehead at Mairee, and was then taken apart for the orbital network. Her root rings went to the Homestead, her leaf became the Delta camp, and her trunk became Orbital Command. Whoever named her was an optimist."
   },
   {
     "name": "FNS Ivaldi",
@@ -98,7 +98,7 @@
     "chapter": 3,
     "image": "/assets/fleet/ivaldi.webp",
     "id": "fns-ivaldi",
-    "narration": "FNS Ivaldi. The Anvil. Dropped onto the Plateau and told to stay there. The Smiths live in her belly now. They built a temple in the basement. Of course they did.",
+    "narration": "The FNS Ivaldi is the industrial ship, set down on the Plateau to become the Ivaldi Operations Base. She houses the Maw ore processor and the Smiths' secret chambers, the Star Chamber and the Anchor among them.",
     "updates": [
       {
         "chapter": 28,
@@ -117,7 +117,7 @@
     "chapter": 5,
     "image": "/assets/fleet/bygul-trjegul.webp",
     "id": "fns-bygul",
-    "narration": "FNS Bygul. Two million tons of cargo, tethered in orbit, waiting patiently to be unloaded. Patiently is generous. Her captain is not.",
+    "narration": "The FNS Bygul is one of two cargo haulers of two million tons each, tethered to Orbital Command. She carries the botanical cargo meant for the Delta. Her captain, Jin Laris, keeps asking, politely, when it can come down.",
     "updates": [
       {
         "chapter": 47,
@@ -135,7 +135,7 @@
     "chapter": 5,
     "image": "/assets/fleet/bygul-trjegul.webp",
     "id": "fns-trjegul",
-    "narration": "FNS Trjegul. Bygul's twin. Same cargo. Different captain — the one who reads the Fleet Charter at the Directorate on an open channel. Patience ran out about a click ago.",
+    "narration": "The FNS Trjegul is the Bygul's twin, tethered to Orbital Command with the same cargo. Her captain, Mei Chezin, read the Fleet Charter to the Directorate on an open channel.",
     "updates": [
       {
         "chapter": 47,
@@ -157,7 +157,7 @@
     "chapter": 4,
     "image": "/assets/fleet/mimir.webp",
     "id": "fns-mimir",
-    "narration": "FNS Mimir. Sol side. We sing for her in the dark. She does not hear us. Frank's son is aboard. He still writes."
+    "narration": "The FNS Mimir is one of the Stragglers, the ships still on the Sol side when the Fold collapsed. Every night the colony sings for the ships left behind. They cannot hear it."
   },
   {
     "name": "FNS Alsvin",
@@ -169,7 +169,7 @@
     "chapter": 4,
     "image": "/assets/fleet/alsvin.webp",
     "id": "fns-alsvin",
-    "narration": "FNS Alsvin. The fabrication ship. Oliver's mother boarded her for the next transit. There was no next transit. She is still aboard. Probably.",
+    "narration": "The FNS Alsvin is the fabrication ship assigned to orbital components, and one of the Stragglers caught on the Sol side. Oliver's mother, Laura Savannen, is aboard her, and so is Frank Muro's son, Mo.",
     "icon": "alsvin"
   },
   {
@@ -182,7 +182,7 @@
     "chapter": 4,
     "image": "/assets/fleet/muninn.webp",
     "id": "fns-muninn",
-    "narration": "FNS Muninn. The eyes we don't have. Lost to the Fold. The reason we don't know what the spore storms are going to do until they are already doing it."
+    "narration": "The FNS Muninn is a sensor and science vessel, one of the Stragglers left on the Sol side. Without her, the colony is mostly blind to Mairee's weather and its spore storms."
   },
   {
     "name": "FNS Hugin",
@@ -194,7 +194,7 @@
     "chapter": 4,
     "image": "/assets/fleet/hugin.webp",
     "id": "fns-hugin",
-    "narration": "FNS Hugin. Muninn's twin. Also lost. We are now a colony of very thoughtful guesses."
+    "narration": "The FNS Hugin is the second science vessel, also caught on the Sol side. Without her and the Muninn, exploring the rest of the Yreus system will have to wait."
   },
   {
     "name": "Stingray",
@@ -206,7 +206,7 @@
     "chapter": 6,
     "image": "/assets/fleet/stingray.webp",
     "id": "stingray",
-    "narration": "Stingray. Built to absorb light and questions. When somebody needs to look at something nobody is supposed to look at, this is what they take out.",
+    "narration": "The Stingray is the Dáinn's shuttle: sleek, black, broad-winged, built to absorb light and radar. Alistair Hale flies her, and she was the ship sent to look at the Brisinger.",
     "updates": [
       {
         "chapter": 35,
@@ -229,7 +229,7 @@
     "chapter": 6,
     "image": "/assets/fleet/depeche.webp",
     "id": "depeche",
-    "narration": "Depeche. Corbin's ride. Black. Quiet. Punctual. Her arrival is never good news.",
+    "narration": "The Depeche is Ulre Corbin's personal shuttle, black and quiet, able to travel the Corridor. When she arrives, it is rarely good news.",
     "icon": "depeche"
   },
   {
@@ -242,7 +242,7 @@
     "chapter": 7,
     "image": "/assets/fleet/beetle.webp",
     "id": "beetle",
-    "narration": "Beetle. Nabiha's shuttle. Small. Ugly. Indestructible. Pilots love her. Engineers do not.",
+    "narration": "The Beetle is a light shuttle flown by Nabiha Al-Fahim and built for scouting terrain. Small, ugly and very hard to break.",
     "icon": "beetle"
   },
   {
@@ -255,7 +255,7 @@
     "chapter": 7,
     "image": "/assets/fleet/vanguard.webp",
     "id": "vanguard",
-    "narration": "Vanguard. Bellamy's gun. A small escort with teeth, parked on Orbital Command. Brought out when the Directorate has run out of polite words.",
+    "narration": "The Vanguard is an escort shuttle stationed on Orbital Command, armed, and brought out when the Directorate has run out of polite words.",
     "updates": [
       {
         "chapter": 47,
@@ -273,7 +273,7 @@
     "chapter": 43,
     "image": "/assets/fleet/valkyries.webp",
     "id": "valkyries",
-    "narration": "A town built to be packed up. Nine angels to carry it. On the night it mattered, three of them got off the ground.",
+    "narration": "The Valkyries are the heavy-lift craft built to take the Homestead apart piece by piece and carry it away, each the size of a small chapel, named for the women who carried the fallen from the battlefield. On the night it mattered, three of the nine got off the ground.",
     "updates": [
       {
         "chapter": 43,

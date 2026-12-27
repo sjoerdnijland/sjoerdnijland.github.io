@@ -9,7 +9,7 @@
     "chapter": 2,
     "image": "/assets/char/ulre_corbin.webp",
     "id": "the-directorate",
-    "narration": "The emergency government. Controls food. Water. Medicine. Shelter. The air. Your neurochemistry. That's right. Tells you that everything is going to be okay, and waits for you to believe it.",
+    "narration": "The Directorate is the emergency government Ulre Corbin set up under the Emergency Suppression Protocol. Through the Grid it controls food, water, medicine and shelter, and it keeps order with the Guardian corps and the Eyewyn surveillance network. Westhoff, Vilde and the Caldera resistance stand against it.",
     "updates": [
       {
         "chapter": 34,
@@ -27,7 +27,7 @@
     "chapter": 9,
     "image": "/assets/char/raj_gupta.webp",
     "id": "the-seiðr",
-    "narration": "The visitors is what we called them. And it is what they called us. They wear our crew like clothes. They are not united. Neither are we. Æzal wants to spread. Gabræl wants to preserve. They disagree on us politely.",
+    "narration": "The Seiðr are beings from another dimension who came through the Fold with the Brisinger's crew. They exist as currents of consciousness and live by joining a host. They are not one faction: Æzal wants to spread, Gabræl wants to preserve, and they disagree about what to do with us.",
     "updates": [
       {
         "chapter": 31,
@@ -53,7 +53,7 @@
     "chapter": 11,
     "image": "/assets/factions/masons.webp",
     "id": "guild-of-masons-order-of-magicians",
-    "narration": "A brotherhood hiding inside a mining crew. Smiths swing the hammers. Runemasters read the stars. They have ritual. They have a sarcophagus. They have decided what happens on the Plateau."
+    "narration": "The Smiths and the Runemasters are a secret society inside the Ivaldi mining crew. The Smiths do the work; the Runemasters lead. They keep a hidden ritual chamber deep in the base, and on the Plateau, they hold real power."
   },
   {
     "name": "SMILE",
@@ -65,7 +65,7 @@
     "chapter": 29,
     "image": "/assets/factions/SMILE.webp",
     "id": "smile",
-    "narration": "Two dots and a curve. Somebody's idea of a joke. Somebody died with it up his sleeve.",
+    "narration": "SMILE is a hidden network whose sign is a smiley etched into a carbon-fiber shim. Malewicz died with one sewn into his cuff, and his last words named it: Smile, Sovereign, Mind, Liberty Exodus. The shim holds brain profiles threaded with a second, golden network. Quartermaster Gail wants to know how deep it goes.",
     "updates": [
       {
         "chapter": 33,
@@ -91,7 +91,7 @@
     "chapter": 10,
     "image": "/assets/locations/caldera-camp.webp",
     "id": "the-caldera-resistance",
-    "narration": "The deserters. The ones who walked off the colony's payroll and into the jungle. Thieman runs the place. Sarah Farley runs the perimeter. The map says they don't exist. The map is several clicks behind."
+    "narration": "The Caldera Resistance is a community of colonists who walked out on the Directorate and settled in a hidden volcanic valley in the jungle. Marco Thieman leads it; Sarah Farley holds the perimeter. Officially, it doesn't exist."
   },
   {
     "name": "Orbital Command",
@@ -103,7 +103,7 @@
     "chapter": 3,
     "image": "/assets/char/eva_bellamy.webp",
     "id": "orbital-command",
-    "narration": "Bellamy's domain. The Corridor. The patrol craft. The haulers. Officially neutral. In practice — leaning whichever way the Director needs them to lean. She has good wine and bad nights.",
+    "narration": "Orbital Command oversees every asset in orbit: the Corridor, the Vanguard patrol craft, the relay stations and the haulers. It is effectively Eva Bellamy's, and she backs Corbin's system for practical reasons.",
     "icon": "orbital-command"
   },
   {
@@ -116,7 +116,7 @@
     "chapter": null,
     "image": "/assets/factions/fleet-logistics-command.webp",
     "id": "fleet-logistics-command",
-    "narration": "The Northern Alliance Logistics Guard, they called it. Orban commmand controlled both the assets and the ones protecting it. Operational Excellence. The Guard was supposed to control the goods, not the people. Until, well, the operation went, not so excellent."
+    "narration": "The Fleet Logistics Guard was a Northern Alliance security guild, formed while the Freya Fleet was being built to protect its stockpiles, yards, shipments and transit slots. Corruption had reached almost every supply chain then. The Guard was meant to protect the goods. It ended up guarding the people too."
   },
   {
     "name": "The Quorum",
@@ -128,7 +128,7 @@
     "chapter": 34,
     "image": "/assets/factions/the-quorum.webp",
     "id": "the-quorum",
-    "narration": "Nine votes, a veto, and a man reading clauses like his own autopsy. Democracy, at last. Hold the applause. They didn't."
+    "narration": "The Quorum is the governing body of the Freya Fleet and the Mairee Colony. Commander Vilde called it at dawn on the thirty-sixth click after the Unfolding, in the Freydome, and it took executive authority from the Directorate. Its seated captains and chiefs each hold a vote."
   },
   {
     "name": "The Sorsces",
@@ -140,7 +140,7 @@
     "chapter": 39,
     "image": "/assets/factions/the-sorsces.webp",
     "id": "the-sorsces",
-    "narration": "Someone was here before us. They dug. They took something. Then they stopped.",
+    "narration": "The Sorsces were on Mairee before us. In the jungle and under the caldera they left ruins, stairs for feet unlike ours, barbed scripts and machines that were grown as much as built. Their dead are found sealed in resin or sitting inside their machines.",
     "updates": [
       {
         "chapter": 50,
