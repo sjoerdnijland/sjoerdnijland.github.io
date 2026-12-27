@@ -302,6 +302,16 @@
     if (!audio.paused) raf = requestAnimationFrame(tick);
   }
 
+  // email gate (C.gate): only Maireean Citizens can play; the text stays readable
+  const gated = () => C.gate && window.FoldGate && !window.FoldGate.isSubscribed();
+  let gateOpen = false;
+  audio.addEventListener('play', () => {
+    if (!gated()) return;
+    audio.pause();
+    if (gateOpen) return; gateOpen = true;
+    window.FoldGate.show({ context: 'default', heading: C.gate.heading, body: C.gate.body, readerState: 'Currently reading' })
+      .then(() => { gateOpen = false; audio.play(); }).catch(() => { gateOpen = false; });
+  });
   function play() { audio.play(); }
   function toggle() { audio.paused ? play() : audio.pause(); }
   audio.addEventListener('play', () => { $('ic-play').toggleAttribute('hidden', true); $('ic-pause').toggleAttribute('hidden', false); $('play').setAttribute('aria-label', T.pause); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); });
