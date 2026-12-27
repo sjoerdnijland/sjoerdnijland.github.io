@@ -7,6 +7,9 @@ SCENES = [['n01', '/assets/listen/prologue/scene-1.webp'], ['n02', '/assets/list
           ['n12', '/assets/listen/prologue/scene-5.webp'], ['n13', '/assets/listen/prologue/scene-6.webp'],
           ['n14', '/assets/listen/prologue/scene-7.webp'], ['n17', '/assets/listen/prologue/scene-8.webp']]
 
+SPOTIFY = 'https://open.spotify.com/show/7evRZ3Jv1RSArcuPvjMuh3'
+SPOTIFY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zm4.8 15.15a.66.66 0 0 1-.9.22c-2.47-1.5-5.58-1.85-9.24-1.01a.66.66 0 1 1-.29-1.28c4-.92 7.44-.52 10.21 1.17.31.19.41.6.22.9zm1.28-2.85a.82.82 0 0 1-1.13.27c-2.83-1.74-7.14-2.24-10.48-1.23a.82.82 0 1 1-.48-1.57c3.82-1.16 8.57-.6 11.82 1.4.39.24.51.74.27 1.13zm.11-2.97C14.8 8.81 9.2 8.62 5.96 9.6a.98.98 0 1 1-.57-1.88c3.72-1.13 9.9-.91 13.8 1.4a.98.98 0 0 1-1 1.69z"/></svg>'
+
 EPISODES = [   # English playthrough, in story order
   dict(page='listen/prologue/index.html', href='/listen/prologue/', label='Prologue', short='Prologue', title='Orbital Three “The Ears”'),
   dict(page='listen/chapter-1/index.html', href='/listen/chapter-1/', label='Chapter 1 · Scene 1', short='Ch. 1 · Scene 1', title='Assembly'),
@@ -171,6 +174,7 @@ TPL = """<!doctype html>
     </div>
     <button class="start" id="start" type="button">{start}</button>
     <p class="hint">{hint}</p>
+{pod_link}
 {ep_nav}
     <div id="hero-extra"></div>
   </header>
@@ -246,7 +250,8 @@ for path, p in PAGES.items():
                       f'    {prev_html}')
     else:
         after_html = f'    {p["after"]}<br/>\n    <a href="{p["after_link"][0]}">{p["after_link"][1]}</a>'
-    out = TPL.format(V_JS=ver('js/listen.js'), V_CSS=ver('css/listen.css'), ep_nav=nav, after_html=after_html,
+    pod_link = (f'    <a class="pod-link" href="{SPOTIFY}" target="_blank" rel="noopener">{SPOTIFY_SVG}<span>Also on Spotify</span></a>' if idx is not None else '')
+    out = TPL.format(V_JS=ver('js/listen.js'), V_CSS=ver('css/listen.css'), ep_nav=nav, pod_link=pod_link, after_html=after_html,
         robots=('<meta name="robots" content="noindex"/>' if idx is None else f'<link rel="canonical" href="https://the-unfolding.net/{path[:-10]}"/>'),
         lang=p['lang'], title=p['title'], desc=p['desc'], brand=p['brand'], kind=p['kind'], label=p['label'],
         heading=p['heading'], icon=p['icon'], opener=p['opener'], start=p['start'], hint=p['hint'],
@@ -306,6 +311,7 @@ HUB = f"""<!doctype html>
     <p class="hub-lede">The novel, performed by a full cast, scene by scene, with music and sound, and the text following along word by word. New scenes are added as they are finished.</p>
     <a class="start" href="{EPISODES[0]['href']}">Start from the beginning</a>
     <p class="hint">Best with headphones. Each scene plays on into the next.</p>
+    <a class="pod-link pod-link--big" href="{SPOTIFY}" target="_blank" rel="noopener">{SPOTIFY_SVG}<span>Follow the podcast on Spotify</span></a>
   </header>
   <main>
     <ol class="ep-list">
