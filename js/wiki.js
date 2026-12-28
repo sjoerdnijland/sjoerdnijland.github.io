@@ -231,6 +231,7 @@ async function loadSection(section) {
   try {
     const res    = await fetch(section.file);
     section.data = await res.json();
+    if (Array.isArray(section.data)) section.data.forEach(d => { if (d && typeof d === 'object') d._sec = section.tab; });
     // Without the code, Part II entries are left out entirely (not just scrambled)
     if (!PART2_OPEN && Array.isArray(section.data)) {
       section.data = section.data.filter(d => (parseInt(d.chapter, 10) || 1) < PART2_FIRST);
@@ -574,7 +575,7 @@ function openModal(item, opts = {}) {
   document.getElementById('detail-overlay').classList.add('open');
   document.body.style.overflow = 'hidden';
 
-  if (item.narration) initModalAudio(item.narration, item.id, item.voice_id);
+  if (item.narration) initModalAudio(item.narration, item.id, item.voice_id, item._sec);
 }
 
 // Chapter-gated renames: names: [{chapter, name}] — the latest one the reader has reached wins.
@@ -651,15 +652,40 @@ function b64ToBlob(b64, mime) {
   return new Blob([arr], { type: mime });
 }
 
-function initModalAudio(text, id, voiceId) {
+// Pre-rendered narrations: data/wiki-audio.json maps "<section>-<id>" to {src, h}.
+// h is a hash of the narration text it was rendered from; if the text has
+// changed since, the file is skipped and the entry falls back to live synthesis.
+let wikiAudioManifest = null;
+const wikiAudioReady = fetch('data/wiki-audio.json')
+  .then(r => r.ok ? r.json() : {})
+  .catch(() => ({}))
+  .then(m => { wikiAudioManifest = m || {}; });
+
+function narrHash(str) {
+  let h = 5381;
+  for (let i = 0; i < str.length; i++) h = ((h * 33) ^ str.charCodeAt(i)) >>> 0;
+  return h.toString(36);
+}
+
+function preRenderedSrc(text, id, sec) {
+  if (!wikiAudioManifest || !id || !sec) return null;
+  const e = wikiAudioManifest[sec + '-' + id];
+  return e && e.h === narrHash(text.trim()) ? e.src : null;
+}
+
+function initModalAudio(text, id, voiceId, sec) {
   stopModalAudio();
   modalAudioText = text;
   modalAudioId = id || text.slice(0, 32);
   modalAudioVoice = voiceId || null;
-  // If we've synthesised this entry before, restore from cache
-  if (narrationBlobCache[modalAudioId]) {
-    attachModalAudio(narrationBlobCache[modalAudioId]);
-  }
+  const reqId = modalAudioId;
+  const useFile = () => {
+    if (reqId !== modalAudioId || modalAudio) return;
+    const src = preRenderedSrc(text, id, sec);
+    if (src) attachModalAudio(src);
+    else if (narrationBlobCache[reqId]) attachModalAudio(narrationBlobCache[reqId]);
+  };
+  if (wikiAudioManifest) useFile(); else wikiAudioReady.then(useFile);
 }
 
 function attachModalAudio(url) {
@@ -715,6 +741,11 @@ async function synthModalAudio() {
 }
 
 function toggleModalAudio() {
+  if (!modalAudio && !wikiAudioManifest) {
+    setPlayBtn('loading');
+    wikiAudioReady.then(() => { if (modalAudio) { setPlayBtn('play'); toggleModalAudio(); } else synthModalAudio(); });
+    return;
+  }
   if (!modalAudio) {
     synthModalAudio();
     return;
