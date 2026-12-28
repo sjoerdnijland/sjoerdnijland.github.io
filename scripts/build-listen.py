@@ -17,6 +17,7 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-1-assets/index.html', href='/listen/chapter-1-assets/', label='Chapter 1 · Uplink', short='Ch. 1 · Uplink', title='Mission Assets'),
   dict(page='listen/chapter-2/index.html', href='/listen/chapter-2/', label='Chapter 2 · Scene 1', short='Ch. 2 · Scene 1', title='The Startend'),
   dict(page='listen/chapter-2-uplink/index.html', href='/listen/chapter-2-uplink/', label='Chapter 2 · Uplink', short='Ch. 2 · Uplink', title='Archival Transcript'),
+  dict(page='listen/chapter-2-scene-2/index.html', href='/listen/chapter-2-scene-2/', label='Chapter 2 · Scene 2', short='Ch. 2 · Scene 2', title='The Wreck'),
 ]
 
 PAGES = {
@@ -189,6 +190,31 @@ PAGES = {
       strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
                'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
       labels={'cix': 'annotation', 'uplink-sys': 'record', 'uplink-head': 'uplink'},
+    )),
+  'listen/chapter-2-scene-2/index.html': dict(
+    lang='en', title='Chapter 2, scene 2, full-cast audio — The Unfolding: Mairee',
+    desc='Listen to the closing scene of Chapter 2 of The Unfolding as a full-cast audio drama: Oliver wakes in the wreck of the Brisinger and finds Læsa. The text follows along word by word.',
+    brand='The Unfolding', kind='Full-cast audio', label='Chapter 2 · Scene 2', heading='The Wreck', icon='homestead', opener='mechanic',
+    start='Listen &amp; read along',
+    hint='About 4 minutes. Best with headphones. Free for Maireean Citizens: sign up with your email to listen. Tap a word to jump there, tap an underlined name for its wiki card, or switch to Focus for one line at a time.',
+    other=None,
+    after='Chapter 2 ends here. The story continues in Chapter 3.', after_link=('/reader.html', 'Keep reading'),
+    bar=dict(region='Audio player', play='Play', seek='Seek', back='Back 10 seconds', speed='Playback speed', follow='Follow', focus='Focus',
+             focus_title='One line at a time, large and easy to read', resume='Back to the voice',
+             scenes='Images', scenes_title='Scene images behind the text (Focus view)'),
+    cfg=dict(
+      data='/data/drama-chapter-2-scene-2.json',
+      gate=dict(heading='ENTER THE FOLD', body='Chapter 2 is for Maireean Citizens. Sign up with your email to keep listening, free.'),
+      names={'narrator': 'Narrator', 'oliver': 'Oliver Savannen', 'laesa': 'Læsa', 'announcer': ''},
+      cast={'oliver': 'oliver-savannen', 'laesa': 'læsa'},
+      heroCast=['oliver-savannen', 'læsa'], heroPlaces=['fns-brisinger'],
+      wikiAliases={'olly': 'oliver-savannen', 'oliver': 'oliver-savannen', 'dusty': 'oliver-savannen', 'læsa': 'læsa', 'brisinger': 'fns-brisinger', 'brisinger’s': 'fns-brisinger'},
+      displayNames={},
+      scenes=[['sc', '/assets/listen/chapter-2-scene-2/scene-wreck.webp'], ['n08', '/assets/listen/chapter-2-scene-2/scene-laesa.webp'], ['n11', '/assets/char/oliver_savannen.webp'], ['l02', '/assets/char/læsa.png'], ['o04', '/assets/char/oliver_savannen.webp'], ['n16', '/assets/char/læsa.png'], ['n18', '/assets/listen/chapter-2-scene-2/scene-run.webp'], ['o07', '/assets/char/oliver_savannen.webp'], ['n20', '/assets/listen/chapter-2-scene-2/scene-run.webp']],
+      media={'title': 'Chapter 2 · Scene 2: The Wreck', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'},
+      strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
+               'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
+      labels={'thought': 'thinking'},
     )),
 }
 
