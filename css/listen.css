@@ -38,6 +38,12 @@ header { text-align: center; margin-bottom: 56px; }
 .line[data-sp="oliver"] { --c: var(--ice); }
 .line[data-sp="next"]   { --c: var(--bloom); }
 .line[data-sp="kaspar"], .line[data-sp="parents"] { --c: var(--iris); }
+.line[data-sp="farley"] { --c: var(--iris); }
+.line[data-sp="reed"]   { --c: var(--ice); }
+.line[data-sp="astrid"] { --c: var(--petal); }
+.line[data-sp="weaver"] { --c: var(--bloom); }
+.line[data-mode="cix"] .txt { font-family: var(--font-display); font-size: .9em; letter-spacing: .01em; color: color-mix(in srgb, var(--ink) 86%, var(--bloom)); }
+.line[data-mode="cix"][data-tn] .term { display: block; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--bloom); }
 .line[data-mode="epigraph"] .txt { font-style: italic; }
 .line[data-mode="epigraph"] { margin-left: 1.2em; margin-right: 1.2em; }
 .line:not([data-sp="narrator"]) { padding-left: 18px; border-left: 1px solid color-mix(in srgb, var(--c) 30%, transparent); }
