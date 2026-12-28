@@ -210,7 +210,7 @@ PAGES = {
       heroCast=['oliver-savannen', 'læsa'], heroPlaces=['fns-brisinger'],
       wikiAliases={'olly': 'oliver-savannen', 'oliver': 'oliver-savannen', 'dusty': 'oliver-savannen', 'læsa': 'læsa', 'brisinger': 'fns-brisinger', 'brisinger’s': 'fns-brisinger'},
       displayNames={},
-      scenes=[['sc', '/assets/listen/chapter-2-scene-2/scene-wreck.webp'], ['n08', '/assets/listen/chapter-2-scene-2/scene-laesa.webp'], ['n11', '/assets/char/oliver_savannen.webp'], ['l02', '/assets/char/læsa.png'], ['o04', '/assets/char/oliver_savannen.webp'], ['n16', '/assets/char/læsa.png'], ['n18', '/assets/listen/chapter-2-scene-2/scene-run2.webp'], ['o07', '/assets/char/oliver_savannen.webp'], ['n20', '/assets/listen/chapter-2-scene-2/scene-run2.webp']],
+      scenes=[['sc', '/assets/listen/chapter-2-scene-2/scene-wreck.webp'], ['n08', '/assets/listen/chapter-2-scene-2/scene-laesa.webp'], ['n11', '/assets/char/oliver_savannen.webp'], ['l02', '/assets/char/læsa.png'], ['o04', '/assets/char/oliver_savannen.webp'], ['n16', '/assets/char/læsa.png'], ['n18', '/assets/listen/chapter-2-scene-2/scene-run3.webp'], ['o07', '/assets/char/oliver_savannen.webp'], ['n20', '/assets/listen/chapter-2-scene-2/scene-run3.webp']],
       media={'title': 'Chapter 2 · Scene 2: The Wreck', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'},
       strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
                'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
