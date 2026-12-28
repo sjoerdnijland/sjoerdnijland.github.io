@@ -16,6 +16,7 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-1-scene-2/index.html', href='/listen/chapter-1-scene-2/', label='Chapter 1 · Scene 2', short='Ch. 1 · Scene 2', title='The Hearth'),
   dict(page='listen/chapter-1-assets/index.html', href='/listen/chapter-1-assets/', label='Chapter 1 · Uplink', short='Ch. 1 · Uplink', title='Mission Assets'),
   dict(page='listen/chapter-2/index.html', href='/listen/chapter-2/', label='Chapter 2 · Scene 1', short='Ch. 2 · Scene 1', title='The Startend'),
+  dict(page='listen/chapter-2-uplink/index.html', href='/listen/chapter-2-uplink/', label='Chapter 2 · Uplink', short='Ch. 2 · Uplink', title='Archival Transcript'),
 ]
 
 PAGES = {
@@ -163,6 +164,31 @@ PAGES = {
       strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
                'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
       labels={'thought': 'thinking', 'memory': 'remembered'},
+    )),
+  'listen/chapter-2-uplink/index.html': dict(
+    lang='en', title='Chapter 2, Uplink: Archival Transcript, full-cast audio — The Unfolding: Mairee',
+    desc='Listen to the archival transcript in Chapter 2 of The Unfolding: the final review where the mission chose its home on Mairee, as a full-cast audio drama with the text following along word by word.',
+    brand='The Unfolding', kind='Full-cast audio', label='Chapter 2 · Uplink', heading='Archival Transcript', icon='orbital-command', opener='mechanic',
+    start='Listen &amp; read along',
+    hint='About 14 minutes. Best with headphones. Free for Maireean Citizens: sign up with your email to listen. Tap a word to jump there, tap an underlined name for its wiki card, or switch to Focus for one line at a time.',
+    other=None,
+    after='The story continues in the next scene.', after_link=('/reader.html', 'Keep reading'),
+    bar=dict(region='Audio player', play='Play', seek='Seek', back='Back 10 seconds', speed='Playback speed', follow='Follow', focus='Focus',
+             focus_title='One line at a time, large and easy to read', resume='Back to the voice',
+             scenes='Images', scenes_title='Scene images behind the text (Focus view)'),
+    cfg=dict(
+      data='/data/drama-chapter-2-uplink.json',
+      gate=dict(heading='ENTER THE FOLD', body='Chapter 2 is for Maireean Citizens. Sign up with your email to keep listening, free.'),
+      names={'narrator': 'Narrator', 'farley': 'Prof. Adrian Farley', 'reed': 'Gen. Dennis Reed', 'astrid': 'Cmdr. Astrid Vilde', 'weaver': 'CIX Weaver', 'announcer': ''},
+      cast={'farley': 'adrian-farley', 'reed': 'dennis-reed', 'astrid': 'astrid-vilde'},
+      heroCast=['astrid-vilde', 'dennis-reed', 'adrian-farley'], heroPlaces=['the-delta', 'the-plateau', 'the-sickle', 'shimmercat'],
+      wikiAliases={'delta': 'the-delta', 'plateau': 'the-plateau', 'sickle': 'the-sickle', 'mrs': 'the-myco-rhizomic-system-mrs', 'myco-rhizomic': 'the-myco-rhizomic-system-mrs', 'corbin': 'ulre-corbin', 'freya': 'fns-freya', 'vilde': 'astrid-vilde', 'reed': 'dennis-reed', 'farley': 'adrian-farley', 'adrian': 'adrian-farley', 'mairee': 'mairee', 'shimmercat': 'shimmercat'},
+      displayNames={},
+      scenes=[['up', '/assets/locations/mairee.webp'], ['t01', '/assets/locations/delta.webp'], ['t07', '/assets/bio/spore-storms.webp'], ['t08', '/assets/bio/shimmercat.webp'], ['t13', '/assets/fleet/ivaldi.webp'], ['t23', '/assets/fleet/freya.webp'], ['t34a', '/assets/locations/theleaf.webp'], ['t39', '/assets/char/ulre_corbin.webp'], ['t45', '/assets/locations/homestead-dome.webp'], ['e02', '/assets/locations/delta.webp'], ['e03', '/assets/bio/fanged-bloom.webp']],
+      media={'title': 'Chapter 2 · Uplink: Archival Transcript', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'},
+      strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
+               'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
+      labels={'cix': 'annotation', 'uplink-sys': 'record', 'uplink-head': 'uplink'},
     )),
 }
 
