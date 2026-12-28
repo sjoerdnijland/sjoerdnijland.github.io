@@ -2122,13 +2122,19 @@ function joinFoldToContinue(next) {
 }
 
 // Chapters with a full-cast episode: every listen/narrate control opens the episode instead of the single-voice narration.
-const FULL_CAST = { 0: '/listen/prologue/', 1: '/listen/chapter-1/' };
+const FULL_CAST = { 0: '/listen/prologue/', 1: '/listen/chapter-1/', 2: '/listen/chapter-2/' };
 function fullCastHref(pid) {
   if (FULL_CAST[currentChapter] === undefined) return null;
   if (currentChapter === 1 && pid) {
     const s = getSceneForPara(pid);
     if (/assets/i.test((sceneMeta[s] && sceneMeta[s].place) || '')) return '/listen/chapter-1-assets/';
     if (s > 1) return '/listen/chapter-1-scene-2/';
+  }
+  if (currentChapter === 2 && pid) {
+    // scene 1 = epigraph + depot; 3–6 = "Before the wreck" epigraph, the archival transcript and its closing epigraph; 7+ = the wreck
+    const s = getSceneForPara(pid);
+    if (s >= 7) return '/listen/chapter-2-scene-2/';
+    if (s >= 3) return '/listen/chapter-2-uplink/';
   }
   return FULL_CAST[currentChapter];
 }
