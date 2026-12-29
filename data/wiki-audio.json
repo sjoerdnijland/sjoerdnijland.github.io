@@ -415,12 +415,436 @@
 "src": "/assets/audio/wiki/factions-the-sorsces.mp3?v=1",
 "h": "119jq6j"
 },
+"items-aquaqu-g3": {
+"src": "/assets/audio/wiki/items-aquaqu-g3.mp3?v=1",
+"h": "rea2k4"
+},
+"items-braid-pin": {
+"src": "/assets/audio/wiki/items-braid-pin.mp3?v=1",
+"h": "cbrv6f"
+},
+"items-cix-contained-intelligence-executor": {
+"src": "/assets/audio/wiki/items-cix-contained-intelligence-executor.mp3?v=1",
+"h": "nqn4fl"
+},
 "items-cog-egg": {
 "src": "/assets/audio/wiki/items-cog-egg.mp3?v=1",
 "h": "1hac9qm"
 },
+"items-eyewyn-orbs": {
+"src": "/assets/audio/wiki/items-eyewyn-orbs.mp3?v=1",
+"h": "1aqyfyb"
+},
+"items-fumefigs": {
+"src": "/assets/audio/wiki/items-fumefigs.mp3?v=1",
+"h": "1i4admd"
+},
+"items-gravitic-suppressor": {
+"src": "/assets/audio/wiki/items-gravitic-suppressor.mp3?v=1",
+"h": "nz6op2"
+},
+"items-handheld-suppressor": {
+"src": "/assets/audio/wiki/items-handheld-suppressor.mp3?v=1",
+"h": "azb51j"
+},
+"items-hopper": {
+"src": "/assets/audio/wiki/items-hopper.mp3?v=1",
+"h": "1i5cbsd"
+},
+"items-köldur-exosuit": {
+"src": "/assets/audio/wiki/items-koldur-exosuit.mp3?v=1",
+"h": "b0g56p"
+},
+"items-lywyn": {
+"src": "/assets/audio/wiki/items-lywyn.mp3?v=1",
+"h": "1ppu8f6"
+},
+"items-mag-rope": {
+"src": "/assets/audio/wiki/items-mag-rope.mp3?v=1",
+"h": "1g5t46t"
+},
+"items-maggy": {
+"src": "/assets/audio/wiki/items-maggy.mp3?v=1",
+"h": "cm0ypy"
+},
+"items-nutrient-paste-nutripaste": {
+"src": "/assets/audio/wiki/items-nutrient-paste-nutripaste.mp3?v=1",
+"h": "bvced6"
+},
+"items-pep": {
+"src": "/assets/audio/wiki/items-pep.mp3?v=1",
+"h": "1so7f0x"
+},
+"items-rad-koldur": {
+"src": "/assets/audio/wiki/items-rad-koldur.mp3?v=1",
+"h": "1tclpvz"
+},
+"items-scitter": {
+"src": "/assets/audio/wiki/items-scitter.mp3?v=1",
+"h": "1rwhrhh"
+},
+"items-shaggy": {
+"src": "/assets/audio/wiki/items-shaggy.mp3?v=1",
+"h": "gsgtje"
+},
+"items-shuvs": {
+"src": "/assets/audio/wiki/items-shuvs.mp3?v=1",
+"h": "1llzrpd"
+},
+"items-smashout": {
+"src": "/assets/audio/wiki/items-smashout.mp3?v=1",
+"h": "1ybqfh1"
+},
+"items-smile-shim": {
+"src": "/assets/audio/wiki/items-smile-shim.mp3?v=1",
+"h": "cy90zb"
+},
 "items-the-grid-cog": {
 "src": "/assets/audio/wiki/items-the-grid-cog.mp3?v=1",
 "h": "m4w3lv"
+},
+"items-the-muffle": {
+"src": "/assets/audio/wiki/items-the-muffle.mp3?v=1",
+"h": "6f15ea"
+},
+"items-trestle-board": {
+"src": "/assets/audio/wiki/items-trestle-board.mp3?v=1",
+"h": "98p4ss"
+},
+"items-zups": {
+"src": "/assets/audio/wiki/items-zups.mp3?v=1",
+"h": "1bluw6a"
+},
+"locations-calcite-curtains": {
+"src": "/assets/audio/wiki/locations-calcite-curtains.mp3?v=1",
+"h": "1cjw0fl"
+},
+"locations-caldera-camp": {
+"src": "/assets/audio/wiki/locations-caldera-camp.mp3?v=1",
+"h": "2e1vw9"
+},
+"locations-central-tower": {
+"src": "/assets/audio/wiki/locations-central-tower.mp3?v=1",
+"h": "13ekp9s"
+},
+"locations-comms-bay": {
+"src": "/assets/audio/wiki/locations-comms-bay.mp3?v=1",
+"h": "1op26u0"
+},
+"locations-drop-four": {
+"src": "/assets/audio/wiki/locations-drop-four.mp3?v=1",
+"h": "kv8rmk"
+},
+"locations-freya-harbor-port": {
+"src": "/assets/audio/wiki/locations-freya-harbor-port.mp3?v=1",
+"h": "1yujwmz"
+},
+"locations-freyops-central": {
+"src": "/assets/audio/wiki/locations-freyops-central.mp3?v=1",
+"h": "1l4v55v"
+},
+"locations-fruit-cavern": {
+"src": "/assets/audio/wiki/locations-fruit-cavern.mp3?v=1",
+"h": "1voujom"
+},
+"locations-ginnunga-gap": {
+"src": "/assets/audio/wiki/locations-ginnunga-gap.mp3?v=1",
+"h": "1ja8wfg"
+},
+"locations-glyph-corridor": {
+"src": "/assets/audio/wiki/locations-glyph-corridor.mp3?v=1",
+"h": "iomq3j"
+},
+"locations-gravity-bridge": {
+"src": "/assets/audio/wiki/locations-gravity-bridge.mp3?v=1",
+"h": "10snmlb"
+},
+"locations-homestead-dome": {
+"src": "/assets/audio/wiki/locations-homestead-dome.mp3?v=1",
+"h": "mc2q02"
+},
+"locations-ivaldi-deep": {
+"src": "/assets/audio/wiki/locations-ivaldi-deep.mp3?v=1",
+"h": "rhnyox"
+},
+"locations-kepler-array": {
+"src": "/assets/audio/wiki/locations-kepler-array.mp3?v=1",
+"h": "1w4v186"
+},
+"locations-mairee": {
+"src": "/assets/audio/wiki/locations-mairee.mp3?v=1",
+"h": "1l9q6ad"
+},
+"locations-muspel": {
+"src": "/assets/audio/wiki/locations-muspel.mp3?v=1",
+"h": "1tewmkw"
+},
+"locations-nefir": {
+"src": "/assets/audio/wiki/locations-nefir.mp3?v=1",
+"h": "adpxgd"
+},
+"locations-orbit-one-the-eyes": {
+"src": "/assets/audio/wiki/locations-orbit-one-the-eyes.mp3?v=1",
+"h": "pdfv35"
+},
+"locations-orbit-two-the-lungs": {
+"src": "/assets/audio/wiki/locations-orbit-two-the-lungs.mp3?v=1",
+"h": "14mdkq1"
+},
+"locations-orbital-command": {
+"src": "/assets/audio/wiki/locations-orbital-command.mp3?v=1",
+"h": "j93qdw"
+},
+"locations-orbital-three-the-ears": {
+"src": "/assets/audio/wiki/locations-orbital-three-the-ears.mp3?v=1",
+"h": "1efy3ie"
+},
+"locations-selenite-tower": {
+"src": "/assets/audio/wiki/locations-selenite-tower.mp3?v=1",
+"h": "nm6wgt"
+},
+"locations-singers-gate": {
+"src": "/assets/audio/wiki/locations-singers-gate.mp3?v=1",
+"h": "1tv0pw8"
+},
+"locations-skinwalls": {
+"src": "/assets/audio/wiki/locations-skinwalls.mp3?v=1",
+"h": "12ph6yk"
+},
+"locations-skuld": {
+"src": "/assets/audio/wiki/locations-skuld.mp3?v=1",
+"h": "1g8amvh"
+},
+"locations-solac": {
+"src": "/assets/audio/wiki/locations-solac.mp3?v=1",
+"h": "1ojfab"
+},
+"locations-solbay": {
+"src": "/assets/audio/wiki/locations-solbay.mp3?v=1",
+"h": "ieyehp"
+},
+"locations-the-anchor": {
+"src": "/assets/audio/wiki/locations-the-anchor.mp3?v=1",
+"h": "18l7n4f"
+},
+"locations-the-caldera": {
+"src": "/assets/audio/wiki/locations-the-caldera.mp3?v=1",
+"h": "l5aa5i"
+},
+"locations-the-corkscrew": {
+"src": "/assets/audio/wiki/locations-the-corkscrew.mp3?v=1",
+"h": "dzecom"
+},
+"locations-the-corridor": {
+"src": "/assets/audio/wiki/locations-the-corridor.mp3?v=1",
+"h": "1pe9le7"
+},
+"locations-the-delta": {
+"src": "/assets/audio/wiki/locations-the-delta.mp3?v=1",
+"h": "168zug4"
+},
+"locations-the-drill": {
+"src": "/assets/audio/wiki/locations-the-drill.mp3?v=1",
+"h": "1co0urw"
+},
+"locations-the-hof": {
+"src": "/assets/audio/wiki/locations-the-hof.mp3?v=1",
+"h": "1bwkz0s"
+},
+"locations-the-keel": {
+"src": "/assets/audio/wiki/locations-the-keel.mp3?v=1",
+"h": "1rcah94"
+},
+"locations-the-leaf": {
+"src": "/assets/audio/wiki/locations-the-leaf.mp3?v=1",
+"h": "1mfeemy"
+},
+"locations-the-map-room": {
+"src": "/assets/audio/wiki/locations-the-map-room.mp3?v=1",
+"h": "mo3i2s"
+},
+"locations-the-mouth": {
+"src": "/assets/audio/wiki/locations-the-mouth.mp3?v=1",
+"h": "bem89j"
+},
+"locations-the-mycotron": {
+"src": "/assets/audio/wiki/locations-the-mycotron.mp3?v=1",
+"h": "2gtjnz"
+},
+"locations-the-not-chamber": {
+"src": "/assets/audio/wiki/locations-the-not-chamber.mp3?v=1",
+"h": "15mp93c"
+},
+"locations-the-orrery": {
+"src": "/assets/audio/wiki/locations-the-orrery.mp3?v=1",
+"h": "r6b21y"
+},
+"locations-the-plateau": {
+"src": "/assets/audio/wiki/locations-the-plateau.mp3?v=1",
+"h": "14m08cw"
+},
+"locations-the-sickle": {
+"src": "/assets/audio/wiki/locations-the-sickle.mp3?v=1",
+"h": "7oerk8"
+},
+"locations-the-star-chamber": {
+"src": "/assets/audio/wiki/locations-the-star-chamber.mp3?v=1",
+"h": "c84ww4"
+},
+"locations-the-tank": {
+"src": "/assets/audio/wiki/locations-the-tank.mp3?v=1",
+"h": "jvddlo"
+},
+"locations-the-wellspring": {
+"src": "/assets/audio/wiki/locations-the-wellspring.mp3?v=1",
+"h": "x5dvcb"
+},
+"locations-the-zaytsev-aperture-fold": {
+"src": "/assets/audio/wiki/locations-the-zaytsev-aperture-fold.mp3?v=1",
+"h": "xbm1mj"
+},
+"locations-urdra": {
+"src": "/assets/audio/wiki/locations-urdra.mp3?v=1",
+"h": "xa75si"
+},
+"locations-verdandi": {
+"src": "/assets/audio/wiki/locations-verdandi.mp3?v=1",
+"h": "qc0jes"
+},
+"locations-ymir": {
+"src": "/assets/audio/wiki/locations-ymir.mp3?v=1",
+"h": "1jofpd8"
+},
+"locations-yreus-station-the-holm": {
+"src": "/assets/audio/wiki/locations-yreus-station-the-holm.mp3?v=1",
+"h": "1a6ijm3"
+},
+"locations-ysk": {
+"src": "/assets/audio/wiki/locations-ysk.mp3?v=1",
+"h": "15u9zue"
+},
+"lore-attunement": {
+"src": "/assets/audio/wiki/lore-attunement.mp3?v=1",
+"h": "1pw4v6m"
+},
+"lore-caldera-impact": {
+"src": "/assets/audio/wiki/lore-caldera-impact.mp3?v=1",
+"h": "efka58"
+},
+"lore-galley-draw-tradition": {
+"src": "/assets/audio/wiki/lore-galley-draw-tradition.mp3?v=1",
+"h": "y9mu19"
+},
+"lore-integration-states": {
+"src": "/assets/audio/wiki/lore-integration-states.mp3?v=1",
+"h": "2jlm2j"
+},
+"lore-legend-of-aezal": {
+"src": "/assets/audio/wiki/lore-legend-of-aezal.mp3?v=1",
+"h": "xifqhz"
+},
+"lore-planetary-acclimatization-syndrome-pas": {
+"src": "/assets/audio/wiki/lore-planetary-acclimatization-syndrome-pas.mp3?v=1",
+"h": "1rrs52c"
+},
+"lore-rook-and-knight": {
+"src": "/assets/audio/wiki/lore-rook-and-knight.mp3?v=1",
+"h": "k67t4e"
+},
+"lore-siday": {
+"src": "/assets/audio/wiki/lore-siday.mp3?v=1",
+"h": "38x69m"
+},
+"lore-smashout": {
+"src": "/assets/audio/wiki/lore-smashout.mp3?v=1",
+"h": "midaxv"
+},
+"lore-the-arval": {
+"src": "/assets/audio/wiki/lore-the-arval.mp3?v=1",
+"h": "3d33y5"
+},
+"lore-the-cog-from-health-tool-to-suppressor": {
+"src": "/assets/audio/wiki/lore-the-cog-from-health-tool-to-suppressor.mp3?v=1",
+"h": "1mablyb"
+},
+"lore-the-dawning": {
+"src": "/assets/audio/wiki/lore-the-dawning.mp3?v=1",
+"h": "mqhs95"
+},
+"lore-the-myco-rhizomic-system-mrs": {
+"src": "/assets/audio/wiki/lore-the-myco-rhizomic-system-mrs.mp3?v=1",
+"h": "1drv6qp"
+},
+"lore-time-system": {
+"src": "/assets/audio/wiki/lore-time-system.mp3?v=1",
+"h": "uyvygc"
+},
+"lore-westhoff-institute": {
+"src": "/assets/audio/wiki/lore-westhoff-institute.mp3?v=1",
+"h": "8nqoxz"
+},
+"ships-beetle": {
+"src": "/assets/audio/wiki/ships-beetle.mp3?v=1",
+"h": "fpy6o3"
+},
+"ships-depeche": {
+"src": "/assets/audio/wiki/ships-depeche.mp3?v=1",
+"h": "1vhd7qi"
+},
+"ships-fns-alsvin": {
+"src": "/assets/audio/wiki/ships-fns-alsvin.mp3?v=1",
+"h": "1icky4g"
+},
+"ships-fns-brisinger": {
+"src": "/assets/audio/wiki/ships-fns-brisinger.mp3?v=1",
+"h": "1imookt"
+},
+"ships-fns-bygul": {
+"src": "/assets/audio/wiki/ships-fns-bygul.mp3?v=1",
+"h": "lwkyku"
+},
+"ships-fns-dáinn": {
+"src": "/assets/audio/wiki/ships-fns-dainn.mp3?v=1",
+"h": "124lsub"
+},
+"ships-fns-freya": {
+"src": "/assets/audio/wiki/ships-fns-freya.mp3?v=1",
+"h": "1dhwr3k"
+},
+"ships-fns-hugin": {
+"src": "/assets/audio/wiki/ships-fns-hugin.mp3?v=1",
+"h": "18guwuj"
+},
+"ships-fns-ivaldi": {
+"src": "/assets/audio/wiki/ships-fns-ivaldi.mp3?v=1",
+"h": "nzyqt2"
+},
+"ships-fns-mimir": {
+"src": "/assets/audio/wiki/ships-fns-mimir.mp3?v=1",
+"h": "1pv38z1"
+},
+"ships-fns-muninn": {
+"src": "/assets/audio/wiki/ships-fns-muninn.mp3?v=1",
+"h": "l2r7jz"
+},
+"ships-fns-trjegul": {
+"src": "/assets/audio/wiki/ships-fns-trjegul.mp3?v=1",
+"h": "1j86i9v"
+},
+"ships-fns-yggdrasil": {
+"src": "/assets/audio/wiki/ships-fns-yggdrasil.mp3?v=1",
+"h": "7bt489"
+},
+"ships-stingray": {
+"src": "/assets/audio/wiki/ships-stingray.mp3?v=1",
+"h": "1eyd18f"
+},
+"ships-valkyries": {
+"src": "/assets/audio/wiki/ships-valkyries.mp3?v=1",
+"h": "1lejg3r"
+},
+"ships-vanguard": {
+"src": "/assets/audio/wiki/ships-vanguard.mp3?v=1",
+"h": "12hbtx2"
 }
 }
