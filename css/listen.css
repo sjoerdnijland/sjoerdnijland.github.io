@@ -43,6 +43,15 @@ header { text-align: center; margin-bottom: 56px; }
 .line[data-sp="astrid"] { --c: var(--petal); }
 .line[data-sp="weaver"] { --c: var(--bloom); }
 .line[data-sp="laesa"]  { --c: var(--bloom); }
+.line[data-sp="ulre"]   { --c: var(--iris); }
+.line[data-sp="bellamy"] { --c: var(--petal); }
+.line[data-sp="ensign"] { --c: var(--ice); }
+.line[data-sp="ben"]    { --c: var(--ice); }
+.line[data-sp="jia"]    { --c: var(--petal); }
+.line[data-sp="dom"]    { --c: var(--bloom); }
+.line[data-sp="whisper"] { --c: var(--iris); }
+.line[data-mode="code"] .txt, .line[data-mode="screen"] .txt { font-family: var(--font-display); font-size: .9em; letter-spacing: .02em; color: color-mix(in srgb, var(--ink) 84%, var(--c)); }
+.line[data-mode="whisper"] .txt, .line[data-mode="glitch"] .txt { font-style: italic; }
 .line[data-mode="sfx"] .txt { font-style: italic; }
 .line[data-mode="cix"] .txt { font-family: var(--font-display); font-size: .9em; letter-spacing: .01em; color: color-mix(in srgb, var(--ink) 86%, var(--bloom)); }
 .line[data-mode="cix"][data-tn] .term { display: block; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--bloom); }

@@ -18,6 +18,10 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-2/index.html', href='/listen/chapter-2/', label='Chapter 2 · Scene 1', short='Ch. 2 · Scene 1', title='The Startend'),
   dict(page='listen/chapter-2-uplink/index.html', href='/listen/chapter-2-uplink/', label='Chapter 2 · Uplink', short='Ch. 2 · Uplink', title='Archival Transcript'),
   dict(page='listen/chapter-2-scene-2/index.html', href='/listen/chapter-2-scene-2/', label='Chapter 2 · Scene 2', short='Ch. 2 · Scene 2', title='The Wreck'),
+  dict(page='listen/chapter-3/index.html', href='/listen/chapter-3/', label='Chapter 3 · Scene 1', short='Ch. 3 · Scene 1', title='Error 410'),
+  dict(page='listen/chapter-3-scene-2/index.html', href='/listen/chapter-3-scene-2/', label='Chapter 3 · Scene 2', short='Ch. 3 · Scene 2', title='Managed Crisis'),
+  dict(page='listen/chapter-3-scene-3/index.html', href='/listen/chapter-3-scene-3/', label='Chapter 3 · Scene 3', short='Ch. 3 · Scene 3', title='Jitter'),
+  dict(page='listen/chapter-3-scene-4/index.html', href='/listen/chapter-3-scene-4/', label='Chapter 3 · Scene 4', short='Ch. 3 · Scene 4', title='Morse Code for Titans'),
 ]
 
 PAGES = {
@@ -217,6 +221,64 @@ PAGES = {
       labels={'thought': 'thinking'},
     )),
 }
+
+def _ch3(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, aliases, scenes, labels, after):
+    return dict(
+    lang='en', title=f'Chapter 3, scene {n}, full-cast audio — The Unfolding: Mairee',
+    desc=desc,
+    brand='The Unfolding', kind='Full-cast audio', label=f'Chapter 3 · Scene {n}', heading=heading, icon=icon, opener='mechanic',
+    start='Listen &amp; read along',
+    hint=f'About {mins} minutes. Best with headphones. Free for Maireean Citizens: sign up with your email to listen. Tap a word to jump there, tap an underlined name for its wiki card, or switch to Focus for one line at a time.',
+    other=None,
+    after=after, after_link=('/reader.html', 'Keep reading'),
+    bar=dict(region='Audio player', play='Play', seek='Seek', back='Back 10 seconds', speed='Playback speed', follow='Follow', focus='Focus',
+             focus_title='One line at a time, large and easy to read', resume='Back to the voice',
+             scenes='Images', scenes_title='Scene images behind the text (Focus view)'),
+    cfg=dict(
+      data=data,
+      gate=dict(heading='ENTER THE FOLD', body='Chapter 3 is for Maireean Citizens. Sign up with your email to keep listening, free.'),
+      names=dict({'narrator': 'Narrator', 'announcer': ''}, **names),
+      cast=cast, heroCast=heroCast, heroPlaces=heroPlaces,
+      wikiAliases=aliases, displayNames={}, scenes=scenes,
+      media={'title': f'Chapter 3 · Scene {n}: {heading}', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'},
+      strings={'play': 'Play', 'pause': 'Pause', 'cast': 'Cast', 'places': 'Places & ships', 'close': 'Close', 'fullEntry': 'Full entry in the wiki →',
+               'tags': {'char': 'Character', 'ship': 'Ship', 'loc': 'Location', 'item': 'Item / Tech', 'ai': 'AI', 'org': 'Faction', 'biology': 'Biology', 'lore': 'Lore'}},
+      labels=labels,
+    ))
+
+L3 = '/assets/listen/chapter-3/'
+PAGES['listen/chapter-3/index.html'] = _ch3('listen/chapter-3/index.html', 1, 'Error 410', 'o3',
+    'Listen to the first scene of Chapter 3 of The Unfolding as a full-cast audio drama: alone on Orbital Three, Frank Muro and his CIX Gary try to reach the Fold. The text follows along word by word.',
+    5, '/data/drama-chapter-3.json',
+    {'frank': 'Frank Muro', 'gary': 'Gary'}, {'frank': 'frank-muro', 'gary': 'gary'},
+    ['frank-muro', 'gary'], ['orbital-three-the-ears', 'yreus-station-the-holm'],
+    {'muro': 'frank-muro', 'frank': 'frank-muro', 'gary': 'gary', 'yreus': 'yreus-station-the-holm', 'fold': 'the-zaytsev-aperture-fold'},
+    [['e01', '/assets/listen/prologue/scene-5.webp'], ['sc', '/assets/locations/ears.webp'], ['n01', '/assets/listen/prologue/scene-1.webp'], ['n03', '/assets/listen/prologue/scene-7.webp'], ['n05', '/assets/locations/ears.webp'], ['f01', '/assets/listen/prologue/scene-2.webp'], ['n11', '/assets/char/frank_muro.webp'], ['n12', '/assets/listen/prologue/scene-8.webp'], ['n13', '/assets/listen/prologue/scene-2.webp'], ['n16', '/assets/listen/prologue/scene-1.webp']],
+    {'gary': 'CIX', 'code': 'console', 'thought': 'thinking'}, 'The story continues in the next scene.')
+PAGES['listen/chapter-3-scene-2/index.html'] = _ch3('listen/chapter-3-scene-2/index.html', 2, 'Managed Crisis', 'freyops',
+    'Listen to the second scene of Chapter 3 of The Unfolding as a full-cast audio drama: in a stripped FreyOps Central, Ulre Corbin and Orbit Controller Eva Bellamy decide what the colony can afford. The text follows along word by word.',
+    8, '/data/drama-chapter-3-scene-2.json',
+    {'ulre': 'Ulre Corbin', 'bellamy': 'Eva Bellamy', 'ensign': 'Ensign'}, {'ulre': 'ulre-corbin', 'bellamy': 'eva-bellamy'},
+    ['ulre-corbin', 'eva-bellamy', 'benjamin-westhoff', 'frank-muro'], ['freyops-central', 'fns-dáinn', 'fns-brisinger', 'orbital-three-the-ears'],
+    {'ulre': 'ulre-corbin', 'corbin': 'ulre-corbin', 'bellamy': 'eva-bellamy', 'westhoff': 'benjamin-westhoff', 'ben’s': 'benjamin-westhoff', 'muro': 'frank-muro', 'dáinn': 'fns-dáinn', 'brisinger': 'fns-brisinger', 'bris': 'fns-brisinger', 'bygul': 'fns-bygul', 'trjegul': 'fns-trjegul', 'grid': 'the-grid-cog'},
+    [['e01', '/assets/locations/freyops.webp'], ['k01', '/assets/items/the-grid-cog.webp'], ['u01', '/assets/char/ulre_corbin.webp'], ['n10', '/assets/char/eva_bellamy.webp'], ['b03', '/assets/fleet/dainn.webp'], ['u10', '/assets/char/ulre_corbin.webp'], ['n15', '/assets/fleet/brisinger.webp'], ['b06', '/assets/char/eva_bellamy.webp'], ['u13', '/assets/char/ulre_corbin.webp'], ['n19', '/assets/locations/ears.webp'], ['b09', '/assets/char/frank_muro.webp'], ['u18', '/assets/char/ulre_corbin.webp'], ['b12', '/assets/char/eva_bellamy.webp'], ['n27', '/assets/locations/freyops.webp']],
+    {'holo': 'holoscreen', 'screen': 'on screen', 'thought': 'thinking'}, 'The story continues in the next scene.')
+PAGES['listen/chapter-3-scene-3/index.html'] = _ch3('listen/chapter-3-scene-3/index.html', 3, 'Jitter', 'o3',
+    'Listen to the third scene of Chapter 3 of The Unfolding as a full-cast audio drama: Frank Muro hides a message for the Dáinn in junk code while his CIX starts to dream. The text follows along word by word.',
+    6, '/data/drama-chapter-3-scene-3.json',
+    {'frank': 'Frank Muro', 'gary': 'Gary', 'whisper': ''}, {'frank': 'frank-muro', 'gary': 'gary'},
+    ['frank-muro', 'gary', 'dominic-beltrán'], ['orbital-three-the-ears', 'fns-dáinn'],
+    {'muro': 'frank-muro', 'frank': 'frank-muro', 'gary': 'gary', 'dáinn': 'fns-dáinn', 'beltrán': 'dominic-beltrán', 'westhoff': 'benjamin-westhoff', 'mairee': 'mairee'},
+    [['sc', '/assets/locations/ears.webp'], ['n02', '/assets/fleet/dainn.webp'], ['f02', '/assets/listen/prologue/scene-2.webp'], ['n06', '/assets/listen/prologue/scene-3.webp'], ['n08', '/assets/listen/prologue/scene-4.webp'], ['n11', '/assets/listen/prologue/scene-1.webp'], ['n12', '/assets/listen/prologue/scene-5.webp'], ['n15', '/assets/listen/prologue/scene-2.webp'], ['n16', '/assets/listen/prologue/scene-1.webp']],
+    {'gary': 'CIX', 'glitch': 'syntactic decay', 'code': 'diagnostic screen', 'screen': 'comment line', 'whisper': 'a whisper'}, 'The story continues in the next scene.')
+PAGES['listen/chapter-3-scene-4/index.html'] = _ch3('listen/chapter-3-scene-4/index.html', 4, 'Morse Code for Titans', 'dainn',
+    'Listen to the closing scene of Chapter 3 of The Unfolding as a full-cast audio drama: aboard the Dáinn, Captain Westhoff decodes Muro’s message and decides to knock on the Brisinger’s door with gravity. The text follows along word by word.',
+    8, '/data/drama-chapter-3-scene-4.json',
+    {'ben': 'Ben Westhoff', 'jia': 'Ionie Jia', 'dom': 'Dom Beltrán', 'bellamy': 'Orbital Command'}, {'ben': 'benjamin-westhoff', 'jia': 'ionie-jia', 'dom': 'dominic-beltrán'},
+    ['benjamin-westhoff', 'ionie-jia', 'dominic-beltrán', 'astrid-vilde'], ['fns-dáinn', 'fns-brisinger'],
+    {'westhoff': 'benjamin-westhoff', 'ben': 'benjamin-westhoff', 'jia': 'ionie-jia', 'beltrán': 'dominic-beltrán', 'dom': 'dominic-beltrán', 'bellamy': 'eva-bellamy', 'corbin': 'ulre-corbin', 'vilde': 'astrid-vilde', 'muro': 'frank-muro', 'dáinn': 'fns-dáinn', 'brisinger': 'fns-brisinger', 'bris': 'fns-brisinger'},
+    [['e01', '/assets/fleet/dainn.webp'], ['n01', '/assets/char/benjamin_westhoff.webp'], ['n04', '/assets/char/ionie_jia.webp'], ['w02', '/assets/char/benjamin_westhoff.webp'], ['n10', L3 + 'scene-bridge.webp'], ['n13', L3 + 'scene-gyro2.webp'], ['n14', '/assets/char/dom_beltran.webp'], ['n15', L3 + 'scene-gyro2.webp'], ['w10', '/assets/items/gravitic-suppressor.webp'], ['w13', '/assets/char/astrid_vilde.webp'], ['w15', '/assets/char/benjamin_westhoff.webp'], ['d07', '/assets/char/dom_beltran.webp'], ['w18', L3 + 'scene-gyro2.webp']],
+    {'screen': 'on screen', 'thought': 'thinking'}, 'Chapter 3 ends here. The story continues in Chapter 4.')
 
 TPL = """<!doctype html>
 <html lang="{lang}">

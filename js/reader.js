@@ -2122,7 +2122,7 @@ function joinFoldToContinue(next) {
 }
 
 // Chapters with a full-cast episode: every listen/narrate control opens the episode instead of the single-voice narration.
-const FULL_CAST = { 0: '/listen/prologue/', 1: '/listen/chapter-1/', 2: '/listen/chapter-2/' };
+const FULL_CAST = { 0: '/listen/prologue/', 1: '/listen/chapter-1/', 2: '/listen/chapter-2/', 3: '/listen/chapter-3/' };
 function fullCastHref(pid) {
   if (FULL_CAST[currentChapter] === undefined) return null;
   if (currentChapter === 1 && pid) {
@@ -2135,6 +2135,13 @@ function fullCastHref(pid) {
     const s = getSceneForPara(pid);
     if (s >= 7) return '/listen/chapter-2-scene-2/';
     if (s >= 3) return '/listen/chapter-2-uplink/';
+  }
+  if (currentChapter === 3 && pid) {
+    // 1–2 = opening epigraph + Orbital Three; 3–4 = epigraph + FreyOps Central; 5 = Orbital Three again; 6+ = epigraph + FNS Dáinn
+    const s = getSceneForPara(pid);
+    if (s >= 6) return '/listen/chapter-3-scene-4/';
+    if (s >= 5) return '/listen/chapter-3-scene-3/';
+    if (s >= 3) return '/listen/chapter-3-scene-2/';
   }
   return FULL_CAST[currentChapter];
 }
