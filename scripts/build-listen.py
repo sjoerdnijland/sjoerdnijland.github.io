@@ -373,11 +373,22 @@ for path, p in PAGES.items():
     p['cfg']['next'] = {k: next_ep[k] for k in ('href', 'label', 'title')} if next_ep else None
     nav = ''
     if idx is not None:
-        steps = []
+        groups = []   # episodes grouped by chapter: a labelled cluster of numbered dots each
         for i, e in enumerate(EPISODES):
-            cur = ' aria-current="page"' if i == idx else ''
-            steps.append(f'<li><a href="{e["href"]}"{cur}><span class="n">{i + 1:02d}</span><span class="l">{e.get("short", e["label"])}</span><span class="t">{e["title"]}</span></a></li>')
-        nav = '    <nav class="ep-steps" aria-label="Episodes"><ol>' + ''.join(steps) + '</ol><a class="ep-all" href="/listen/">All episodes</a></nav>'
+            g = e.get('short', e['label']).split(' · ')[0]
+            if not groups or groups[-1][0] != g: groups.append((g, []))
+            groups[-1][1].append((i, e))
+        cur_e = EPISODES[idx]
+        html = []
+        for g, items in groups:
+            here = any(i == idx for i, _ in items)
+            dots = ''.join(
+                f'<li><a href="{e["href"]}"{" aria-current=\"page\"" if i == idx else ""} aria-label="{e["label"]}: {e["title"]}" data-t="{e["title"]}">'
+                f'<span class="n">{i + 1:02d}</span></a></li>' for i, e in items)
+            html.append(f'<li class="ep-group{" here" if here else ""}"><span class="g">{g}</span><ol>{dots}</ol></li>')
+        nav = ('    <nav class="ep-steps" aria-label="Episodes"><ol class="ep-groups">' + ''.join(html) + '</ol>'
+               f'<p class="ep-now"><span class="l">{cur_e.get("short", cur_e["label"])}</span><span class="t">{cur_e["title"]}</span></p>'
+               '<a class="ep-all" href="/listen/">All episodes</a></nav>')
     prev_html = (f'<a class="up-prev" href="{prev_ep["href"]}" rel="prev">← {prev_ep["label"]} · {prev_ep["title"]}</a>' if prev_ep else '')
     if next_ep:
         after_html = (f'    <p class="up-label">Up next</p><p class="up-title">{next_ep["label"]} · {next_ep["title"]}</p>\n'

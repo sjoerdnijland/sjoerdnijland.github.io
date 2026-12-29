@@ -269,19 +269,26 @@ body.scenes-off #scene { display: none !important; }
 body:not(.focus) #scenes { display: none; }
 
 /* ── episode navigation (playthrough) ── */
-.ep-steps { margin: 34px auto 0; max-width: 620px; }
-.ep-steps ol { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 0; position: relative; }
-.ep-steps li { flex: 1 1 0; min-width: 0; max-width: 200px; position: relative; }
-.ep-steps li + li::before { content: ''; position: absolute; top: 15px; right: calc(50% + 22px); width: calc(100% - 44px); height: 1px; background: rgba(255,255,255,.14); }
-.ep-steps a { display: grid; justify-items: center; gap: 4px; text-decoration: none; color: var(--ink-muted); padding: 0 6px; text-align: center; }
+.ep-steps { margin: 34px auto 0; max-width: 760px; }
+.ep-steps ol { list-style: none; margin: 0; padding: 0; }
+.ep-steps .ep-groups { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 30px; }
+.ep-steps .ep-group { display: grid; justify-items: center; gap: 10px; }
+.ep-steps .g { font-family: var(--font-display); font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-muted); white-space: nowrap; }
+.ep-steps .ep-group.here .g { color: var(--ice); }
+.ep-steps .ep-group ol { display: flex; gap: 10px; }
+.ep-steps .ep-group li { position: relative; }
+.ep-steps .ep-group li + li::before { content: ''; position: absolute; top: 50%; right: 100%; width: 10px; height: 1px; background: rgba(255,255,255,.16); }
+.ep-steps a { position: relative; display: block; text-decoration: none; color: var(--ink-muted); }
 .ep-steps .n { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(255,255,255,.2);
-  font-family: var(--font-display); font-size: 11px; letter-spacing: .08em; margin-bottom: 6px; transition: all .2s; }
-.ep-steps .l { font-family: var(--font-display); font-size: 10.5px; letter-spacing: .14em; white-space: nowrap; text-transform: uppercase; }
-.ep-steps .t { font-family: var(--font-serif); font-style: italic; font-size: 14px; color: var(--ink); opacity: .75; max-width: 100%; line-height: 1.25; }
+  font-family: var(--font-display); font-size: 11px; letter-spacing: .08em; transition: all .2s; }
 .ep-steps a:hover .n, .ep-steps a:focus-visible .n { border-color: var(--ice); color: var(--ice); }
 .ep-steps a[aria-current] .n { background: var(--ice); border-color: var(--ice); color: var(--on-ice, #0d0b1c); }
-.ep-steps a[aria-current] .l { color: var(--ice); }
-.ep-steps a[aria-current] .t { opacity: 1; }
+.ep-steps a[data-t]:hover::after, .ep-steps a[data-t]:focus-visible::after { content: attr(data-t); position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%);
+  white-space: nowrap; padding: 4px 9px; border-radius: 6px; background: rgba(13,11,28,.94); border: 1px solid rgba(255,255,255,.14);
+  font-family: var(--font-serif); font-style: italic; font-size: 13px; color: var(--ink); pointer-events: none; z-index: 5; }
+.ep-steps .ep-now { margin: 18px 0 0; display: grid; justify-items: center; gap: 4px; text-align: center; }
+.ep-steps .ep-now .l { font-family: var(--font-display); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--ice); }
+.ep-steps .ep-now .t { font-family: var(--font-serif); font-style: italic; font-size: 17px; color: var(--ink); }
 
 .after { max-width: 520px; margin: 72px auto 0; padding: 30px 28px 26px; border: 1px solid rgba(255,255,255,.12); border-radius: 16px; background: rgba(255,255,255,.025); }
 .after .up-label { margin: 0; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; }
