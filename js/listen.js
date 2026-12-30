@@ -54,7 +54,7 @@
       // scene break (as in the printed book): the ornament divider before a new section and before the outro
       if (L.mode === 'outro' || L.brk) frag.appendChild(Object.assign(document.createElement('span'), { className: 'tu-divider', ariaHidden: 'true' }));
       const p = document.createElement('p');
-      p.className = 'line'; p.dataset.sp = L.speaker; if (L.mode) p.dataset.mode = L.mode;
+      p.className = 'line'; p.dataset.sp = L.speaker; if (L.mode) p.dataset.mode = L.mode; if (L.stanza) p.classList.add('stanza');
       if (L.scene) {
         // scene header, as in the book: location icon, then time, then the (spoken) place
         p.classList.add('scene-head');

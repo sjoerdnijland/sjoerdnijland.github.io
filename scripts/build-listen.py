@@ -23,6 +23,10 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-3-scene-3/index.html', href='/listen/chapter-3-scene-3/', label='Chapter 3 · Scene 3', short='Ch. 3 · Scene 3', title='Jitter'),
   dict(page='listen/chapter-3-scene-4/index.html', href='/listen/chapter-3-scene-4/', label='Chapter 3 · Scene 4', short='Ch. 3 · Scene 4', title='Morse Code for Titans'),
   dict(page='listen/chapter-4/index.html', href='/listen/chapter-4/', label='Chapter 4', short='Ch. 4', title='The Grid'),
+  dict(page='listen/chapter-5/index.html', href='/listen/chapter-5/', label='Chapter 5 · Scene 1', short='Ch. 5 · Scene 1', title='SOS'),
+  dict(page='listen/chapter-5-scene-2/index.html', href='/listen/chapter-5-scene-2/', label='Chapter 5 · Scene 2', short='Ch. 5 · Scene 2', title='Stingray'),
+  dict(page='listen/chapter-5-scene-3/index.html', href='/listen/chapter-5-scene-3/', label='Chapter 5 · Scene 3', short='Ch. 5 · Scene 3', title='Ruthless Efficiency'),
+  dict(page='listen/chapter-5-scene-4/index.html', href='/listen/chapter-5-scene-4/', label='Chapter 5 · Scene 4', short='Ch. 5 · Scene 4', title='The Galley Draw'),
 ]
 
 PAGES = {
@@ -288,13 +292,70 @@ _p4 = _ch3('listen/chapter-4/index.html', 1, 'The Grid', 'homestead',
     {'joana': 'Joana Perera', 'ian': 'Ian Perera', 'grid': 'The Grid', 'report': 'Crew log', 'astrogator': 'Astrogator'}, {'joana': 'joana-perera', 'ian': 'ian-perera'},
     ['joana-perera', 'ian-perera'], ['homestead-dome'],
     {'joana': 'joana-perera', 'jo': 'joana-perera', 'ian': 'ian-perera', 'ian’s': 'ian-perera', 'grid': 'the-grid-cog', 'grid’s': 'the-grid-cog', 'homestead': 'homestead-dome', 'homestead’s': 'homestead-dome', 'fold': 'the-zaytsev-aperture-fold'},
-    [['e01', L4 + 'habs.webp'], ['n01', L4 + 'stew.webp'], ['n02', L4 + 'blocks2.webp'], ['n04', '/assets/char/joana_perera.webp'], ['r01', L4 + 'cathedral.webp'], ['n07', L4 + 'transit.webp'], ['n09', L4 + 'stew.webp'], ['n10', '/assets/items/the-grid-cog.webp'], ['n11', L4 + 'blocks2.webp'], ['k01', '/assets/items/the-grid-cog.webp'], ['n13', '/assets/char/joana_perera.webp'], ['n14', L4 + 'vent.webp'], ['k02', '/assets/items/the-grid-cog.webp'], ['n16', '/assets/char/joana_perera.webp'], ['n17', '/assets/char/ian_perera.webp'], ['j03', '/assets/char/joana_perera.webp'], ['i02', '/assets/char/ian_perera.webp'], ['j05', '/assets/char/joana_perera.webp'], ['i05', '/assets/char/ian_perera.webp'], ['k03', '/assets/items/the-grid-cog.webp'], ['n25', '/assets/char/joana_perera.webp'], ['n26', '/assets/char/ian_perera.webp'], ['k04', '/assets/items/the-grid-cog.webp'], ['n29', L4 + 'vent.webp'], ['n30', L4 + 'mirror-cracked.webp'], ['n32', '/assets/char/joana_perera.webp'], ['n33', '/assets/char/ian_perera.webp']],
+    [['e01', L4 + 'habs.webp'], ['n01', L4 + 'stew.webp'], ['n02', L4 + 'blocks2.webp'], ['n04', '/assets/char/joana_perera.webp'], ['r01', L4 + 'cathedral.webp'], ['n07', L4 + 'transit.webp'], ['n09', L4 + 'stew.webp'], ['n10', '/assets/items/the-grid-cog.webp'], ['n11', L4 + 'blocks2.webp'], ['k01', '/assets/items/the-grid-cog.webp'], ['n13', '/assets/char/joana_perera.webp'], ['n14', L4 + 'vent.webp'], ['k02', '/assets/items/the-grid-cog.webp'], ['n16', '/assets/char/joana_perera.webp'], ['n17', '/assets/char/ian_perera.webp'], ['j03', '/assets/char/joana_perera.webp'], ['i02', '/assets/char/ian_perera.webp'], ['j05', '/assets/char/joana_perera.webp'], ['i05', '/assets/char/ian_perera.webp'], ['n23', L4 + 'ian-bloodshot.webp'], ['k03', '/assets/items/the-grid-cog.webp'], ['n25', '/assets/char/joana_perera.webp'], ['n26', '/assets/char/ian_perera.webp'], ['k04', '/assets/items/the-grid-cog.webp'], ['n29', L4 + 'vent.webp'], ['n30', L4 + 'mirror-cracked.webp'], ['n32', '/assets/char/joana_perera.webp'], ['n33', '/assets/char/ian_perera.webp']],
     {'code': 'Grid interface', 'log': 'transit log', 'thought': 'thinking'}, 'Chapter 4 ends here. The story continues in Chapter 5.')
 _p4['title'] = 'Chapter 4, full-cast audio — The Unfolding: Mairee'
 _p4['label'] = 'Chapter 4'
 _p4['cfg']['gate'] = dict(heading='ENTER THE FOLD', body='Chapter 4 is for Maireean Citizens. Sign up with your email to keep listening, free.')
 _p4['cfg']['media'] = {'title': 'Chapter 4: The Grid', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'}
 PAGES['listen/chapter-4/index.html'] = _p4
+
+L5 = '/assets/listen/chapter-5/'
+C = '/assets/char/'
+_A5 = {'westhoff': 'benjamin-westhoff', 'ben': 'benjamin-westhoff', 'ben’s': 'benjamin-westhoff', 'jia': 'ionie-jia', 'jia’s': 'ionie-jia', 'ionie': 'ionie-jia', 'ionie’s': 'ionie-jia',
+       'beltrán': 'dominic-beltrán', 'corbin': 'ulre-corbin', 'ulre': 'ulre-corbin', 'corbin’s': 'ulre-corbin', 'vilde': 'astrid-vilde', 'hale': 'alistair-hale', 'hale’s': 'alistair-hale',
+       'alistair': 'alistair-hale', 'alistair’s': 'alistair-hale', 'stacey': 'stacey-kiran', 'stacey’s': 'stacey-kiran', 'kiran': 'stacey-kiran', 'eva': 'eva-bellamy', 'bellamy’s': 'eva-bellamy',
+       'omar': 'omar-newton', 'omar’s': 'omar-newton', 'sachin': 'sachin-juyal', 'sachin’s': 'sachin-juyal', 'marek': 'marek', 'iren': 'iren', 'iren’s': 'iren',
+       'dáinn': 'fns-dáinn', 'dáinn’s': 'fns-dáinn', 'brisinger': 'fns-brisinger', 'brisinger’s': 'fns-brisinger', 'bris': 'fns-brisinger', 'stingray': 'stingray', 'stingray’s': 'stingray',
+       'yggdrasil': 'fns-yggdrasil', 'mairee': 'mairee', 'fold': 'the-zaytsev-aperture-fold', 'grid': 'the-grid-cog', 'mimir': 'fns-mimir'}
+_LB5 = {'screen': 'on screen', 'holo': 'holo message', 'memory': 'memory', 'poem': 'from her book', 'thought': 'thinking'}
+def _ch5(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, scenes, after):
+    d = _ch3(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, _A5, scenes, _LB5, after)
+    d['title'] = f'Chapter 5, scene {n}, full-cast audio — The Unfolding: Mairee'
+    d['label'] = f'Chapter 5 · Scene {n}'
+    d['cfg']['gate'] = dict(heading='ENTER THE FOLD', body='Chapter 5 is for Maireean Citizens. Sign up with your email to keep listening, free.')
+    d['cfg']['media'] = {'title': f'Chapter 5 · Scene {n}: {heading}', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'}
+    return d
+PAGES['listen/chapter-5/index.html'] = _ch5('listen/chapter-5/index.html', 1, 'SOS', 'dainn',
+    'Listen to the first scene of Chapter 5 of The Unfolding as a full-cast audio drama: on the gravity-sick Dáinn, Captain Westhoff gets Ulre Corbin’s threat, and the Brisinger answers with three letters. The text follows along word by word.',
+    9, '/data/drama-chapter-5.json',
+    {'ben': 'Ben Westhoff', 'jia': 'Ionie Jia', 'dom': 'Dom Beltrán', 'ulre': 'Ulre Corbin', 'alistair': 'Alistair Hale', 'vilde': 'Astrid Vilde'},
+    {'ben': 'benjamin-westhoff', 'jia': 'ionie-jia', 'dom': 'dominic-beltrán', 'ulre': 'ulre-corbin', 'alistair': 'alistair-hale', 'vilde': 'astrid-vilde'},
+    ['benjamin-westhoff', 'ionie-jia', 'ulre-corbin', 'astrid-vilde', 'alistair-hale', 'dominic-beltrán'], ['fns-dáinn', 'fns-brisinger', 'stingray'],
+    [['e01', '/assets/fleet/dainn.webp'], ['n01', L5 + 'klaxon.webp'], ['n03', C + 'ionie_jia.webp'], ['k01', '/assets/fleet/brisinger.webp'], ['n08', C + 'benjamin_westhoff.webp'],
+     ['n10', C + 'astrid_vilde.webp'], ['u01', C + 'ulre_corbin.webp'], ['n16', C + 'benjamin_westhoff.webp'], ['n17', L5 + 'wine-floor.webp'], ['v01', C + 'astrid_vilde.webp'], ['n18', L5 + 'wine-floor.webp'],
+     ['n19', L5 + 'klaxon.webp'], ['n20', C + 'benjamin_westhoff.webp'], ['k02', '/assets/fleet/brisinger.webp'], ['n22', L5 + 'holotable.webp'], ['n24', C + 'alistair_hale.webp'], ['n25', L5 + 'mug.webp'],
+     ['b07', '/assets/fleet/stingray.webp'], ['n32', C + 'ionie_jia.webp'], ['j02', C + 'stacey_kiran.webp'], ['n35', L5 + 'klaxon.webp'], ['d01', C + 'dom_beltran.webp'], ['k03', '/assets/fleet/brisinger.webp'], ['n38', L5 + 'holotable.webp']],
+    'The story continues in the next scene.')
+PAGES['listen/chapter-5-scene-2/index.html'] = _ch5('listen/chapter-5-scene-2/index.html', 2, 'Stingray', 'stingray',
+    'Listen to the second scene of Chapter 5 of The Unfolding as a full-cast audio drama: pilot Alistair Hale and comms officer Stacey Kiran take the Stingray out toward the silent Brisinger. The text follows along word by word.',
+    10, '/data/drama-chapter-5-scene-2.json',
+    {'alistair': 'Alistair Hale', 'stacey': 'Stacey Kiran', 'ben': 'Ben Westhoff'},
+    {'alistair': 'alistair-hale', 'stacey': 'stacey-kiran', 'ben': 'benjamin-westhoff'},
+    ['alistair-hale', 'stacey-kiran', 'benjamin-westhoff'], ['stingray', 'fns-dáinn', 'fns-brisinger'],
+    [['sc', '/assets/fleet/stingray.webp'], ['n01', L5 + 'switches.webp'], ['a01', C + 'alistair_hale.webp'], ['s01', C + 'stacey_kiran.webp'], ['n04', L5 + 'book.webp'], ['n09', C + 'alistair_hale.webp'],
+     ['n11', C + 'stacey_kiran.webp'], ['n13', L5 + 'hatch-latin.webp'], ['a08', C + 'alistair_hale.webp'], ['n18', '/assets/fleet/stingray.webp'], ['n21', C + 'benjamin_westhoff.webp'], ['a10', C + 'alistair_hale.webp'],
+     ['n26', '/assets/fleet/dainn.webp'], ['n28', L5 + 'drive.webp'], ['n29', C + 'stacey_kiran.webp'], ['n36', '/assets/listen/chapter-4/transit.webp'], ['n38', C + 'alistair_hale.webp'], ['n42', '/assets/listen/chapter-4/transit.webp']],
+    'The story continues in the next scene.')
+PAGES['listen/chapter-5-scene-3/index.html'] = _ch5('listen/chapter-5-scene-3/index.html', 3, 'Ruthless Efficiency', 'orbital-command',
+    'Listen to the third scene of Chapter 5 of The Unfolding as a full-cast audio drama: aboard Orbital Command, Ulre Corbin and Eva Bellamy settle Westhoff’s fate. The text follows along word by word.',
+    5, '/data/drama-chapter-5-scene-3.json',
+    {'ulre': 'Ulre Corbin', 'bellamy': 'Eva Bellamy'}, {'ulre': 'ulre-corbin', 'bellamy': 'eva-bellamy'},
+    ['ulre-corbin', 'eva-bellamy', 'benjamin-westhoff', 'astrid-vilde'], ['orbital-command', 'fns-yggdrasil', 'mairee'],
+    [['sc', '/assets/fleet/yggdrasil.webp'], ['n02', L5 + 'wine-window.webp'], ['u01', C + 'ulre_corbin.webp'], ['e01', C + 'eva_bellamy.webp'], ['n09', L5 + 'wine-window.webp'], ['u07', C + 'ulre_corbin.webp'],
+     ['e06', C + 'eva_bellamy.webp'], ['n16', L5 + 'wine-window.webp'], ['n20', L5 + 'breath-glass.webp'], ['u10', C + 'ulre_corbin.webp']],
+    'The story continues in the next scene.')
+PAGES['listen/chapter-5-scene-4/index.html'] = _ch5('listen/chapter-5-scene-4/index.html', 4, 'The Galley Draw', 'dainn',
+    'Listen to the closing scene of Chapter 5 of The Unfolding as a full-cast audio drama: four crew members drawn by lottery cook Red Planet Stir-fry with Chef Omar in the Dáinn’s galley. The text follows along word by word.',
+    14, '/data/drama-chapter-5-scene-4.json',
+    {'omar': 'Chef Omar', 'jia': 'Ionie Jia', 'sachin': 'Sachin Juyal', 'iren': 'Iren', 'marek': 'Marek', 'all': 'All', 'sfx': ''},
+    {'omar': 'omar-newton', 'jia': 'ionie-jia', 'sachin': 'sachin-juyal', 'iren': 'iren', 'marek': 'marek'},
+    ['omar-newton', 'ionie-jia', 'sachin-juyal', 'iren', 'marek'], ['fns-dáinn'],
+    [['sc', '/assets/fleet/dainn.webp'], ['n01', L5 + 'wok.webp'], ['o01', C + 'chef_omar.webp'], ['n05', C + 'sachin_juyal.webp'], ['o03', C + 'chef_omar.webp'], ['n07', L5 + 'gochujang.webp'],
+     ['n10', L5 + 'gochujang.webp'], ['n13', C + 'ionie_jia.webp'], ['n14', L5 + 'wok.webp'], ['n18', L5 + 'garlic.webp'], ['c01', C + 'sachin_juyal.webp'], ['m01', C + 'marek.webp'], ['i01', C + 'iren.webp'],
+     ['n27', L5 + 'fishlamp.webp'], ['n35', L5 + 'bread.webp'], ['n38', C + 'chef_omar.webp'], ['j02', C + 'ionie_jia.webp'], ['n49', C + 'iren.webp'], ['n52', C + 'sachin_juyal.webp'], ['n55', C + 'marek.webp'],
+     ['n59', C + 'ionie_jia.webp'], ['n62', C + 'chef_omar.webp'], ['n71', L5 + 'liquor.webp'], ['n74', L5 + 'fudge.webp'], ['n75', L5 + 'fishlamp.webp']],
+    'Chapter 5 ends here. The story continues in Chapter 6.')
 
 TPL = """<!doctype html>
 <html lang="{lang}">

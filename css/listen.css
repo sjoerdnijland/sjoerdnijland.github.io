@@ -54,6 +54,19 @@ header { text-align: center; margin-bottom: 56px; }
 .line[data-sp="ian"]    { --c: var(--ice); }
 .line[data-sp="grid"]   { --c: var(--iris); }
 .line[data-sp="report"], .line[data-sp="astrogator"] { --c: var(--bloom); }
+.line[data-sp="alistair"] { --c: var(--bloom); }
+.line[data-sp="stacey"] { --c: var(--petal); }
+.line[data-sp="vilde"] { --c: var(--petal); }
+.line[data-sp="omar"] { --c: var(--bloom); }
+.line[data-sp="sachin"] { --c: var(--ice); }
+.line[data-sp="iren"] { --c: var(--petal); }
+.line[data-sp="marek"] { --c: var(--iris); }
+.line[data-sp="all"] { --c: var(--ice); }
+.line[data-sp="sfx"] { --c: var(--ink-muted); }
+.line[data-mode="poem"] { margin: 0 2.2em .25em; }
+.line[data-mode="poem"]:has(+ .line:not([data-mode="poem"])) { margin-bottom: 1.05em; }
+.line[data-mode="poem"] .txt { font-style: italic; }
+.line[data-mode="poem"].stanza { margin-top: 1.1em; }
 .line[data-mode="code"] .txt, .line[data-mode="screen"] .txt { font-family: var(--font-display); font-size: .9em; letter-spacing: .02em; color: color-mix(in srgb, var(--ink) 84%, var(--c)); }
 .line[data-mode="whisper"] .txt, .line[data-mode="glitch"] .txt { font-style: italic; }
 .line[data-mode="sfx"] .txt { font-style: italic; }
