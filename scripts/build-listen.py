@@ -322,7 +322,7 @@ PAGES['listen/chapter-5/index.html'] = _ch5('listen/chapter-5/index.html', 1, 'S
     {'ben': 'Ben Westhoff', 'jia': 'Ionie Jia', 'dom': 'Dom Beltrán', 'ulre': 'Ulre Corbin', 'alistair': 'Alistair Hale', 'vilde': 'Astrid Vilde'},
     {'ben': 'benjamin-westhoff', 'jia': 'ionie-jia', 'dom': 'dominic-beltrán', 'ulre': 'ulre-corbin', 'alistair': 'alistair-hale', 'vilde': 'astrid-vilde'},
     ['benjamin-westhoff', 'ionie-jia', 'ulre-corbin', 'astrid-vilde', 'alistair-hale', 'dominic-beltrán'], ['fns-dáinn', 'fns-brisinger', 'stingray'],
-    [['e01', '/assets/fleet/dainn.webp'], ['n01', L5 + 'klaxon.webp'], ['n03', C + 'ionie_jia.webp'], ['k01', '/assets/fleet/brisinger.webp'], ['n08', C + 'benjamin_westhoff.webp'],
+    [['e01', '/assets/fleet/dainn.webp'], ['n01', L5 + 'klaxon.webp'], ['n03', C + 'ionie_jia.webp'], ['t01', C + 'dom_beltran.webp'], ['n05', C + 'ionie_jia.webp'], ['k01', '/assets/fleet/brisinger.webp'], ['n08', C + 'benjamin_westhoff.webp'],
      ['n10', C + 'astrid_vilde.webp'], ['u01', C + 'ulre_corbin.webp'], ['n16', C + 'benjamin_westhoff.webp'], ['n17', L5 + 'wine-floor.webp'], ['v01', C + 'astrid_vilde.webp'], ['n18', L5 + 'wine-floor.webp'],
      ['n19', L5 + 'klaxon.webp'], ['n20', C + 'benjamin_westhoff.webp'], ['k02', '/assets/fleet/brisinger.webp'], ['n22', L5 + 'holotable.webp'], ['n24', C + 'alistair_hale.webp'], ['n25', L5 + 'mug.webp'],
      ['b07', '/assets/fleet/stingray.webp'], ['n32', C + 'ionie_jia.webp'], ['j02', C + 'stacey_kiran.webp'], ['n35', L5 + 'klaxon.webp'], ['d01', C + 'dom_beltran.webp'], ['k03', '/assets/fleet/brisinger.webp'], ['n38', L5 + 'holotable.webp']],
