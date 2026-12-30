@@ -323,7 +323,7 @@ PAGES['listen/chapter-5/index.html'] = _ch5('listen/chapter-5/index.html', 1, 'S
     {'ben': 'benjamin-westhoff', 'jia': 'ionie-jia', 'dom': 'dominic-beltrán', 'ulre': 'ulre-corbin', 'alistair': 'alistair-hale', 'vilde': 'astrid-vilde'},
     ['benjamin-westhoff', 'ionie-jia', 'ulre-corbin', 'astrid-vilde', 'alistair-hale', 'dominic-beltrán'], ['fns-dáinn', 'fns-brisinger', 'stingray'],
     [['e01', '/assets/fleet/dainn.webp'], ['n01', L5 + 'klaxon.webp'], ['n03', C + 'ionie_jia.webp'], ['t01', C + 'dom_beltran.webp'], ['n05', C + 'ionie_jia.webp'], ['k01', '/assets/fleet/brisinger.webp'], ['n08', C + 'benjamin_westhoff.webp'],
-     ['n10', C + 'astrid_vilde.webp'], ['u01', C + 'ulre_corbin.webp'], ['u02', '/assets/fleet/ivaldi.webp'], ['n13', L5 + 'miners.webp'], ['n14', C + 'ulre_corbin.webp'], ['n15', C + 'astrid_vilde.webp'], ['n16', C + 'benjamin_westhoff.webp'], ['n17', L5 + 'wine-lap.webp'], ['v01', C + 'astrid_vilde.webp'], ['n18', L5 + 'wine-floor.webp'],
+     ['n10', L5 + 'vilde-pod.webp'], ['u01', C + 'ulre_corbin.webp'], ['u02', '/assets/fleet/ivaldi.webp'], ['n13', L5 + 'miners.webp'], ['n14', C + 'ulre_corbin.webp'], ['n15', C + 'astrid_vilde.webp'], ['n16', C + 'benjamin_westhoff.webp'], ['n17', L5 + 'wine-lap.webp'], ['v01', C + 'astrid_vilde.webp'], ['n18', L5 + 'wine-floor.webp'],
      ['n19', L5 + 'klaxon.webp'], ['n20', C + 'benjamin_westhoff.webp'], ['k02', '/assets/fleet/brisinger.webp'], ['n22', L5 + 'holotable.webp'], ['n24', C + 'alistair_hale.webp'], ['n25', L5 + 'mug-v2.webp'],
      ['b07', '/assets/fleet/stingray.webp'], ['n32', C + 'ionie_jia.webp'], ['j02', C + 'stacey_kiran.webp'], ['n35', L5 + 'klaxon.webp'], ['d01', C + 'dom_beltran.webp'], ['k03', '/assets/fleet/brisinger.webp'], ['n38', L5 + 'holotable.webp']],
     'The story continues in the next scene.')
@@ -342,8 +342,8 @@ PAGES['listen/chapter-5-scene-3/index.html'] = _ch5('listen/chapter-5-scene-3/in
     5, '/data/drama-chapter-5-scene-3.json',
     {'ulre': 'Ulre Corbin', 'bellamy': 'Eva Bellamy'}, {'ulre': 'ulre-corbin', 'bellamy': 'eva-bellamy'},
     ['ulre-corbin', 'eva-bellamy', 'benjamin-westhoff', 'astrid-vilde'], ['orbital-command', 'fns-yggdrasil', 'mairee'],
-    [['sc', '/assets/fleet/yggdrasil.webp'], ['n02', L5 + 'eva-wine.webp'], ['u01', C + 'ulre_corbin.webp'], ['e01', C + 'eva_bellamy.webp'], ['n09', L5 + 'wine-window-v2.webp'], ['u07', C + 'ulre_corbin.webp'],
-     ['e06', C + 'eva_bellamy.webp'], ['n16', L5 + 'wine-window-v2.webp'], ['n20', L5 + 'eva-wine.webp'], ['u10', C + 'ulre_corbin.webp']],
+    [['sc', '/assets/fleet/yggdrasil.webp'], ['n02', L5 + 'eva-wine.webp'], ['u01', C + 'ulre_corbin.webp'], ['e01', L5 + 'eva-wine.webp'], ['n09', L5 + 'wine-window-v2.webp'], ['u07', C + 'ulre_corbin.webp'],
+     ['e06', L5 + 'eva-wine.webp'], ['n16', L5 + 'wine-window-v2.webp'], ['n20', L5 + 'eva-wine.webp'], ['u10', C + 'ulre_corbin.webp']],
     'The story continues in the next scene.')
 PAGES['listen/chapter-5-scene-4/index.html'] = _ch5('listen/chapter-5-scene-4/index.html', 4, 'The Galley Draw', 'dainn',
     'Listen to the closing scene of Chapter 5 of The Unfolding as a full-cast audio drama: four crew members drawn by lottery cook Red Planet Stir-fry with Chef Omar in the Dáinn’s galley. The text follows along word by word.',
