@@ -380,3 +380,16 @@ body.focus .ep-map:has(+ .line.on) figcaption { display: none; }
 .pod-link--big svg { width: 20px; height: 20px; }
 .pod-link--big:hover { border-color: #1ed760; }
 body.focus .pod-link { display: none; }
+
+/* first-time notice about how the audio is made */
+.listen-notice { position: fixed; inset: 0; z-index: 1200; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(9, 8, 20, .86); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.ln-card { max-width: 540px; padding: 32px 30px 26px; border: 1px solid rgba(255,255,255,.14); border-left: 2px solid var(--petal); border-radius: 4px; background: #13112a; box-shadow: 0 30px 80px rgba(0,0,0,.6); animation: lnIn .35s ease both; }
+@keyframes lnIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.ln-card h2 { margin: 0 0 18px; font-family: var(--font-serif); font-size: 1.8rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink); }
+.ln-card p { margin: 0 0 16px; font-family: var(--font-serif); font-size: 1.08rem; line-height: 1.65; color: color-mix(in srgb, var(--ink) 86%, transparent); }
+.ln-card em { color: var(--petal); }
+.ln-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.ln-actions button { padding: 12px 22px; border-radius: 3px; font-family: var(--font-display); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; cursor: pointer; }
+.ln-ok { border: 1px solid var(--petal); background: var(--petal); color: #0d0b1c; }
+.ln-no { border: 1px solid rgba(255,255,255,.2); background: transparent; color: var(--ink-muted); }
+.ln-no:hover { color: var(--ink); border-color: var(--ink); }
