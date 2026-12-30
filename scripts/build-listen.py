@@ -22,6 +22,7 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-3-scene-2/index.html', href='/listen/chapter-3-scene-2/', label='Chapter 3 · Scene 2', short='Ch. 3 · Scene 2', title='Managed Crisis'),
   dict(page='listen/chapter-3-scene-3/index.html', href='/listen/chapter-3-scene-3/', label='Chapter 3 · Scene 3', short='Ch. 3 · Scene 3', title='Jitter'),
   dict(page='listen/chapter-3-scene-4/index.html', href='/listen/chapter-3-scene-4/', label='Chapter 3 · Scene 4', short='Ch. 3 · Scene 4', title='Morse Code for Titans'),
+  dict(page='listen/chapter-4/index.html', href='/listen/chapter-4/', label='Chapter 4', short='Ch. 4', title='The Grid'),
 ]
 
 PAGES = {
@@ -279,6 +280,21 @@ PAGES['listen/chapter-3-scene-4/index.html'] = _ch3('listen/chapter-3-scene-4/in
     {'westhoff': 'benjamin-westhoff', 'ben': 'benjamin-westhoff', 'jia': 'ionie-jia', 'beltrán': 'dominic-beltrán', 'dom': 'dominic-beltrán', 'bellamy': 'eva-bellamy', 'corbin': 'ulre-corbin', 'vilde': 'astrid-vilde', 'muro': 'frank-muro', 'dáinn': 'fns-dáinn', 'brisinger': 'fns-brisinger', 'bris': 'fns-brisinger'},
     [['e01', '/assets/fleet/dainn.webp'], ['n01', '/assets/char/benjamin_westhoff.webp'], ['n04', '/assets/char/ionie_jia.webp'], ['w02', '/assets/char/benjamin_westhoff.webp'], ['n10', L3 + 'scene-bridge.webp'], ['n13', L3 + 'scene-gyro2.webp'], ['n14', '/assets/char/dom_beltran.webp'], ['n15', L3 + 'scene-gyro2.webp'], ['w10', '/assets/items/gravitic-suppressor.webp'], ['w13', '/assets/char/astrid_vilde.webp'], ['w15', '/assets/char/benjamin_westhoff.webp'], ['d07', '/assets/char/dom_beltran.webp'], ['w18', L3 + 'scene-gyro2.webp']],
     {'screen': 'on screen', 'thought': 'thinking'}, 'Chapter 3 ends here. The story continues in Chapter 4.')
+
+L4 = '/assets/listen/chapter-4/'
+_p4 = _ch3('listen/chapter-4/index.html', 1, 'The Grid', 'homestead',
+    'Listen to Chapter 4 of The Unfolding as a full-cast audio drama: in their hab on the Freya Homestead, neuroscientist Joana Perera watches the Grid sedate her daughter, and her husband Ian is the one laying its pipes. The text follows along word by word.',
+    10, '/data/drama-chapter-4.json',
+    {'joana': 'Joana Perera', 'ian': 'Ian Perera', 'grid': 'The Grid', 'report': 'Crew log', 'astrogator': 'Astrogator'}, {'joana': 'joana-perera', 'ian': 'ian-perera'},
+    ['joana-perera', 'ian-perera'], ['homestead-dome'],
+    {'joana': 'joana-perera', 'jo': 'joana-perera', 'ian': 'ian-perera', 'ian’s': 'ian-perera', 'grid': 'the-grid-cog', 'grid’s': 'the-grid-cog', 'homestead': 'homestead-dome', 'homestead’s': 'homestead-dome', 'fold': 'the-zaytsev-aperture-fold'},
+    [['e01', '/assets/locations/homestead-dome.webp'], ['n01', L4 + 'scene-desk.webp'], ['n02', L4 + 'scene-blocks.webp'], ['n04', L4 + 'scene-desk.webp'], ['r01', '/assets/locations/fold.webp'], ['n08', L4 + 'scene-desk.webp'], ['n10', '/assets/items/the-grid-cog.webp'], ['n11', L4 + 'scene-blocks.webp'], ['k01', '/assets/items/the-grid-cog.webp'], ['n13', '/assets/char/joana_perera.webp'], ['k02', '/assets/items/the-grid-cog.webp'], ['n16', '/assets/char/joana_perera.webp'], ['n17', '/assets/char/ian_perera.webp'], ['j03', '/assets/char/joana_perera.webp'], ['i02', '/assets/char/ian_perera.webp'], ['j05', '/assets/char/joana_perera.webp'], ['i05', '/assets/char/ian_perera.webp'], ['k03', '/assets/items/the-grid-cog.webp'], ['n25', '/assets/char/joana_perera.webp'], ['n26', L4 + 'scene-mirror.webp'], ['k04', '/assets/items/the-grid-cog.webp'], ['n29', L4 + 'scene-mirror.webp'], ['n31', '/assets/char/joana_perera.webp'], ['n33', '/assets/char/ian_perera.webp']],
+    {'code': 'Grid interface', 'log': 'transit log', 'thought': 'thinking'}, 'Chapter 4 ends here. The story continues in Chapter 5.')
+_p4['title'] = 'Chapter 4, full-cast audio — The Unfolding: Mairee'
+_p4['label'] = 'Chapter 4'
+_p4['cfg']['gate'] = dict(heading='ENTER THE FOLD', body='Chapter 4 is for Maireean Citizens. Sign up with your email to keep listening, free.')
+_p4['cfg']['media'] = {'title': 'Chapter 4: The Grid', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'}
+PAGES['listen/chapter-4/index.html'] = _p4
 
 TPL = """<!doctype html>
 <html lang="{lang}">
