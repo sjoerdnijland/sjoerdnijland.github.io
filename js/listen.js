@@ -302,11 +302,38 @@
     if (!audio.paused) raf = requestAnimationFrame(tick);
   }
 
+  // first-time notice about how the audio is made (shared with the reader's narration notice)
+  const CONSENT_KEY = 'unfolding_narration_consent_v1';
+  const consented = () => { try { return localStorage.getItem(CONSENT_KEY) === 'accepted'; } catch (_) { return true; } };
+  const NL = (document.documentElement.lang || '').startsWith('nl');
+  const ND = NL ? {
+    title: 'Voordat je op play drukt',
+    p1: 'Dit hoorspel is een <em>experimentele productie met AI</em>: de stemmen die je hoort zijn synthetisch. Het bestaat om het boek toegankelijker te maken voor lezers die liever luisteren of dat nodig hebben (dyslexie, slechtziendheid, lange reistijd, vermoeide ogen).',
+    p2: 'Het boek zelf is door een mens geschreven, elk woord. De ambitie van de auteur is een echt luisterboek met een professionele, menselijke cast. Dit is dat nog niet. Stemmen pauzeren soms vreemd, leggen de klemtoon verkeerd of spreken de verzonnen woorden van Mairee verkeerd uit. Vergeef het ze; ze doen hun best.',
+    ok: 'Ik begrijp het', no: 'Nu niet' } : {
+    title: 'Before you press play',
+    p1: 'This full-cast audio drama is an <em>experimental, AI-empowered</em> production: the voices you hear are synthesized. It exists to make <em>The Unfolding</em> more accessible for readers who prefer or need audio (dyslexia, low vision, long commutes, tired eyes).',
+    p2: 'The book itself is written by a human, every word of it. The author’s ambition is to produce a proper audiobook with a professional human cast. This isn’t that, yet. Voices will sometimes pause oddly, emphasize the wrong word, or mispronounce the small invented vocabulary of Mairee. Forgive them; they’re trying.',
+    ok: 'I understand', no: 'Not now' };
+  let ndOpen = false;
+  function showNotice() {
+    if (ndOpen) return; ndOpen = true;
+    const m = document.createElement('div');
+    m.className = 'listen-notice'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-labelledby', 'ln-title');
+    m.innerHTML = `<div class="ln-card"><h2 id="ln-title">${ND.title}</h2><p>${ND.p1}</p><p>${ND.p2}</p><div class="ln-actions"><button type="button" class="ln-ok">${ND.ok}</button><button type="button" class="ln-no">${ND.no}</button></div></div>`;
+    document.body.appendChild(m);
+    const close = () => { m.remove(); ndOpen = false; };
+    m.querySelector('.ln-ok').addEventListener('click', () => { try { localStorage.setItem(CONSENT_KEY, 'accepted'); } catch (_) {} close(); audio.play(); });
+    m.querySelector('.ln-no').addEventListener('click', close);
+    m.querySelector('.ln-ok').focus();
+  }
+  audio.addEventListener('play', () => { if (consented()) return; audio.pause(); showNotice(); });
+
   // email gate (C.gate): only Maireean Citizens can play; the text stays readable
   const gated = () => C.gate && window.FoldGate && !window.FoldGate.isSubscribed();
   let gateOpen = false;
   audio.addEventListener('play', () => {
-    if (!gated()) return;
+    if (!consented() || !gated()) return;
     audio.pause();
     if (gateOpen) return; gateOpen = true;
     window.FoldGate.show({ context: 'default', heading: C.gate.heading, body: C.gate.body, readerState: 'Currently reading' })
