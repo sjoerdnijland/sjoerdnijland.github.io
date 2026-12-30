@@ -324,7 +324,7 @@ PAGES['listen/chapter-5/index.html'] = _ch5('listen/chapter-5/index.html', 1, 'S
     ['benjamin-westhoff', 'ionie-jia', 'ulre-corbin', 'astrid-vilde', 'alistair-hale', 'dominic-beltrán'], ['fns-dáinn', 'fns-brisinger', 'stingray'],
     [['e01', '/assets/fleet/dainn.webp'], ['n01', L5 + 'klaxon.webp'], ['n03', C + 'ionie_jia.webp'], ['t01', C + 'dom_beltran.webp'], ['n05', C + 'ionie_jia.webp'], ['k01', '/assets/fleet/brisinger.webp'], ['n08', C + 'benjamin_westhoff.webp'],
      ['n10', C + 'astrid_vilde.webp'], ['u01', C + 'ulre_corbin.webp'], ['u02', '/assets/fleet/ivaldi.webp'], ['n13', L5 + 'miners.webp'], ['n14', C + 'ulre_corbin.webp'], ['n15', C + 'astrid_vilde.webp'], ['n16', C + 'benjamin_westhoff.webp'], ['n17', L5 + 'wine-lap.webp'], ['v01', C + 'astrid_vilde.webp'], ['n18', L5 + 'wine-floor.webp'],
-     ['n19', L5 + 'klaxon.webp'], ['n20', C + 'benjamin_westhoff.webp'], ['k02', '/assets/fleet/brisinger.webp'], ['n22', L5 + 'holotable.webp'], ['n24', C + 'alistair_hale.webp'], ['n25', L5 + 'mug.webp'],
+     ['n19', L5 + 'klaxon.webp'], ['n20', C + 'benjamin_westhoff.webp'], ['k02', '/assets/fleet/brisinger.webp'], ['n22', L5 + 'holotable.webp'], ['n24', C + 'alistair_hale.webp'], ['n25', L5 + 'mug-v2.webp'],
      ['b07', '/assets/fleet/stingray.webp'], ['n32', C + 'ionie_jia.webp'], ['j02', C + 'stacey_kiran.webp'], ['n35', L5 + 'klaxon.webp'], ['d01', C + 'dom_beltran.webp'], ['k03', '/assets/fleet/brisinger.webp'], ['n38', L5 + 'holotable.webp']],
     'The story continues in the next scene.')
 PAGES['listen/chapter-5-scene-2/index.html'] = _ch5('listen/chapter-5-scene-2/index.html', 2, 'Stingray', 'stingray',
@@ -333,7 +333,7 @@ PAGES['listen/chapter-5-scene-2/index.html'] = _ch5('listen/chapter-5-scene-2/in
     {'alistair': 'Alistair Hale', 'stacey': 'Stacey Kiran', 'ben': 'Ben Westhoff'},
     {'alistair': 'alistair-hale', 'stacey': 'stacey-kiran', 'ben': 'benjamin-westhoff'},
     ['alistair-hale', 'stacey-kiran', 'benjamin-westhoff'], ['stingray', 'fns-dáinn', 'fns-brisinger'],
-    [['sc', '/assets/fleet/stingray.webp'], ['n01', L5 + 'switches.webp'], ['a01', C + 'alistair_hale.webp'], ['s01', C + 'stacey_kiran.webp'], ['n04', L5 + 'book.webp'], ['n09', C + 'alistair_hale.webp'],
+    [['sc', '/assets/fleet/stingray.webp'], ['n01', L5 + 'switches.webp'], ['a01', C + 'alistair_hale.webp'], ['s01', C + 'stacey_kiran.webp'], ['n04', L5 + 'book-v2.webp'], ['n09', C + 'alistair_hale.webp'],
      ['n11', C + 'stacey_kiran.webp'], ['n13', L5 + 'hatch-latin.webp'], ['a08', C + 'alistair_hale.webp'], ['n18', '/assets/fleet/stingray.webp'], ['n21', C + 'benjamin_westhoff.webp'], ['a10', C + 'alistair_hale.webp'],
      ['n26', '/assets/fleet/dainn.webp'], ['n28', L5 + 'drive.webp'], ['n29', C + 'stacey_kiran.webp'], ['n36', '/assets/listen/chapter-4/transit.webp'], ['n38', C + 'alistair_hale.webp'], ['n42', '/assets/listen/chapter-4/transit.webp']],
     'The story continues in the next scene.')
@@ -342,8 +342,8 @@ PAGES['listen/chapter-5-scene-3/index.html'] = _ch5('listen/chapter-5-scene-3/in
     5, '/data/drama-chapter-5-scene-3.json',
     {'ulre': 'Ulre Corbin', 'bellamy': 'Eva Bellamy'}, {'ulre': 'ulre-corbin', 'bellamy': 'eva-bellamy'},
     ['ulre-corbin', 'eva-bellamy', 'benjamin-westhoff', 'astrid-vilde'], ['orbital-command', 'fns-yggdrasil', 'mairee'],
-    [['sc', '/assets/fleet/yggdrasil.webp'], ['n02', L5 + 'eva-wine.webp'], ['u01', C + 'ulre_corbin.webp'], ['e01', C + 'eva_bellamy.webp'], ['n09', L5 + 'wine-window.webp'], ['u07', C + 'ulre_corbin.webp'],
-     ['e06', C + 'eva_bellamy.webp'], ['n16', L5 + 'wine-window.webp'], ['n20', L5 + 'eva-wine.webp'], ['u10', C + 'ulre_corbin.webp']],
+    [['sc', '/assets/fleet/yggdrasil.webp'], ['n02', L5 + 'eva-wine.webp'], ['u01', C + 'ulre_corbin.webp'], ['e01', C + 'eva_bellamy.webp'], ['n09', L5 + 'wine-window-v2.webp'], ['u07', C + 'ulre_corbin.webp'],
+     ['e06', C + 'eva_bellamy.webp'], ['n16', L5 + 'wine-window-v2.webp'], ['n20', L5 + 'eva-wine.webp'], ['u10', C + 'ulre_corbin.webp']],
     'The story continues in the next scene.')
 PAGES['listen/chapter-5-scene-4/index.html'] = _ch5('listen/chapter-5-scene-4/index.html', 4, 'The Galley Draw', 'dainn',
     'Listen to the closing scene of Chapter 5 of The Unfolding as a full-cast audio drama: four crew members drawn by lottery cook Red Planet Stir-fry with Chef Omar in the Dáinn’s galley. The text follows along word by word.',
@@ -353,8 +353,8 @@ PAGES['listen/chapter-5-scene-4/index.html'] = _ch5('listen/chapter-5-scene-4/in
     ['omar-newton', 'ionie-jia', 'sachin-juyal', 'iren', 'marek'], ['fns-dáinn'],
     [['sc', '/assets/fleet/dainn.webp'], ['n01', L5 + 'wok.webp'], ['o01', C + 'chef_omar.webp'], ['n05', C + 'sachin_juyal.webp'], ['o03', C + 'chef_omar.webp'], ['n07', L5 + 'gochujang.webp'],
      ['n10', L5 + 'gochujang.webp'], ['n13', C + 'ionie_jia.webp'], ['n14', L5 + 'wok.webp'], ['n18', L5 + 'garlic.webp'], ['c01', C + 'sachin_juyal.webp'], ['m01', C + 'marek.webp'], ['i01', C + 'iren.webp'],
-     ['n27', L5 + 'fishlamp.webp'], ['n35', L5 + 'bread.webp'], ['n38', C + 'chef_omar.webp'], ['j02', C + 'ionie_jia.webp'], ['n49', C + 'iren.webp'], ['n52', C + 'sachin_juyal.webp'], ['n55', C + 'marek.webp'],
-     ['n59', C + 'ionie_jia.webp'], ['n62', C + 'chef_omar.webp'], ['n71', L5 + 'liquor.webp'], ['n74', L5 + 'fudge.webp'], ['n75', L5 + 'fishlamp.webp']],
+     ['n27', L5 + 'fishlamp-v2.webp'], ['n35', L5 + 'bread.webp'], ['n38', C + 'chef_omar.webp'], ['j02', C + 'ionie_jia.webp'], ['n49', C + 'iren.webp'], ['n52', C + 'sachin_juyal.webp'], ['n55', C + 'marek.webp'],
+     ['n59', C + 'ionie_jia.webp'], ['n62', C + 'chef_omar.webp'], ['n71', L5 + 'liquor.webp'], ['n74', L5 + 'fudge.webp'], ['n75', L5 + 'fishlamp-v2.webp']],
     'Chapter 5 ends here. The story continues in Chapter 6.')
 
 TPL = """<!doctype html>
