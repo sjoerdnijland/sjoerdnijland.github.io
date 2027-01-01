@@ -35,6 +35,8 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-7-scene-2/index.html', href='/listen/chapter-7-scene-2/', label='Chapter 7 · Scene 2', short='Ch. 7 · Scene 2', title='Scrapper vs Juggernaut'),
   dict(page='listen/chapter-7-scene-3/index.html', href='/listen/chapter-7-scene-3/', label='Chapter 7 · Scene 3', short='Ch. 7 · Scene 3', title='The Second Pattern'),
   dict(page='listen/chapter-7-scene-4/index.html', href='/listen/chapter-7-scene-4/', label='Chapter 7 · Scene 4', short='Ch. 7 · Scene 4', title='Scrape. Clear. Swing.'),
+  dict(page='listen/chapter-8/index.html', href='/listen/chapter-8/', label='Chapter 8 · Scene 1', short='Ch. 8 · Scene 1', title='Hotel Stingray'),
+  dict(page='listen/chapter-8-scene-2/index.html', href='/listen/chapter-8-scene-2/', label='Chapter 8 · Scene 2', short='Ch. 8 · Scene 2', title='The Approach'),
 ]
 
 PAGES = {
@@ -469,6 +471,35 @@ PAGES['listen/chapter-7-scene-4/index.html'] = _ch7('listen/chapter-7-scene-4/in
     [['sc', C + 'oliver_savannen.webp'], ['n05', '/assets/listen/chapter-4/habs.webp'], ['n06', C + 'lysanne_sutherland.webp'], ['n08', L7 + 'turbines.webp'], ['t01', L7 + 'scrapper.webp'],
      ['n10', C + 'ian_perera.webp'], ['n11', L7 + 'glass.webp'], ['n12', '/assets/items/smashout-court.webp'], ['n13', L7 + 'scrapper.webp']],
     'Chapter 7 ends here. The story continues in Chapter 8.')
+
+L8 = '/assets/listen/chapter-8/'
+_A8 = dict(_A7, **{'alistair': 'alistair-hale', 'alistair’s': 'alistair-hale', 'stacey': 'stacey-kiran', 'stacey’s': 'stacey-kiran', 'stingray': 'stingray', 'beltrán’s': 'dominic-beltrán', 'bris': 'fns-brisinger', 'dáinn': 'fns-dáinn'})
+def _ch8(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, scenes, after):
+    d = _ch3(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, _A8, scenes, _LB5, after)
+    d['title'] = f'Chapter 8, scene {n}, full-cast audio — The Unfolding: Mairee'
+    d['label'] = f'Chapter 8 · Scene {n}'
+    d['cfg']['gate'] = dict(heading='ENTER THE FOLD', body='Chapter 8 is for Maireean Citizens. Sign up with your email to keep listening, free.')
+    d['cfg']['media'] = {'title': f'Chapter 8 · Scene {n}: {heading}', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'}
+    return d
+PAGES['listen/chapter-8/index.html'] = _ch8('listen/chapter-8/index.html', 1, 'Hotel Stingray', 'stingray',
+    'Listen to the first scene of Chapter 8 of The Unfolding as a full-cast audio drama: halfway to the Brisinger, Stacey and Alistair drift through a night on the Stingray, drinking their own recycled water and arguing about what a person is made of. The text follows along word by word.',
+    7, '/data/drama-chapter-8.json',
+    {'alistair': 'Alistair Hale', 'stacey': 'Stacey Kiran'}, {'alistair': 'alistair-hale', 'stacey': 'stacey-kiran'},
+    ['stacey-kiran', 'alistair-hale'], ['stingray', 'fns-brisinger'],
+    [['sc', '/assets/fleet/stingray.webp'], ['n01', L8 + 'drift.webp'], ['a01', C + 'alistair_hale.webp'], ['n06', L8 + 'filter.webp'], ['n09', L8 + 'pouch.webp'],
+     ['s05', L8 + 'drift.webp'], ['s07', C + 'stacey_kiran.webp'], ['a12', C + 'alistair_hale.webp'], ['n18', L5 + 'book-v2.webp'], ['n21', C + 'stacey_kiran.webp'],
+     ['n22', L8 + 'peanut.webp'], ['n26', '/assets/fleet/stingray.webp'], ['s14', C + 'stacey_kiran.webp'], ['n30', L8 + 'peanut.webp'], ['n33', '/assets/fleet/brisinger.webp']],
+    'The story continues in the next scene.')
+
+PAGES['listen/chapter-8-scene-2/index.html'] = _ch8('listen/chapter-8-scene-2/index.html', 2, 'The Approach', 'stingray',
+    'Listen to the closing scene of Chapter 8 of The Unfolding as a full-cast audio drama: on the approach to the Brisinger, a song on Alistair’s wrist-slate starts to warp, and Stacey realizes the ship’s clock can no longer be trusted. The text follows along word by word.',
+    6, '/data/drama-chapter-8-scene-2.json',
+    {'alistair': 'Alistair Hale', 'stacey': 'Stacey Kiran'}, {'alistair': 'alistair-hale', 'stacey': 'stacey-kiran'},
+    ['stacey-kiran', 'alistair-hale', 'dominic-beltrán'], ['stingray', 'fns-dáinn', 'fns-brisinger'],
+    [['sc', '/assets/fleet/stingray.webp'], ['s01', C + 'stacey_kiran.webp'], ['n03', C + 'alistair_hale.webp'], ['n05', L8 + 'lavalamp.webp'], ['a02', C + 'alistair_hale.webp'],
+     ['s05', '/assets/fleet/dainn.webp'], ['s07', C + 'dom_beltran.webp'], ['n14a', L8 + 'burn.webp'], ['s10', C + 'stacey_kiran.webp'], ['a07', C + 'alistair_hale.webp'],
+     ['n17', L5 + 'klaxon.webp'], ['n21', L8 + 'burn.webp'], ['n23', L8 + 'lavalamp.webp']],
+    'Chapter 8 ends here. The story continues in Chapter 9.')
 
 TPL = """<!doctype html>
 <html lang="{lang}">
