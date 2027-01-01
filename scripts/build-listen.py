@@ -31,6 +31,10 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-6-scene-2/index.html', href='/listen/chapter-6-scene-2/', label='Chapter 6 · Scene 2', short='Ch. 6 · Scene 2', title='Harder'),
   dict(page='listen/chapter-6-scene-3/index.html', href='/listen/chapter-6-scene-3/', label='Chapter 6 · Scene 3', short='Ch. 6 · Scene 3', title='Warmth Is Entropy'),
   dict(page='listen/chapter-6-scene-4/index.html', href='/listen/chapter-6-scene-4/', label='Chapter 6 · Scene 4', short='Ch. 6 · Scene 4', title='Tolerances'),
+  dict(page='listen/chapter-7/index.html', href='/listen/chapter-7/', label='Chapter 7 · Scene 1', short='Ch. 7 · Scene 1', title='Haul the New Dawn'),
+  dict(page='listen/chapter-7-scene-2/index.html', href='/listen/chapter-7-scene-2/', label='Chapter 7 · Scene 2', short='Ch. 7 · Scene 2', title='Scrapper vs Juggernaut'),
+  dict(page='listen/chapter-7-scene-3/index.html', href='/listen/chapter-7-scene-3/', label='Chapter 7 · Scene 3', short='Ch. 7 · Scene 3', title='The Second Pattern'),
+  dict(page='listen/chapter-7-scene-4/index.html', href='/listen/chapter-7-scene-4/', label='Chapter 7 · Scene 4', short='Ch. 7 · Scene 4', title='Scrape. Clear. Swing.'),
 ]
 
 PAGES = {
@@ -414,6 +418,57 @@ PAGES['listen/chapter-6-scene-4/index.html'] = _ch6('listen/chapter-6-scene-4/in
      ['n13', '/assets/locations/mairee.webp'], ['n16', '/assets/locations/solbay.webp'], ['n17', C + 'ulre_corbin.webp'], ['n18', C + 'jin_laris.webp'], ['e04', C + 'eva_bellamy.webp'],
      ['e12', L5 + 'vilde-pod.webp'], ['l04', C + 'jin_laris.webp'], ['e15', L5 + 'vilde-pod.webp'], ['n36', L6 + 'wrist.webp']],
     'Chapter 6 ends here. The story continues in Chapter 7.')
+
+L7 = '/assets/listen/chapter-7/'
+_A7 = dict(_A6, **{'oliver': 'oliver-savannen', 'oliver’s': 'oliver-savannen', 'olly': 'oliver-savannen', 'olly’s': 'oliver-savannen', 'laura': 'laura-savannen', 'kaspar': 'kaspar-savannen', 'savannen': 'oliver-savannen',
+       'ian': 'ian-perera', 'ian’s': 'ian-perera', 'joana': 'joana-perera', 'joana’s': 'joana-perera', 'perera': 'joana-perera', 'sutherland': 'lysanne-sutherland',
+       'mechdroid': 'oliver-mechdroid', 'nutripaste': 'nutrient-paste-nutripaste', 'grid': 'the-grid-cog', 'grid’s': 'the-grid-cog', 'zaytsev': 'the-zaytsev-aperture-fold',
+       'yggdrasil': 'fns-yggdrasil', 'freya': 'fns-freya', 'alsvin': 'fns-alsvin', 'brisinger': 'fns-brisinger', 'kepler': 'kepler-array', 'sickle': 'the-sickle', 'smashout': 'smashout',
+       'homestead': 'homestead-dome', 'homestead’s': 'homestead-dome', 'skuld': 'skuld', 'verdandi': 'verdandi', 'urdra': 'urdra'})
+def _ch7(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, scenes, after):
+    d = _ch3(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, _A7, scenes, _LB5, after)
+    d['title'] = f'Chapter 7, scene {n}, full-cast audio — The Unfolding: Mairee'
+    d['label'] = f'Chapter 7 · Scene {n}'
+    d['cfg']['gate'] = dict(heading='ENTER THE FOLD', body='Chapter 7 is for Maireean Citizens. Sign up with your email to keep listening, free.')
+    d['cfg']['media'] = {'title': f'Chapter 7 · Scene {n}: {heading}', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'}
+    return d
+PAGES['listen/chapter-7/index.html'] = _ch7('listen/chapter-7/index.html', 1, 'Haul the New Dawn', 'solbay',
+    'Listen to the first scene of Chapter 7 of The Unfolding as a full-cast audio drama: two cycles before the Unfolding, on the boarding deck of Solbay Station, Oliver watches the Freya Fleet assemble and says goodbye to his mother. The text follows along word by word.',
+    7, '/data/drama-chapter-7.json',
+    {'laura': 'Laura Savannen', 'kaspar': 'Kaspar Savannen', 'oliver': 'Oliver Savannen'}, {'laura': 'laura-savannen', 'kaspar': 'kaspar-savannen', 'oliver': 'oliver-savannen'},
+    ['oliver-savannen', 'laura-savannen', 'kaspar-savannen'], ['solbay', 'fns-yggdrasil', 'fns-freya', 'fns-alsvin', 'the-zaytsev-aperture-fold'],
+    [['sc', '/assets/locations/solbay.webp'], ['n01', C + 'oliver_savannen.webp'], ['n02', '/assets/fleet/yggdrasil.webp'], ['n03', '/assets/fleet/alsvin.webp'], ['m01', C + 'laura_savannen.webp'],
+     ['n05', L7 + 'alsvin-patch.webp'], ['m03', C + 'laura_savannen.webp'], ['n13', L7 + 'valkyrie-patch.webp'], ['k01', C + 'kaspar_savannen.webp'], ['n16', '/assets/fleet/freya.webp'],
+     ['n17', '/assets/fleet/yggdrasil.webp'], ['k03', C + 'kaspar_savannen.webp'], ['n20', '/assets/locations/fold.webp'], ['n21', '/assets/locations/mairee.webp'], ['n23', '/assets/locations/solbay.webp'],
+     ['n25', '/assets/fleet/freya.webp']],
+    'The story continues in the next scene.')
+
+PAGES['listen/chapter-7-scene-2/index.html'] = _ch7('listen/chapter-7-scene-2/index.html', 2, 'Scrapper vs Juggernaut', 'homestead',
+    'Listen to the second scene of Chapter 7 of The Unfolding as a full-cast audio drama: thirteen clicks after the Unfolding, Ian Perera follows a power alert to Oliver’s hab, cuts him loose from the Grid, and stays for one game of Mechdroid. The text follows along word by word.',
+    9, '/data/drama-chapter-7-scene-2.json',
+    {'ian': 'Ian Perera', 'oliver': 'Oliver Savannen', 'joana': 'Joana Perera'}, {'ian': 'ian-perera', 'oliver': 'oliver-savannen', 'joana': 'joana-perera'},
+    ['ian-perera', 'oliver-savannen', 'joana-perera'], ['homestead-dome', 'the-grid-cog', 'oliver-mechdroid'],
+    [['sc', '/assets/items/nutrient-paste-nutripaste.webp'], ['n01b', C + 'ian_perera.webp'], ['n04', '/assets/items/the-grid-cog.webp'], ['n07', '/assets/listen/chapter-4/habs.webp'], ['n08', C + 'oliver_savannen.webp'],
+     ['n11', L7 + 'junction.webp'], ['i05', C + 'ian_perera.webp'], ['n16', L7 + 'junction.webp'], ['i09', C + 'ian_perera.webp'], ['n23', L7 + 'scrapper.webp'],
+     ['n29', L7 + 'skirmish.webp'], ['n36', C + 'ian_perera.webp'], ['n40', '/assets/listen/chapter-4/habs.webp'], ['j01', C + 'joana_perera.webp'], ['n42', '/assets/listen/chapter-4/vent.webp']],
+    'The story continues in the next scene.')
+
+PAGES['listen/chapter-7-scene-3/index.html'] = _ch7('listen/chapter-7-scene-3/index.html', 3, 'The Second Pattern', 'homestead',
+    'Listen to the third scene of Chapter 7 of The Unfolding as a full-cast audio drama: at home in Hab-Perera, Joana finds a second pattern looping through the brainwaves of the first landing crews, and brightest of all in her daughter. The text follows along word by word.',
+    4, '/data/drama-chapter-7-scene-3.json',
+    {'joana': 'Joana Perera'}, {'joana': 'joana-perera'},
+    ['joana-perera'], ['homestead-dome', 'fns-yggdrasil'],
+    [['sc', C + 'joana_perera.webp'], ['n03', '/assets/fleet/yggdrasil.webp'], ['n04', L7 + 'eeg.webp'], ['n06', C + 'joana_perera.webp'], ['n07', L7 + 'eeg.webp']],
+    'The story continues in the next scene.')
+
+PAGES['listen/chapter-7-scene-4/index.html'] = _ch7('listen/chapter-7-scene-4/index.html', 4, 'Scrape. Clear. Swing.', 'homestead',
+    'Listen to the closing scene of Chapter 7 of The Unfolding as a full-cast audio drama: Oliver scrapes the Homestead’s air turbines clean and dreams up a new Mechdroid to show Ian. The text follows along word by word.',
+    8, '/data/drama-chapter-7-scene-4.json',
+    {'sutherland': 'Lysanne Sutherland', 'hydro': 'Hydro crewman'}, {'sutherland': 'lysanne-sutherland'},
+    ['oliver-savannen', 'lysanne-sutherland', 'ian-perera'], ['homestead-dome', 'the-sickle', 'the-plateau'],
+    [['sc', C + 'oliver_savannen.webp'], ['n05', '/assets/listen/chapter-4/habs.webp'], ['n06', C + 'lysanne_sutherland.webp'], ['n08', L7 + 'turbines.webp'], ['t01', L7 + 'scrapper.webp'],
+     ['n10', C + 'ian_perera.webp'], ['n11', L7 + 'glass.webp'], ['n12', '/assets/items/smashout-court.webp'], ['n13', L7 + 'scrapper.webp']],
+    'Chapter 7 ends here. The story continues in Chapter 8.')
 
 TPL = """<!doctype html>
 <html lang="{lang}">
