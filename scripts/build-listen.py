@@ -27,6 +27,7 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-5-scene-2/index.html', href='/listen/chapter-5-scene-2/', label='Chapter 5 · Scene 2', short='Ch. 5 · Scene 2', title='Stingray'),
   dict(page='listen/chapter-5-scene-3/index.html', href='/listen/chapter-5-scene-3/', label='Chapter 5 · Scene 3', short='Ch. 5 · Scene 3', title='Ruthless Efficiency'),
   dict(page='listen/chapter-5-scene-4/index.html', href='/listen/chapter-5-scene-4/', label='Chapter 5 · Scene 4', short='Ch. 5 · Scene 4', title='The Galley Draw'),
+  dict(page='listen/chapter-6/index.html', href='/listen/chapter-6/', label='Chapter 6 · Scene 1', short='Ch. 6 · Scene 1', title='Deficit Projection'),
 ]
 
 PAGES = {
@@ -356,6 +357,27 @@ PAGES['listen/chapter-5-scene-4/index.html'] = _ch5('listen/chapter-5-scene-4/in
      ['n27', L5 + 'fishlamp-v2.webp'], ['n35', L5 + 'bread.webp'], ['n38', C + 'chef_omar.webp'], ['j02', C + 'ionie_jia.webp'], ['n49', C + 'iren.webp'], ['n52', C + 'sachin_juyal.webp'], ['n55', C + 'marek.webp'],
      ['n59', C + 'ionie_jia.webp'], ['n62', C + 'chef_omar.webp'], ['n71', L5 + 'liquor.webp'], ['n74', L5 + 'fudge.webp'], ['n75', L5 + 'fishlamp-v2.webp']],
     'Chapter 5 ends here. The story continues in Chapter 6.')
+
+L6 = '/assets/listen/chapter-6/'
+_A6 = dict(_A5, **{'alsvin': 'fns-alsvin', 'muninn': 'fns-muninn', 'hugin': 'fns-hugin', 'ivaldi': 'fns-ivaldi', 'plateau': 'the-plateau', 'plateau’s': 'the-plateau',
+       'delta': 'the-delta', 'delta’s': 'the-delta', 'orbital': 'orbital-command', 'storms': 'spore-storms'})
+def _ch6(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, scenes, after):
+    d = _ch3(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, _A6, scenes, _LB5, after)
+    d['title'] = f'Chapter 6, scene {n}, full-cast audio — The Unfolding: Mairee'
+    d['label'] = f'Chapter 6 · Scene {n}'
+    d['cfg']['gate'] = dict(heading='ENTER THE FOLD', body='Chapter 6 is for Maireean Citizens. Sign up with your email to keep listening, free.')
+    d['cfg']['media'] = {'title': f'Chapter 6 · Scene {n}: {heading}', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'}
+    return d
+PAGES['listen/chapter-6/index.html'] = _ch6('listen/chapter-6/index.html', 1, 'Deficit Projection', 'orbital-command',
+    'Listen to the first scene of Chapter 6 of The Unfolding as a full-cast audio drama: on Orbital Command, Ulre Corbin and Eva Bellamy strike the stranded ships from the ledger, one by one. The text follows along word by word.',
+    6, '/data/drama-chapter-6.json',
+    {'ulre': 'Ulre Corbin', 'bellamy': 'Eva Bellamy'}, {'ulre': 'ulre-corbin', 'bellamy': 'eva-bellamy'},
+    ['ulre-corbin', 'eva-bellamy'], ['orbital-command', 'fns-yggdrasil', 'fns-mimir', 'fns-brisinger'],
+    [['e01', '/assets/fleet/yggdrasil.webp'], ['n01', C + 'ulre_corbin.webp'], ['n02', L6 + 'plaque.webp'], ['k01', L6 + 'projection.webp'], ['n03', '/assets/fleet/ivaldi.webp'],
+     ['u01', C + 'ulre_corbin.webp'], ['n05', C + 'eva_bellamy.webp'], ['n06', L6 + 'projection.webp'], ['n07', '/assets/fleet/mimir.webp'], ['u03', C + 'ulre_corbin.webp'],
+     ['n10', L6 + 'door.webp'], ['n11', '/assets/fleet/alsvin.webp'], ['u04', '/assets/fleet/ivaldi.webp'], ['n12', '/assets/fleet/muninn.webp'],
+     ['n13', '/assets/fleet/brisinger.webp'], ['n15', L6 + 'projection.webp'], ['e03', C + 'eva_bellamy.webp'], ['u06', C + 'ulre_corbin.webp']],
+    'The story continues in the next scene.')
 
 TPL = """<!doctype html>
 <html lang="{lang}">
