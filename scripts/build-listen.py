@@ -30,6 +30,7 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-6/index.html', href='/listen/chapter-6/', label='Chapter 6 · Scene 1', short='Ch. 6 · Scene 1', title='Deficit Projection'),
   dict(page='listen/chapter-6-scene-2/index.html', href='/listen/chapter-6-scene-2/', label='Chapter 6 · Scene 2', short='Ch. 6 · Scene 2', title='Harder'),
   dict(page='listen/chapter-6-scene-3/index.html', href='/listen/chapter-6-scene-3/', label='Chapter 6 · Scene 3', short='Ch. 6 · Scene 3', title='Warmth Is Entropy'),
+  dict(page='listen/chapter-6-scene-4/index.html', href='/listen/chapter-6-scene-4/', label='Chapter 6 · Scene 4', short='Ch. 6 · Scene 4', title='Tolerances'),
 ]
 
 PAGES = {
@@ -361,7 +362,7 @@ PAGES['listen/chapter-5-scene-4/index.html'] = _ch5('listen/chapter-5-scene-4/in
     'Chapter 5 ends here. The story continues in Chapter 6.')
 
 L6 = '/assets/listen/chapter-6/'
-_A6 = dict(_A5, **{'depeche': 'depeche', 'fox': 'freyops-central', 'freyops': 'freyops-central', 'heston': 'mateo-heston', 'freyport': 'freya-harbor-port', 'port': 'freya-harbor-port', 'valkyries': 'valkyries', 'jax': 'centurion-jax', 'jax’s': 'centurion-jax', 'heimward': 'centurion-jax', 'kirsten': 'kirsten-strand', 'strand': 'kirsten-strand', 'nasr': 'ahmed-nasr', 'jimenez': 'alani-jimenez', 'axel': 'jordan-axel', 'farley': 'sarah-farley', 'alsvin': 'fns-alsvin', 'muninn': 'fns-muninn', 'hugin': 'fns-hugin', 'ivaldi': 'fns-ivaldi', 'plateau': 'the-plateau', 'plateau’s': 'the-plateau',
+_A6 = dict(_A5, **{'laris': 'jin-laris', 'laris’s': 'jin-laris', 'chezin': 'mei-chezin', 'chezin’s': 'mei-chezin', 'mei': 'mei-chezin', 'jin': 'jin-laris', 'bygul': 'fns-bygul', 'trjegul': 'fns-trjegul', 'vanguard': 'vanguard', 'vanguards': 'vanguard', 'solbay': 'solbay', 'depeche': 'depeche', 'fox': 'freyops-central', 'freyops': 'freyops-central', 'heston': 'mateo-heston', 'freyport': 'freya-harbor-port', 'port': 'freya-harbor-port', 'valkyries': 'valkyries', 'jax': 'centurion-jax', 'jax’s': 'centurion-jax', 'heimward': 'centurion-jax', 'kirsten': 'kirsten-strand', 'strand': 'kirsten-strand', 'nasr': 'ahmed-nasr', 'jimenez': 'alani-jimenez', 'axel': 'jordan-axel', 'farley': 'sarah-farley', 'alsvin': 'fns-alsvin', 'muninn': 'fns-muninn', 'hugin': 'fns-hugin', 'ivaldi': 'fns-ivaldi', 'plateau': 'the-plateau', 'plateau’s': 'the-plateau',
        'delta': 'the-delta', 'delta’s': 'the-delta', 'orbital': 'orbital-command', 'storms': 'spore-storms'})
 def _ch6(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, scenes, after):
     d = _ch3(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, _A6, scenes, _LB5, after)
@@ -402,6 +403,17 @@ PAGES['listen/chapter-6-scene-3/index.html'] = _ch6('listen/chapter-6-scene-3/in
      ['n13', L6 + 'plaza.webp'], ['n15', '/assets/listen/chapter-4/habs.webp'], ['n16', '/assets/fleet/valkyries.webp'], ['n17', '/assets/locations/mairee.webp'], ['n18', '/assets/locations/homestead-dome.webp'],
      ['n19', '/assets/locations/freyops.webp'], ['n20', L6 + 'collar.webp'], ['u06', C + 'ulre_corbin.webp'], ['n24', '/assets/listen/chapter-4/habs.webp']],
     'The story continues in the next scene.')
+
+PAGES['listen/chapter-6-scene-4/index.html'] = _ch6('listen/chapter-6-scene-4/index.html', 4, 'Tolerances', 'orbital-command',
+    'Listen to the closing scene of Chapter 6 of The Unfolding as a full-cast audio drama: Eva Bellamy faces the captains of the Bygul and the Trjegul, then turns one of them. The text follows along word by word.',
+    10, '/data/drama-chapter-6-scene-4.json',
+    {'bellamy': 'Eva Bellamy', 'laris': 'Jin Laris', 'chezin': 'Mei Chezin'}, {'bellamy': 'eva-bellamy', 'laris': 'jin-laris', 'chezin': 'mei-chezin'},
+    ['eva-bellamy', 'jin-laris', 'mei-chezin', 'ulre-corbin', 'astrid-vilde'], ['orbital-command', 'fns-bygul', 'fns-trjegul'],
+    [['sc', '/assets/fleet/yggdrasil.webp'], ['n01', L6 + 'holo-captains.webp'], ['n02', C + 'jin_laris.webp'], ['n03', C + 'mei_chezin.webp'], ['c01', '/assets/locations/drop-four.webp'], ['e01', L5 + 'eva-wine.webp'],
+     ['c02', C + 'mei_chezin.webp'], ['e03', L5 + 'vilde-pod.webp'], ['n09', L6 + 'projection.webp'], ['n10', '/assets/fleet/bygul-trjegul.webp'], ['n11', '/assets/fleet/vanguard.webp'],
+     ['n13', '/assets/locations/mairee.webp'], ['n16', '/assets/locations/solbay.webp'], ['n17', C + 'ulre_corbin.webp'], ['n18', C + 'jin_laris.webp'], ['e04', L5 + 'eva-wine.webp'],
+     ['e12', L5 + 'vilde-pod.webp'], ['l04', C + 'jin_laris.webp'], ['e15', L5 + 'vilde-pod.webp'], ['n36', L6 + 'wrist.webp']],
+    'Chapter 6 ends here. The story continues in Chapter 7.')
 
 TPL = """<!doctype html>
 <html lang="{lang}">
