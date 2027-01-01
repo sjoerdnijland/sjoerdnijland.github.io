@@ -409,9 +409,9 @@ PAGES['listen/chapter-6-scene-4/index.html'] = _ch6('listen/chapter-6-scene-4/in
     10, '/data/drama-chapter-6-scene-4.json',
     {'bellamy': 'Eva Bellamy', 'laris': 'Jin Laris', 'chezin': 'Mei Chezin'}, {'bellamy': 'eva-bellamy', 'laris': 'jin-laris', 'chezin': 'mei-chezin'},
     ['eva-bellamy', 'jin-laris', 'mei-chezin', 'ulre-corbin', 'astrid-vilde'], ['orbital-command', 'fns-bygul', 'fns-trjegul'],
-    [['sc', '/assets/fleet/yggdrasil.webp'], ['n01', L6 + 'holo-captains.webp'], ['n02', C + 'jin_laris.webp'], ['n03', C + 'mei_chezin.webp'], ['c01', '/assets/locations/drop-four.webp'], ['e01', L5 + 'eva-wine.webp'],
+    [['sc', '/assets/fleet/yggdrasil.webp'], ['n01', L6 + 'holo-captains.webp'], ['n02', C + 'jin_laris.webp'], ['n03', C + 'mei_chezin.webp'], ['c01', '/assets/locations/drop-four.webp'], ['e01', C + 'eva_bellamy.webp'],
      ['c02', C + 'mei_chezin.webp'], ['e03', L5 + 'vilde-pod.webp'], ['n09', L6 + 'projection.webp'], ['n10', '/assets/fleet/bygul-trjegul.webp'], ['n11', '/assets/fleet/vanguard.webp'],
-     ['n13', '/assets/locations/mairee.webp'], ['n16', '/assets/locations/solbay.webp'], ['n17', C + 'ulre_corbin.webp'], ['n18', C + 'jin_laris.webp'], ['e04', L5 + 'eva-wine.webp'],
+     ['n13', '/assets/locations/mairee.webp'], ['n16', '/assets/locations/solbay.webp'], ['n17', C + 'ulre_corbin.webp'], ['n18', C + 'jin_laris.webp'], ['e04', C + 'eva_bellamy.webp'],
      ['e12', L5 + 'vilde-pod.webp'], ['l04', C + 'jin_laris.webp'], ['e15', L5 + 'vilde-pod.webp'], ['n36', L6 + 'wrist.webp']],
     'Chapter 6 ends here. The story continues in Chapter 7.')
 
