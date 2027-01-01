@@ -373,7 +373,7 @@ PAGES['listen/chapter-6/index.html'] = _ch6('listen/chapter-6/index.html', 1, 'D
     6, '/data/drama-chapter-6.json',
     {'ulre': 'Ulre Corbin', 'bellamy': 'Eva Bellamy'}, {'ulre': 'ulre-corbin', 'bellamy': 'eva-bellamy'},
     ['ulre-corbin', 'eva-bellamy'], ['orbital-command', 'fns-yggdrasil', 'fns-mimir', 'fns-brisinger'],
-    [['e01', '/assets/fleet/yggdrasil.webp'], ['n01', C + 'ulre_corbin.webp'], ['n02', L6 + 'plaque.webp'], ['k01', L6 + 'projection.webp'], ['n03', '/assets/fleet/ivaldi.webp'],
+    [['e01', '/assets/fleet/yggdrasil.webp'], ['n01', C + 'ulre_corbin.webp'], ['n02', L6 + 'plaque.webp'], ['k01', L6 + 'projection.webp'], ['n03', '/assets/fleet/ivaldi.webp'], ['n04', '/assets/locations/theleaf.webp'],
      ['u01', C + 'ulre_corbin.webp'], ['n05', C + 'eva_bellamy.webp'], ['n06', L6 + 'projection.webp'], ['n07', '/assets/fleet/mimir.webp'], ['u03', C + 'ulre_corbin.webp'],
      ['n10', L6 + 'door.webp'], ['n11', '/assets/fleet/alsvin.webp'], ['u04', '/assets/fleet/ivaldi.webp'], ['n12', '/assets/fleet/muninn.webp'],
      ['n13', '/assets/fleet/brisinger.webp'], ['n15', L6 + 'projection.webp'], ['e03', C + 'eva_bellamy.webp'], ['u06', C + 'ulre_corbin.webp']],
