@@ -29,6 +29,7 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-5-scene-4/index.html', href='/listen/chapter-5-scene-4/', label='Chapter 5 · Scene 4', short='Ch. 5 · Scene 4', title='The Galley Draw'),
   dict(page='listen/chapter-6/index.html', href='/listen/chapter-6/', label='Chapter 6 · Scene 1', short='Ch. 6 · Scene 1', title='Deficit Projection'),
   dict(page='listen/chapter-6-scene-2/index.html', href='/listen/chapter-6-scene-2/', label='Chapter 6 · Scene 2', short='Ch. 6 · Scene 2', title='Harder'),
+  dict(page='listen/chapter-6-scene-3/index.html', href='/listen/chapter-6-scene-3/', label='Chapter 6 · Scene 3', short='Ch. 6 · Scene 3', title='Warmth Is Entropy'),
 ]
 
 PAGES = {
@@ -360,7 +361,7 @@ PAGES['listen/chapter-5-scene-4/index.html'] = _ch5('listen/chapter-5-scene-4/in
     'Chapter 5 ends here. The story continues in Chapter 6.')
 
 L6 = '/assets/listen/chapter-6/'
-_A6 = dict(_A5, **{'jax': 'centurion-jax', 'jax’s': 'centurion-jax', 'heimward': 'centurion-jax', 'kirsten': 'kirsten-strand', 'strand': 'kirsten-strand', 'nasr': 'ahmed-nasr', 'jimenez': 'alani-jimenez', 'axel': 'jordan-axel', 'farley': 'sarah-farley', 'alsvin': 'fns-alsvin', 'muninn': 'fns-muninn', 'hugin': 'fns-hugin', 'ivaldi': 'fns-ivaldi', 'plateau': 'the-plateau', 'plateau’s': 'the-plateau',
+_A6 = dict(_A5, **{'depeche': 'depeche', 'fox': 'freyops-central', 'freyops': 'freyops-central', 'heston': 'mateo-heston', 'freyport': 'freya-harbor-port', 'port': 'freya-harbor-port', 'valkyries': 'valkyries', 'jax': 'centurion-jax', 'jax’s': 'centurion-jax', 'heimward': 'centurion-jax', 'kirsten': 'kirsten-strand', 'strand': 'kirsten-strand', 'nasr': 'ahmed-nasr', 'jimenez': 'alani-jimenez', 'axel': 'jordan-axel', 'farley': 'sarah-farley', 'alsvin': 'fns-alsvin', 'muninn': 'fns-muninn', 'hugin': 'fns-hugin', 'ivaldi': 'fns-ivaldi', 'plateau': 'the-plateau', 'plateau’s': 'the-plateau',
        'delta': 'the-delta', 'delta’s': 'the-delta', 'orbital': 'orbital-command', 'storms': 'spore-storms'})
 def _ch6(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, scenes, after):
     d = _ch3(path, n, heading, icon, desc, mins, data, names, cast, heroCast, heroPlaces, _A6, scenes, _LB5, after)
@@ -384,11 +385,22 @@ PAGES['listen/chapter-6-scene-2/index.html'] = _ch6('listen/chapter-6-scene-2/in
     'Listen to the second scene of Chapter 6 of The Unfolding as a full-cast audio drama: on the Guardian training deck, Heimward Jax breaks two recruits in the mud, then hands First Guardian Kirsten Strand an assignment in the Delta. The text follows along word by word.',
     8, '/data/drama-chapter-6-scene-2.json',
     {'jax': 'Heimward Jax', 'kirsten': 'Kirsten Strand', 'nasr': 'Ahmed Nasr'}, {'jax': 'centurion-jax', 'kirsten': 'kirsten-strand', 'nasr': 'ahmed-nasr'},
-    ['centurion-jax', 'kirsten-strand', 'ahmed-nasr', 'alani-jimenez', 'jordan-axel'], ['freyops', 'the-delta'],
+    ['centurion-jax', 'kirsten-strand', 'ahmed-nasr', 'alani-jimenez', 'jordan-axel'], ['freyops-central', 'the-delta'],
     [['sc', '/assets/locations/freyops.webp'], ['n01', C + 'centurion_jax.webp'], ['n02', L6 + 'boot.webp'], ['n03', L6 + 'batons.webp'], ['x01', C + 'centurion_jax.webp'],
      ['n07', C + 'alani_jimenez.webp'], ['n10', L6 + 'boot.webp'], ['n12', C + 'ahmed_nasr.webp'], ['n14', L6 + 'batons.webp'], ['x13', C + 'centurion_jax.webp'],
      ['n21', C + 'kirsten_strand.webp'], ['x14', C + 'centurion_jax.webp'], ['n25', '/assets/locations/delta.webp'], ['n30', C + 'alani_jimenez.webp'], ['x17', C + 'centurion_jax.webp'],
      ['n32', C + 'jordan_axel.webp'], ['k07', C + 'kirsten_strand.webp']],
+    'The story continues in the next scene.')
+
+PAGES['listen/chapter-6-scene-3/index.html'] = _ch6('listen/chapter-6-scene-3/index.html', 3, 'Warmth Is Entropy', 'depeche',
+    'Listen to the third scene of Chapter 6 of The Unfolding as a full-cast audio drama: Ulre Corbin rides the Corridor down to Freyport and orders the Grid into every hab. The text follows along word by word.',
+    8, '/data/drama-chapter-6-scene-3.json',
+    {'ulre': 'Ulre Corbin'}, {'ulre': 'ulre-corbin'},
+    ['ulre-corbin', 'astrid-vilde'], ['the-corridor', 'freyops-central', 'homestead-dome'],
+    [['sc', '/assets/fleet/depeche.webp'], ['n01', '/assets/locations/the-corridor.webp'], ['n02', C + 'ulre_corbin.webp'], ['n03', '/assets/listen/chapter-4/habs.webp'], ['n06', '/assets/listen/chapter-4/vent.webp'],
+     ['n07', '/assets/fleet/depeche.webp'], ['u01', C + 'ulre_corbin.webp'], ['u02', C + 'astrid_vilde.webp'], ['n09', '/assets/locations/freyops.webp'], ['n11', '/assets/locations/harbor.webp'],
+     ['n13', L6 + 'plaza.webp'], ['n15', '/assets/listen/chapter-4/habs.webp'], ['n16', '/assets/fleet/valkyries.webp'], ['n17', '/assets/locations/mairee.webp'], ['n18', '/assets/locations/homestead-dome.webp'],
+     ['n19', '/assets/locations/freyops.webp'], ['n20', L6 + 'collar.webp'], ['u06', C + 'ulre_corbin.webp'], ['n24', '/assets/listen/chapter-4/habs.webp']],
     'The story continues in the next scene.')
 
 TPL = """<!doctype html>
