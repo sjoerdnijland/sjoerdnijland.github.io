@@ -399,8 +399,8 @@ PAGES['listen/chapter-6-scene-3/index.html'] = _ch6('listen/chapter-6-scene-3/in
     {'ulre': 'Ulre Corbin'}, {'ulre': 'ulre-corbin'},
     ['ulre-corbin', 'astrid-vilde'], ['the-corridor', 'freyops-central', 'homestead-dome'],
     [['sc', '/assets/fleet/depeche.webp'], ['n01', '/assets/locations/the-corridor.webp'], ['n02', C + 'ulre_corbin.webp'], ['n03', '/assets/listen/chapter-4/habs.webp'], ['n06', '/assets/listen/chapter-4/vent.webp'],
-     ['n07', '/assets/fleet/depeche.webp'], ['u01', C + 'ulre_corbin.webp'], ['u02', C + 'astrid_vilde.webp'], ['n09', '/assets/locations/freyops.webp'], ['n11', '/assets/locations/harbor.webp'],
-     ['n13', L6 + 'plaza.webp'], ['n15', '/assets/listen/chapter-4/habs.webp'], ['n16', '/assets/fleet/valkyries.webp'], ['n17', '/assets/locations/mairee.webp'], ['n18', '/assets/locations/homestead-dome.webp'],
+     ['n07', '/assets/fleet/depeche.webp'], ['u01', C + 'ulre_corbin.webp'], ['u02', C + 'astrid_vilde.webp'], ['n09', L6 + 'fox-hq.webp'], ['n11', '/assets/locations/harbor.webp'],
+     ['n13', L6 + 'plaza.webp'], ['n15', '/assets/listen/chapter-4/habs.webp'], ['n16', '/assets/fleet/valkyries.webp'], ['n17', '/assets/locations/mairee.webp'], ['n18a', L6 + 'fox-hq.webp'], ['n18b', '/assets/locations/homestead-dome.webp'],
      ['n19', '/assets/locations/freyops.webp'], ['n20', L6 + 'collar.webp'], ['u06', C + 'ulre_corbin.webp'], ['n24', '/assets/listen/chapter-4/habs.webp']],
     'The story continues in the next scene.')
 
