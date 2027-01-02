@@ -39,7 +39,10 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-8-scene-2/index.html', href='/listen/chapter-8-scene-2/', label='Chapter 8 · Scene 2', short='Ch. 8 · Scene 2', title='The Approach'),
   dict(page='listen/chapter-9/index.html', href='/listen/chapter-9/', label='Chapter 9 · Scene 1', short='Ch. 9 · Scene 1', title='Shimmercat'),
   dict(page='listen/chapter-9-scene-2/index.html', href='/listen/chapter-9-scene-2/', label='Chapter 9 · Scene 2', short='Ch. 9 · Scene 2', title='AIA'),
-  dict(page='listen/chapter-9-scene-3/index.html', href='/listen/chapter-9-scene-3/', label='Chapter 9 · Scene 3', short='Ch. 9 · Scene 3', title='Hatchery'),
+  dict(page='listen/chapter-9-scene-3/index.html', href='/listen/chapter-9-scene-3/', label='Chapter 9 · Scene 3', short='Ch. 9 · Scene 3', title='Deeper in the Vurnshaft'),
+  dict(page='listen/chapter-10/index.html', href='/listen/chapter-10/', label='Chapter 10 · Scene 1', short='Ch. 10 · Scene 1', title='Watching the Pattern'),
+  dict(page='listen/chapter-10-scene-2/index.html', href='/listen/chapter-10-scene-2/', label='Chapter 10 · Scene 2', short='Ch. 10 · Scene 2', title='Exploring the Vessel'),
+  dict(page='listen/chapter-10-scene-3/index.html', href='/listen/chapter-10-scene-3/', label='Chapter 10 · Scene 3', short='Ch. 10 · Scene 3', title='The Spring'),
 ]
 
 PAGES = {
@@ -536,15 +539,52 @@ PAGES['listen/chapter-9-scene-2/index.html'] = _ch9('listen/chapter-9-scene-2/in
      ['n15', L9 + 'membrane.webp'], ['f09', L9 + 'membrane.webp'], ['n24', L9 + 'aia.webp'], ['n32', B + 'vurnshaft.webp'], ['k10', C + 'kirsten_strand.webp'], ['f10', C + 'sarah_farley.webp']],
     'The story continues in the next scene.')
 
-PAGES['listen/chapter-9-scene-3/index.html'] = _ch9('listen/chapter-9-scene-3/index.html', 3, 'Hatchery', 'leaf',
+PAGES['listen/chapter-9-scene-3/index.html'] = _ch9('listen/chapter-9-scene-3/index.html', 3, 'Deeper in the Vurnshaft', 'leaf',
     'Listen to the closing scene of Chapter 9 of The Unfolding as a full-cast audio drama: the vurnshaft seals behind the squad, a spore storm drives them across a swamp, and the Delta claims one of their own before they shelter somewhere they should not be. The text follows along word by word.',
     12, '/data/drama-chapter-9-scene-3.json',
     {k: _C9[k] for k in ('kirsten', 'farley', 'jimenez', 'axel', 'nasr', 'scitter')},
     ['kirsten-strand', 'ahmed-nasr', 'sarah-farley', 'jordan-axel', 'alani-jimenez'], ['the-delta'],
-    [['sc', B + 'vurnshaft.webp'], ['r01', C + 'ahmed_nasr.webp'], ['n06', I + 'shuv.webp'], ['n17', L9 + 'swamp.webp'], ['n21', L9 + 'swamp.webp'], ['n27', B + 'spore-storms.webp'],
-     ['n33', L9 + 'roots.webp'], ['n37', C + 'ahmed_nasr.webp'], ['d01', L9 + 'dissolve.webp'], ['k14', B + 'spore-storms.webp'], ['n42', L9 + 'roots.webp'], ['k16', C + 'kirsten_strand.webp'],
+    [['sc', B + 'vurnshaft.webp'], ['r01', C + 'ahmed_nasr.webp'], ['n06', I + 'shuv.webp'], ['n17', L9 + 'swamp-delta.webp'], ['n21', L9 + 'swamp-delta.webp'], ['n27', B + 'spore-storms.webp'],
+     ['n33', L9 + 'roots.webp'], ['n37', C + 'ahmed_nasr.webp'], ['d01', L9 + 'dissolve-roots.webp'], ['k14', B + 'spore-storms.webp'], ['n42', L9 + 'roots.webp'], ['k16', C + 'kirsten_strand.webp'],
      ['n48', L9 + 'eggs.webp'], ['f05', L9 + 'eggs.webp']],
-    'Chapter 9 ends here. The story continues in Chapter 10.')
+    'The story continues in Chapter 10.')
+
+L10 = '/assets/listen/chapter-10/'
+_A10 = dict(_A8, **{'westhoff': 'benjamin-westhoff', 'westhoff’s': 'benjamin-westhoff', 'carlson': 'marcus-carlson', 'carlson’s': 'marcus-carlson', 'lena': 'lena-hague', 'hague': 'lena-hague', 'farley': 'adrian-farley', 'adrian': 'adrian-farley', 'adrian’s': 'adrian-farley', 'gupta': 'rajendra-gupta', 'gupta’s': 'rajendra-gupta', 'brisinger': 'fns-brisinger', 'eyewyn': 'eyewyn-orbs'})
+_N10 = {'stacey': 'Stacey Kiran', 'alistair': 'Alistair Hale', 'westhoff': 'Ben Westhoff', 'carlson': 'Marcus Carlson', 'lena': 'Lena Hague', 'adrian': 'Adrian Farley', 'gupta': 'Rajendra Gupta', 'laesa': 'Surgeon', 'crew': 'Brisinger crew'}
+_LB10 = {'screen': 'comms', 'thought': 'thinking'}
+_C10 = {'stacey': 'stacey-kiran', 'alistair': 'alistair-hale', 'westhoff': 'benjamin-westhoff', 'carlson': 'marcus-carlson', 'lena': 'lena-hague', 'adrian': 'adrian-farley', 'gupta': 'rajendra-gupta'}
+def _ch10(path, n, heading, icon, desc, mins, data, cast, heroCast, heroPlaces, scenes, after):
+    d = _ch3(path, n, heading, icon, desc, mins, data, _N10, cast, heroCast, heroPlaces, _A10, scenes, _LB10, after)
+    d['title'] = f'Chapter 10, scene {n}, full-cast audio — The Unfolding: Mairee'
+    d['label'] = f'Chapter 10 · Scene {n}'
+    d['cfg']['gate'] = dict(heading='ENTER THE FOLD', body='Chapter 10 is for Maireean Citizens. Sign up with your email to keep listening, free.')
+    d['cfg']['media'] = {'title': f'Chapter 10 · Scene {n}: {heading}', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'}
+    return d
+PAGES['listen/chapter-10/index.html'] = _ch10('listen/chapter-10/index.html', 1, 'Watching the Pattern', 'stingray',
+    'Listen to the first scene of Chapter 10 of The Unfolding as a full-cast audio drama: Alistair and Stacey fly the Stingray into the silent Brisinger, are hauled in by its gravity tube, and find a handful of survivors hiding from a crew that has started to think as one. The text follows along word by word.',
+    17, '/data/drama-chapter-10.json',
+    {k: _C10[k] for k in ('stacey', 'alistair', 'westhoff', 'carlson', 'lena', 'adrian')},
+    ['stacey-kiran', 'alistair-hale', 'marcus-carlson', 'lena-hague', 'adrian-farley', 'benjamin-westhoff'], ['fns-brisinger', 'stingray'],
+    [['sc', '/assets/fleet/stingray.webp'], ['n03', '/assets/fleet/brisinger.webp'], ['n04', C + 'benjamin_westhoff.webp'], ['n33', L10 + 'gravgrip.webp'], ['n39', C + 'marcus_carlson.webp'],
+     ['n54', C + 'lena_hague.webp'], ['n55', C + 'adrian_farley.webp'], ['n62', I + 'eyewyn.webp'], ['n64', L10 + 'glyphs.webp'], ['n65', L10 + 'dome.webp'], ['n80', L10 + 'dome.webp'], ['n85', C + 'marcus_carlson.webp']],
+    'The story continues in the next scene.')
+
+PAGES['listen/chapter-10-scene-2/index.html'] = _ch10('listen/chapter-10-scene-2/index.html', 2, 'Exploring the Vessel', 'brisinger',
+    'Listen to the second scene of Chapter 10 of The Unfolding as a full-cast audio drama: Carlson leads the boarding party into the Brisinger’s Med-Bay, where the surgeons are still at work and see nothing wrong with what they are doing. The text follows along word by word.',
+    3, '/data/drama-chapter-10-scene-2.json',
+    {k: _C10[k] for k in ('stacey', 'alistair', 'carlson', 'lena', 'westhoff')},
+    ['stacey-kiran', 'alistair-hale', 'marcus-carlson', 'lena-hague'], ['fns-brisinger'],
+    [['sc', L10 + 'medbay.webp'], ['c01', C + 'marcus_carlson.webp'], ['n07', C + 'stacey_kiran.webp'], ['n10', C + 'lena_hague.webp'], ['n11', C + 'alistair_hale.webp']],
+    'The story continues in the next scene.')
+
+PAGES['listen/chapter-10-scene-3/index.html'] = _ch10('listen/chapter-10-scene-3/index.html', 3, 'The Spring', 'brisinger',
+    'Listen to the closing scene of Chapter 10 of The Unfolding as a full-cast audio drama: in the mess hall Adrian Farley meets Captain Rajendra Gupta, whose golden eyes and thunderous claps shake the whole ship, and is offered a hand he may not be able to refuse. The text follows along word by word.',
+    8, '/data/drama-chapter-10-scene-3.json',
+    {k: _C10[k] for k in ('adrian', 'gupta', 'lena', 'stacey')},
+    ['adrian-farley', 'rajendra-gupta', 'stacey-kiran', 'lena-hague', 'marcus-carlson'], ['fns-brisinger'],
+    [['sc', L10 + 'glyphs.webp'], ['n01', C + 'adrian_farley.webp'], ['n08', C + 'raj_gupta.webp'], ['n11', L10 + 'golden-veins.webp'], ['n15', C + 'adrian_farley.webp'], ['n29', C + 'raj_gupta.webp'], ['n32', L10 + 'golden-veins.webp']],
+    'Chapter 10 ends here. The story continues in Chapter 11.')
 
 TPL = """<!doctype html>
 <html lang="{lang}">

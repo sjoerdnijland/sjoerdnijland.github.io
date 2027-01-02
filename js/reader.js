@@ -2122,7 +2122,7 @@ function joinFoldToContinue(next) {
 }
 
 // Chapters with a full-cast episode: every listen/narrate control opens the episode instead of the single-voice narration.
-const FULL_CAST = { 0: '/listen/prologue/', 1: '/listen/chapter-1/', 2: '/listen/chapter-2/', 3: '/listen/chapter-3/', 4: '/listen/chapter-4/', 5: '/listen/chapter-5/', 6: '/listen/chapter-6/', 7: '/listen/chapter-7/', 8: '/listen/chapter-8/', 9: '/listen/chapter-9/' };
+const FULL_CAST = { 0: '/listen/prologue/', 1: '/listen/chapter-1/', 2: '/listen/chapter-2/', 3: '/listen/chapter-3/', 4: '/listen/chapter-4/', 5: '/listen/chapter-5/', 6: '/listen/chapter-6/', 7: '/listen/chapter-7/', 8: '/listen/chapter-8/', 9: '/listen/chapter-9/', 10: '/listen/chapter-10/' };
 function fullCastHref(pid) {
   if (FULL_CAST[currentChapter] === undefined) return null;
   if (currentChapter === 1 && pid) {
