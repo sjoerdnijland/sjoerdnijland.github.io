@@ -573,13 +573,13 @@ PAGES['listen/chapter-10/index.html'] = _ch10('listen/chapter-10/index.html', 1,
     'The story continues in the next scene.')
 
 PAGES['listen/chapter-10-scene-2/index.html'] = _ch10('listen/chapter-10-scene-2/index.html', 2, 'Exploring the Vessel', 'brisinger',
-    'Listen to the second scene of Chapter 10 of The Unfolding as a full-cast audio drama: Carlson leads the boarding party into the Brisinger’s Med-Bay, where the surgeons are still at work and see nothing wrong with what they are doing. The text follows along word by word.',
-    3, '/data/drama-chapter-10-scene-2.json',
+    'Listen to the second scene of Chapter 10 of The Unfolding as a full-cast audio drama: Carlson leads the boarding party into the Brisinger’s Med-Bay, where the surgeons see nothing wrong with what they are doing, and in the Leisure Hall the crew turns to Alistair as one. The text follows along word by word.',
+    5, '/data/drama-chapter-10-scene-2.json',
     {k: _C10[k] for k in ('stacey', 'alistair', 'carlson', 'lena', 'westhoff')},
     ['stacey-kiran', 'alistair-hale', 'marcus-carlson', 'lena-hague'], ['fns-brisinger'],
-    [['sc', L10 + 'medbay-doors.webp'], ['c01', C + 'marcus_carlson.webp'], ['n07', C + 'stacey_kiran.webp'], ['n10', C + 'lena_hague.webp'], ['n11', C + 'alistair_hale.webp']],
+    [['sc', L10 + 'medbay-doors.webp'], ['c01', C + 'marcus_carlson.webp'], ['n07', C + 'stacey_kiran.webp'], ['n10', C + 'lena_hague.webp'], ['n11', C + 'alistair_hale.webp'],
+     ['n15', B + 'shrieker.webp'], ['n17', L10 + 'glyphs.webp'], ['n19', L10 + 'dark-corridor.webp'], ['a03', C + 'alistair_hale.webp'], ['n26', C + 'lena_hague.webp']],
     'The story continues in the next scene.')
-PAGES['listen/chapter-10-scene-2/index.html']['bridge'] = dict(href='/reader.html?ch=10&passage=3&then=/listen/chapter-10-scene-3/', label='Chapter 10 · Book narration', title='The Leisure Hall', go='Continue in the book narration →')
 
 PAGES['listen/chapter-10-scene-3/index.html'] = _ch10('listen/chapter-10-scene-3/index.html', 3, 'The Spring', 'brisinger',
     'Listen to the closing scene of Chapter 10 of The Unfolding as a full-cast audio drama: in the mess hall Adrian Farley meets Captain Rajendra Gupta, whose golden eyes and thunderous claps shake the whole ship, and is offered a hand he may not be able to refuse. The text follows along word by word.',
