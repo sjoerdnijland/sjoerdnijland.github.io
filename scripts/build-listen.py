@@ -587,7 +587,7 @@ PAGES['listen/chapter-10-scene-3/index.html'] = _ch10('listen/chapter-10-scene-3
     {k: _C10[k] for k in ('adrian', 'gupta', 'lena', 'stacey')},
     ['adrian-farley', 'rajendra-gupta', 'stacey-kiran', 'lena-hague', 'marcus-carlson'], ['fns-brisinger'],
     [['sc', L10 + 'dark-corridor.webp'], ['n01', C + 'adrian_farley.webp'], ['n05', C + 'raj_gupta.webp'], ['n11', L10 + 'golden-veins.webp'], ['n15', C + 'adrian_farley.webp'],
-     ['n19', L10 + 'glyphs.webp'], ['n24', L10 + 'golden-veins.webp'], ['n29', C + 'raj_gupta.webp'], ['n32', L10 + 'golden-veins.webp']],
+     ['n19', L10 + 'paste-spatter.webp'], ['n24', L10 + 'golden-veins.webp'], ['g09', L10 + 'ink-water.webp'], ['f09', C + 'adrian_farley.webp'], ['n29', C + 'raj_gupta.webp'], ['n32', L10 + 'golden-veins.webp']],
     'Chapter 10 ends here. The story continues in Chapter 11.')
 
 TPL = """<!doctype html>
