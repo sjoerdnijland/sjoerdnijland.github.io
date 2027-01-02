@@ -577,6 +577,7 @@ PAGES['listen/chapter-10-scene-2/index.html'] = _ch10('listen/chapter-10-scene-2
     ['stacey-kiran', 'alistair-hale', 'marcus-carlson', 'lena-hague'], ['fns-brisinger'],
     [['sc', L10 + 'medbay.webp'], ['c01', C + 'marcus_carlson.webp'], ['n07', C + 'stacey_kiran.webp'], ['n10', C + 'lena_hague.webp'], ['n11', C + 'alistair_hale.webp']],
     'The story continues in the next scene.')
+PAGES['listen/chapter-10-scene-2/index.html']['bridge'] = dict(href='/reader.html?ch=10&passage=3&then=/listen/chapter-10-scene-3/', label='Chapter 10 · Book narration', title='The Leisure Hall', go='Continue in the book narration →')
 
 PAGES['listen/chapter-10-scene-3/index.html'] = _ch10('listen/chapter-10-scene-3/index.html', 3, 'The Spring', 'brisinger',
     'Listen to the closing scene of Chapter 10 of The Unfolding as a full-cast audio drama: in the mess hall Adrian Farley meets Captain Rajendra Gupta, whose golden eyes and thunderous claps shake the whole ship, and is offered a hand he may not be able to refuse. The text follows along word by word.',
@@ -677,6 +678,8 @@ for path, p in PAGES.items():
     next_ep = EPISODES[idx + 1] if idx is not None and idx + 1 < len(EPISODES) else None
     p['cfg']['prev'] = {k: prev_ep[k] for k in ('href', 'label', 'title')} if prev_ep else None
     p['cfg']['next'] = {k: next_ep[k] for k in ('href', 'label', 'title')} if next_ep else None
+    if p.get('bridge'):   # hand one passage over to the book narration before the next episode
+        next_ep = p['bridge']; p['cfg']['next'] = dict(p['bridge'])
     nav = ''
     if idx is not None:
         groups = []   # episodes grouped by chapter: a labelled cluster of numbered dots each
@@ -698,7 +701,7 @@ for path, p in PAGES.items():
     prev_html = (f'<a class="up-prev" href="{prev_ep["href"]}" rel="prev">← {prev_ep["label"]} · {prev_ep["title"]}</a>' if prev_ep else '')
     if next_ep:
         after_html = (f'    <p class="up-label">Up next</p><p class="up-title">{next_ep["label"]} · {next_ep["title"]}</p>\n'
-                      f'    <a class="up-go" href="{next_ep["href"]}?play=1" id="next-link" rel="next">Play next scene →</a>\n'
+                      f'    <a class="up-go" href="{next_ep["href"]}{"&" if "?" in next_ep["href"] else "?"}play=1" id="next-link" rel="next">{next_ep.get("go", "Play next scene →")}</a>\n'
                       f'    <p class="up-auto" id="up-auto" hidden>Continuing in <span id="up-count">8</span> s · <button type="button" id="up-cancel">Stay here</button></p>\n'
                       f'    {prev_html}')
     elif idx is not None:
