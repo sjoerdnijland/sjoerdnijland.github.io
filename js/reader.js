@@ -732,6 +732,11 @@ async function narrationGoTo(index) {
   narrationLocked = true;
 
   narrationIndex = index;
+  if (_passage && (index >= narrationParaIds.length || getSceneForPara(narrationParaIds[index]) !== _passage.scene)) {
+    narrationLocked = false;
+    showPassageEnd();
+    return;
+  }
   if (index >= narrationParaIds.length) {
     narrationLocked = false;
     // Chapter finished — show end card INSIDE the overlay, don't close it
@@ -3900,6 +3905,7 @@ async function init() {
   await handlePaymentSuccessRedirect();
   await loadChapter(FIRST_CHAPTER);
   handleReviewIntent();
+  setupPassageHandoff();
 }
 
 // If the user arrives via ?review=open (e.g. from reviews.html), drop them
@@ -3911,6 +3917,53 @@ function handleReviewIntent() {
   history.replaceState(null, '', window.location.pathname);
   if (!currentUser) { signIn(); return; }
   openReviewModal();
+}
+
+// ── Full-cast hand-off: ?ch=N&passage=S&then=/listen/… ──
+// A full-cast episode can hand one passage over to the book narration: the reader opens at scene S,
+// narrates only that scene, then offers the way back to the next full-cast episode.
+let _passage = null;
+function setupPassageHandoff() {
+  const scene = parseInt(_readerParams.get('passage'), 10);
+  const then = _readerParams.get('then') || '';
+  if (!scene || !/^\/listen\/[a-z0-9-]+\/$/.test(then)) return;
+  const first = getNarrableParagraphs().find(pid => getSceneForPara(pid) === scene);
+  if (!first) return;
+  document.getElementById(first)?.scrollIntoView({ block: 'center' });
+  const card = document.createElement('div');
+  card.id = 'passage-card';
+  card.style.cssText = 'position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:9998;background:#0d0b1c;color:#f3eefc;border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:16px 20px;max-width:min(92vw,440px);box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--mono);text-align:center';
+  card.innerHTML = `<div style="font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7;margin-bottom:6px">${chapterLabel(currentChapter)} · book narration</div>
+    <div style="font-size:.82rem;line-height:1.5;margin-bottom:12px">The next passage is told by the book’s narrator. The full cast picks up again right after.</div>
+    <button type="button" id="passage-play" class="cec-btn primary" style="cursor:pointer">▶ Play this passage</button>
+    <a href="${then}?play=1" style="display:block;margin-top:10px;font-size:.66rem;letter-spacing:.12em;opacity:.7;color:inherit">Skip to the next scene →</a>`;
+  document.body.appendChild(card);
+  document.getElementById('passage-play').onclick = () => { card.remove(); startPassageNarration(first, scene, then); };
+}
+async function startPassageNarration(pid, scene, then) {
+  _passage = { scene, then };
+  if (!narrationHasConsent()) { showNarrationDisclaimer(() => startPassageNarration(pid, scene, then)); return; }
+  unlockAudio();
+  narrationLocked = false;
+  narrationParaIds = getNarrableParagraphs();
+  const idx = narrationParaIds.indexOf(pid);
+  narrationIndex = idx >= 0 ? idx : 0;
+  narrationActive = true;
+  const ov = document.getElementById('narration-overlay');
+  ov.style.display = ''; ov.classList.add('active');
+  document.getElementById('narration-progress').style.display = 'block';
+  document.getElementById('narration-controls').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+  applyAmbientBtn(); applyMultiVoiceBtn();
+  await narrationGoTo(narrationIndex);
+}
+function showPassageEnd() {
+  const then = _passage.then;
+  const textEl = document.getElementById('narration-text');
+  if (!textEl) { location.href = then + '?play=1'; return; }
+  textEl.innerHTML = `<div class="chapter-end-card visible"><div class="cec-label">${chapterLabel(currentChapter)}</div>
+    <div class="cec-title">The full cast continues</div>
+    <div class="cec-actions"><a class="cec-btn primary" href="${then}?play=1">Continue with the next scene →</a></div></div>`;
 }
 
 init();
