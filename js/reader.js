@@ -3928,7 +3928,17 @@ function setupPassageHandoff() {
   const then = _readerParams.get('then') || '';
   if (!scene || !/^\/listen\/[a-z0-9-]+\/$/.test(then)) return;
   const first = getNarrableParagraphs().find(pid => getSceneForPara(pid) === scene);
-  if (!first) return;
+  if (!first) {   // chapter still behind the citizen gate: try again once the text arrives
+    const box = document.getElementById('chapter-content');
+    if (box && !setupPassageHandoff._obs) {
+      setupPassageHandoff._obs = new MutationObserver(() => {
+        if (document.querySelector('#chapter-content .para')) { setupPassageHandoff._obs.disconnect(); setupPassageHandoff(); }
+      });
+      setupPassageHandoff._obs.observe(box, { childList: true, subtree: true });
+    }
+    return;
+  }
+  if (document.getElementById('passage-card')) return;
   document.getElementById(first)?.scrollIntoView({ block: 'center' });
   const card = document.createElement('div');
   card.id = 'passage-card';
