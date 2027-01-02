@@ -569,7 +569,7 @@ PAGES['listen/chapter-10/index.html'] = _ch10('listen/chapter-10/index.html', 1,
     [['sc', '/assets/fleet/stingray.webp'], ['n03', '/assets/fleet/brisinger.webp'], ['n04', C + 'benjamin_westhoff.webp'], ['n09', '/assets/fleet/brisinger.webp'], ['n13', '/assets/fleet/stingray.webp'],
      ['n15', L10 + 'hex-curtain.webp'], ['n24', '/assets/fleet/stingray.webp'], ['n29', L10 + 'clamp.webp'], ['n33', L10 + 'gravgrip.webp'], ['n38', L10 + 'gravgrip.webp'], ['n39', C + 'marcus_carlson.webp'],
      ['n43', L10 + 'dark-corridor.webp'], ['n49', L10 + 'storage-room.webp'], ['n52', C + 'benjamin_westhoff.webp'], ['n54', C + 'lena_hague.webp'], ['n55', C + 'adrian_farley.webp'], ['n58', L10 + 'storage-room.webp'],
-     ['n62', I + 'eyewyn.webp'], ['n63', L10 + 'blue-fungus.webp'], ['n64', L10 + 'glyphs.webp'], ['n65', L10 + 'dome.webp'], ['n75', L10 + 'glyphs.webp'], ['n80', L10 + 'dome.webp'], ['n85', C + 'marcus_carlson.webp']],
+     ['n62', I + 'eyewyn.webp'], ['n64', L10 + 'glyphs.webp'], ['n65', L10 + 'dome.webp'], ['n75', L10 + 'glyphs.webp'], ['n80', L10 + 'dome.webp'], ['n85', C + 'marcus_carlson.webp']],
     'The story continues in the next scene.')
 
 PAGES['listen/chapter-10-scene-2/index.html'] = _ch10('listen/chapter-10-scene-2/index.html', 2, 'Exploring the Vessel', 'brisinger',
@@ -586,8 +586,8 @@ PAGES['listen/chapter-10-scene-3/index.html'] = _ch10('listen/chapter-10-scene-3
     8, '/data/drama-chapter-10-scene-3.json',
     {k: _C10[k] for k in ('adrian', 'gupta', 'lena', 'stacey')},
     ['adrian-farley', 'rajendra-gupta', 'stacey-kiran', 'lena-hague', 'marcus-carlson'], ['fns-brisinger'],
-    [['sc', L10 + 'dark-corridor.webp'], ['n01', C + 'adrian_farley.webp'], ['n05', L10 + 'mess-hall.webp'], ['n08', C + 'raj_gupta.webp'], ['n11', L10 + 'golden-veins.webp'], ['n15', C + 'adrian_farley.webp'],
-     ['n19', L10 + 'glyphs.webp'], ['n24', L10 + 'mess-hall.webp'], ['n29', C + 'raj_gupta.webp'], ['n32', L10 + 'golden-veins.webp']],
+    [['sc', L10 + 'dark-corridor.webp'], ['n01', C + 'adrian_farley.webp'], ['n08', C + 'raj_gupta.webp'], ['n11', L10 + 'golden-veins.webp'], ['n15', C + 'adrian_farley.webp'],
+     ['n19', L10 + 'glyphs.webp'], ['n29', C + 'raj_gupta.webp'], ['n32', L10 + 'golden-veins.webp']],
     'Chapter 10 ends here. The story continues in Chapter 11.')
 
 TPL = """<!doctype html>
