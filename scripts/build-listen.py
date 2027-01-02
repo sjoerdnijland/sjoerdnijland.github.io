@@ -37,6 +37,9 @@ EPISODES = [   # English playthrough, in story order
   dict(page='listen/chapter-7-scene-4/index.html', href='/listen/chapter-7-scene-4/', label='Chapter 7 · Scene 4', short='Ch. 7 · Scene 4', title='Scrape. Clear. Swing.'),
   dict(page='listen/chapter-8/index.html', href='/listen/chapter-8/', label='Chapter 8 · Scene 1', short='Ch. 8 · Scene 1', title='Hotel Stingray'),
   dict(page='listen/chapter-8-scene-2/index.html', href='/listen/chapter-8-scene-2/', label='Chapter 8 · Scene 2', short='Ch. 8 · Scene 2', title='The Approach'),
+  dict(page='listen/chapter-9/index.html', href='/listen/chapter-9/', label='Chapter 9 · Scene 1', short='Ch. 9 · Scene 1', title='Shimmercat'),
+  dict(page='listen/chapter-9-scene-2/index.html', href='/listen/chapter-9-scene-2/', label='Chapter 9 · Scene 2', short='Ch. 9 · Scene 2', title='AIA'),
+  dict(page='listen/chapter-9-scene-3/index.html', href='/listen/chapter-9-scene-3/', label='Chapter 9 · Scene 3', short='Ch. 9 · Scene 3', title='Hatchery'),
 ]
 
 PAGES = {
@@ -500,6 +503,48 @@ PAGES['listen/chapter-8-scene-2/index.html'] = _ch8('listen/chapter-8-scene-2/in
      ['s05', '/assets/fleet/dainn.webp'], ['s07', C + 'dom_beltran.webp'], ['n14a', L8 + 'burn.webp'], ['s10', C + 'stacey_kiran.webp'], ['a07', C + 'alistair_hale.webp'],
      ['n17', L5 + 'klaxon.webp'], ['n21', L8 + 'burn.webp'], ['n23', L8 + 'lavalamp.webp']],
     'Chapter 8 ends here. The story continues in Chapter 9.')
+
+L9 = '/assets/listen/chapter-9/'
+B = '/assets/bio/'; I = '/assets/items/'
+_A9 = dict(_A8, **{'vurns': 'vurn', 'scitters': 'scitter', 'shuv': 'shuvs', 'burr-vines': 'burr-vine', 'leaf': 'the-leaf', 'delta': 'the-delta', 'myco-rhizomic': 'the-myco-rhizomic-system-mrs', 'gramophone': 'shrieker', 'shimmercats': 'shimmercat', 'ahmed': 'ahmed-nasr', 'alani': 'alani-jimenez', 'sarah': 'sarah-farley', 'adrian': 'adrian-farley'})
+_N9 = {'kirsten': 'Kirsten Strand', 'farley': 'Sarah Farley', 'jimenez': 'Alani Jimenez', 'axel': 'Jordan Axel', 'nasr': 'Ahmed Nasr', 'scitter': 'Scitter'}
+_LB9 = {'screen': 'comms', 'memory': 'vision', 'thought': 'thinking'}
+_C9 = {'kirsten': 'kirsten-strand', 'farley': 'sarah-farley', 'jimenez': 'alani-jimenez', 'axel': 'jordan-axel', 'nasr': 'ahmed-nasr', 'scitter': 'scitter'}
+def _ch9(path, n, heading, icon, desc, mins, data, cast, heroCast, heroPlaces, scenes, after):
+    d = _ch3(path, n, heading, icon, desc, mins, data, _N9, cast, heroCast, heroPlaces, _A9, scenes, _LB9, after)
+    d['title'] = f'Chapter 9, scene {n}, full-cast audio — The Unfolding: Mairee'
+    d['label'] = f'Chapter 9 · Scene {n}'
+    d['cfg']['gate'] = dict(heading='ENTER THE FOLD', body='Chapter 9 is for Maireean Citizens. Sign up with your email to keep listening, free.')
+    d['cfg']['media'] = {'title': f'Chapter 9 · Scene {n}: {heading}', 'artist': 'S. Nyland', 'album': 'The Unfolding: Mairee — full-cast audio'}
+    return d
+PAGES['listen/chapter-9/index.html'] = _ch9('listen/chapter-9/index.html', 1, 'Shimmercat', 'leaf',
+    'Listen to the first scene of Chapter 9 of The Unfolding as a full-cast audio drama: at the Leaf, First Guardian Kirsten Strand and her squad meet Sarah Farley, who warns them that in the Delta the jungle itself is the threat, before they set out for the vurnshafts. The text follows along word by word.',
+    11, '/data/drama-chapter-9.json',
+    {k: _C9[k] for k in ('kirsten', 'farley', 'jimenez', 'scitter')},
+    ['kirsten-strand', 'sarah-farley', 'alani-jimenez', 'jordan-axel', 'ahmed-nasr'], ['the-leaf', 'the-delta'],
+    [['sc', '/assets/locations/theleaf.webp'], ['n01', L9 + 'ghillie.webp'], ['j01', C + 'alani_jimenez.webp'], ['n08', C + 'sarah_farley.webp'], ['k04', C + 'kirsten_strand.webp'],
+     ['n15', L9 + 'holomap.webp'], ['n23', B + 'vurn.webp'], ['n25', B + 'vurnshaft.webp'], ['n29', B + 'shimmercat.webp'], ['n32', B + 'burr-vine.webp'], ['n33', B + 'shrieker.webp'],
+     ['n36', I + 'scitter.webp'], ['n41', '/assets/locations/delta.webp'], ['k18', C + 'alani_jimenez.webp'], ['n51', B + 'shimmercat.webp']],
+    'The story continues in the next scene.')
+
+PAGES['listen/chapter-9-scene-2/index.html'] = _ch9('listen/chapter-9-scene-2/index.html', 2, 'AIA', 'leaf',
+    'Listen to the second scene of Chapter 9 of The Unfolding as a full-cast audio drama: the squad cuts into a fresh vurnshaft and finds a pulsing blue organ wired into the living soil, and when it breathes out, Kirsten sees something she cannot explain. The text follows along word by word.',
+    10, '/data/drama-chapter-9-scene-2.json',
+    {k: _C9[k] for k in ('kirsten', 'farley', 'jimenez', 'axel', 'nasr', 'scitter')},
+    ['kirsten-strand', 'sarah-farley', 'jordan-axel', 'alani-jimenez', 'ahmed-nasr'], ['the-delta', 'the-leaf'],
+    [['sc', L9 + 'torn-trail.webp'], ['f01', C + 'sarah_farley.webp'], ['n06', I + 'scitter.webp'], ['n09', I + 'shuv.webp'], ['a01', C + 'jordan_axel.webp'], ['n13', B + 'vurnshaft.webp'],
+     ['n15', L9 + 'membrane.webp'], ['f09', L9 + 'membrane.webp'], ['n24', L9 + 'aia.webp'], ['n32', B + 'vurnshaft.webp'], ['k10', C + 'kirsten_strand.webp'], ['f10', C + 'sarah_farley.webp']],
+    'The story continues in the next scene.')
+
+PAGES['listen/chapter-9-scene-3/index.html'] = _ch9('listen/chapter-9-scene-3/index.html', 3, 'Hatchery', 'leaf',
+    'Listen to the closing scene of Chapter 9 of The Unfolding as a full-cast audio drama: the vurnshaft seals behind the squad, a spore storm drives them across a swamp, and the Delta claims one of their own before they shelter somewhere they should not be. The text follows along word by word.',
+    12, '/data/drama-chapter-9-scene-3.json',
+    {k: _C9[k] for k in ('kirsten', 'farley', 'jimenez', 'axel', 'nasr', 'scitter')},
+    ['kirsten-strand', 'ahmed-nasr', 'sarah-farley', 'jordan-axel', 'alani-jimenez'], ['the-delta'],
+    [['sc', B + 'vurnshaft.webp'], ['r01', C + 'ahmed_nasr.webp'], ['n06', I + 'shuv.webp'], ['n17', L9 + 'swamp.webp'], ['n21', L9 + 'swamp.webp'], ['n27', B + 'spore-storms.webp'],
+     ['n33', L9 + 'roots.webp'], ['n37', C + 'ahmed_nasr.webp'], ['d01', L9 + 'dissolve.webp'], ['k14', B + 'spore-storms.webp'], ['n42', L9 + 'roots.webp'], ['k16', C + 'kirsten_strand.webp'],
+     ['n48', L9 + 'eggs.webp'], ['f05', L9 + 'eggs.webp']],
+    'Chapter 9 ends here. The story continues in Chapter 10.')
 
 TPL = """<!doctype html>
 <html lang="{lang}">
